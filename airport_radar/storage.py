@@ -12,8 +12,8 @@ ROOT = Path(__file__).resolve().parent
 DB = ROOT / 'radar.sqlite3'
 TZ = ZoneInfo('Asia/Shanghai')
 COUNTRIES = ('叙利亚','黎巴嫩','塞浦路斯','伊拉克','约旦','科威特','沙特阿拉伯','巴林','卡塔尔','阿联酋','阿曼','也门','跨区域')
-CATEGORIES = ('招标','项目','战略','局势','经济','行业')
-EDITABLE = ('country','category','title','url','purpose','access','frequency','priority','summary','summary_status','source_published_at','evidence_url','source_type','is_active','bhs_scope','bhs_components','bhs_note')
+CATEGORIES = ('招标','项目','战略','局势','经济','行业','概况','历史')
+EDITABLE = ('country','category','title','url','purpose','access','frequency','priority','summary','summary_status','source_published_at','evidence_url','source_type','is_active','bhs_scope','bhs_components','bhs_note','section','stage')
 
 def now():
     return datetime.now(TZ).isoformat(timespec='seconds')
@@ -43,6 +43,8 @@ def init():
           bhs_scope TEXT NOT NULL DEFAULT 'unclassified',
           bhs_components TEXT NOT NULL DEFAULT '[]',
           bhs_note TEXT NOT NULL DEFAULT '',
+          section TEXT NOT NULL DEFAULT 'unclassified',
+          stage TEXT NOT NULL DEFAULT 'unknown',
           created_at TEXT NOT NULL, updated_at TEXT NOT NULL, added_at TEXT NOT NULL
         );
         CREATE TABLE IF NOT EXISTS events (
@@ -62,7 +64,9 @@ def init():
         columns={r['name'] for r in con.execute('PRAGMA table_info(resources)')}
         for name,ddl in [('bhs_scope',"TEXT NOT NULL DEFAULT 'unclassified'"),
                          ('bhs_components',"TEXT NOT NULL DEFAULT '[]'"),
-                         ('bhs_note',"TEXT NOT NULL DEFAULT ''")]:
+                         ('bhs_note',"TEXT NOT NULL DEFAULT ''"),
+                         ('section',"TEXT NOT NULL DEFAULT 'unclassified'"),
+                         ('stage',"TEXT NOT NULL DEFAULT 'unknown'")]:
             if name not in columns: con.execute(f'ALTER TABLE resources ADD COLUMN {name} {ddl}')
         if con.execute('SELECT COUNT(*) FROM resources').fetchone()[0] == 0:
             rows = json.loads((ROOT/'seed.json').read_text(encoding='utf-8'))
@@ -78,6 +82,13 @@ def init():
             scope,components,note,active=bhs.classify(row)
             con.execute('UPDATE resources SET bhs_scope=?,bhs_components=?,bhs_note=?,is_active=? WHERE id=?',
                         (scope,json.dumps(components,ensure_ascii=False),note,active,row['id']))
+        # The Yemen notice was previously filed as a generic project. Its source
+        # explicitly calls it a tender, and the bid window ended in 2025.
+        con.execute("UPDATE resources SET category='招标' WHERE id=84 AND category='项目'")
+        for row in con.execute("SELECT * FROM resources WHERE section='unclassified'").fetchall():
+            section=bhs.section_for(row['category'],row['bhs_scope'])
+            stage=bhs.KNOWN_STAGES.get(row['id'],bhs.stage_for(section,row['bhs_scope']))
+            con.execute('UPDATE resources SET section=?,stage=? WHERE id=?',(section,stage,row['id']))
 
 def records(con, sql, args=()):
     return [dict(r) for r in con.execute(sql,args).fetchall()]
@@ -86,7 +97,7 @@ def state(include_archived=False):
     init()
     with db() as con:
         resources = records(con,'SELECT * FROM resources '+('' if include_archived else 'WHERE is_active=1 ')+'ORDER BY id')
-        events = records(con,'SELECT e.*,r.title AS resource_title,r.country,r.category,r.bhs_scope FROM events e JOIN resources r ON r.id=e.resource_id WHERE e.observed_at>=? '+('' if include_archived else 'AND r.is_active=1 ')+'ORDER BY e.observed_at DESC,e.id DESC LIMIT 80',(today()+'T',))
+        events = records(con,'SELECT e.*,r.title AS resource_title,r.country,r.category,r.bhs_scope,r.section FROM events e JOIN resources r ON r.id=e.resource_id WHERE e.observed_at>=? '+('' if include_archived else 'AND r.is_active=1 ')+'ORDER BY e.observed_at DESC,e.id DESC LIMIT 80',(today()+'T',))
         runs = records(con,'SELECT * FROM runs ORDER BY id DESC LIMIT 10')
         all_events = con.execute('SELECT COUNT(*) FROM events e JOIN resources r ON r.id=e.resource_id WHERE e.observed_at>=? AND e.kind IN (?,?) '+('' if include_archived else 'AND r.is_active=1'),(today()+'T','material','new_source')).fetchone()[0]
     return {'resources':resources,'events_today':events,'runs':runs,
@@ -115,6 +126,8 @@ def validate_resource(data,partial=False):
     if 'category' in result and result['category'] not in CATEGORIES: raise ValueError('类别无效')
     if 'priority' in result and result['priority'] not in ('A','B','C'): raise ValueError('优先级无效')
     if 'bhs_scope' in result and result['bhs_scope'] not in bhs.SCOPES: raise ValueError('BHS关联级别无效')
+    if 'section' in result and result['section'] not in bhs.SECTIONS: raise ValueError('页面分层无效')
+    if 'stage' in result and result['stage'] not in bhs.STAGES: raise ValueError('项目/公告阶段无效')
     if 'bhs_components' in result:
         value=result['bhs_components']
         if isinstance(value,str):
@@ -135,6 +148,9 @@ def add_resource(data,origin='人工维护',con=None):
     obj.setdefault('bhs_scope','monitor' if obj['category']=='招标' else 'context')
     obj.setdefault('bhs_components','[]')
     obj.setdefault('bhs_note','')
+    obj.setdefault('section',bhs.section_for(obj['category'],obj['bhs_scope']))
+    obj.setdefault('stage',bhs.stage_for(obj['section'],obj['bhs_scope']))
+    if obj['bhs_scope']=='excluded': obj.update(section='hidden',stage='unknown')
     components=json.loads(obj['bhs_components'])
     if obj['bhs_scope'] in ('explicit','specialized') and not components:
         raise ValueError('明确BHS线索或专业来源须标注具体部件')
@@ -167,11 +183,17 @@ def edit_resource(resource_id,data):
         current=con.execute('SELECT * FROM resources WHERE id=?',(resource_id,)).fetchone()
         if current is None: raise ValueError('找不到资源')
         scope=obj.get('bhs_scope',current['bhs_scope'])
+        section=obj.get('section',current['section'])
+        if 'section' not in obj and ('category' in obj or 'bhs_scope' in obj):
+            section=bhs.section_for(obj.get('category',current['category']),scope)
+            obj['section']=section
+        if 'stage' not in obj and 'section' in obj:
+            obj['stage']=bhs.stage_for(section,scope)
         comps=json.loads(obj.get('bhs_components',current['bhs_components']))
         evidence=obj.get('evidence_url',current['evidence_url'])
         if scope=='excluded':
             if obj.get('is_active')==1: raise ValueError('排除项不能直接恢复；请先调整BHS关联层级')
-            obj['is_active']=0
+            obj.update(is_active=0,section='hidden',stage='unknown')
         if scope in ('explicit','specialized') and not comps:
             raise ValueError('明确BHS线索或专业来源须标注具体部件')
         if scope=='explicit' and not evidence:
@@ -224,9 +246,12 @@ def import_batch(payload):
             if evidence: valid_url(evidence)
             published=item.get('source_published_at',row['source_published_at'])
             if published and (not isinstance(published,str) or len(published)>35): raise ValueError('来源发布时间格式错误')
-            rel=validate_resource({k:item[k] for k in ('bhs_scope','bhs_components','bhs_note') if k in item},partial=True)
+            rel=validate_resource({k:item[k] for k in ('bhs_scope','bhs_components','bhs_note','section','stage') if k in item},partial=True)
             scope=rel.get('bhs_scope',row['bhs_scope'])
             comps=rel.get('bhs_components',row['bhs_components'])
+            section=rel.get('section',bhs.section_for(row['category'],scope) if 'bhs_scope' in rel else row['section'])
+            stage=rel.get('stage',bhs.stage_for(section,scope) if 'section' in rel or 'bhs_scope' in rel else row['stage'])
+            if scope=='excluded': section,stage='hidden','unknown'
             if scope in ('explicit','specialized') and not json.loads(comps):
                 raise ValueError('BHS线索或专业来源须标注部件')
             if scope=='explicit' and not evidence:
@@ -240,11 +265,11 @@ def import_batch(payload):
                 counts[outcome]+=1
             con.execute('''UPDATE resources SET summary=?,source_published_at=?,evidence_url=?,checked_at=?,
                 last_change_at=CASE WHEN ? AND ? THEN ? ELSE last_change_at END,
-                last_check_outcome=?,summary_status=?,updated_at=?,bhs_scope=?,bhs_components=?,bhs_note=?,
+                last_check_outcome=?,summary_status=?,updated_at=?,bhs_scope=?,bhs_components=?,bhs_note=?,section=?,stage=?,
                 is_active=CASE WHEN ?='excluded' THEN 0 ELSE is_active END WHERE id=?''',
                 (summary,published,evidence,timestamp,outcome=='changed',outcome=='changed' and inserted if outcome=='changed' else False,
                  timestamp,outcome,'blocked' if outcome=='blocked' else 'verified',timestamp,
-                 scope,comps,rel.get('bhs_note',row['bhs_note']),scope,row['id']))
+                 scope,comps,rel.get('bhs_note',row['bhs_note']),section,stage,scope,row['id']))
         if checks or discovered:
             con.execute('INSERT INTO runs(run_date,created_at,changed_count,unchanged_count,blocked_count,discovered_count,note) VALUES (?,?,?,?,?,?,?)',
                         (today(),timestamp,counts['changed'],counts['unchanged'],counts['blocked'],counts['discovered'],str(payload.get('note',''))[:1000]))

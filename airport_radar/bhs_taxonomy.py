@@ -9,6 +9,27 @@ COMPONENTS = (
     '安检/HBS/EDS', 'BRS/追踪', '控制/集成', '维保/升级',
 )
 SCOPES = ('explicit', 'specialized', 'monitor', 'context', 'excluded')
+SECTIONS = ('lead', 'tender', 'economy', 'hidden')
+STAGES = ('tracking', 'planning', 'awarded', 'closed', 'open', 'portal', 'source', 'background', 'unknown')
+
+# A section is a reading workflow, while bhs_scope is an evidence standard.
+# A procurement portal is never counted as an explicit tender notice.
+def section_for(category, scope):
+    if scope == 'excluded': return 'hidden'
+    if category == '招标': return 'tender'
+    if category in ('经济', '局势', '概况', '历史'): return 'economy'
+    if category == '战略' and scope != 'explicit': return 'economy'
+    if scope in ('explicit', 'specialized', 'monitor'): return 'lead'
+    return 'hidden'
+
+def stage_for(section, scope):
+    if section == 'tender': return 'portal' if scope != 'explicit' else 'unknown'
+    if section == 'lead': return 'source' if scope != 'explicit' else 'unknown'
+    if section == 'economy': return 'background'
+    return 'unknown'
+
+KNOWN_STAGES = {17:'tracking',36:'planning',53:'awarded',84:'closed',
+                153:'planning',154:'awarded',155:'awarded',156:'awarded'}
 
 # These tokens expand on-screen search; presence in a generic portal alone is not
 # evidence of a BHS project. Arabic and Greek are useful for the target markets.

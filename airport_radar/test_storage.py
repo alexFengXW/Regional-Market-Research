@@ -49,6 +49,9 @@ class ImportRules(unittest.TestCase):
         self.assertEqual(archived[85]['bhs_scope'],'excluded')
         self.assertEqual(archived[152]['bhs_scope'],'excluded')
         self.assertEqual(visible[84]['bhs_scope'],'explicit')
+        self.assertEqual((visible[84]['section'],visible[84]['stage']),('tender','closed'))
+        self.assertEqual((visible[17]['section'],visible[17]['stage']),('lead','tracking'))
+        self.assertEqual(visible[12]['section'],'economy')
 
     def test_explicit_bhs_requires_a_component_and_evidence(self):
         new={'country':'阿曼','category':'项目','title':'测试BHS项目',
@@ -64,5 +67,16 @@ class ImportRules(unittest.TestCase):
         rid=storage.add_resource(new)
         created=next(r for r in storage.state()['resources'] if r['id']==rid)
         self.assertEqual(created['bhs_scope'],'explicit')
+        self.assertEqual((created['section'],created['stage']),('lead','unknown'))
+
+    def test_new_procurement_portal_is_not_an_explicit_tender(self):
+        portal={'country':'卡塔尔','category':'招标','title':'测试采购入口',
+                'url':'https://example.qa/tenders','purpose':'仅作入口',
+                'access':'公开','frequency':'每日','priority':'B',
+                'summary':'测试采购入口。没有已核实的BHS公告。'}
+        rid=storage.add_resource(portal)
+        created=next(r for r in storage.state()['resources'] if r['id']==rid)
+        self.assertEqual((created['section'],created['stage'],created['bhs_scope']),
+                         ('tender','portal','monitor'))
 
 if __name__=='__main__':unittest.main()

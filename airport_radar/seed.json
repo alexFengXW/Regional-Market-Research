@@ -24,7 +24,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 2,
@@ -51,7 +53,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "lead",
+    "stage": "source"
   },
   {
     "id": 3,
@@ -78,7 +82,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "lead",
+    "stage": "source"
   },
   {
     "id": 4,
@@ -105,7 +111,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 5,
@@ -132,7 +140,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 6,
@@ -159,7 +169,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 7,
@@ -186,7 +198,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 8,
@@ -213,7 +227,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 9,
@@ -240,7 +256,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "lead",
+    "stage": "source"
   },
   {
     "id": 10,
@@ -267,7 +285,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 11,
@@ -294,7 +314,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 12,
@@ -321,7 +343,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 13,
@@ -348,7 +372,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 14,
@@ -375,7 +401,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 15,
@@ -402,7 +430,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 16,
@@ -429,7 +459,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 17,
@@ -456,7 +488,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "explicit",
     "bhs_components": "[\"到达提取\"]",
-    "bhs_note": "原始来源明确提及对应行李系统范围；须另查采购窗口。"
+    "bhs_note": "原始来源明确提及对应行李系统范围；须另查采购窗口。",
+    "section": "lead",
+    "stage": "tracking"
   },
   {
     "id": 18,
@@ -483,7 +517,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 19,
@@ -510,7 +546,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 20,
@@ -537,7 +575,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 21,
@@ -564,7 +604,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 22,
@@ -591,7 +633,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 23,
@@ -618,7 +662,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 24,
@@ -645,7 +691,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 25,
@@ -672,7 +720,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 26,
@@ -699,7 +749,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 27,
@@ -726,7 +778,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 28,
@@ -753,7 +807,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 29,
@@ -780,7 +836,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 30,
@@ -807,7 +865,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 31,
@@ -834,7 +894,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 32,
@@ -861,7 +923,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 33,
@@ -888,7 +952,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 34,
@@ -915,7 +981,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 35,
@@ -942,7 +1010,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 36,
@@ -969,7 +1039,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "explicit",
     "bhs_components": "[\"到达提取\", \"安检/HBS/EDS\"]",
-    "bhs_note": "原始来源明确提及对应行李系统范围；须另查采购窗口。"
+    "bhs_note": "原始来源明确提及对应行李系统范围；须另查采购窗口。",
+    "section": "lead",
+    "stage": "planning"
   },
   {
     "id": 37,
@@ -996,7 +1068,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 38,
@@ -1023,7 +1097,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 39,
@@ -1050,7 +1126,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 40,
@@ -1077,7 +1155,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 41,
@@ -1104,7 +1184,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 42,
@@ -1131,7 +1213,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 43,
@@ -1158,7 +1242,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 44,
@@ -1185,7 +1271,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 45,
@@ -1212,7 +1300,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 46,
@@ -1239,7 +1329,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 47,
@@ -1266,7 +1358,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 48,
@@ -1293,7 +1387,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 49,
@@ -1320,7 +1416,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 50,
@@ -1347,7 +1445,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 51,
@@ -1374,7 +1474,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 52,
@@ -1401,7 +1503,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 53,
@@ -1428,7 +1532,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "explicit",
     "bhs_components": "[\"行李输送\", \"维保/升级\"]",
-    "bhs_note": "原始来源明确提及对应行李系统范围；须另查采购窗口。"
+    "bhs_note": "原始来源明确提及对应行李系统范围；须另查采购窗口。",
+    "section": "lead",
+    "stage": "awarded"
   },
   {
     "id": 54,
@@ -1455,7 +1561,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 55,
@@ -1482,7 +1590,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 56,
@@ -1509,7 +1619,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 57,
@@ -1536,7 +1648,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 58,
@@ -1563,7 +1677,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 59,
@@ -1590,7 +1706,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 60,
@@ -1617,7 +1735,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 61,
@@ -1644,7 +1764,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 62,
@@ -1671,7 +1793,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 63,
@@ -1698,7 +1822,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 64,
@@ -1725,7 +1851,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 65,
@@ -1752,7 +1880,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 66,
@@ -1779,7 +1909,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 67,
@@ -1806,7 +1938,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 68,
@@ -1833,7 +1967,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 69,
@@ -1860,7 +1996,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "lead",
+    "stage": "source"
   },
   {
     "id": 70,
@@ -1887,7 +2025,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 71,
@@ -1914,7 +2054,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 72,
@@ -1941,7 +2083,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 73,
@@ -1968,7 +2112,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 74,
@@ -1995,7 +2141,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 75,
@@ -2022,7 +2170,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 76,
@@ -2049,7 +2199,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "lead",
+    "stage": "source"
   },
   {
     "id": 77,
@@ -2076,7 +2228,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 78,
@@ -2103,7 +2257,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 79,
@@ -2130,7 +2286,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 80,
@@ -2157,7 +2315,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 81,
@@ -2184,7 +2344,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 82,
@@ -2211,7 +2373,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "excluded",
     "bhs_components": "[]",
-    "bhs_note": "经济特区投资报道不涉及行李系统"
+    "bhs_note": "经济特区投资报道不涉及行李系统",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 83,
@@ -2238,12 +2402,14 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "lead",
+    "stage": "source"
   },
   {
     "id": 84,
     "country": "也门",
-    "category": "项目",
+    "category": "招标",
     "title": "亚丁机场行李输送与值机柜台历史招标（9/2024）",
     "url": "https://cama-aden.org/archives/3861",
     "purpose": "行李传输及值机柜台招标样本，2025截止；用以定位同机构新公告",
@@ -2265,7 +2431,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "explicit",
     "bhs_components": "[\"行李输送\", \"值机托运/自助托运\"]",
-    "bhs_note": "原始公告明确写出行李输送和出发值机柜台；历史标，已过截止日期。"
+    "bhs_note": "原始公告明确写出行李输送和出发值机柜台；历史标，已过截止日期。",
+    "section": "tender",
+    "stage": "closed"
   },
   {
     "id": 85,
@@ -2292,7 +2460,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "excluded",
     "bhs_components": "[]",
-    "bhs_note": "援建报道聚焦道路、跑道和航管通信，未披露BHS"
+    "bhs_note": "援建报道聚焦道路、跑道和航管通信，未披露BHS",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 86,
@@ -2319,7 +2489,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 87,
@@ -2346,7 +2518,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "lead",
+    "stage": "source"
   },
   {
     "id": 88,
@@ -2373,7 +2547,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 89,
@@ -2400,7 +2576,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 90,
@@ -2427,7 +2605,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 91,
@@ -2454,7 +2634,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 92,
@@ -2481,7 +2663,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 93,
@@ -2508,7 +2692,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 94,
@@ -2535,7 +2721,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 95,
@@ -2562,7 +2750,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "lead",
+    "stage": "source"
   },
   {
     "id": 96,
@@ -2589,7 +2779,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 97,
@@ -2616,7 +2808,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 98,
@@ -2643,7 +2837,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 99,
@@ -2670,7 +2866,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 100,
@@ -2697,7 +2895,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 101,
@@ -2724,7 +2924,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 102,
@@ -2751,7 +2953,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 103,
@@ -2778,7 +2982,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 104,
@@ -2805,7 +3011,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 105,
@@ -2832,7 +3040,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 106,
@@ -2859,7 +3069,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 107,
@@ -2886,7 +3098,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 108,
@@ -2913,7 +3127,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "lead",
+    "stage": "source"
   },
   {
     "id": 109,
@@ -2940,7 +3156,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "lead",
+    "stage": "source"
   },
   {
     "id": 110,
@@ -2967,7 +3185,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "specialized",
     "bhs_components": "[\"行李输送\", \"分拣/转运\", \"维保/升级\"]",
-    "bhs_note": "专业来源按BHS关键词监测，单条项目须核业主公告。"
+    "bhs_note": "专业来源按BHS关键词监测，单条项目须核业主公告。",
+    "section": "lead",
+    "stage": "source"
   },
   {
     "id": 111,
@@ -2994,7 +3214,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "specialized",
     "bhs_components": "[\"行李输送\", \"分拣/转运\", \"控制/集成\", \"维保/升级\"]",
-    "bhs_note": "专业来源按BHS关键词监测，单条项目须核业主公告。"
+    "bhs_note": "专业来源按BHS关键词监测，单条项目须核业主公告。",
+    "section": "lead",
+    "stage": "source"
   },
   {
     "id": 112,
@@ -3021,7 +3243,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "specialized",
     "bhs_components": "[\"行李输送\", \"分拣/转运\", \"控制/集成\", \"维保/升级\"]",
-    "bhs_note": "专业来源按BHS关键词监测，单条项目须核业主公告。"
+    "bhs_note": "专业来源按BHS关键词监测，单条项目须核业主公告。",
+    "section": "lead",
+    "stage": "source"
   },
   {
     "id": 113,
@@ -3048,7 +3272,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "specialized",
     "bhs_components": "[\"安检/HBS/EDS\"]",
-    "bhs_note": "专业来源按BHS关键词监测，单条项目须核业主公告。"
+    "bhs_note": "专业来源按BHS关键词监测，单条项目须核业主公告。",
+    "section": "lead",
+    "stage": "source"
   },
   {
     "id": 114,
@@ -3075,7 +3301,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 115,
@@ -3102,7 +3330,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 116,
@@ -3129,7 +3359,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 117,
@@ -3156,7 +3388,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 118,
@@ -3183,7 +3417,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 119,
@@ -3210,7 +3446,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 120,
@@ -3237,7 +3475,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 121,
@@ -3264,7 +3504,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 122,
@@ -3291,7 +3533,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 123,
@@ -3318,7 +3562,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 124,
@@ -3345,7 +3591,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 125,
@@ -3372,7 +3620,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 126,
@@ -3399,7 +3649,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 127,
@@ -3426,7 +3678,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 128,
@@ -3453,7 +3707,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 129,
@@ -3480,7 +3736,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 130,
@@ -3507,7 +3765,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 131,
@@ -3534,7 +3794,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 132,
@@ -3561,7 +3823,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 133,
@@ -3588,7 +3852,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 134,
@@ -3615,7 +3881,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 135,
@@ -3642,7 +3910,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 136,
@@ -3669,7 +3939,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 137,
@@ -3696,7 +3968,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 138,
@@ -3723,7 +3997,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 139,
@@ -3750,7 +4026,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 140,
@@ -3777,7 +4055,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 141,
@@ -3804,7 +4084,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 142,
@@ -3831,7 +4113,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 143,
@@ -3858,7 +4142,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 144,
@@ -3885,7 +4171,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 145,
@@ -3912,7 +4200,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 146,
@@ -3939,7 +4229,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "monitor",
     "bhs_components": "[]",
-    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。"
+    "bhs_note": "仅作为BHS关键词监测入口；当前不代表有BHS招标。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 147,
@@ -3966,7 +4258,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "specialized",
     "bhs_components": "[\"行李输送\", \"分拣/转运\", \"到达提取\"]",
-    "bhs_note": "专业来源按BHS关键词监测，单条项目须核业主公告。"
+    "bhs_note": "专业来源按BHS关键词监测，单条项目须核业主公告。",
+    "section": "lead",
+    "stage": "source"
   },
   {
     "id": 148,
@@ -3993,7 +4287,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "specialized",
     "bhs_components": "[\"行李输送\", \"分拣/转运\", \"到达提取\", \"安检/HBS/EDS\"]",
-    "bhs_note": "专业来源按BHS关键词监测，单条项目须核业主公告。"
+    "bhs_note": "专业来源按BHS关键词监测，单条项目须核业主公告。",
+    "section": "tender",
+    "stage": "portal"
   },
   {
     "id": 149,
@@ -4020,7 +4316,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "excluded",
     "bhs_components": "[]",
-    "bhs_note": "全球机场基础设施聚合页覆盖大量非BHS土建"
+    "bhs_note": "全球机场基础设施聚合页覆盖大量非BHS土建",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 150,
@@ -4047,7 +4345,9 @@
     "added_at": "2026-12-04T00:00:00+08:00",
     "bhs_scope": "excluded",
     "bhs_components": "[]",
-    "bhs_note": "全球机场建设聚合页覆盖大量非BHS土建"
+    "bhs_note": "全球机场建设聚合页覆盖大量非BHS土建",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 151,
@@ -4074,7 +4374,9 @@
     "added_at": "2026-12-04T21:00:00+08:00",
     "bhs_scope": "context",
     "bhs_components": "[]",
-    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。"
+    "bhs_note": "市场背景，未披露可确认的BHS范围；默认不列入BHS线索。",
+    "section": "economy",
+    "stage": "background"
   },
   {
     "id": 152,
@@ -4101,7 +4403,9 @@
     "added_at": "2026-12-04T21:00:00+08:00",
     "bhs_scope": "excluded",
     "bhs_components": "[]",
-    "bhs_note": "机场跑道修复文件未披露BHS范围"
+    "bhs_note": "机场跑道修复文件未披露BHS范围",
+    "section": "hidden",
+    "stage": "unknown"
   },
   {
     "id": 153,
@@ -4128,7 +4432,9 @@
     "added_at": "2026-12-04T14:55:01+08:00",
     "bhs_scope": "explicit",
     "bhs_components": "[\"安检/HBS/EDS\", \"值机托运/自助托运\", \"维保/升级\"]",
-    "bhs_note": "业主2022年报原文明确列出萨拉拉 HBS CT 升级及 Self Bag Drop；规划期旧，状态待追踪。"
+    "bhs_note": "业主2022年报原文明确列出萨拉拉 HBS CT 升级及 Self Bag Drop；规划期旧，状态待追踪。",
+    "section": "lead",
+    "stage": "planning"
   },
   {
     "id": 154,
@@ -4155,7 +4461,9 @@
     "added_at": "2026-12-04T14:55:01+08:00",
     "bhs_scope": "explicit",
     "bhs_components": "[\"行李输送\", \"到达提取\"]",
-    "bhs_note": "业主项目合同表明确标出 MC8 行李处理系统；已授标的历史项目。"
+    "bhs_note": "业主项目合同表明确标出 MC8 行李处理系统；已授标的历史项目。",
+    "section": "lead",
+    "stage": "awarded"
   },
   {
     "id": 155,
@@ -4182,7 +4490,9 @@
     "added_at": "2026-12-04T14:55:01+08:00",
     "bhs_scope": "explicit",
     "bhs_components": "[\"行李输送\", \"分拣/转运\", \"控制/集成\", \"维保/升级\"]",
-    "bhs_note": "供应商项目案例明确行李系统运维覆盖范围；合同已续到2028年。"
+    "bhs_note": "供应商项目案例明确行李系统运维覆盖范围；合同已续到2028年。",
+    "section": "lead",
+    "stage": "awarded"
   },
   {
     "id": 156,
@@ -4209,6 +4519,414 @@
     "added_at": "2026-12-04T14:55:01+08:00",
     "bhs_scope": "explicit",
     "bhs_components": "[\"行李输送\", \"分拣/转运\", \"控制/集成\", \"维保/升级\"]",
-    "bhs_note": "供应商一手公告列出进出港 BHS、分拣、软件与运维；2023年历史授标。"
+    "bhs_note": "供应商一手公告列出进出港 BHS、分拣、软件与运维；2023年历史授标。",
+    "section": "lead",
+    "stage": "awarded"
+  },
+  {
+    "id": 157,
+    "country": "叙利亚",
+    "category": "概况",
+    "title": "叙利亚国别概况｜政治·经济·历史背景",
+    "url": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes/country-and-policy-information-note-humanitarian-situation-syria-june-2026-accessible",
+    "purpose": "为国别窗口提供政治、经济与历史的基础入口",
+    "access": "公开国别资料",
+    "frequency": "每季",
+    "priority": "B",
+    "origin": "人工维护",
+    "source_type": "机构/业主",
+    "summary": "英国政府2026年6月的叙利亚国别资料梳理人道、经济与社会环境，并注明引用的联合国及其他资料日期。适合作为局势与恢复背景入口；不是机场项目或BHS采购公告。",
+    "summary_status": "verified",
+    "source_published_at": null,
+    "evidence_url": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes/country-and-policy-information-note-humanitarian-situation-syria-june-2026-accessible",
+    "checked_at": "2026-12-04T15:51:16+08:00",
+    "last_change_at": null,
+    "last_check_outcome": "baseline",
+    "is_active": 1,
+    "created_at": "2026-12-04T15:51:16+08:00",
+    "updated_at": "2026-12-04T15:51:16+08:00",
+    "added_at": "2026-12-04T15:51:16+08:00",
+    "bhs_scope": "context",
+    "bhs_components": "[]",
+    "bhs_note": "国家背景来源，不代表BHS项目或招标。",
+    "section": "economy",
+    "stage": "background"
+  },
+  {
+    "id": 158,
+    "country": "黎巴嫩",
+    "category": "概况",
+    "title": "黎巴嫩国别概况｜政治·经济·历史背景",
+    "url": "https://www.dfat.gov.au/geo/lebanon/lebanon-country-brief",
+    "purpose": "为国别窗口提供政治、经济与历史的基础入口",
+    "access": "公开国别资料",
+    "frequency": "每季",
+    "priority": "B",
+    "origin": "人工维护",
+    "source_type": "机构/业主",
+    "summary": "澳大利亚外交贸易部的黎巴嫩国别简报解释政治制度、经济结构及对外关系，并交代地区冲突对经济的影响。资料中的指标各有参考年份，近期变化仍需与黎巴嫩统计局和国际机构交叉核对。",
+    "summary_status": "verified",
+    "source_published_at": null,
+    "evidence_url": "https://www.dfat.gov.au/geo/lebanon/lebanon-country-brief",
+    "checked_at": "2026-12-04T15:51:16+08:00",
+    "last_change_at": null,
+    "last_check_outcome": "baseline",
+    "is_active": 1,
+    "created_at": "2026-12-04T15:51:16+08:00",
+    "updated_at": "2026-12-04T15:51:16+08:00",
+    "added_at": "2026-12-04T15:51:16+08:00",
+    "bhs_scope": "context",
+    "bhs_components": "[]",
+    "bhs_note": "国家背景来源，不代表BHS项目或招标。",
+    "section": "economy",
+    "stage": "background"
+  },
+  {
+    "id": 159,
+    "country": "塞浦路斯",
+    "category": "概况",
+    "title": "塞浦路斯国别概况｜政治·经济·历史背景",
+    "url": "https://www.dfat.gov.au/geo/cyprus/cyprus-country-brief",
+    "purpose": "为国别窗口提供政治、经济与历史的基础入口",
+    "access": "公开国别资料",
+    "frequency": "每季",
+    "priority": "B",
+    "origin": "人工维护",
+    "source_type": "机构/业主",
+    "summary": "澳大利亚外交贸易部的塞浦路斯简报汇集外交、欧盟参与及经贸信息，也说明岛内分治相关的历史背景。它主要从双边关系角度组织材料；最新经济数据仍应以欧盟和塞浦路斯统计局为准。",
+    "summary_status": "verified",
+    "source_published_at": null,
+    "evidence_url": "https://www.dfat.gov.au/geo/cyprus/cyprus-country-brief",
+    "checked_at": "2026-12-04T15:51:16+08:00",
+    "last_change_at": null,
+    "last_check_outcome": "baseline",
+    "is_active": 1,
+    "created_at": "2026-12-04T15:51:16+08:00",
+    "updated_at": "2026-12-04T15:51:16+08:00",
+    "added_at": "2026-12-04T15:51:16+08:00",
+    "bhs_scope": "context",
+    "bhs_components": "[]",
+    "bhs_note": "国家背景来源，不代表BHS项目或招标。",
+    "section": "economy",
+    "stage": "background"
+  },
+  {
+    "id": 160,
+    "country": "伊拉克",
+    "category": "概况",
+    "title": "伊拉克国别概况｜政治·经济·历史背景",
+    "url": "https://www.dfat.gov.au/geo/iraq/iraq-country-brief",
+    "purpose": "为国别窗口提供政治、经济与历史的基础入口",
+    "access": "公开国别资料",
+    "frequency": "每季",
+    "priority": "B",
+    "origin": "人工维护",
+    "source_type": "机构/业主",
+    "summary": "澳大利亚外交贸易部的伊拉克简报整理政治、安全、经济和历史背景，并列出对外关系。适合快速建立国家脉络；项目判断仍需回到伊拉克民航与采购机构的一手公告。",
+    "summary_status": "verified",
+    "source_published_at": null,
+    "evidence_url": "https://www.dfat.gov.au/geo/iraq/iraq-country-brief",
+    "checked_at": "2026-12-04T15:51:16+08:00",
+    "last_change_at": null,
+    "last_check_outcome": "baseline",
+    "is_active": 1,
+    "created_at": "2026-12-04T15:51:16+08:00",
+    "updated_at": "2026-12-04T15:51:16+08:00",
+    "added_at": "2026-12-04T15:51:16+08:00",
+    "bhs_scope": "context",
+    "bhs_components": "[]",
+    "bhs_note": "国家背景来源，不代表BHS项目或招标。",
+    "section": "economy",
+    "stage": "background"
+  },
+  {
+    "id": 161,
+    "country": "约旦",
+    "category": "概况",
+    "title": "约旦国别概况｜政治·经济·历史背景",
+    "url": "https://www.dfat.gov.au/geo/jordan/jordan-country-brief",
+    "purpose": "为国别窗口提供政治、经济与历史的基础入口",
+    "access": "公开国别资料",
+    "frequency": "每季",
+    "priority": "B",
+    "origin": "人工维护",
+    "source_type": "机构/业主",
+    "summary": "澳大利亚外交贸易部的约旦简报介绍政治改革、经济环境与地区外交关系，可作为理解投资环境的起点。涉及宏观指标或具体政策节点时，仍需核对约旦统计局和政府原文。",
+    "summary_status": "verified",
+    "source_published_at": null,
+    "evidence_url": "https://www.dfat.gov.au/geo/jordan/jordan-country-brief",
+    "checked_at": "2026-12-04T15:51:16+08:00",
+    "last_change_at": null,
+    "last_check_outcome": "baseline",
+    "is_active": 1,
+    "created_at": "2026-12-04T15:51:16+08:00",
+    "updated_at": "2026-12-04T15:51:16+08:00",
+    "added_at": "2026-12-04T15:51:16+08:00",
+    "bhs_scope": "context",
+    "bhs_components": "[]",
+    "bhs_note": "国家背景来源，不代表BHS项目或招标。",
+    "section": "economy",
+    "stage": "background"
+  },
+  {
+    "id": 162,
+    "country": "科威特",
+    "category": "概况",
+    "title": "科威特国别概况｜政治·经济·历史背景",
+    "url": "https://www.dfat.gov.au/geo/kuwait/kuwait-country-brief",
+    "purpose": "为国别窗口提供政治、经济与历史的基础入口",
+    "access": "公开国别资料",
+    "frequency": "每季",
+    "priority": "B",
+    "origin": "人工维护",
+    "source_type": "机构/业主",
+    "summary": "澳大利亚外交贸易部的科威特简报包含现代史、政治制度、石油经济及对外关系概况。页面适合了解制度与经济脉络；最新财政和机场投资数据应从官方统计与采购公告核查。",
+    "summary_status": "verified",
+    "source_published_at": null,
+    "evidence_url": "https://www.dfat.gov.au/geo/kuwait/kuwait-country-brief",
+    "checked_at": "2026-12-04T15:51:16+08:00",
+    "last_change_at": null,
+    "last_check_outcome": "baseline",
+    "is_active": 1,
+    "created_at": "2026-12-04T15:51:16+08:00",
+    "updated_at": "2026-12-04T15:51:16+08:00",
+    "added_at": "2026-12-04T15:51:16+08:00",
+    "bhs_scope": "context",
+    "bhs_components": "[]",
+    "bhs_note": "国家背景来源，不代表BHS项目或招标。",
+    "section": "economy",
+    "stage": "background"
+  },
+  {
+    "id": 163,
+    "country": "沙特阿拉伯",
+    "category": "概况",
+    "title": "沙特阿拉伯国别概况｜政治·经济·历史背景",
+    "url": "https://www.dfat.gov.au/geo/saudi-arabia/saudi-arabia-country-brief",
+    "purpose": "为国别窗口提供政治、经济与历史的基础入口",
+    "access": "公开国别资料",
+    "frequency": "每季",
+    "priority": "B",
+    "origin": "人工维护",
+    "source_type": "机构/业主",
+    "summary": "澳大利亚外交贸易部的沙特简报概述国家制度、经济与双边往来，可与 Vision 2030 等本国规划对读。该页不是机场项目清单，BHS机会须再追踪采购平台和业主公告。",
+    "summary_status": "verified",
+    "source_published_at": null,
+    "evidence_url": "https://www.dfat.gov.au/geo/saudi-arabia/saudi-arabia-country-brief",
+    "checked_at": "2026-12-04T15:51:16+08:00",
+    "last_change_at": null,
+    "last_check_outcome": "baseline",
+    "is_active": 1,
+    "created_at": "2026-12-04T15:51:16+08:00",
+    "updated_at": "2026-12-04T15:51:16+08:00",
+    "added_at": "2026-12-04T15:51:16+08:00",
+    "bhs_scope": "context",
+    "bhs_components": "[]",
+    "bhs_note": "国家背景来源，不代表BHS项目或招标。",
+    "section": "economy",
+    "stage": "background"
+  },
+  {
+    "id": 164,
+    "country": "巴林",
+    "category": "概况",
+    "title": "巴林国别概况｜政治·经济·历史背景",
+    "url": "https://www.dfat.gov.au/geo/bahrain/bahrain-country-brief",
+    "purpose": "为国别窗口提供政治、经济与历史的基础入口",
+    "access": "公开国别资料",
+    "frequency": "每季",
+    "priority": "B",
+    "origin": "人工维护",
+    "source_type": "机构/业主",
+    "summary": "澳大利亚外交贸易部的巴林简报介绍政治经济背景与产业多元化方向，也提供海湾地区关系的背景。指标和政策状态应以原机构最近发布日为准，不能据此判断存在BHS招标。",
+    "summary_status": "verified",
+    "source_published_at": null,
+    "evidence_url": "https://www.dfat.gov.au/geo/bahrain/bahrain-country-brief",
+    "checked_at": "2026-12-04T15:51:17+08:00",
+    "last_change_at": null,
+    "last_check_outcome": "baseline",
+    "is_active": 1,
+    "created_at": "2026-12-04T15:51:17+08:00",
+    "updated_at": "2026-12-04T15:51:17+08:00",
+    "added_at": "2026-12-04T15:51:17+08:00",
+    "bhs_scope": "context",
+    "bhs_components": "[]",
+    "bhs_note": "国家背景来源，不代表BHS项目或招标。",
+    "section": "economy",
+    "stage": "background"
+  },
+  {
+    "id": 165,
+    "country": "卡塔尔",
+    "category": "概况",
+    "title": "卡塔尔国别概况｜政治·经济·历史背景",
+    "url": "https://www.dfat.gov.au/geo/qatar/qatar-country-brief",
+    "purpose": "为国别窗口提供政治、经济与历史的基础入口",
+    "access": "公开国别资料",
+    "frequency": "每季",
+    "priority": "B",
+    "origin": "人工维护",
+    "source_type": "机构/业主",
+    "summary": "澳大利亚外交贸易部的卡塔尔简报概述政治制度、经贸与国际关系。它适合作为国别入门；能源收入、人口与机场项目应分别核对官方统计和机场运营方公告。",
+    "summary_status": "verified",
+    "source_published_at": null,
+    "evidence_url": "https://www.dfat.gov.au/geo/qatar/qatar-country-brief",
+    "checked_at": "2026-12-04T15:51:17+08:00",
+    "last_change_at": null,
+    "last_check_outcome": "baseline",
+    "is_active": 1,
+    "created_at": "2026-12-04T15:51:17+08:00",
+    "updated_at": "2026-12-04T15:51:17+08:00",
+    "added_at": "2026-12-04T15:51:17+08:00",
+    "bhs_scope": "context",
+    "bhs_components": "[]",
+    "bhs_note": "国家背景来源，不代表BHS项目或招标。",
+    "section": "economy",
+    "stage": "background"
+  },
+  {
+    "id": 166,
+    "country": "阿联酋",
+    "category": "概况",
+    "title": "阿联酋国别概况｜政治·经济·历史背景",
+    "url": "https://www.dfat.gov.au/geo/united-arab-emirates/united-arab-emirates-country-brief",
+    "purpose": "为国别窗口提供政治、经济与历史的基础入口",
+    "access": "公开国别资料",
+    "frequency": "每季",
+    "priority": "B",
+    "origin": "人工维护",
+    "source_type": "机构/业主",
+    "summary": "澳大利亚外交贸易部的阿联酋简报介绍联邦政治结构、经济与双边往来。对不同酋长国的机场机会仍需分开追踪各机场运营方及采购机构。",
+    "summary_status": "verified",
+    "source_published_at": null,
+    "evidence_url": "https://www.dfat.gov.au/geo/united-arab-emirates/united-arab-emirates-country-brief",
+    "checked_at": "2026-12-04T15:51:17+08:00",
+    "last_change_at": null,
+    "last_check_outcome": "baseline",
+    "is_active": 1,
+    "created_at": "2026-12-04T15:51:17+08:00",
+    "updated_at": "2026-12-04T15:51:17+08:00",
+    "added_at": "2026-12-04T15:51:17+08:00",
+    "bhs_scope": "context",
+    "bhs_components": "[]",
+    "bhs_note": "国家背景来源，不代表BHS项目或招标。",
+    "section": "economy",
+    "stage": "background"
+  },
+  {
+    "id": 167,
+    "country": "阿曼",
+    "category": "概况",
+    "title": "阿曼国别概况｜政治·经济·历史背景",
+    "url": "https://www.dfat.gov.au/geo/oman/oman-country-brief",
+    "purpose": "为国别窗口提供政治、经济与历史的基础入口",
+    "access": "公开国别资料",
+    "frequency": "每季",
+    "priority": "B",
+    "origin": "人工维护",
+    "source_type": "机构/业主",
+    "summary": "澳大利亚外交贸易部的阿曼简报提供国家制度、外交和经贸概况，可与 Oman Vision 2040 及官方航空战略对读。它是国别背景资料，不替代阿曼机场公司的设备采购公告。",
+    "summary_status": "verified",
+    "source_published_at": null,
+    "evidence_url": "https://www.dfat.gov.au/geo/oman/oman-country-brief",
+    "checked_at": "2026-12-04T15:51:17+08:00",
+    "last_change_at": null,
+    "last_check_outcome": "baseline",
+    "is_active": 1,
+    "created_at": "2026-12-04T15:51:17+08:00",
+    "updated_at": "2026-12-04T15:51:17+08:00",
+    "added_at": "2026-12-04T15:51:17+08:00",
+    "bhs_scope": "context",
+    "bhs_components": "[]",
+    "bhs_note": "国家背景来源，不代表BHS项目或招标。",
+    "section": "economy",
+    "stage": "background"
+  },
+  {
+    "id": 168,
+    "country": "也门",
+    "category": "概况",
+    "title": "也门国别概况｜政治·经济·历史背景",
+    "url": "https://www.dfat.gov.au/geo/yemen/yemen-country-brief",
+    "purpose": "为国别窗口提供政治、经济与历史的基础入口",
+    "access": "公开国别资料",
+    "frequency": "每季",
+    "priority": "B",
+    "origin": "人工维护",
+    "source_type": "机构/业主",
+    "summary": "澳大利亚外交贸易部的也门简报梳理政治、冲突、人道及经济环境，适合判断项目可达性和机构背景。局势更新较快，引用时须核对页面更新日和联合国等一手资料。",
+    "summary_status": "verified",
+    "source_published_at": null,
+    "evidence_url": "https://www.dfat.gov.au/geo/yemen/yemen-country-brief",
+    "checked_at": "2026-12-04T15:51:17+08:00",
+    "last_change_at": null,
+    "last_check_outcome": "baseline",
+    "is_active": 1,
+    "created_at": "2026-12-04T15:51:17+08:00",
+    "updated_at": "2026-12-04T15:51:17+08:00",
+    "added_at": "2026-12-04T15:51:17+08:00",
+    "bhs_scope": "context",
+    "bhs_components": "[]",
+    "bhs_note": "国家背景来源，不代表BHS项目或招标。",
+    "section": "economy",
+    "stage": "background"
+  },
+  {
+    "id": 169,
+    "country": "阿联酋",
+    "category": "历史",
+    "title": "阿联酋政府历史专题",
+    "url": "https://u.ae/en/about-the-uae/history",
+    "purpose": "历史脉络与国别背景",
+    "access": "公开政府专题",
+    "frequency": "每年",
+    "priority": "C",
+    "origin": "人工维护",
+    "source_type": "机构/业主",
+    "summary": "阿联酋政府专题介绍该地区早期历史及联邦建立过程，适合核对国家形成的时间线。它是长期背景，不应用来判断当前政治变化或机场采购。",
+    "summary_status": "verified",
+    "source_published_at": null,
+    "evidence_url": "https://u.ae/en/about-the-uae/history",
+    "checked_at": "2026-12-04T15:51:17+08:00",
+    "last_change_at": null,
+    "last_check_outcome": "baseline",
+    "is_active": 1,
+    "created_at": "2026-12-04T15:51:17+08:00",
+    "updated_at": "2026-12-04T15:51:17+08:00",
+    "added_at": "2026-12-04T15:51:17+08:00",
+    "bhs_scope": "context",
+    "bhs_components": "[]",
+    "bhs_note": "历史背景，不代表当前项目。",
+    "section": "economy",
+    "stage": "background"
+  },
+  {
+    "id": 170,
+    "country": "阿曼",
+    "category": "历史",
+    "title": "阿曼外交部国家历史",
+    "url": "https://www.fm.gov.om/en/about-oman/state/history/",
+    "purpose": "历史脉络与国别背景",
+    "access": "公开政府专题",
+    "frequency": "每年",
+    "priority": "C",
+    "origin": "人工维护",
+    "source_type": "机构/业主",
+    "summary": "阿曼外交部历史页概述海上贸易与国家发展脉络，适合了解国家战略形成的历史背景。该页不包含当前BHS招标，近期政策需另查官方公告。",
+    "summary_status": "verified",
+    "source_published_at": null,
+    "evidence_url": "https://www.fm.gov.om/en/about-oman/state/history/",
+    "checked_at": "2026-12-04T15:51:17+08:00",
+    "last_change_at": null,
+    "last_check_outcome": "baseline",
+    "is_active": 1,
+    "created_at": "2026-12-04T15:51:17+08:00",
+    "updated_at": "2026-12-04T15:51:17+08:00",
+    "added_at": "2026-12-04T15:51:17+08:00",
+    "bhs_scope": "context",
+    "bhs_components": "[]",
+    "bhs_note": "历史背景，不代表当前项目。",
+    "section": "economy",
+    "stage": "background"
   }
 ]

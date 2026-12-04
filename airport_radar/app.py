@@ -14,7 +14,21 @@ import bhs_taxonomy as bhs
 
 ROOT=Path(__file__).resolve().parent
 TOKEN_FILE=ROOT/'.admin_token'
-STATIC={'/':'index.html','/index.html':'index.html','/admin.html':'admin.html'}
+STATIC={path:(name,'text/html; charset=utf-8') for path,name in {
+    '/':'index.html','/index.html':'index.html','/leads.html':'leads.html',
+    '/tenders.html':'tenders.html','/economy.html':'economy.html',
+    '/admin.html':'admin.html'}.items()}
+STATIC['/logo.png']=('logo.png','image/png')
+PAGES={
+    'home':('index.html','中东 12 国 BHS 市场雷达','REGIONAL BHS INTELLIGENCE',
+            '从项目机会、采购公告到国别背景，按工作场景进入对应资料。'),
+    'leads':('leads.html','项目线索 / 持续跟踪','PROJECT WATCH',
+             '锁定原始来源明确涉及行李处理系统的机场项目，分清规划、跟进与历史授标。'),
+    'tenders':('tenders.html','BHS 招标 / 采购动态','PROCUREMENT SIGNALS',
+               '将明确的 BHS 公告与各国招标网站分开，避免把采购入口当作开放项目。'),
+    'economy':('economy.html','国别窗口 / 经济与局势','COUNTRY INTELLIGENCE',
+               '从经济数据、政治局势、发展战略和历史背景了解每个市场。'),
+}
 
 def token():
     supplied=os.environ.get('RADAR_ADMIN_TOKEN')
@@ -30,9 +44,20 @@ def build_static():
     snapshot=json.dumps(state,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     terms=json.dumps({'components':bhs.COMPONENTS,'terms':bhs.SEARCH_TERMS,'general':bhs.GENERAL_BHS},ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     logo=base64.b64encode((ROOT/'logo.png').read_bytes()).decode('ascii')
-    html=(ROOT/'site.template.html').read_text(encoding='utf-8')
-    html=html.replace('__LOGO_DATA__','data:image/png;base64,'+logo).replace('__STATE_JSON__',snapshot).replace('__KEYWORDS_JSON__',terms)
-    (ROOT/'index.html').write_text(html,encoding='utf-8')
+    template=(ROOT/'site.template.html').read_text(encoding='utf-8')
+    script=(ROOT/'site.js').read_text(encoding='utf-8').replace('</','<\\/')
+    for kind,(filename,title,eyebrow,description) in PAGES.items():
+        hero=base64.b64encode((ROOT/f'hero-{kind}.svg').read_bytes()).decode('ascii')
+        html=template
+        for token,value in {
+            '__LOGO_DATA__':'data:image/png;base64,'+logo,
+            '__HERO_DATA__':'data:image/svg+xml;base64,'+hero,
+            '__STATE_JSON__':snapshot,'__KEYWORDS_JSON__':terms,
+            '__PAGE_KIND__':kind,'__PAGE_TITLE__':title,
+            '__PAGE_EYEBROW__':eyebrow,'__PAGE_DESC__':description,
+            '__PAGE_SCRIPT__':script,
+        }.items(): html=html.replace(token,value)
+        (ROOT/filename).write_text(html,encoding='utf-8')
 
 class Handler(BaseHTTPRequestHandler):
     server_version='AirportRadar/1.0'
@@ -74,9 +99,9 @@ class Handler(BaseHTTPRequestHandler):
             raw=json.dumps(storage.state(include_archived=True),ensure_ascii=False,indent=2).encode('utf-8')
             return self.respond(200,raw,'application/json; charset=utf-8',{'Content-Disposition':'attachment; filename="airport-radar-export.json"'})
         if path in STATIC:
-            name=STATIC[path]
+            name,content_type=STATIC[path]
             raw=(ROOT/name).read_bytes()
-            return self.respond(200,raw,'text/html; charset=utf-8')
+            return self.respond(200,raw,content_type)
         self.respond(404,{'error':'未找到页面'})
     def do_POST(self):
         if not self.authorized(): return
@@ -113,10 +138,11 @@ def main():
         result=storage.import_batch(json.loads(args.json_file.read_text(encoding='utf-8')))
         build_static();print(json.dumps(result,ensure_ascii=False));return
     build_static()
-    if args.command in ('init','rebuild'): print('HTML及数据库已就绪');return
+    if args.command in ('init','rebuild'): print('首页、三个子页及数据库已就绪');return
     admin_token=token()
     port=args.port if args.command=='serve' else 8765
     print(f'前台 http://127.0.0.1:{port}/')
+    print(f'子页 http://127.0.0.1:{port}/leads.html · /tenders.html · /economy.html')
     print(f'后台 http://127.0.0.1:{port}/admin.html')
     print(f'本机管理口令: {admin_token}')
     print('仅监听本机；内网部署请另配身份验证、TLS及访问控制。',flush=True)
