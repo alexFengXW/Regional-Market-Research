@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>维护后台｜中东12国BHS资源雷达</title><style>
+:root{--navy:#082b38;--teal:#0085a1;--yellow:#dbde0f;--ink:#173945;--muted:#5c737e;--line:#d4e2e6;--bg:#f4f8f8}*{box-sizing:border-box}body{font:16px/1.55 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);margin:0}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:var(--teal)}header{background:var(--navy);color:white;padding:18px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px}header strong{font-size:18px}header a{color:#d7edef;text-decoration:none;font-size:14px}main{max-width:1260px;padding:28px 20px 60px;margin:auto}h1{font-size:30px;margin:0 0 5px}p.intro{color:var(--muted);margin:0 0 20px}.grid{display:grid;grid-template-columns:340px minmax(0,1fr);gap:18px}.box{background:white;border:1px solid var(--line);border-radius:13px;padding:19px;box-shadow:0 8px 24px #103f4b0d;margin-bottom:18px}.box h2{font-size:19px;margin:0 0 13px}.box p{font-size:14px;color:var(--muted)}label{display:block;font-weight:700;font-size:14px;margin:11px 0 5px}input,select,textarea{display:block;width:100%;background:#fff;border:1px solid #bed0d5;border-radius:8px;padding:9px 11px;color:var(--ink);outline:0}input:focus,select:focus,textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px #0085a122}textarea{min-height:98px;resize:vertical}.hint{color:var(--muted);font-size:13px;margin:6px 0}.buttons{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.btn{border:1px solid var(--teal);border-radius:8px;background:var(--teal);color:white;padding:9px 14px;font-weight:750}.btn.secondary{background:white;color:#087b92}.btn.ghost{border-color:#bdd0d4;background:#f4f7f7;color:#3f626c}.btn.danger{border-color:#d9a494;background:#fff5f0;color:#a5462f}.status{padding:10px 12px;background:#e9f3f4;border-radius:8px;margin:12px 0;color:#256071;font-size:14px;min-height:42px}.status.error{background:#fff0eb;color:#9f3929}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.resource-list{max-height:410px;overflow:auto;border:1px solid var(--line);border-radius:9px;margin-top:12px}.resource-list button{width:100%;border:0;border-bottom:1px solid #e9f0f1;background:#fff;text-align:left;padding:10px 11px;display:block;color:var(--ink)}.resource-list button:hover,.resource-list button.active{background:#e8f4f5}.resource-list small{display:block;color:#71878f}.notice{border-left:4px solid var(--yellow);background:#ffffed;padding:10px 13px;font-size:14px;color:#515b24;margin-bottom:16px}.payload{min-height:230px;font:13px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace}.log{font-size:14px;border-top:1px solid var(--line);padding:9px 0}.log b{color:#006e82}.section{margin-top:18px}@media(max-width:850px){.grid{grid-template-columns:1fr}.two{grid-template-columns:1fr}main{padding:20px 14px}header{padding:16px}}
+.component-checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 12px}.component-checks label{display:flex;align-items:center;gap:7px;margin:0;padding:7px;background:#eef5f5;border-radius:7px;font-weight:500}.component-checks input{width:auto;margin:0;flex:none}@media(max-width:550px){.component-checks{grid-template-columns:1fr}}
+</style></head><body><header><strong>BHS 资源雷达 · 维护后台</strong><a href="index.html">返回资源库</a></header><main><h1>资源与每日核查</h1><p class="intro">编辑 BHS 范围与部件标签、审核摘要、导入每天的核查与新增链接。写入数据库后，离线 HTML 快照同步重建。</p><div class="notice">后台仅供本机原型使用。明确 BHS 项目须有原始证据和部件标签；跑道、公路、纯土建应标为排除并归档。反爬或登录失败标“访问受限”。</div><div id="message" class="status">正在连接本地服务…</div><div class="grid"><aside><section class="box"><h2>连接</h2><label for="token">管理口令</label><input id="token" type="password" autocomplete="off" placeholder="启动服务时终端显示的口令"><p class="hint">口令只保存在当前标签页，不写入资源文件。</p><div class="buttons"><button id="connect" class="btn">连接后台</button><button id="export" class="btn secondary">导出数据库快照</button></div></section><section class="box"><h2>查找资源</h2><input id="finder" type="search" placeholder="搜索来源、国家或网址"><div id="resource-list" class="resource-list"></div><div class="buttons"><button id="new" class="btn secondary">新增资源</button></div></section><section class="box"><h2>最近导入</h2><div id="runs">尚无导入记录。</div></section></aside><div><section class="box"><h2 id="edit-title">编辑资源</h2><form id="form"><div class="two"><div><label for="country">国家 / 跨区域</label><select id="country" required></select></div><div><label for="category">用途</label><select id="category" required><option>招标</option><option>项目</option><option>战略</option><option>局势</option><option>经济</option><option>行业</option></select></div></div><label for="bhs_scope">BHS 关联层级</label><select id="bhs_scope" required><option value="explicit">明确 BHS 范围（有原始证据）</option><option value="specialized">BHS 专业来源</option><option value="monitor">招标关键词监测入口</option><option value="context">市场背景（默认不展示）</option><option value="excluded">排除无关工程</option></select><label>BHS 部件标签（明确范围与专业来源必选）</label><div id="bhs-components" class="component-checks"></div><label for="bhs_note">关联说明 / 排除理由</label><input id="bhs_note" placeholder="说明原站如何写明 BHS，或为何仅作监测入口"><label for="title">来源名称</label><input id="title" required maxlength="300"><label for="url">资源网址（HTTPS）</label><input id="url" type="url" required><div class="two"><div><label for="priority">优先级</label><select id="priority"><option>A</option><option>B</option><option>C</option></select></div><div><label for="frequency">建议频率</label><select id="frequency"><option>每日</option><option>每周</option><option>每月</option><option>每季</option><option>每半年</option><option>每年</option></select></div></div><label for="purpose">跟踪目的</label><textarea id="purpose" required></textarea><label for="summary">2—3句定向摘要</label><textarea id="summary" required rows="4"></textarea><div class="two"><div><label for="source_published_at">来源内容发布日期</label><input id="source_published_at" type="text" placeholder="YYYY-MM-DD；未知则留空"></div><div><label for="summary_status">摘要核查状态</label><select id="summary_status"><option value="pending">待核实</option><option value="verified">已核实</option><option value="blocked">访问受限</option></select></div></div><label for="evidence_url">摘要证据链接</label><input id="evidence_url" type="url" placeholder="对应公告、报告或原页面"><div class="two"><div><label for="access">访问说明</label><input id="access" required></div><div><label for="source_type">来源类型</label><select id="source_type"><option>机构/业主</option><option>国际机构</option><option>媒体/行业</option><option>聚合站</option></select></div></div><div class="buttons"><button type="submit" class="btn">保存修改</button><button type="button" id="archive" class="btn danger">归档此来源</button></div></form></section><section class="box section"><h2>每日结果导入</h2><p>将定时研究任务输出的 JSON 贴入或选择文件。导入按网址去重，实质事件按 event_key 去重；普通核查只更新状态和摘要。</p><input id="json-file" type="file" accept=".json,application/json"><label for="payload">JSON 内容</label><textarea id="payload" class="payload" spellcheck="false"></textarea><div class="buttons"><button id="example" class="btn ghost">填入格式示例</button><button id="import" class="btn">审核后导入</button></div><p class="hint">先核对来源内容的实际发布时间和截止时间。摘要必须说明这次是否有可确认的新进展。</p></section></div></div></main><script>
+const $=id=>document.getElementById(id),
+  FIELDS=['country','category','title','url','priority','frequency','purpose','summary','source_published_at','summary_status','evidence_url','access','source_type','bhs_scope','bhs_note'];
+const COMPONENTS=['值机托运/自助托运','行李输送','分拣/转运','到达提取','安检/HBS/EDS','BRS/追踪','控制/集成','维保/升级'];
+const COUNTRIES=['叙利亚','黎巴嫩','塞浦路斯','伊拉克','约旦','科威特','沙特阿拉伯','巴林','卡塔尔','阿联酋','阿曼','也门','跨区域'];
+let state={resources:[],runs:[]},selected=null;
+$('country').innerHTML=COUNTRIES.map(c=>`<option>${c}</option>`).join('');
+$('bhs-components').innerHTML=COMPONENTS.map(c=>`<label><input type="checkbox" value="${c}">${c}</label>`).join('');
+$('token').value=sessionStorage.getItem('radar_admin_token')||'';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function msg(t,error=false){$('message').className='status'+(error?' error':'');$('message').textContent=t}
+function token(){const t=$('token').value.trim();sessionStorage.setItem('radar_admin_token',t);return t}
+async function api(path,method='GET',body){
+  const r=await fetch(path,{method,headers:{'X-Admin-Token':token(),...(body?{'Content-Type':'application/json'}:{})},body:body?JSON.stringify(body):undefined,cache:'no-store'});
+  if(!r.ok){const e=await r.json().catch(()=>({error:'请求失败'}));throw Error(e.error||'请求失败')}
+  return r.json();
+}
+async function refresh(){
+  try{state=await api('/api/admin/state');renderList();renderRuns();msg(`已连接 · ${state.resources.filter(x=>x.is_active).length} 条展示中 · ${state.resources.filter(x=>!x.is_active).length} 条已归档 · ${state.generated_at.slice(0,16)} 北京时间`)}
+  catch(e){msg(e.message==='后台口令不正确'?'后台口令不正确。请查看启动服务的终端。':'无法读取本地服务。请运行 python app.py serve；仅打开 HTML 文件时后台无法写入。',true)}
+}
+function renderList(){
+  const q=$('finder').value.trim().toLowerCase();
+  const items=state.resources.filter(x=>!q||[x.title,x.country,x.url,x.bhs_scope].join(' ').toLowerCase().includes(q));
+  $('resource-list').innerHTML=items.slice(0,100).map(r=>`<button data-id="${r.id}" class="${r.id===selected?'active':''}">${esc(r.title)}<small>${esc(r.country)} · ${esc(r.bhs_scope)} · ${r.is_active?'展示中':'已归档'} · #${r.id}</small></button>`).join('')+(items.length>100?`<p class="hint">还有 ${items.length-100} 条，请继续搜索。</p>`:'');
+  $('resource-list').querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>select(+b.dataset.id));
+}
+function renderRuns(){$('runs').innerHTML=state.runs.length?state.runs.map(r=>`<div class="log"><b>${esc(r.run_date)}</b> · 变化${r.changed_count} / 新来源${r.discovered_count}<br>无变化${r.unchanged_count} / 受限${r.blocked_count}</div>`).join(''):'尚无导入记录。'}
+function select(id){
+  selected=id;const r=state.resources.find(x=>x.id===id);
+  FIELDS.forEach(k=>$(k).value=r?.[k]??'');
+  if(!r){$('country').value='叙利亚';$('category').value='招标';$('priority').value='A';$('frequency').value='每日';$('summary_status').value='pending';$('source_type').value='机构/业主';$('bhs_scope').value='monitor'}
+  let tags=[];try{tags=JSON.parse(r?.bhs_components||'[]')}catch{}
+  $('bhs-components').querySelectorAll('input').forEach(i=>i.checked=tags.includes(i.value));
+  $('edit-title').textContent=r?`编辑 #${id} · ${r.title}`:'新增资源';
+  $('archive').hidden=!r;$('archive').disabled=Boolean(r && !r.is_active && r.bhs_scope==='excluded');$('archive').textContent=r?.is_active?'归档此来源':r?.bhs_scope==='excluded'?'先更改关联层级':'恢复此来源';
+  renderList();$('form').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function payload(){
+  const o={};FIELDS.forEach(k=>o[k]=$(k).value.trim());
+  o.bhs_components=[...$('bhs-components').querySelectorAll('input:checked')].map(i=>i.value);
+  if(!o.evidence_url)delete o.evidence_url;if(!o.source_published_at)delete o.source_published_at;
+  return o;
+}
+$('connect').onclick=refresh;$('finder').oninput=renderList;$('new').onclick=()=>select(null);
+$('form').onsubmit=async e=>{e.preventDefault();try{
+  const data=payload();
+  if(selected)await api('/api/resources/'+selected,'PATCH',data);else{const r=await api('/api/resources','POST',data);selected=r.id}
+  await refresh();select(selected);msg('资源已保存，数据库和离线 HTML 快照均已更新。');
+}catch(e){msg(e.message,true)}};
+$('archive').onclick=async()=>{const r=state.resources.find(x=>x.id===selected);if(!r)return;
+  if(r.is_active&&!confirm('将此来源从前台归档？历史记录会保留。'))return;
+  try{await api('/api/resources/'+selected,'PATCH',{is_active:r.is_active?0:1});await refresh();select(selected);msg(r.is_active?'来源已归档。':'来源已恢复。')}
+  catch(e){msg(e.message,true)}
+};
+$('json-file').onchange=async e=>{const file=e.target.files[0];if(file)$('payload').value=await file.text()};
+$('example').onclick=()=>{$('payload').value=JSON.stringify({note:'空白格式；完成真实核查后填写',checks:[],new_resources:[]},null,2)};
+$('import').onclick=async()=>{try{const data=JSON.parse($('payload').value);
+  if(!confirm(`确认导入 ${data.checks?.length||0} 条核查与 ${data.new_resources?.length||0} 个新来源？`))return;
+  const result=await api('/api/import','POST',data);await refresh();msg(`导入完成：实质变化 ${result.changed}，无变化 ${result.unchanged}，访问受限 ${result.blocked}，新来源 ${result.discovered}，重复 ${result.duplicates}。`)
+}catch(e){msg('导入失败：'+e.message,true)}};
+$('export').onclick=async()=>{try{const r=await fetch('/api/export',{headers:{'X-Admin-Token':token()}});if(!r.ok)throw Error('口令错误或服务未运行');const blob=await r.blob(),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='airport-radar-export.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);msg('已下载包含归档条目的数据库快照。')}catch(e){msg(e.message,true)}};
+select(null);refresh();
+</script></body></html>

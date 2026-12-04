@@ -1,0 +1,62 @@
+"""BHS relevance policy and multilingual search vocabulary.
+
+An airport construction project is never promoted to BHS merely because it has a
+terminal. Existing record IDs are classified once during the v2 migration.
+"""
+
+COMPONENTS = (
+    '值机托运/自助托运', '行李输送', '分拣/转运', '到达提取',
+    '安检/HBS/EDS', 'BRS/追踪', '控制/集成', '维保/升级',
+)
+SCOPES = ('explicit', 'specialized', 'monitor', 'context', 'excluded')
+
+# These tokens expand on-screen search; presence in a generic portal alone is not
+# evidence of a BHS project. Arabic and Greek are useful for the target markets.
+SEARCH_TERMS = {
+    '值机托运/自助托运': ['值机托运','自助托运','自助行李托运','自助值机','self bag drop','self-bag drop','sbd','bag drop','check-in conveyor','check-in baggage','تسليم الأمتعة الذاتي','تسجيل الأمتعة','αυτοεξυπηρέτηση αποσκευών'],
+    '行李输送': ['行李输送','行李传送带','行李传输','baggage handling','bhs','baggage conveyor','conveyor belt','conveyor system','individual carrier system','ics','34961000','34961100','مناولة الأمتعة','سيور الأمتعة','نظام نقل الأمتعة','σύστημα διαχείρισης αποσκευών'],
+    '分拣/转运': ['行李分拣','转运行李','分拣机','行李分类','baggage sortation','sorter','transfer baggage','early baggage storage','ebs','فرز الأمتعة','نقل الأمتعة','διαλογή αποσκευών'],
+    '到达提取': ['行李提取','行李转盘','到达行李','baggage reclaim','baggage claim','carousel','claim belt','سير استلام الأمتعة','استلام الأمتعة','παραλαβή αποσκευών'],
+    '安检/HBS/EDS': ['托运行李安检','行李安检','安检集成','hbs','hold baggage screening','eds','explosive detection system','etd','baggage screening','ct screening','38581000','فحص الأمتعة','تفتيش الحقائب','έλεγχος αποσκευών'],
+    'BRS/追踪': ['行李追踪','行李核对','旅客行李匹配','brs','baggage reconciliation','baggage tracking','rfid baggage','مطابقة الأمتعة','تتبع الأمتعة','ιχνηλάτηση αποσκευών'],
+    '控制/集成': ['控制系统','plc','scada','行李系统集成','bhs controls','baggage system integration','system control','تكامل نظام الأمتعة','نظام التحكم بالأمتعة'],
+    '维保/升级': ['行李系统维保','行李系统升级','bhs maintenance','baggage handling maintenance','bhs upgrade','o&m baggage','retrofit baggage','صيانة نظام الأمتعة','تحديث نظام الأمتعة'],
+}
+GENERAL_BHS = ['bhs','baggage handling system','行李处理系统','行李系统','نظام مناولة الأمتعة','σύστημα διαχείρισης αποσκευών']
+EXCLUDE_TERMS = ['runway only','roadworks','highway','airfield rehabilitation','跑道修复','公路建设','纯停车场','纯商业租赁']
+
+EXPLICIT = {
+    17: ('到达提取',),                 # Hermes Phase 2 explicitly adds claim belts
+    36: ('到达提取','安检/HBS/EDS'), # QAIA claim belts + inspection systems
+    53: ('行李输送','维保/升级'),     # BAC/Vanderlande BHS O&M renewal
+    84: ('行李输送','值机托运/自助托运'), # Aden historical notice
+}
+SPECIALIZED = {
+    110: ('行李输送','分拣/转运','维保/升级'),
+    111: ('行李输送','分拣/转运','控制/集成','维保/升级'),
+    112: ('行李输送','分拣/转运','控制/集成','维保/升级'),
+    113: ('安检/HBS/EDS',),
+    147: ('行李输送','分拣/转运','到达提取'),
+    148: ('行李输送','分拣/转运','到达提取','安检/HBS/EDS'),
+}
+MONITOR_PROJECT_IDS = {2,3,9,69,76,83,87,95,108,109}
+MONITOR_OTHER_IDS = {90,91,92,93,94}
+EXCLUDED = {
+    82: '经济特区投资报道不涉及行李系统',
+    85: '援建报道聚焦道路、跑道和航管通信，未披露BHS',
+    149: '全球机场基础设施聚合页覆盖大量非BHS土建',
+    150: '全球机场建设聚合页覆盖大量非BHS土建',
+    152: '机场跑道修复文件未披露BHS范围',
+}
+
+def classify(row):
+    rid = int(row['id'])
+    if rid in EXCLUDED:
+        return ('excluded', (), EXCLUDED[rid], 0)
+    if rid in EXPLICIT:
+        return ('explicit', EXPLICIT[rid], '原始来源明确提及对应行李系统范围；须另查采购窗口。', 1)
+    if rid in SPECIALIZED:
+        return ('specialized', SPECIALIZED[rid], '专业来源按BHS关键词监测，单条项目须核业主公告。', 1)
+    if row['category'] == '招标' or rid in MONITOR_PROJECT_IDS or rid in MONITOR_OTHER_IDS:
+        return ('monitor', (), '仅作为BHS关键词监测入口；当前不代表有BHS招标。', 1)
+    return ('context', (), '市场背景，未披露可确认的BHS范围；默认不列入BHS线索。', 1)

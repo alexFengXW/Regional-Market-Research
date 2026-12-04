@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# BHS radar local state and credentials
+.admin_token
+*.sqlite3-wal
+*.sqlite3-shm
+daily-*.json

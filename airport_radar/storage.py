@@ -1,0 +1,251 @@
+"""SQLite persistence and idempotent daily imports for the airport resource radar."""
+import hashlib
+import json
+import sqlite3
+import bhs_taxonomy as bhs
+from datetime import datetime
+from pathlib import Path
+from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parent
+DB = ROOT / 'radar.sqlite3'
+TZ = ZoneInfo('Asia/Shanghai')
+COUNTRIES = ('叙利亚','黎巴嫩','塞浦路斯','伊拉克','约旦','科威特','沙特阿拉伯','巴林','卡塔尔','阿联酋','阿曼','也门','跨区域')
+CATEGORIES = ('招标','项目','战略','局势','经济','行业')
+EDITABLE = ('country','category','title','url','purpose','access','frequency','priority','summary','summary_status','source_published_at','evidence_url','source_type','is_active','bhs_scope','bhs_components','bhs_note')
+
+def now():
+    return datetime.now(TZ).isoformat(timespec='seconds')
+
+def today():
+    return datetime.now(TZ).date().isoformat()
+
+def db():
+    con = sqlite3.connect(DB, timeout=30)
+    con.row_factory = sqlite3.Row
+    con.execute('PRAGMA foreign_keys=ON')
+    con.execute('PRAGMA journal_mode=WAL')
+    return con
+
+def init():
+    with db() as con:
+        con.executescript('''
+        CREATE TABLE IF NOT EXISTS resources (
+          id INTEGER PRIMARY KEY, country TEXT NOT NULL, category TEXT NOT NULL,
+          title TEXT NOT NULL, url TEXT NOT NULL UNIQUE, purpose TEXT NOT NULL,
+          access TEXT NOT NULL, frequency TEXT NOT NULL, priority TEXT NOT NULL,
+          origin TEXT NOT NULL, source_type TEXT NOT NULL, summary TEXT NOT NULL,
+          summary_status TEXT NOT NULL, source_published_at TEXT,
+          evidence_url TEXT, checked_at TEXT, last_change_at TEXT,
+          last_check_outcome TEXT NOT NULL DEFAULT 'pending',
+          is_active INTEGER NOT NULL DEFAULT 1,
+          bhs_scope TEXT NOT NULL DEFAULT 'unclassified',
+          bhs_components TEXT NOT NULL DEFAULT '[]',
+          bhs_note TEXT NOT NULL DEFAULT '',
+          created_at TEXT NOT NULL, updated_at TEXT NOT NULL, added_at TEXT NOT NULL
+        );
+        CREATE TABLE IF NOT EXISTS events (
+          id INTEGER PRIMARY KEY, resource_id INTEGER NOT NULL REFERENCES resources(id),
+          kind TEXT NOT NULL, headline TEXT NOT NULL, detail TEXT NOT NULL,
+          evidence_url TEXT, published_at TEXT, observed_at TEXT NOT NULL,
+          event_key TEXT NOT NULL UNIQUE
+        );
+        CREATE INDEX IF NOT EXISTS events_observed ON events(observed_at DESC);
+        CREATE TABLE IF NOT EXISTS runs (
+          id INTEGER PRIMARY KEY, run_date TEXT NOT NULL, created_at TEXT NOT NULL,
+          changed_count INTEGER NOT NULL, unchanged_count INTEGER NOT NULL,
+          blocked_count INTEGER NOT NULL, discovered_count INTEGER NOT NULL,
+          note TEXT NOT NULL DEFAULT ''
+        );
+        ''')
+        columns={r['name'] for r in con.execute('PRAGMA table_info(resources)')}
+        for name,ddl in [('bhs_scope',"TEXT NOT NULL DEFAULT 'unclassified'"),
+                         ('bhs_components',"TEXT NOT NULL DEFAULT '[]'"),
+                         ('bhs_note',"TEXT NOT NULL DEFAULT ''")]:
+            if name not in columns: con.execute(f'ALTER TABLE resources ADD COLUMN {name} {ddl}')
+        if con.execute('SELECT COUNT(*) FROM resources').fetchone()[0] == 0:
+            rows = json.loads((ROOT/'seed.json').read_text(encoding='utf-8'))
+            for row in rows:
+                keys = tuple(row)
+                con.execute(f"INSERT INTO resources ({','.join(keys)}) VALUES ({','.join('?'*len(keys))})",tuple(row.values()))
+                if row['origin'] in ('每日发现','人工维护'):
+                    headline='首版新发现的官方链接' if row['origin']=='每日发现' else '人工新增BHS来源'
+                    con.execute('INSERT INTO events(resource_id,kind,headline,detail,evidence_url,published_at,observed_at,event_key) VALUES (?,?,?,?,?,?,?,?)',
+                                (row['id'],'new_source',headline,row['summary'],row['evidence_url'] or row['url'],
+                                 row['source_published_at'],row['added_at'],'new:'+row['url']))
+        for row in con.execute("SELECT * FROM resources WHERE bhs_scope='unclassified'").fetchall():
+            scope,components,note,active=bhs.classify(row)
+            con.execute('UPDATE resources SET bhs_scope=?,bhs_components=?,bhs_note=?,is_active=? WHERE id=?',
+                        (scope,json.dumps(components,ensure_ascii=False),note,active,row['id']))
+
+def records(con, sql, args=()):
+    return [dict(r) for r in con.execute(sql,args).fetchall()]
+
+def state(include_archived=False):
+    init()
+    with db() as con:
+        resources = records(con,'SELECT * FROM resources '+('' if include_archived else 'WHERE is_active=1 ')+'ORDER BY id')
+        events = records(con,'SELECT e.*,r.title AS resource_title,r.country,r.category,r.bhs_scope FROM events e JOIN resources r ON r.id=e.resource_id WHERE e.observed_at>=? '+('' if include_archived else 'AND r.is_active=1 ')+'ORDER BY e.observed_at DESC,e.id DESC LIMIT 80',(today()+'T',))
+        runs = records(con,'SELECT * FROM runs ORDER BY id DESC LIMIT 10')
+        all_events = con.execute('SELECT COUNT(*) FROM events e JOIN resources r ON r.id=e.resource_id WHERE e.observed_at>=? AND e.kind IN (?,?) '+('' if include_archived else 'AND r.is_active=1'),(today()+'T','material','new_source')).fetchone()[0]
+    return {'resources':resources,'events_today':events,'runs':runs,
+            'server_date':today(),'generated_at':now(),'today_changes':all_events,
+            'timezone':'Asia/Shanghai'}
+
+def history(resource_id):
+    with db() as con:
+        return records(con,'SELECT * FROM events WHERE resource_id=? ORDER BY observed_at DESC,id DESC LIMIT 100',(resource_id,))
+
+def valid_url(value):
+    if not isinstance(value,str) or len(value)>1800:
+        raise ValueError('URL格式或长度不正确')
+    u=urlsplit(value)
+    if u.scheme!='https' or not u.hostname or u.username or u.password:
+        raise ValueError('资源及证据链接必须是有效的HTTPS地址')
+    return value
+
+def validate_resource(data,partial=False):
+    if not isinstance(data,dict): raise ValueError('资源必须是对象')
+    result={k:v for k,v in data.items() if k in EDITABLE}
+    if not partial:
+        for k in ('country','category','title','url','purpose','access','frequency','priority','summary'):
+            if not result.get(k): raise ValueError(f'缺少字段: {k}')
+    if 'country' in result and result['country'] not in COUNTRIES: raise ValueError('国家不在12国或跨区域中')
+    if 'category' in result and result['category'] not in CATEGORIES: raise ValueError('类别无效')
+    if 'priority' in result and result['priority'] not in ('A','B','C'): raise ValueError('优先级无效')
+    if 'bhs_scope' in result and result['bhs_scope'] not in bhs.SCOPES: raise ValueError('BHS关联级别无效')
+    if 'bhs_components' in result:
+        value=result['bhs_components']
+        if isinstance(value,str):
+            try: value=json.loads(value)
+            except json.JSONDecodeError: value=[x.strip() for x in value.split(',') if x.strip()]
+        if not isinstance(value,(list,tuple)) or any(x not in bhs.COMPONENTS for x in value):
+            raise ValueError('BHS部件标签无效')
+        result['bhs_components']=json.dumps(list(dict.fromkeys(value)),ensure_ascii=False)
+    if 'url' in result: valid_url(result['url'])
+    if result.get('evidence_url'): valid_url(result['evidence_url'])
+    for k,v in result.items():
+        if isinstance(v,str) and len(v)>3000: raise ValueError(f'{k}过长')
+    if 'is_active' in result: result['is_active']=int(bool(result['is_active']))
+    return result
+
+def add_resource(data,origin='人工维护',con=None):
+    obj=validate_resource(data)
+    obj.setdefault('bhs_scope','monitor' if obj['category']=='招标' else 'context')
+    obj.setdefault('bhs_components','[]')
+    obj.setdefault('bhs_note','')
+    components=json.loads(obj['bhs_components'])
+    if obj['bhs_scope'] in ('explicit','specialized') and not components:
+        raise ValueError('明确BHS线索或专业来源须标注具体部件')
+    if obj['bhs_scope']=='explicit' and not obj.get('evidence_url'):
+        raise ValueError('明确BHS线索须给出证明行李系统范围的证据链接')
+    if obj.get('summary_status')=='verified' and not obj.get('evidence_url'):
+        raise ValueError('已核实摘要需要证据链接')
+    timestamp=now()
+    verified=obj.get('summary_status')=='verified'
+    obj.update(origin=origin,source_type=obj.get('source_type','机构/业主'),
+               summary_status=obj.get('summary_status','pending'),
+               source_published_at=obj.get('source_published_at'),evidence_url=obj.get('evidence_url'),
+               checked_at=timestamp if verified else None,last_change_at=None,last_check_outcome='baseline' if verified else 'pending',
+               is_active=0 if obj['bhs_scope']=='excluded' else 1,created_at=timestamp,updated_at=timestamp,added_at=timestamp)
+    keys=tuple(obj)
+    def insert(c):
+        cur=c.execute(f"INSERT INTO resources ({','.join(keys)}) VALUES ({','.join('?'*len(keys))})",tuple(obj.values()))
+        return cur.lastrowid
+    if con is not None: return insert(con)
+    with db() as c:
+        rid=insert(c)
+        _event(c,rid,'new_source','人工新增监测来源',obj['summary'],obj['evidence_url'] or obj['url'],obj['source_published_at'],timestamp,'new:'+obj['url'])
+        return rid
+
+def edit_resource(resource_id,data):
+    obj=validate_resource(data,partial=True)
+    if not obj: raise ValueError('没有可编辑字段')
+    obj['updated_at']=now()
+    with db() as con:
+        current=con.execute('SELECT * FROM resources WHERE id=?',(resource_id,)).fetchone()
+        if current is None: raise ValueError('找不到资源')
+        scope=obj.get('bhs_scope',current['bhs_scope'])
+        comps=json.loads(obj.get('bhs_components',current['bhs_components']))
+        evidence=obj.get('evidence_url',current['evidence_url'])
+        if scope=='excluded':
+            if obj.get('is_active')==1: raise ValueError('排除项不能直接恢复；请先调整BHS关联层级')
+            obj['is_active']=0
+        if scope in ('explicit','specialized') and not comps:
+            raise ValueError('明确BHS线索或专业来源须标注具体部件')
+        if scope=='explicit' and not evidence:
+            raise ValueError('明确BHS线索须给出证据链接')
+        if obj.get('summary_status')=='verified':
+            if not evidence:
+                raise ValueError('已核实摘要需要证据链接')
+        cur=con.execute('UPDATE resources SET '+','.join(f'{k}=?' for k in obj)+' WHERE id=?',tuple(obj.values())+(resource_id,))
+        if cur.rowcount==0: raise ValueError('找不到资源')
+
+def _event(c,rid,kind,headline,detail,evidence,published,observed,key):
+    c.execute('INSERT OR IGNORE INTO events(resource_id,kind,headline,detail,evidence_url,published_at,observed_at,event_key) VALUES (?,?,?,?,?,?,?,?)',
+              (rid,kind,headline,detail,evidence,published,observed,key))
+    return c.execute('SELECT changes()').fetchone()[0]==1
+
+def import_batch(payload):
+    """Commit one reviewed batch atomically. Replays don't create duplicate highlights."""
+    init()
+    if not isinstance(payload,dict): raise ValueError('导入文件必须是JSON对象')
+    checks=payload.get('checks',[]); discovered=payload.get('new_resources',[])
+    if not isinstance(checks,list) or not isinstance(discovered,list): raise ValueError('checks和new_resources必须是数组')
+    if len(checks)+len(discovered)>500: raise ValueError('单次导入上限500条')
+    timestamp=now(); counts={'changed':0,'unchanged':0,'blocked':0,'discovered':0,'duplicates':0}
+    with db() as con:
+        for item in discovered:
+            obj=validate_resource(item)
+            if obj.get('summary_status')=='verified' and not obj.get('evidence_url'):
+                raise ValueError('新来源标为已核实时必须给出证据链接')
+            found=con.execute('SELECT id FROM resources WHERE url=?',(obj['url'],)).fetchone()
+            if found:
+                counts['duplicates']+=1; continue
+            rid=add_resource(obj,origin='每日发现',con=con)
+            key='new:'+obj['url']
+            _event(con,rid,'new_source','新增监测来源',obj['summary'],obj.get('evidence_url') or obj['url'],obj.get('source_published_at'),timestamp,key)
+            counts['discovered']+=1
+        for item in checks:
+            if not isinstance(item,dict): raise ValueError('checks每项必须是对象')
+            rid=item.get('resource_id')
+            row=con.execute('SELECT * FROM resources WHERE id=?',(rid,)).fetchone() if rid else con.execute('SELECT * FROM resources WHERE url=?',(item.get('url'),)).fetchone()
+            if row is None: raise ValueError(f'找不到待核查来源 {rid or item.get("url")}')
+            outcome=item.get('outcome')
+            if outcome not in ('changed','unchanged','blocked'): raise ValueError('outcome须为changed、unchanged或blocked')
+            if outcome=='unchanged' and not item.get('summary'):
+                raise ValueError('无变化核查须更新摘要，说明本次未见新进展')
+            summary=item.get('summary') or row['summary']
+            if outcome=='changed' and (not item.get('summary') or not item.get('evidence_url') or not item.get('headline')):
+                raise ValueError('有新进展必须提供摘要、证据URL和标题')
+            if len(summary)>3000: raise ValueError('摘要过长')
+            evidence=item.get('evidence_url') or row['evidence_url']
+            if evidence: valid_url(evidence)
+            published=item.get('source_published_at',row['source_published_at'])
+            if published and (not isinstance(published,str) or len(published)>35): raise ValueError('来源发布时间格式错误')
+            rel=validate_resource({k:item[k] for k in ('bhs_scope','bhs_components','bhs_note') if k in item},partial=True)
+            scope=rel.get('bhs_scope',row['bhs_scope'])
+            comps=rel.get('bhs_components',row['bhs_components'])
+            if scope in ('explicit','specialized') and not json.loads(comps):
+                raise ValueError('BHS线索或专业来源须标注部件')
+            if scope=='explicit' and not evidence:
+                raise ValueError('明确BHS线索须有证据URL')
+            if outcome=='changed':
+                material_key=item.get('event_key') or hashlib.sha256((str(row['id'])+'|'+str(evidence)+'|'+str(published)+'|'+summary).encode()).hexdigest()
+                inserted=_event(con,row['id'],'material',item['headline'],summary,evidence,published,timestamp,'change:'+material_key)
+                if inserted: counts['changed']+=1
+                else: counts['duplicates']+=1
+            else:
+                counts[outcome]+=1
+            con.execute('''UPDATE resources SET summary=?,source_published_at=?,evidence_url=?,checked_at=?,
+                last_change_at=CASE WHEN ? AND ? THEN ? ELSE last_change_at END,
+                last_check_outcome=?,summary_status=?,updated_at=?,bhs_scope=?,bhs_components=?,bhs_note=?,
+                is_active=CASE WHEN ?='excluded' THEN 0 ELSE is_active END WHERE id=?''',
+                (summary,published,evidence,timestamp,outcome=='changed',outcome=='changed' and inserted if outcome=='changed' else False,
+                 timestamp,outcome,'blocked' if outcome=='blocked' else 'verified',timestamp,
+                 scope,comps,rel.get('bhs_note',row['bhs_note']),scope,row['id']))
+        if checks or discovered:
+            con.execute('INSERT INTO runs(run_date,created_at,changed_count,unchanged_count,blocked_count,discovered_count,note) VALUES (?,?,?,?,?,?,?)',
+                        (today(),timestamp,counts['changed'],counts['unchanged'],counts['blocked'],counts['discovered'],str(payload.get('note',''))[:1000]))
+    return counts
