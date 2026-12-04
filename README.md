@@ -6,10 +6,12 @@
 | --- | --- |
 | [首页](airport_radar/index.html) | 三层入口、总体数量与今日动态 |
 | [线索](airport_radar/leads.html) | 有原始 BHS 证据的项目持续跟踪，按阶段、部件、国家搜索 |
-| [招标](airport_radar/tenders.html) | 明确 BHS 公告与采购网站入口分开查看，筛选公告状态 |
+| [招标](airport_radar/tenders.html) | 默认显示第三方招标信息站，可按网站、国家筛选，并分开浏览官方及国际机构采购入口 |
 | [经济](airport_radar/economy.html) | 按国家、经济数据、政治局势、发展战略和历史浏览来源 |
 
 四页是可直接打开的离线 HTML 快照；外部来源链接仍需联网。**当前没有经核实仍开放的 BHS 公告**，历史和已截止记录会明确标记。采购入口不算具体招标。黄色高亮为当日有证据的实质变化，青色表示当日新入库，与原站发布日期分别显示。
+
+招标页已收录 25 条第三方招标信息链接，来自 TendersInfo（11）、TendersOnTime（11）、GlobalTenders（1）、InstantMarkets（1）和 Iraq Business News（1）；另有 37 条政府/机场采购入口、5 条国际机构采购入口和 1 条已截止的明确 BHS 公告。第三方汇总信息用于发现线索，仍须核对采购人原公告。
 
 ## 本地服务和维护
 
