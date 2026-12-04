@@ -79,4 +79,19 @@ class ImportRules(unittest.TestCase):
         self.assertEqual((created['section'],created['stage'],created['bhs_scope']),
                          ('tender','portal','monitor'))
 
+    def test_normalized_urls_deduplicate_without_merging_project_ids(self):
+        new={'country':'阿曼','category':'招标','title':'测试采购入口',
+             'url':'https://www.example.gov.om/tenders/?id=42&lang=en',
+             'purpose':'验证网址去重','access':'公开','frequency':'每日','priority':'B',
+             'summary':'测试入口。不是交付数据。'}
+        storage.add_resource(new)
+        duplicate={**new,'url':'https://example.gov.om/tenders?lang=en&utm_source=daily&id=42#notice'}
+        with self.assertRaisesRegex(ValueError,'已存在'):
+            storage.add_resource(duplicate)
+        count=storage.import_batch({'new_resources':[duplicate]})
+        self.assertEqual(count['duplicates'],1)
+        distinct={**new,'url':'https://example.gov.om/tenders?id=43&lang=en'}
+        storage.add_resource(distinct)
+        self.assertEqual(storage.canonical_url(new['url']).split('?',1)[1],'id=42&lang=en')
+
 if __name__=='__main__':unittest.main()

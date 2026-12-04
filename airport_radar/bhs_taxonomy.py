@@ -38,7 +38,7 @@ SEARCH_TERMS = {
     '行李输送': ['行李输送','行李传送带','行李传输','baggage handling','bhs','baggage conveyor','conveyor belt','conveyor system','individual carrier system','ics','34961000','34961100','مناولة الأمتعة','سيور الأمتعة','نظام نقل الأمتعة','σύστημα διαχείρισης αποσκευών'],
     '分拣/转运': ['行李分拣','转运行李','分拣机','行李分类','baggage sortation','sorter','transfer baggage','early baggage storage','ebs','فرز الأمتعة','نقل الأمتعة','διαλογή αποσκευών'],
     '到达提取': ['行李提取','行李转盘','到达行李','baggage reclaim','baggage claim','carousel','claim belt','سير استلام الأمتعة','استلام الأمتعة','παραλαβή αποσκευών'],
-    '安检/HBS/EDS': ['托运行李安检','行李安检','安检集成','hbs','hold baggage screening','eds','explosive detection system','etd','baggage screening','ct screening','38581000','فحص الأمتعة','تفتيش الحقائب','έλεγχος αποσκευών'],
+    '安检/HBS/EDS': ['托运行李安检','行李安检','安检集成','hbs','hold baggage screening','eds','explosive detection system','etd','cbis','checked baggage inspection system','in-line baggage screening','baggage screening','ct screening','38581000','فحص الأمتعة','تفتيش الحقائب','έλεγχος αποσκευών'],
     'BRS/追踪': ['行李追踪','行李核对','旅客行李匹配','brs','baggage reconciliation','baggage tracking','rfid baggage','مطابقة الأمتعة','تتبع الأمتعة','ιχνηλάτηση αποσκευών'],
     '控制/集成': ['控制系统','plc','scada','行李系统集成','bhs controls','baggage system integration','system control','تكامل نظام الأمتعة','نظام التحكم بالأمتعة'],
     '维保/升级': ['行李系统维保','行李系统升级','bhs maintenance','baggage handling maintenance','bhs upgrade','o&m baggage','retrofit baggage','صيانة نظام الأمتعة','تحديث نظام الأمتعة'],

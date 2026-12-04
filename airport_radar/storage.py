@@ -5,7 +5,7 @@ import sqlite3
 import bhs_taxonomy as bhs
 from datetime import datetime
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
@@ -116,6 +116,27 @@ def valid_url(value):
         raise ValueError('资源及证据链接必须是有效的HTTPS地址')
     return value
 
+TRACKING_QUERY_KEYS = {'fbclid', 'gclid', 'msclkid', 'igshid'}
+
+def canonical_url(value):
+    """Compare source links without merging distinct tender or project IDs."""
+    url = urlsplit(valid_url(value))
+    host = url.hostname.lower()
+    if host.startswith('www.'): host = host[4:]
+    port = url.port
+    authority = f'[{host}]' if ':' in host else host
+    netloc = authority if port in (None, 443) else f'{authority}:{port}'
+    query = sorted((key, val) for key, val in parse_qsl(url.query, keep_blank_values=True)
+                   if not key.lower().startswith('utm_') and key.lower() not in TRACKING_QUERY_KEYS)
+    return urlunsplit(('https', netloc, url.path.rstrip('/') or '/', urlencode(query), ''))
+
+def canonical_duplicate(con, url, except_id=None):
+    key = canonical_url(url)
+    for row in con.execute('SELECT id,url FROM resources'):
+        if row['id'] != except_id and canonical_url(row['url']) == key:
+            return row['id']
+    return None
+
 def validate_resource(data,partial=False):
     if not isinstance(data,dict): raise ValueError('资源必须是对象')
     result={k:v for k,v in data.items() if k in EDITABLE}
@@ -167,6 +188,8 @@ def add_resource(data,origin='人工维护',con=None):
                is_active=0 if obj['bhs_scope']=='excluded' else 1,created_at=timestamp,updated_at=timestamp,added_at=timestamp)
     keys=tuple(obj)
     def insert(c):
+        duplicate=canonical_duplicate(c,obj['url'])
+        if duplicate is not None: raise ValueError(f'资源网址已存在（#{duplicate}；仅统计参数或格式不同）')
         cur=c.execute(f"INSERT INTO resources ({','.join(keys)}) VALUES ({','.join('?'*len(keys))})",tuple(obj.values()))
         return cur.lastrowid
     if con is not None: return insert(con)
@@ -182,6 +205,9 @@ def edit_resource(resource_id,data):
     with db() as con:
         current=con.execute('SELECT * FROM resources WHERE id=?',(resource_id,)).fetchone()
         if current is None: raise ValueError('找不到资源')
+        if 'url' in obj:
+            duplicate=canonical_duplicate(con,obj['url'],except_id=resource_id)
+            if duplicate is not None: raise ValueError(f'资源网址已存在（#{duplicate}；仅统计参数或格式不同）')
         scope=obj.get('bhs_scope',current['bhs_scope'])
         section=obj.get('section',current['section'])
         if 'section' not in obj and ('category' in obj or 'bhs_scope' in obj):
@@ -222,8 +248,7 @@ def import_batch(payload):
             obj=validate_resource(item)
             if obj.get('summary_status')=='verified' and not obj.get('evidence_url'):
                 raise ValueError('新来源标为已核实时必须给出证据链接')
-            found=con.execute('SELECT id FROM resources WHERE url=?',(obj['url'],)).fetchone()
-            if found:
+            if canonical_duplicate(con,obj['url']) is not None:
                 counts['duplicates']+=1; continue
             rid=add_resource(obj,origin='每日发现',con=con)
             key='new:'+obj['url']

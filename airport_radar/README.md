@@ -47,7 +47,7 @@ python app.py import daily-YYYY-MM-DD.json
 python -m unittest discover -s . -p 'test_*.py' -v
 ```
 
-URL 去重，实质变化按 `event_key` 去重。`unchanged` 必须是本次确实核查且说明了结果；`blocked` 不得推断无更新。新增明确 BHS 来源必须填写部件和原始证据。**尚未启用自动定时执行**；未来任务应读取最新版 `radar.sqlite3` 和代码，更新原库后重建四页，不能每天从 `seed.json` 重新开始。`seed.json` 只作为首次建库底稿，已有数据库时不要删除或覆盖。
+来源网址去重会忽略 `www.`、末尾斜杠、片段、参数顺序和 `utm_*` 等统计参数，同时保留项目编号等有意义参数；实质变化按 `event_key` 去重。`unchanged` 必须是本次确实核查且说明了结果；`blocked` 不得推断无更新。新增明确 BHS 来源必须填写部件和原始证据。外部扫描器的 CSV/JSON 是候选发现材料，当前导入接口只接收本项目的 `checks` / `new_resources` 格式；须先核对采购人公告、12 国范围、BHS 部件和截止日期，再转换导入。**尚未启用自动定时执行**；未来任务应读取最新版 `radar.sqlite3` 和代码，更新原库后重建四页，不能每天从 `seed.json` 重新开始。`seed.json` 只作为首次建库底稿，已有数据库时不要删除或覆盖。
 
 ## 文件与部署
 
