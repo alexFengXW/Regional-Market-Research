@@ -1,6 +1,264 @@
 {
-  "note": "2026-12-06 BHS线索核查：新增达曼设计阶段、迪拜已授标、麦地那已授标和大马士革供应商待核信号；原站发布日与本日发现日分开记录，未发现可核实的开放BHS招标。",
-  "checks": [],
+  "note": "2026-12-06 BHS线索核查：新增达曼设计阶段、迪拜已授标、麦地那已授标和大马士革供应商待核信号；原站发布日与本日发现日分开记录，未发现可核实的开放BHS招标。\n\n2026-12-06本轮BHS资源核查：47条已有来源记录，12条可读且无实质变化，4条实质变化（Reuters、AP、叙利亚eAIP及伊拉克招标媒体服务关闭），31条受限/无法核实；另新增DAEP官方BHS分期页和世界银行MENAAP 2026年10月经济更新。未核实到仍开放的BHS公告；本轮未触达的其他资源不代表无更新。",
+  "checks": [
+    {
+      "resource_id": 96,
+      "outcome": "changed",
+      "headline": "沙特—胡塞敌对行动拖累海湾市场情绪",
+      "summary": "Reuters于2026-12-06报道，沙特与胡塞武装敌对行动压低多数海湾股市，沙特基准指数当日下跌0.3%，卡塔尔指数收平。该报道反映市场情绪与冲突风险，不是机场运行通告；航空限制需另核民航和机场公告。",
+      "evidence_url": "https://www.reuters.com/world/middle-east/saudi-houthi-hostilities-weigh-most-gulf-markets-2026-12-06/",
+      "source_published_at": "2026-12-06",
+      "event_key": "reuters-gulf-markets-saudi-houthi-2026-12-06"
+    },
+    {
+      "resource_id": 97,
+      "outcome": "changed",
+      "headline": "联合国也门特使警告亚丁周边局势恶化",
+      "summary": "AP于2026-12-06报道，联合国也门特使Hans Grundberg称胡塞武装推进至距亚丁约60公里处，并将也门局势描述为“非常危险阶段”；距离为AP对采访的转述。联合国DPPA在12月2日安理会简报亦警告也门出现大规模敌对行动和危险下滑态势，但未证实具体机场关闭或航路变化。",
+      "evidence_url": "https://apnews.com/article/israel-gaza-iran-houthis-december-6-2026-a6899749279cb2e7559f0537c5798c50",
+      "source_published_at": "2026-12-06",
+      "event_key": "ap-yemen-houthi-aden-60km-2026-12-06"
+    },
+    {
+      "resource_id": 115,
+      "outcome": "changed",
+      "headline": "Iraq Business News 已关闭招标服务",
+      "summary": "Iraq Business News的招标页当前明确表示，依照伊拉克计划部指引，其招标服务已关闭。该链接不再作为有效招标入口并已归档；这不表示伊拉克官方平台没有招标。",
+      "evidence_url": "https://www.iraq-businessnews.com/tenders/",
+      "event_key": "iraq-business-news-tenders-closed-2026-12-06",
+      "bhs_scope": "excluded",
+      "bhs_components": [],
+      "bhs_note": "原站明确公告招标服务已关闭；历史来源留档，不再作为活动招标入口。",
+      "section": "hidden",
+      "stage": "unknown"
+    },
+    {
+      "resource_id": 151,
+      "outcome": "changed",
+      "headline": "叙利亚FIR发布两条临时航路通告",
+      "summary": "叙利亚eAIP于2026-12-06显示A0352/26与A0353/26两条12月5日发布的航路通告，分别限制部分过境航路，并允许经大马士革管制协调的本地及到离场交通；有效期至2027-03-04。该信息针对大马士革FIR航路管理，不等于DAM机场关闭，需按通告生效时段和后续撤销信息核验。",
+      "evidence_url": "https://eaip.gaca.gov.sy/public/notams?page=1",
+      "source_published_at": "2026-12-05",
+      "event_key": "syria-eaip-a0352-a0353-2026-12-05"
+    },
+    {
+      "resource_id": 2,
+      "outcome": "unchanged",
+      "summary": "叙利亚民航局官方公告页本轮显示当前没有公告条目；该结论只适用于这一公告页的可见内容。eAIP NOTAM另列出12月5日航路通告，需在对应来源中单独跟踪。"
+    },
+    {
+      "resource_id": 3,
+      "outcome": "unchanged",
+      "summary": "叙利亚民航局新闻稿页本轮显示暂无已发布新闻稿。该栏目未显示新内容，不代表其他官方通告或NOTAM无更新。"
+    },
+    {
+      "resource_id": 11,
+      "outcome": "unchanged",
+      "summary": "黎巴嫩CDR公开采购页目前可见的近期项目包括11月27日医院建设、11月25日市政装载机和11月20日贝鲁特粮仓重建咨询，均不含机场行李系统范围。已查看的可见公告未发现BHS机会；后续机场类项目仍须核对采购说明书。"
+    },
+    {
+      "resource_id": 37,
+      "outcome": "unchanged",
+      "summary": "科威特民航总局招标页当前可见最新条目包括数字风险保护和仓储货架系统，截止日为2026-12-09；页面摘要未显示机场行李系统部件。此次可见列表未发现BHS公告，不据此推断其他采购平台无招标。"
+    },
+    {
+      "resource_id": 51,
+      "outcome": "unchanged",
+      "summary": "巴林Tender Board公开看板本轮可见衣物供应、钢材、BOT及其他通用采购摘要，未显示明确机场BHS范围。该页汇总发布、待开标和已取消状态，具体采购范围仍须进入原公告核对。"
+    },
+    {
+      "resource_id": 63,
+      "outcome": "unchanged",
+      "summary": "DAEP开放合同页当前表格显示“No contracts found”，未列出开放合同。该结果仅代表本轮公开页没有可见合同，不等于DAEP其他采购渠道或历史已授BHS包件不存在。"
+    },
+    {
+      "resource_id": 69,
+      "outcome": "unchanged",
+      "summary": "Dubai Airports媒体中心目前可见最新消息日期为2026-11-20，内容为机场创新活动和社区消息；11月17日另发布DXB年初至9月旅客量数据。当前可见新闻流未披露新的BHS采购或改造包，马克图姆机场系统范围继续以DAEP与已授标公告核查。"
+    },
+    {
+      "resource_id": 76,
+      "outcome": "unchanged",
+      "summary": "Oman Airports新闻页当前显示的最新消息为2026-10-28机场应急训练合作，下一条为6月15日Salalah机场Skytrax评级。此次可见新闻列表未出现新的机场扩建或BHS采购进展。"
+    },
+    {
+      "resource_id": 83,
+      "outcome": "unchanged",
+      "summary": "亚丁民航局新闻页当前最新可见条目为2026-11-26董事会审议下一阶段工作安排，较早条目为11月24日航空机构会议。该页本轮未出现机场BHS采购范围或开放投标窗口。"
+    },
+    {
+      "resource_id": 102,
+      "outcome": "unchanged",
+      "summary": "EASA当前仍将叙利亚、也门、伊拉克、黎巴嫩、约旦、沙特及波斯湾/阿曼湾等列于有效冲突空域公告中；叙利亚公告修订日为2026-11-16、有效至2027-04-30，也门公告有效至2027-04-30。公告适用范围需按各通告核对，不能等同当地机场停航。"
+    },
+    {
+      "resource_id": 109,
+      "outcome": "unchanged",
+      "summary": "ZAWYA项目页当前可见条目主要涉及海湾金融、AI基础设施及其他跨行业项目，未看到机场行李系统的明确采购公告。该聚合入口用于发现地区项目，机场类线索仍须回到业主或官方采购方核实。"
+    },
+    {
+      "resource_id": 174,
+      "outcome": "unchanged",
+      "summary": "GlobalTenders中东机场页当前显示31条区域公告，最新可见条目包括科威特风向袋、巴林地面保障设备整修及机场商业服务，未检出明确BHS范围。列表同时含目标外国家和跑道/服务类项目，只作发现入口，不能把地面保障设备或一般工程视为行李系统机会。"
+    },
+    {
+      "resource_id": 8,
+      "outcome": "blocked",
+      "summary": "黎巴嫩PPA招标公告页的当前读取失败，未能查看公告列表。此来源标记为blocked并保留上次核查时间，不据此判断无新招标。"
+    },
+    {
+      "resource_id": 10,
+      "outcome": "blocked",
+      "summary": "黎巴嫩PPA民航采购主体详情页本轮无法读取。当前不能确认是否有新公告，保留上次核查时间。"
+    },
+    {
+      "resource_id": 15,
+      "outcome": "blocked",
+      "summary": "塞浦路斯e-PPS高级搜索页本轮无法读取，未能执行机场/BHS关键词和日期筛选。此条标记blocked，不推断无更新。"
+    },
+    {
+      "resource_id": 18,
+      "outcome": "blocked",
+      "summary": "欧盟TED页面要求启用JavaScript并通过反机器人验证，当前读取未能进入公告列表。此条标记blocked并保留上次核查时间。"
+    },
+    {
+      "resource_id": 22,
+      "outcome": "blocked",
+      "summary": "伊拉克ITP首页本轮未返回可读公告内容，无法核对最新招标。此条标记blocked，不将空白页面视为无更新。"
+    },
+    {
+      "resource_id": 28,
+      "outcome": "blocked",
+      "summary": "约旦JONEPS首页本轮未返回可读公告内容，无法核对最新招标。此条标记blocked，不将空白页面视为无更新。"
+    },
+    {
+      "resource_id": 38,
+      "outcome": "blocked",
+      "summary": "科威特CAPT官网本轮无法读取，未能检查中央招标公告。此条标记blocked并保留上次核查时间。"
+    },
+    {
+      "resource_id": 44,
+      "outcome": "blocked",
+      "summary": "沙特Etimad本轮触发验证码/人机校验，未能读取公告和截止日期。此条标记blocked，不推断无新标。"
+    },
+    {
+      "resource_id": 53,
+      "outcome": "blocked",
+      "summary": "Bahrain Airport Company新闻页本轮直连读取失败，未能核对最新机场新闻。此条标记blocked并保留上次核查时间。"
+    },
+    {
+      "resource_id": 57,
+      "outcome": "blocked",
+      "summary": "卡塔尔Monaqasat开放招标页本轮无法读取，未能筛选机场或BHS公告。此条标记blocked，不据此判断无招标。"
+    },
+    {
+      "resource_id": 58,
+      "outcome": "blocked",
+      "summary": "卡塔尔民航局当前招标页本轮无法读取，未能核对公告和截止日期。此条标记blocked并保留上次核查时间。"
+    },
+    {
+      "resource_id": 75,
+      "outcome": "blocked",
+      "summary": "阿曼Tender Board公开面板本轮无法读取，未能检查公告列表。此条标记blocked，不把访问失败写成无更新。"
+    },
+    {
+      "resource_id": 90,
+      "outcome": "blocked",
+      "summary": "世界银行采购页可加载筛选框，但公告列表停留在动态加载状态，未显示可核对的通知。此条标记blocked并保留上次核查时间。"
+    },
+    {
+      "resource_id": 91,
+      "outcome": "blocked",
+      "summary": "世界银行未来采购页可见当前/计划/潜在机会分类，但具体机会列表未被本轮读取。此条标记blocked，不推断无机场采购计划。"
+    },
+    {
+      "resource_id": 100,
+      "outcome": "blocked",
+      "summary": "ReliefWeb公开API文档要求每次数据请求使用获批appname；本轮只核对到文档，未能查询12国最新报告。此条标记blocked，不推断无局势更新。"
+    },
+    {
+      "resource_id": 108,
+      "outcome": "blocked",
+      "summary": "MEED首页可见标题和登录入口，但项目报道与详细信息受订阅访问限制。此条标记blocked并保留上次核查时间，不据此判断无新项目。"
+    },
+    {
+      "resource_id": 114,
+      "outcome": "blocked",
+      "summary": "TendersOnTime叙利亚机场目录要求登录/注册，完整公告和文件不可见。此条标记blocked，聚合页不作为当前BHS机会证据。"
+    },
+    {
+      "resource_id": 118,
+      "outcome": "blocked",
+      "summary": "Riyadh Airports供应商门户本轮无法读取当前机会列表。此条标记blocked并保留上次核查时间，不推断无新采购。"
+    },
+    {
+      "resource_id": 119,
+      "outcome": "blocked",
+      "summary": "巴林Tender Board旧版Public Tenders网址当前返回404；有效的eTendering公开看板另见资源#51。该旧链接标记blocked，保留原核查日期。"
+    },
+    {
+      "resource_id": 120,
+      "outcome": "blocked",
+      "summary": "Qatar Airways eSourcing本轮跳转至登录页，页面说明需被邀请后才能访问活动招标。此条标记blocked，未核实任何开放BHS公告。"
+    },
+    {
+      "resource_id": 121,
+      "outcome": "blocked",
+      "summary": "Dubai Airports DABID采购入口本轮无法读取机会列表。此条标记blocked并保留上次核查时间。"
+    },
+    {
+      "resource_id": 122,
+      "outcome": "blocked",
+      "summary": "Oman Airports公开招标页目前只提供供应商注册与登录入口，具体采购需进入安全门户。此条标记blocked，不能据此认定没有开放招标。"
+    },
+    {
+      "resource_id": 144,
+      "outcome": "blocked",
+      "summary": "UNGM页面可见国家、公告类型和截止日期筛选项，但本轮读取未执行动态筛选，列表显示空结果不能代表没有目标国公告。此条标记blocked并保留上次核查时间。"
+    },
+    {
+      "resource_id": 147,
+      "outcome": "blocked",
+      "summary": "ProTenders BHS项目搜索链接本轮无法读取项目列表。此条标记blocked，未据此确认或排除任何BHS项目。"
+    },
+    {
+      "resource_id": 148,
+      "outcome": "blocked",
+      "summary": "InstantMarkets保存链接当前参数为c=us，且本轮页面读取失败；平台国家筛选能力已见其他国家选项，但此美国查询不能用于12国结论。此条标记blocked，须切换目标国后再用，当前不计作中东招标线索。",
+      "bhs_scope": "monitor",
+      "bhs_note": "平台具国家筛选；已保存查询默认c=us，必须改选12国目标国家后才可参考，不能将美国结果用于中东机会。"
+    },
+    {
+      "resource_id": 149,
+      "outcome": "blocked",
+      "summary": "TendersInfo机场基础设施目录显示需注册后查看招标，当前未能核实目标国家公告内容。此条标记blocked，聚合入口不构成项目确认。"
+    },
+    {
+      "resource_id": 150,
+      "outcome": "blocked",
+      "summary": "TendersInfo机场建设目录显示需注册后查看招标，当前未能核实目标国家公告内容。此条标记blocked，不把跑道或一般土建作为BHS机会。"
+    },
+    {
+      "resource_id": 171,
+      "outcome": "blocked",
+      "summary": "TendersInfo国家目录本轮显示Middle East/国家筛选入口并标注今日更新，但招标详情需注册查看。此条标记blocked，无法核实当天具体项目。"
+    },
+    {
+      "resource_id": 172,
+      "outcome": "blocked",
+      "summary": "TendersInfo塞浦路斯页显示部分12月5日新公告预览，但完整公告/详情需注册；可见摘要未足以判断全量机场招标。此条标记blocked，不推断无BHS更新。"
+    },
+    {
+      "resource_id": 173,
+      "outcome": "blocked",
+      "summary": "TendersOnTime塞浦路斯机场页出现登录、注册及订阅提示，无法读取完整当前公告详情。此条标记blocked并保留上次核查时间。"
+    },
+    {
+      "resource_id": 175,
+      "outcome": "blocked",
+      "summary": "TendersInfo全球BHS页面要求注册后查看最新公告，当前不能核对国家、原始采购方或截止日期。此条标记blocked，未确认任何开放BHS标。"
+    }
+  ],
   "new_resources": [
     {
       "country": "沙特阿拉伯",
@@ -17,7 +275,10 @@
       "source_published_at": "2026-10-15",
       "evidence_url": "https://www.sbjbc.org/wsp-awarded-design-contract-for-king-fahd-international-airport-expansion/",
       "bhs_scope": "monitor",
-      "bhs_components": ["行李输送", "控制/集成"],
+      "bhs_components": [
+        "行李输送",
+        "控制/集成"
+      ],
       "bhs_note": "协会报道明确写入BHS设计范围；尚未取得业主原文和独立BHS招标，不能列为开放公告。",
       "section": "lead",
       "stage": "tracking"
@@ -37,7 +298,10 @@
       "source_published_at": "2026-11-26",
       "evidence_url": "https://protocol.dubai.ae/en/media-listing/news-events/hamdan-bin-mohammed-announces-award-of-contracts-worth-around-aed565-billion-for-al-maktoum-international-airport/",
       "bhs_scope": "explicit",
-      "bhs_components": ["行李输送", "控制/集成"],
+      "bhs_components": [
+        "行李输送",
+        "控制/集成"
+      ],
       "bhs_note": "政府公告明确提到前一阶段已授BHS系统合同和当前BHS骨干网络接口；主系统已授标，后续包件须另证。",
       "section": "lead",
       "stage": "awarded"
@@ -57,7 +321,11 @@
       "source_published_at": "2026-09-15",
       "evidence_url": "https://www.newswiretoday.com/news/186854/",
       "bhs_scope": "explicit",
-      "bhs_components": ["行李输送", "分拣/转运", "控制/集成"],
+      "bhs_components": [
+        "行李输送",
+        "分拣/转运",
+        "控制/集成"
+      ],
       "bhs_note": "供应商联合新闻稿直接声明已获BHS包；历史授标，不能升级为开放招标。",
       "section": "lead",
       "stage": "awarded"
@@ -81,6 +349,51 @@
       "bhs_note": "供应商仅提及Damascus Airport为近期项目；具体采购/设备范围和时间待一手项目文件核查。",
       "section": "lead",
       "stage": "tracking"
+    },
+    {
+      "country": "阿联酋",
+      "category": "项目",
+      "title": "马克图姆机场BHS官方分期方案（DAEP）",
+      "url": "https://www.daep.gov.ae/en/our-airports/al-maktoum-international-amia/amia-the-ultimate-airport/baggage-handling-system/",
+      "purpose": "跟踪官方BHS分期范围、系统接口和后续采购/实施变化；不将总体规划当作招标。",
+      "access": "DAEP官方机场开发项目页，公开访问",
+      "frequency": "每月",
+      "priority": "A",
+      "source_type": "官方机场开发机构（DAEP）",
+      "summary": "DAEP官方BHS专题页将马克图姆机场一期描述为地下快速转运行李系统，二期计划扩展自动化BHS，并说明输送、安检与自动分拣构想；这是分期规划而非当前招标。DAEP同站另一概览页给出的设计处理量与本页不一致（30,000与50,000件/小时），本雷达不把处理量写作确定指标，采购进度以最新合同公告为准。",
+      "summary_status": "verified",
+      "source_published_at": null,
+      "evidence_url": "https://www.daep.gov.ae/en/our-airports/al-maktoum-international-amia/amia-the-ultimate-airport/baggage-handling-system/",
+      "bhs_scope": "explicit",
+      "bhs_components": [
+        "行李输送",
+        "分拣/转运",
+        "安检/HBS/EDS",
+        "控制/集成"
+      ],
+      "bhs_note": "DAEP官方项目页明确描述分期BHS范围；不代表有当前采购。官方不同页面处理量口径为30,000与50,000件/小时，待业主澄清。",
+      "section": "lead",
+      "stage": "planning"
+    },
+    {
+      "country": "跨区域",
+      "category": "经济",
+      "title": "世界银行MENAAP区域经济更新（2026年10月）",
+      "url": "https://www.worldbank.org/en/region/mena/publication/middle-east-north-africa-afghanistan-and-pakistan-economic-update",
+      "purpose": "跟踪中东北非及海湾冲击、增长预测、航空物流和就业/生产率宏观背景。",
+      "access": "世界银行公开报告及新闻稿",
+      "frequency": "每季",
+      "priority": "A",
+      "source_type": "世界银行区域经济报告",
+      "summary": "世界银行2026年10月MENAAP经济更新预计区域增长从2025年的3.3%降至2026年的-2.1%，GCC经济体2026年预计收缩4.3%；这些是报告预测值，不是各国已实现统计值，且MENAAP范围不等同于本平台12国。报告指出冲突与霍尔木兹海峡中断影响能源、贸易、航空和物流，并讨论AI对区域生产率与就业的潜在影响。",
+      "summary_status": "verified",
+      "source_published_at": "2026-10-06",
+      "evidence_url": "https://www.worldbank.org/en/region/mena/publication/middle-east-north-africa-afghanistan-and-pakistan-economic-update",
+      "bhs_scope": "context",
+      "bhs_components": [],
+      "bhs_note": "区域覆盖含阿富汗、巴基斯坦等非本平台国家；宏观预测按报告发布期与预测口径使用，不代替单国统计。",
+      "section": "economy",
+      "stage": "background"
     }
   ]
 }

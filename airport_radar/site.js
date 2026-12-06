@@ -101,7 +101,7 @@ function renderNotice(){
 function renderFeed(){
   const events=data.events_today.filter(e=>sameDay(e.observed_at)&&['material','new_source'].includes(e.kind)&&(page==='home'||e.section===SECTION_BY_PAGE[page])).sort((a,b)=>Number(b.kind==='material')-Number(a.kind==='material')||b.observed_at.localeCompare(a.observed_at));
   $('feed-subtitle').textContent=events.length?`本页记录 ${events.length} 条今日进展或新入库来源；以原站日期为准`:'当前快照没有录入今日新进展，不代表全部来源已核查';
-  $('feed').innerHTML=events.length?`<div class="feed">${events.slice(0,page==='home'?6:3).map(e=>`<article class="feed-item ${e.kind==='new_source'?'added':''}"><small>${esc(e.country)} · ${e.kind==='material'?'实质进展':'今日新入库'}</small><b>${esc(e.resource_title)}</b><p>${esc(e.headline)} · ${esc(e.detail).slice(0,105)}${e.detail.length>105?'…':''}</p>${e.evidence_url?`<a href="${esc(e.evidence_url)}" target="_blank" rel="noopener noreferrer">查看证据</a>`:''}</article>`).join('')}</div>`:`<div class="empty-feed"><b>今日尚无核实的实质进展。</b> 这表示当前快照没有相应记录，不能据此断言所有网站都无更新。</div>`;
+  $('feed').innerHTML=events.length?`<div class="feed">${events.slice(0,page==='home'?6:3).map(e=>`<article class="feed-item ${e.kind==='new_source'?'added':''}"><small>${esc(e.country)} · ${e.kind==='material'?'实质进展':'今日新入库'}${e.resource_active===0?' · 来源已归档':''}</small><b>${esc(e.resource_title)}</b><p>${esc(e.headline)} · ${esc(e.detail).slice(0,105)}${e.detail.length>105?'…':''}</p>${e.evidence_url?`<a href="${esc(e.evidence_url)}" target="_blank" rel="noopener noreferrer">查看证据</a>`:''}</article>`).join('')}</div>`:`<div class="empty-feed"><b>今日尚无核实的实质进展。</b> 这表示当前快照没有相应记录，不能据此断言所有网站都无更新。</div>`;
   $('today').hidden=page==='economy' && !events.length;
 }
 function renderTabs(){

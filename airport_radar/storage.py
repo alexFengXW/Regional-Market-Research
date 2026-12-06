@@ -97,9 +97,11 @@ def state(include_archived=False):
     init()
     with db() as con:
         resources = records(con,'SELECT * FROM resources '+('' if include_archived else 'WHERE is_active=1 ')+'ORDER BY id')
-        events = records(con,'SELECT e.*,r.title AS resource_title,r.country,r.category,r.bhs_scope,r.section FROM events e JOIN resources r ON r.id=e.resource_id WHERE e.observed_at>=? '+('' if include_archived else 'AND r.is_active=1 ')+'ORDER BY e.observed_at DESC,e.id DESC LIMIT 80',(today()+'T',))
+        # Keep same-day closure/archive events in the daily feed even though the
+        # retired source is no longer part of the active resource cards.
+        events = records(con,'SELECT e.*,r.title AS resource_title,r.country,r.category,r.bhs_scope,r.section,r.is_active AS resource_active FROM events e JOIN resources r ON r.id=e.resource_id WHERE e.observed_at>=? ORDER BY e.observed_at DESC,e.id DESC LIMIT 80',(today()+'T',))
         runs = records(con,'SELECT * FROM runs ORDER BY id DESC LIMIT 10')
-        all_events = con.execute('SELECT COUNT(*) FROM events e JOIN resources r ON r.id=e.resource_id WHERE e.observed_at>=? AND e.kind IN (?,?) '+('' if include_archived else 'AND r.is_active=1'),(today()+'T','material','new_source')).fetchone()[0]
+        all_events = con.execute('SELECT COUNT(*) FROM events e WHERE e.observed_at>=? AND e.kind IN (?,?)',(today()+'T','material','new_source')).fetchone()[0]
     return {'resources':resources,'events_today':events,'runs':runs,
             'server_date':today(),'generated_at':now(),'today_changes':all_events,
             'timezone':'Asia/Shanghai'}
@@ -288,11 +290,14 @@ def import_batch(payload):
                 else: counts['duplicates']+=1
             else:
                 counts[outcome]+=1
+            # A blocked attempt is not a successful source check. Keep the last
+            # verified timestamp so the UI does not imply this source was read.
+            checked_at = row['checked_at'] if outcome == 'blocked' else timestamp
             con.execute('''UPDATE resources SET summary=?,source_published_at=?,evidence_url=?,checked_at=?,
                 last_change_at=CASE WHEN ? AND ? THEN ? ELSE last_change_at END,
                 last_check_outcome=?,summary_status=?,updated_at=?,bhs_scope=?,bhs_components=?,bhs_note=?,section=?,stage=?,
                 is_active=CASE WHEN ?='excluded' THEN 0 ELSE is_active END WHERE id=?''',
-                (summary,published,evidence,timestamp,outcome=='changed',outcome=='changed' and inserted if outcome=='changed' else False,
+                (summary,published,evidence,checked_at,outcome=='changed',outcome=='changed' and inserted if outcome=='changed' else False,
                  timestamp,outcome,'blocked' if outcome=='blocked' else 'verified',timestamp,
                  scope,comps,rel.get('bhs_note',row['bhs_note']),section,stage,scope,row['id']))
         if checks or discovered:
