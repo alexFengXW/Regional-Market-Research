@@ -17,17 +17,20 @@ TOKEN_FILE=ROOT/'.admin_token'
 STATIC={path:(name,'text/html; charset=utf-8') for path,name in {
     '/':'index.html','/index.html':'index.html','/leads.html':'leads.html',
     '/tenders.html':'tenders.html','/economy.html':'economy.html',
+    '/history.html':'history.html',
     '/admin.html':'admin.html'}.items()}
 STATIC['/logo.png']=('logo.png','image/png')
 PAGES={
-    'home':('index.html','中东 12 国 BHS 市场雷达','REGIONAL BHS INTELLIGENCE',
-            '从项目机会、采购公告到国别背景，按工作场景进入对应资料。'),
+    'home':('index.html','中东 12 国机场项目雷达','BHS + PASSENGER SCREENING',
+            'BHS、旅检项目、招标公告和历史装机，进入页面即可查来源和触达入口。'),
     'leads':('leads.html','项目线索 / 持续跟踪','PROJECT WATCH',
-             '锁定原始来源明确涉及行李处理系统的机场项目，分清规划、跟进与历史授标。'),
-    'tenders':('tenders.html','BHS 招标 / 采购动态','PROCUREMENT SIGNALS',
-               '将明确的 BHS 公告与各国招标网站分开，避免把采购入口当作开放项目。'),
+             'BHS 与旅检分开筛选，直接查看业主、公开供应商入口和项目阶段。'),
+    'tenders':('tenders.html','招标 / 采购动态','PROCUREMENT SIGNALS',
+               '先看有编号、范围和截止日的公告，再进入完整招标网站目录。'),
     'economy':('economy.html','国别窗口 / 经济与局势','COUNTRY INTELLIGENCE',
                '从经济数据、政治局势、发展战略和历史背景了解每个市场。'),
+    'history':('history.html','过往项目 / 装机地图','INSTALLED BASE',
+               '从多方证据查 BHS 与旅检装机、厂商、运维和已公开的合同信息。'),
 }
 
 def token():
@@ -114,6 +117,9 @@ class Handler(BaseHTTPRequestHandler):
             if self.path=='/api/import':
                 result=storage.import_batch(payload);build_static()
                 return self.respond(200,result)
+            if self.path=='/api/curated':
+                result=storage.import_curated(payload);build_static()
+                return self.respond(200,result)
             self.respond(404,{'error':'未知接口'})
         except (ValueError,sqlite3.IntegrityError,json.JSONDecodeError) as exc:
             self.respond(400,{'error':str(exc)})
@@ -131,18 +137,22 @@ def main():
     sub=parser.add_subparsers(dest='command')
     serve=sub.add_parser('serve');serve.add_argument('--port',type=int,default=8765)
     imp=sub.add_parser('import');imp.add_argument('json_file',type=Path)
+    curate=sub.add_parser('curate');curate.add_argument('json_file',type=Path)
     sub.add_parser('rebuild');sub.add_parser('init')
     args=parser.parse_args()
     storage.init()
     if args.command=='import':
         result=storage.import_batch(json.loads(args.json_file.read_text(encoding='utf-8')))
         build_static();print(json.dumps(result,ensure_ascii=False));return
+    if args.command=='curate':
+        result=storage.import_curated(json.loads(args.json_file.read_text(encoding='utf-8')))
+        build_static();print(json.dumps(result,ensure_ascii=False));return
     build_static()
-    if args.command in ('init','rebuild'): print('首页、三个子页及数据库已就绪');return
+    if args.command in ('init','rebuild'): print('首页、四个子页及数据库已就绪');return
     admin_token=token()
     port=args.port if args.command=='serve' else 8765
     print(f'前台 http://127.0.0.1:{port}/')
-    print(f'子页 http://127.0.0.1:{port}/leads.html · /tenders.html · /economy.html')
+    print(f'子页 http://127.0.0.1:{port}/leads.html · /tenders.html · /economy.html · /history.html')
     print(f'后台 http://127.0.0.1:{port}/admin.html')
     print(f'本机管理口令: {admin_token}')
     print('仅监听本机；内网部署请另配身份验证、TLS及访问控制。',flush=True)

@@ -1,0 +1,1128 @@
+{
+  "items": [
+    {
+      "kind": "tender_notice",
+      "item_key": "btb-402-2026",
+      "linked_resource_id": 51,
+      "country": "巴林",
+      "track": "passenger",
+      "subtype": "爆炸物痕量 / 液体检测",
+      "title": "BIA 19/20 登机口 ETD×2、LEDS×2",
+      "status": "closed",
+      "source_url": "https://www.tenderboard.gov.bh/tenderdetails/?id=402%2F2026%2FBTB+%2826%2FBAC%2F102026257%2FBTB%29",
+      "published_at": "2026-09-10",
+      "observed_at": "2026-12-07",
+      "details": {
+        "buyer": "Bahrain Airport Company / Gulf Air Group",
+        "deadline": "2026-10-14",
+        "reference": "402/2026/BTB",
+        "note": "机场官方采购范围明确；安检设备，非 BHS。截止后已有开标页，授标方未核实。",
+        "evidence_urls": [
+          "https://www.tenderboard.gov.bh/OpenedTenderDetails/?envelope=TQ%2FPB%2FPQ&id=402%2F2026%2FBTB+%2826%2FBAC%2F102026257%2FBTB%29"
+        ]
+      }
+    },
+    {
+      "kind": "tender_notice",
+      "item_key": "btb-758-2024",
+      "linked_resource_id": 51,
+      "country": "巴林",
+      "track": "bhs",
+      "subtype": "BHS 运维",
+      "title": "BIA 行李处理系统五年运维招标",
+      "status": "closed",
+      "source_url": "https://www.tenderboard.gov.bh/tenderdetails/?id=758%2F2024%2FBTB+%28RFP%2FBAC%2F2024%2F03%29",
+      "published_at": "2024-09-17",
+      "observed_at": "2026-12-07",
+      "details": {
+        "buyer": "Bahrain Airport Company / Gulf Air Group",
+        "deadline": "2024-10-30",
+        "reference": "758/2024/BTB",
+        "note": "官方开标记录：Vanderlande 报价 BHD 5,139,585，另一投标人报价 BHD 13,924,120.850；两项均显示 Suspended。这是报价，不是合同金额或授标证明。",
+        "evidence_urls": [
+          "https://www.tenderboard.gov.bh/OpenedTenderDetails/?envelope=TQ%2FPB%2FPQ&id=758%2F2024%2FBTB+%28RFP%2FBAC%2F2024%2F03%29&source=New&type=1"
+        ]
+      }
+    },
+    {
+      "kind": "tender_notice",
+      "item_key": "aden-9-2024",
+      "linked_resource_id": 84,
+      "country": "也门",
+      "track": "bhs",
+      "subtype": "行李输送 / 值机",
+      "title": "亚丁机场行李输送及值机柜台采购",
+      "status": "closed",
+      "source_url": "https://cama-aden.org/archives/3861",
+      "published_at": "2024-11-06",
+      "observed_at": "2026-12-07",
+      "details": {
+        "buyer": "亚丁民航机构",
+        "deadline": "2025-01-06",
+        "reference": "9/2024",
+        "note": "官方历史公告，已经过截止日期；请勿视作当前开放项目。",
+        "evidence_urls": [
+          "https://cama-aden.org/archives/3861"
+        ]
+      }
+    },
+    {
+      "kind": "portal_update",
+      "item_key": "global-aviation-20261204",
+      "linked_resource_id": null,
+      "country": "跨区域",
+      "track": "general",
+      "subtype": "航空聚合站",
+      "title": "GlobalTenders 中东航空：约旦行李配送服务",
+      "status": "outside_scope",
+      "source_url": "https://www.globaltenders.com/middle-east/me-aviation-tenders",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-07",
+      "details": {
+        "portal_resource_id": 145,
+        "latest_title": "Royal Jordanian domestic baggage delivery services",
+        "deadline": "2026-12-06",
+        "note": "站点显示该项为行李配送服务，不是机场 BHS；页面顶部 2026-12-04 条目是土耳其接驳车。列表包含项目范围以外国家，需要再次按国筛选。",
+        "access_state": "公开列表可读；公告原件待回查"
+      }
+    },
+    {
+      "kind": "portal_update",
+      "item_key": "global-airports-20261204",
+      "linked_resource_id": null,
+      "country": "跨区域",
+      "track": "general",
+      "subtype": "机场聚合站",
+      "title": "GlobalTenders 中东机场：最新列表以非 BHS 项目为主",
+      "status": "outside_scope",
+      "source_url": "https://www.globaltenders.com/tenders-middle-east/middle-east-airports-tenders",
+      "published_at": "2026-12-04",
+      "observed_at": "2026-12-07",
+      "details": {
+        "portal_resource_id": 174,
+        "latest_title": "科威特风向袋、巴林地面设备维修等机场条目",
+        "note": "机场标题不等于 BHS / 旅检。公开列表未显示本轮可核实的目标设备开放公告；逐条关注采购人原站。",
+        "access_state": "公开列表可读；详细资料可能受限"
+      }
+    },
+    {
+      "kind": "portal_update",
+      "item_key": "hermes-20261207",
+      "linked_resource_id": null,
+      "country": "塞浦路斯",
+      "track": "general",
+      "subtype": "机场采购入口",
+      "title": "Hermes 招商页：租车服务招标",
+      "status": "outside_scope",
+      "source_url": "https://www.hermesairports.com/corporate/doing-business-with-us/business-opportunities",
+      "published_at": null,
+      "observed_at": "2026-12-07",
+      "details": {
+        "portal_resource_id": 16,
+        "latest_title": "Larnaka / Pafos 租车服务",
+        "deadline": "2026-12-17",
+        "note": "原站当前可读的邀请是租车经营，排除于 BHS / 旅检机会。网站给出商业机会专用联系人，技术采购应核实是否另行发布。",
+        "access_state": "公开页面可读"
+      }
+    },
+    {
+      "kind": "portal_update",
+      "item_key": "aig-20261207",
+      "linked_resource_id": null,
+      "country": "约旦",
+      "track": "general",
+      "subtype": "机场采购入口",
+      "title": "AIG 招标页：员工食堂 EOI / 重招公告",
+      "status": "outside_scope",
+      "source_url": "https://www.aig.aero/en/tenders/",
+      "published_at": null,
+      "observed_at": "2026-12-07",
+      "details": {
+        "portal_resource_id": 29,
+        "latest_title": "AIG Staff Cafeteria Project EOI；另有 QAIA 重招公告",
+        "note": "首页公开列表显示两条，食堂不属于目标设备，重招需点击原公告辨识范围。",
+        "access_state": "公开列表可读"
+      }
+    },
+    {
+      "kind": "portal_update",
+      "item_key": "bahrain-screening-20261207",
+      "linked_resource_id": null,
+      "country": "巴林",
+      "track": "passenger",
+      "subtype": "旅客安检设备",
+      "title": "Bahrain Tender Board：19/20 号登机口安检设备",
+      "status": "closed",
+      "source_url": "https://www.tenderboard.gov.bh/tenderdetails/?id=402%2F2026%2FBTB+%2826%2FBAC%2F102026257%2FBTB%29",
+      "published_at": "2026-09-10",
+      "observed_at": "2026-12-07",
+      "details": {
+        "portal_resource_id": 51,
+        "latest_title": "ETD×2 + LEDS×2；已截止 2026-10-14",
+        "note": "原始公告可读，属于旅检且已截止。公开面板仍需关注下一批相关发布。",
+        "access_state": "公开详情可读"
+      }
+    },
+    {
+      "kind": "portal_update",
+      "item_key": "tendersarabia-20261207",
+      "linked_resource_id": null,
+      "country": "跨区域",
+      "track": "general",
+      "subtype": "第三方中东招标",
+      "title": "TendersArabia：中东 12 国筛选入口",
+      "status": "monitor",
+      "source_url": "https://www.tendersarabia.com/tenders/middle-east/",
+      "published_at": null,
+      "observed_at": "2026-12-07",
+      "details": {
+        "portal_resource_id": 183,
+        "latest_title": "区域与国别列表公开，具体目标需另做关键词检索",
+        "note": "可选择中东地区及目标国家；公开列表并不证明存在已开放 BHS 标。",
+        "access_state": "公开列表可读，部分详情受限"
+      }
+    },
+    {
+      "kind": "project_contact",
+      "item_key": "larnaca-owner",
+      "linked_resource_id": 17,
+      "country": "塞浦路斯",
+      "track": "bhs",
+      "subtype": "业主采购",
+      "title": "Hermes Airports · 商业机会入口",
+      "status": "verified",
+      "source_url": "https://www.hermesairports.com/corporate/doing-business-with-us/business-opportunities",
+      "published_at": null,
+      "observed_at": "2026-12-07",
+      "details": {
+        "role": "机场业主采购入口",
+        "organisation": "Hermes Airports",
+        "contact_url": "https://www.hermesairports.com/corporate/doing-business-with-us/business-opportunities",
+        "note": "公开招标入口；页面联系人目前指向租车服务，不能推断其主管 BHS。",
+        "evidence_urls": [
+          "https://www.hermesairports.com/corporate/doing-business-with-us"
+        ]
+      }
+    },
+    {
+      "kind": "project_contact",
+      "item_key": "larnaca-contractor",
+      "linked_resource_id": 17,
+      "country": "塞浦路斯",
+      "track": "bhs",
+      "subtype": "总包供应链",
+      "title": "Bouygues Bâtiment International + Iacovou Brothers",
+      "status": "verified",
+      "source_url": "https://www.hermesairports.com/corporate/press-office/media-releases/hermes-airports-completes-financing-agreements-and-proceeds-with-commencement-of-phase-2-works-for-l",
+      "published_at": "2025-03-21",
+      "observed_at": "2026-12-07",
+      "details": {
+        "role": "二期工程联合总包",
+        "organisation": "Bouygues Bâtiment International SAS / Iacovou Brothers (Constructions) Ltd",
+        "contact_url": "https://fournisseurs.bouygues-construction.com/en/purchasing-policy",
+        "note": "Hermes 确认二期联营承建；不能据此认定两家公司已取得 BHS 分包。Bouygues 供应链页面是公开接洽入口。",
+        "evidence_urls": [
+          "https://www.hermesairports.com/corporate/press-office/media-releases/hermes-airports-completes-financing-agreements-and-proceeds-with-commencement-of-phase-2-works-for-l",
+          "https://fournisseurs.bouygues-construction.com/en/purchasing-policy"
+        ]
+      }
+    },
+    {
+      "kind": "project_contact",
+      "item_key": "qaia-owner",
+      "linked_resource_id": 36,
+      "country": "约旦",
+      "track": "bhs",
+      "subtype": "业主采购",
+      "title": "AIG · 供应商注册",
+      "status": "verified",
+      "source_url": "https://www.aig.aero/en/supplier-registration/",
+      "published_at": null,
+      "observed_at": "2026-12-07",
+      "details": {
+        "role": "机场运营方供应商关系",
+        "organisation": "Airport International Group",
+        "contact_url": "https://www.aig.aero/en/supplier-registration/",
+        "email": "supplier.relation@aig.aero",
+        "note": "供应商注册是进入未来机场采购的公开渠道，非当前 BHS 标的联系人。",
+        "evidence_urls": [
+          "https://www.aig.aero/en/supplier-registration/"
+        ]
+      }
+    },
+    {
+      "kind": "project_contact",
+      "item_key": "amia-owner",
+      "linked_resource_id": 180,
+      "country": "阿联酋",
+      "track": "bhs",
+      "subtype": "业主采购",
+      "title": "DAEP · 预资格登记",
+      "status": "verified",
+      "source_url": "https://daep.gov.ae/en/pre-qualification",
+      "published_at": null,
+      "observed_at": "2026-12-07",
+      "details": {
+        "role": "机场项目业主预资格",
+        "organisation": "Dubai Aviation Engineering Projects",
+        "contact_url": "https://daep.gov.ae/en/pre-qualification",
+        "note": "DAEP 明示通过资格审查后可能受邀参与 DXB / AMIA 后续项目；不等于现有 BHS 包仍可投。",
+        "evidence_urls": [
+          "https://daep.gov.ae/en/pre-qualification"
+        ]
+      }
+    },
+    {
+      "kind": "project_contact",
+      "item_key": "rsg-owner",
+      "linked_resource_id": 156,
+      "country": "沙特阿拉伯",
+      "track": "bhs",
+      "subtype": "业主采购",
+      "title": "Red Sea Global · 供应商意向注册",
+      "status": "verified",
+      "source_url": "https://www.redseaglobal.com/en/vendor-registration/",
+      "published_at": null,
+      "observed_at": "2026-12-07",
+      "details": {
+        "role": "项目业主供应商注册",
+        "organisation": "Red Sea Global",
+        "contact_url": "https://www.redseaglobal.com/en/vendor-registration/",
+        "note": "机场 BHS 已于 2023 年授标，注册用于后续相符采购，不是对已授标合同重新招标。",
+        "evidence_urls": [
+          "https://www.redseaglobal.com/en/vendor-registration/"
+        ]
+      }
+    },
+    {
+      "kind": "project_contact",
+      "item_key": "oman-owner",
+      "linked_resource_id": 153,
+      "country": "阿曼",
+      "track": "bhs",
+      "subtype": "业主采购",
+      "title": "Oman Airports · 供应商入口",
+      "status": "verified",
+      "source_url": "https://www.omanairports.co.om/en/content/tenders",
+      "published_at": null,
+      "observed_at": "2026-12-07",
+      "details": {
+        "role": "机场运营方采购入口",
+        "organisation": "Oman Airports",
+        "contact_url": "https://www.omanairports.co.om/en/content/tenders",
+        "note": "官方页面区分新供应商注册和既有供应商登录，招标详情可能要求登录。",
+        "evidence_urls": [
+          "https://www.omanairports.co.om/en/content/tenders"
+        ]
+      }
+    },
+    {
+      "kind": "project_contact",
+      "item_key": "bahrain-owner",
+      "linked_resource_id": 182,
+      "country": "巴林",
+      "track": "bhs",
+      "subtype": "业主采购",
+      "title": "Bahrain Airport Company · 供应商入口",
+      "status": "verified",
+      "source_url": "https://bacadmin.bahrainairport.bh/corporate/suppliers",
+      "published_at": null,
+      "observed_at": "2026-12-07",
+      "details": {
+        "role": "机场运营方供应商",
+        "organisation": "Bahrain Airport Company",
+        "contact_url": "https://bacadmin.bahrainairport.bh/corporate/suppliers",
+        "note": "采购公告需回到 Tender Board；BHS 运维续约已公布，不把续约视为新机会。",
+        "evidence_urls": [
+          "https://www.tenderboard.gov.bh/tenderdetails/?id=758%2F2024%2FBTB+%28RFP%2FBAC%2F2024%2F03%29"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "hamad-rtbf",
+      "linked_resource_id": null,
+      "country": "卡塔尔",
+      "track": "bhs",
+      "subtype": "ICS / EBS / HBS",
+      "title": "Hamad 远程中转行李设施 RTBF",
+      "status": "delivered",
+      "source_url": "https://www.beumergroup.com/reference/airport/hamad-international-airport/",
+      "published_at": null,
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Hamad International Airport",
+        "owner": "MATAR",
+        "supplier": "BEUMER Group Middle East",
+        "components": "CrisBag、CrisStore（逾 10,000 存储位）、CrisBelt、BG Fusion；ECAC Std 3 HBS",
+        "year_note": "2019-11 开工；厂商案例披露后续交付",
+        "amount": "",
+        "amount_scope": "BHS 合同金额未公开",
+        "spares_supplier": "",
+        "note": "厂商项目案例与早期项目介绍互证。运维由 BEUMER 提供；备件具体供应商未公开。",
+        "evidence_urls": [
+          "https://www.beumergroup.com/hamad/"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "kuwait-t2",
+      "linked_resource_id": null,
+      "country": "科威特",
+      "track": "bhs",
+      "subtype": "ICS / EBS / HBS",
+      "title": "KWI T2 托盘式行李系统",
+      "status": "awarded",
+      "source_url": "https://www.beumergroup.com/press/beumer-groups-tote-based-baggage-handling-solution-the-preferred-choice-for-kuwait-citys-iconic-terminal-2-international-airport-project/",
+      "published_at": "2019-05-14",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Kuwait International Airport T2",
+        "owner": "DGCA Kuwait",
+        "supplier": "BEUMER Group",
+        "components": "CrisBag、1,800 位 CrisStore、in-tote HBS、控制系统",
+        "year_note": "2019 年供应商公告；T2 整体完工状态须另行核实",
+        "amount": "",
+        "amount_scope": "BHS 包金额未公开；整体航站楼投资不可冒充系统合同",
+        "spares_supplier": "",
+        "note": "供应商明确被选中，但此文不能证明整座 T2 已投入运营。",
+        "evidence_urls": []
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "kuwait-t4",
+      "linked_resource_id": null,
+      "country": "科威特",
+      "track": "bhs",
+      "subtype": "值机 / 分拣 / HBS",
+      "title": "KWI T4 完整行李系统",
+      "status": "awarded",
+      "source_url": "https://www.leonardo.com/documents/15646808/16752186/ComLDO_BHS_Kuwait_13_12_2017_ENG.pdf?t=1538989639791",
+      "published_at": "2017-12-13",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Kuwait International Airport T4",
+        "owner": "DGCA Kuwait",
+        "main_contractor": "Cengiz Insaat + First Kuwaiti JV",
+        "supplier": "Leonardo",
+        "components": "48 个值机台、离港与到达系统、Standard 3 检查、转盘",
+        "year_note": "2017 年公布合同；公告预期 2018 年交付",
+        "amount": "",
+        "amount_scope": "BHS 合同金额未公开",
+        "spares_supplier": "",
+        "note": "Leonardo 披露由总包 Cengiz Insaat 选为 BHS 供应商。",
+        "evidence_urls": [
+          "https://www.t4kuwait.com/customs/"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "redsea-bhs",
+      "linked_resource_id": 156,
+      "country": "沙特阿拉伯",
+      "track": "bhs",
+      "subtype": "分拣 / 运维",
+      "title": "红海国际机场 BHS + 十年运维",
+      "status": "awarded",
+      "source_url": "https://www.vanderlande.com/news-insights/meet-the-vanderlande-team-in-riyadh/",
+      "published_at": "2023-07",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Red Sea International Airport",
+        "owner": "Red Sea Global",
+        "supplier": "Vanderlande",
+        "components": "进出港 BHS、BAXORTER、VIBES",
+        "year_note": "2023-07 授标；十年 O&M",
+        "amount": "",
+        "amount_scope": "系统金额与备件分包未公开",
+        "spares_supplier": "",
+        "note": "运维供应商是 Vanderlande；不等于所有备件均由其生产。",
+        "evidence_urls": [
+          "https://www.redseaglobal.com/en/vendor-registration/"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "muscat-mc8",
+      "linked_resource_id": 154,
+      "country": "阿曼",
+      "track": "bhs",
+      "subtype": "输送 / 分拣",
+      "title": "马斯喀特 MC8 行李系统",
+      "status": "awarded",
+      "source_url": "https://www.omanairports.co.om/en/content/development",
+      "published_at": null,
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Muscat International Airport",
+        "owner": "Oman Airports",
+        "supplier": "Vanderlande",
+        "components": "MC8 BHS 系统；分包细项待原合同核实",
+        "year_note": "历史授标；厂商运维延至 2028",
+        "amount": "",
+        "amount_scope": "BHS 包金额未公开",
+        "spares_supplier": "",
+        "note": "机场业主与厂商案例组合记录；不能推断具体设备全部原厂供货。",
+        "evidence_urls": [
+          "https://www.vanderlande.com/references/oman-airports-life-cycle-services/"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "bahrain-bhs",
+      "linked_resource_id": 182,
+      "country": "巴林",
+      "track": "bhs",
+      "subtype": "运维",
+      "title": "BIA 行李处理系统维保续约",
+      "status": "renewed",
+      "source_url": "https://www.aci-asiapac.aero/media-centre/news/during-gateway-gulf-2026-bahrain-airport-company-renews-partnership-with-vanderlande-to-maintain-baggage-handling-system-at-bahrain-international-airport",
+      "published_at": "2026-11-02",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Bahrain International Airport",
+        "owner": "Bahrain Airport Company",
+        "supplier": "Vanderlande（维保）",
+        "components": "BHS 运维",
+        "year_note": "2026-11 对外宣布续约",
+        "amount": "",
+        "amount_scope": "2024 开标报价不是 2026 续约金额",
+        "spares_supplier": "",
+        "note": "Tender Board 2024 年开标显示报价并非中标证明；续约以 BAC/ACI 新闻为准。",
+        "evidence_urls": [
+          "https://www.tenderboard.gov.bh/OpenedTenderDetails/?envelope=TQ%2FPB%2FPQ&id=758%2F2024%2FBTB+%28RFP%2FBAC%2F2024%2F03%29&source=New&type=1"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "dxb-hlc",
+      "linked_resource_id": null,
+      "country": "阿联酋",
+      "track": "bhs",
+      "subtype": "控制 / 系统升级",
+      "title": "DXB 各航站楼 BHS 高层控制升级",
+      "status": "delivered",
+      "source_url": "https://www.linkedin.com/posts/vanderlande_dxb-digitalization-innovation-activity-7408887322848677890--8Mu",
+      "published_at": null,
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Dubai International Airport",
+        "owner": "Dubai Airports",
+        "supplier": "Vanderlande",
+        "components": "BHS High-Level Control 软件升级",
+        "year_note": "供应商披露已完成；帖文日期需回原站核对",
+        "amount": "",
+        "amount_scope": "系统升级合同金额未公开",
+        "spares_supplier": "",
+        "note": "供应商官方 LinkedIn 成果展示，提供已交付软件升级信号。",
+        "evidence_urls": [
+          "https://www.daep.gov.ae/en/open-contracts"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "dxb-screening",
+      "linked_resource_id": null,
+      "country": "阿联酋",
+      "track": "passenger",
+      "subtype": "随身行李 CT / 通道",
+      "title": "DXB T1/T2/T3 旅客安检 CT 更新",
+      "status": "awarded",
+      "source_url": "https://www.smithsdetection.com/press-releases/smiths-detection-awarded-contract-by-daep-to-provide-cutting-edge-checkpoint-screening-technology-for-dubai-international-airport-dxb/",
+      "published_at": "2025-05-07",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Dubai International Airport",
+        "owner": "DAEP / Dubai Airports",
+        "supplier": "Smiths Detection",
+        "components": "HI-SCAN 6040 CTiX Model-S；WAM 同时提及智能通道和自动托盘回收",
+        "year_note": "2025 授标；全面交付状态未由该公告证实",
+        "amount": "",
+        "amount_scope": "旅检合同金额未公开",
+        "spares_supplier": "",
+        "note": "保留为授标案例，未把供应商新闻写成全部航站楼已交付。",
+        "evidence_urls": [
+          "https://www.wam.ae/en/article/bjjduux-dubai-aviation-engineering-projects-awards"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "hamad-screening",
+      "linked_resource_id": null,
+      "country": "卡塔尔",
+      "track": "passenger",
+      "subtype": "手提行李 X 光 / CT",
+      "title": "Hamad 中转旅检通道升级",
+      "status": "delivered",
+      "source_url": "https://www.smithsdetection.com/case-studies/hamad-international-airport-steps-up-security-readiness-with-cutting-edge-screening-technology/",
+      "published_at": "2021",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Hamad International Airport",
+        "owner": "MATAR / Hamad International Airport",
+        "supplier": "Smiths Detection",
+        "components": "52 台既有 HI-SCAN 7555aTiX 升级至 C2；另有 HI-SCAN 6040 CTiX 新通道",
+        "year_note": "供应商案例披露已完成算法升级",
+        "amount": "",
+        "amount_scope": "旅检合同金额未公开",
+        "spares_supplier": "",
+        "note": "52 台是既有设备升级数，不等于新增 CT 台数；两项施工范围不能合并成一个合同。",
+        "evidence_urls": [
+          "https://www.aci-asiapac.org/media-centre/perspectives/qatar-s-hamad-international-airport-redesigns-security-experience-through-innovation"
+        ]
+      }
+    },
+    {
+      "kind": "video",
+      "item_key": "dxb-smiths-interview",
+      "linked_resource_id": null,
+      "country": "阿联酋",
+      "track": "passenger",
+      "subtype": "项目访谈",
+      "title": "DXB 旅检升级：Smiths Detection 中东负责人访谈",
+      "status": "project_interview",
+      "source_url": "https://www.youtube.com/watch?v=vl0Nk2OtigQ",
+      "published_at": "2025-05-07",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Dubai International Airport",
+        "supplier": "Smiths Detection",
+        "video_url": "https://www.youtube.com/watch?v=vl0Nk2OtigQ",
+        "thumbnail_url": "https://i.ytimg.com/vi/vl0Nk2OtigQ/hqdefault.jpg",
+        "publisher": "Dubai Eye 103.8",
+        "note": "现场交付影像未核实；公开视频是供应商负责人谈技术试点，不作为项目已全面完成的证据。",
+        "evidence_urls": [
+          "https://www.smithsdetection.com/press-releases/smiths-detection-awarded-contract-by-daep-to-provide-cutting-edge-checkpoint-screening-technology-for-dubai-international-airport-dxb/"
+        ]
+      }
+    },
+    {
+      "kind": "video",
+      "item_key": "smiths-ctix-demo",
+      "linked_resource_id": null,
+      "country": "阿联酋",
+      "track": "passenger",
+      "subtype": "设备演示",
+      "title": "DXB 同型号 CTiX：供应商设备演示",
+      "status": "product_demo",
+      "source_url": "https://www.youtube.com/watch?v=_s2YhogRRYA",
+      "published_at": "2025-10-09",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "同型号用于 DXB 合同；视频本身未声称在 DXB 拍摄",
+        "supplier": "Smiths Detection",
+        "video_url": "https://www.youtube.com/watch?v=_s2YhogRRYA",
+        "thumbnail_url": "https://i.ytimg.com/vi/_s2YhogRRYA/hqdefault.jpg",
+        "publisher": "Smiths Detection",
+        "note": "这是公开产品演示，不能作为 DXB 装机或验收视频。",
+        "evidence_urls": [
+          "https://www.smithsdetection.com/press-releases/smiths-detection-awarded-contract-by-daep-to-provide-cutting-edge-checkpoint-screening-technology-for-dubai-international-airport-dxb/"
+        ]
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "larnaca-screening-phase2",
+      "linked_resource_id": 17,
+      "country": "塞浦路斯",
+      "track": "passenger",
+      "subtype": "安检区改造",
+      "title": "Larnaca 二期：旅客安检区扩容",
+      "status": "monitor",
+      "source_url": "https://www.hermesairports.com/corporate/press-office/media-releases/hermes-airports-completes-financing-agreements-and-proceeds-with-commencement-of-phase-2-works-for-l",
+      "published_at": "2025-03-21",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Larnaca International Airport",
+        "buyer": "Hermes Airports",
+        "note": "业主明确二期包含安检通行区改造；没有证据显示安检机采购包或尚未授标的设备合同。联合总包 Bouygues Bâtiment International + Iacovou Brothers，需跟踪分包。",
+        "contact_keys": [
+          "larnaca-owner",
+          "larnaca-contractor"
+        ],
+        "evidence_urls": [
+          "https://www.hermesairports.com/corporate/doing-business-with-us/business-opportunities"
+        ]
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "dxb-ct-rollout",
+      "linked_resource_id": null,
+      "country": "阿联酋",
+      "track": "passenger",
+      "subtype": "随身行李 CT",
+      "title": "DXB 三座航站楼安检 CT 更新：跟踪交付与维保",
+      "status": "awarded",
+      "source_url": "https://www.smithsdetection.com/press-releases/smiths-detection-awarded-contract-by-daep-to-provide-cutting-edge-checkpoint-screening-technology-for-dubai-international-airport-dxb/",
+      "published_at": "2025-05-07",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Dubai International Airport",
+        "buyer": "Dubai Aviation Engineering Projects",
+        "supplier": "Smiths Detection",
+        "note": "已授标项目，不作为开放招标；可跟踪分期交付、软件和后续维保需求。",
+        "contact_keys": [
+          "amia-owner"
+        ],
+        "evidence_urls": [
+          "https://www.wam.ae/en/article/bjjduux-dubai-aviation-engineering-projects-awards"
+        ]
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "qaia-inspection-expansion",
+      "linked_resource_id": 36,
+      "country": "约旦",
+      "track": "passenger",
+      "subtype": "到达行李检查",
+      "title": "QAIA 到达行李检查设施：设备范围待核",
+      "status": "monitor",
+      "source_url": "https://petra.gov.jo/news/index.php/en/news/finance-minister-checks-on-qaia-expansion-plan",
+      "published_at": "2026-07-25",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Queen Alia International Airport",
+        "buyer": "Airport International Group",
+        "note": "Petra 报道海关将改进到达行李检查，与行李提取区四条新转盘同段；不是已确认的旅客随身行李安检机采购。",
+        "contact_keys": [
+          "qaia-owner"
+        ],
+        "evidence_urls": [
+          "https://www.aig.aero/en/supplier-registration/"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "qaia-pteris-2009",
+      "linked_resource_id": null,
+      "country": "约旦",
+      "track": "bhs",
+      "subtype": "值机 / HBS / 控制",
+      "title": "QAIA 新航站楼 BHS · Pteris Global",
+      "status": "awarded",
+      "source_url": "https://www.airport-suppliers.com/supplier-press-release/airport-logistics-systems/",
+      "published_at": "2009-07-28",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Queen Alia International Airport",
+        "owner": "Airport International Group",
+        "supplier": "Pteris Global",
+        "components": "进出港 BHS、托运行李安检集成、高层控制软件",
+        "year_note": "2009-07-28 合同公告；原定 2011 年底交付",
+        "amount": "SGD 17,000,000",
+        "amount_scope": "Pteris 公告中的 BHS 设计建造合同额，不是机场整体建设投资",
+        "spares_supplier": "",
+        "note": "供应商当年公告明确金额和系统范围；后续交付/备件未从该公告核实。",
+        "evidence_urls": [
+          "https://research.cyberquote.com.hk/page/htm/FoStock/sc_stock/SG%20MORNING%20NOTES%20072909.pdf"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "beirut-sita-brs",
+      "linked_resource_id": null,
+      "country": "黎巴嫩",
+      "track": "bhs",
+      "subtype": "BRS / 追踪",
+      "title": "Beirut 机场 BRS 云化 · SITA",
+      "status": "delivered",
+      "source_url": "https://www.sita.aero/sita-activity-report-2022/business-review/sita-at-airports/",
+      "published_at": "2022",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Beirut–Rafic Hariri International Airport",
+        "owner": "Middle East Airlines / MEAG",
+        "supplier": "SITA",
+        "components": "云端行李核对 Bag Manager / BRS",
+        "year_note": "2022 年 SITA 年度活动报告",
+        "amount": "",
+        "amount_scope": "软件合同额未公开",
+        "spares_supplier": "",
+        "note": "这是软件与行李追踪，并非输送机械整套供应；SITA 披露能力可从 300 万提升至约 900 万件/年，不应当作实际吞吐量。",
+        "evidence_urls": [
+          "https://www.sita.aero/link/63f72dbb0a024ed79849674e3ea8551b.aspx"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "cyprus-egis-bhs",
+      "linked_resource_id": null,
+      "country": "塞浦路斯",
+      "track": "bhs",
+      "subtype": "整套 BHS / 维保",
+      "title": "Larnaca / Pafos 既有 BHS · Egis",
+      "status": "delivered",
+      "source_url": "https://media.umbraco.io/egis/zdgjnvns/2024_06_20_egis_airport-operations_cyprus_en.pdf",
+      "published_at": "2024-06-20",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Larnaca 与 Pafos 国际机场",
+        "owner": "Hermes Airports",
+        "supplier": "Egis（航站楼设备交钥匙集成）",
+        "components": "BHS 设计、采购、安装、调试；Galatariotis 声称长期维保",
+        "year_note": "Egis 2024 资料回顾已交付系统",
+        "amount": "",
+        "amount_scope": "BHS 合同额未公开",
+        "spares_supplier": "",
+        "note": "Egis 是交钥匙集成方，不推定全部 BHS 设备由 Egis 自产；本地维保方 Galatariotis 的声明另附。",
+        "evidence_urls": [
+          "https://www.galatariotis.com/aviation-ports-security-screening-equipment/"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "baghdad-htc-bhs",
+      "linked_resource_id": null,
+      "country": "伊拉克",
+      "track": "bhs",
+      "subtype": "行李输送",
+      "title": "Baghdad 三航站楼 BHS · HTC / Vanderlande",
+      "status": "delivered",
+      "source_url": "https://htciq.com/wp-content/uploads/2024/11/HTC-CP-1.pdf",
+      "published_at": "2024",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Baghdad International Airport（Babylon、Ninawa、Samara）",
+        "owner": "机场运营主管机构",
+        "supplier": "HTC 项目资料称与 Vanderlande 合作",
+        "components": "三个航站楼分别安装 BHS（2011 / 2012 / 2013）",
+        "year_note": "本地实施方 2024 公司手册回顾",
+        "amount": "",
+        "amount_scope": "各包合同额未公开",
+        "spares_supplier": "",
+        "note": "由当地实施方的项目清单支持，尚未找到机场业主对各包的验收或更细部件资料；合作品牌不可推断每个备件来源。",
+        "evidence_urls": []
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "aden-2018-bhs",
+      "linked_resource_id": null,
+      "country": "也门",
+      "track": "bhs",
+      "subtype": "到达提取",
+      "title": "Aden 到达行李转盘 · Sahara Global",
+      "status": "delivered",
+      "source_url": "https://sahara-global.co/projects/project-11",
+      "published_at": "2018",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Aden International Airport",
+        "owner": "Civil Aviation & Meteorology Authority",
+        "supplier": "Sahara Global（供应/安装）；其项目称 Siemens 转盘",
+        "components": "到达行李转盘、驱动、安装与培训",
+        "year_note": "Sahara Global 项目编号 11，标注 2018 已完成",
+        "amount": "",
+        "amount_scope": "该项目合同额未公开",
+        "spares_supplier": "",
+        "note": "供应商案例声明已交付；原厂 Siemens 的具体合同关系与后续备件供应另待核实。",
+        "evidence_urls": [
+          "https://sahara-global.co/projects"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "cyprus-egis-screening",
+      "linked_resource_id": null,
+      "country": "塞浦路斯",
+      "track": "passenger",
+      "subtype": "安检系统集成",
+      "title": "Larnaca / Pafos 旅检设备集成与维保",
+      "status": "delivered",
+      "source_url": "https://media.umbraco.io/egis/zdgjnvns/2024_06_20_egis_airport-operations_cyprus_en.pdf",
+      "published_at": "2024-06-20",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Larnaca 与 Pafos 国际机场",
+        "owner": "Hermes Airports",
+        "supplier": "Egis（集成） / Galatariotis（维保）",
+        "components": "Security screening equipment；Galatariotis 声称 24/7 支持 CT、LEDS、安检门、痕量检测等",
+        "year_note": "Egis 项目资料回顾，Galatariotis 公开维保案例",
+        "amount": "",
+        "amount_scope": "旅检设备合同额未公开",
+        "spares_supplier": "",
+        "note": "分清集成与维保角色；无法据此确认每台安检机 OEM 品牌。",
+        "evidence_urls": [
+          "https://www.galatariotis.com/aviation-ports-security-screening-equipment/"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "ataq-walkthrough",
+      "linked_resource_id": null,
+      "country": "也门",
+      "track": "passenger",
+      "subtype": "安检门 / 人身检查",
+      "title": "Ataq 机场金属探测安检门 · Sahara Global",
+      "status": "delivered",
+      "source_url": "https://sahara-global.co/projects/project-05",
+      "published_at": "2022",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Ataq Airport, Shabwah",
+        "owner": "Civil Aviation & Meteorology Authority",
+        "supplier": "Sahara Global（供装），Metor 6S-28 产品",
+        "components": "步行通过式金属探测门、标定与调试",
+        "year_note": "本地供应商项目编号 05，标注 2022 已完成",
+        "amount": "",
+        "amount_scope": "设备合同额未公开",
+        "spares_supplier": "",
+        "note": "项目网页明确机场、设备型号及供装范围；未找到官方合同额。",
+        "evidence_urls": [
+          "https://sahara-global.co/projects"
+        ]
+      }
+    },
+    {
+      "kind": "project_contact",
+      "item_key": "damascus-consortium",
+      "linked_resource_id": null,
+      "country": "叙利亚",
+      "track": "bhs",
+      "subtype": "联合开发商采购",
+      "title": "UCC Holding · 供应商门户",
+      "status": "verified",
+      "source_url": "https://uccholding.com/Supplier",
+      "published_at": null,
+      "observed_at": "2026-12-07",
+      "details": {
+        "role": "机场扩建联合开发商供应链入口",
+        "organisation": "UCC Holding / Urbacon Airports",
+        "contact_url": "https://uccholding.com/Supplier",
+        "note": "UCC 是大马士革机场联合体牵头方；供应商门户可注册并在受邀时查看 RFQ。不能推断现有 BHS 包开放。",
+        "evidence_urls": [
+          "https://uccholding.com/media/read/ucc-holding-on-behalf-of-the-jv-partners-signs-five-design",
+          "https://uccholding.com/Supplier/FAQ"
+        ]
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "damascus-bhs-supervisor-20261207",
+      "linked_resource_id": null,
+      "country": "叙利亚",
+      "track": "bhs",
+      "subtype": "维保 / 升级",
+      "title": "大马士革机场运营商招聘 BHS 值班主管",
+      "status": "monitor",
+      "source_url": "https://careers.powerholding-intl.com/job/Syria-BHS-Supervisor-Airport/1379386857/",
+      "published_at": "2026-12-07",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Damascus International Airport",
+        "buyer": "UCK Airports 1 LLC",
+        "note": "雇主官方职位要求操作输送、分拣和 SCADA 并协调维修，是系统运营和维保需求信号；招聘不是设备采购公告，也不能据此确定新 BHS 供应商。",
+        "contact_keys": [
+          "damascus-consortium"
+        ],
+        "evidence_urls": [
+          "https://uccholding.com/media/read/usd-4-billion-investment-and-a-capacity-of-31-million"
+        ]
+      }
+    },
+    {
+      "kind": "tender_notice",
+      "item_key": "oman-rfq-29079-bhs",
+      "linked_resource_id": 143,
+      "country": "阿曼",
+      "track": "bhs",
+      "subtype": "安检/HBS/EDS",
+      "title": "Oman Airports HBS / CBS 系统采购 RFQ 29079",
+      "status": "candidate",
+      "source_url": "https://www.tendersontime.com/tenders-details/supply-installation-testing-commissioning-hold-baggage-screening-hbs-and-cabin-baggage-screeni-8a16b92/",
+      "published_at": "2026-07-09",
+      "observed_at": "2026-12-07",
+      "details": {
+        "buyer": "Oman Airports（聚合站称）",
+        "deadline": "2026-08-13",
+        "reference": "RFQ 29079 / TOT 144796562",
+        "note": "TendersOnTime 公共页写 Muscat 与 Salalah 机场 HBS/CBS 安装、重设计及集成；截止日已过，采购人原始公告需登录核实。BHS 与旅检按不同设备拆分展示，不能写成官方已证实的开放标。",
+        "evidence_urls": [
+          "https://www.omanairports.co.om/en/content/tenders"
+        ]
+      }
+    },
+    {
+      "kind": "tender_notice",
+      "item_key": "oman-rfq-29079-passenger",
+      "linked_resource_id": 143,
+      "country": "阿曼",
+      "track": "passenger",
+      "subtype": "安检机采购",
+      "title": "Oman Airports HBS / CBS 系统采购 RFQ 29079",
+      "status": "candidate",
+      "source_url": "https://www.tendersontime.com/tenders-details/supply-installation-testing-commissioning-hold-baggage-screening-hbs-and-cabin-baggage-screeni-8a16b92/",
+      "published_at": "2026-07-09",
+      "observed_at": "2026-12-07",
+      "details": {
+        "buyer": "Oman Airports（聚合站称）",
+        "deadline": "2026-08-13",
+        "reference": "RFQ 29079 / TOT 144796562",
+        "note": "TendersOnTime 公共页写 Muscat 与 Salalah 机场 HBS/CBS 安装、重设计及集成；截止日已过，采购人原始公告需登录核实。BHS 与旅检按不同设备拆分展示，不能写成官方已证实的开放标。",
+        "evidence_urls": [
+          "https://www.omanairports.co.om/en/content/tenders"
+        ]
+      }
+    },
+    {
+      "kind": "portal_update",
+      "item_key": "tot-oman-airport-20261207",
+      "linked_resource_id": null,
+      "country": "阿曼",
+      "track": "general",
+      "subtype": "第三方机场招标",
+      "title": "TendersOnTime 阿曼机场：最新可读列表",
+      "status": "outside_scope",
+      "source_url": "https://www.tendersontime.com/oman-tenders/airport-tenders/",
+      "published_at": null,
+      "observed_at": "2026-12-07",
+      "details": {
+        "portal_resource_id": 143,
+        "latest_title": "Muscat 低压柴油发电机集成、机场磁带库续约、Duqm 冷机备件等",
+        "deadline": "2026-12-20",
+        "note": "公开列表显示以上机场采购，均非确认的 BHS/旅检；同站 2026-07-09 曾刊 RFQ 29079 HBS/CBS，原站待回核。",
+        "access_state": "公开列表可读，详单登录受限"
+      }
+    },
+    {
+      "kind": "portal_update",
+      "item_key": "tinfo-saudi-aviation-20261207",
+      "linked_resource_id": null,
+      "country": "沙特阿拉伯",
+      "track": "general",
+      "subtype": "第三方航空招标",
+      "title": "TendersInfo 沙特航空：机组模拟机培训",
+      "status": "outside_scope",
+      "source_url": "https://www.tendersinfo.com/global-saudi-arabia-tenders/transportation-airports-and-aviation-tenders.php",
+      "published_at": "2026-12-04",
+      "observed_at": "2026-12-07",
+      "details": {
+        "portal_resource_id": 129,
+        "latest_title": "ID 540964737 · 空军 E3/K3 模拟机机组培训",
+        "deadline": "2027-01-02",
+        "note": "聚合站显示发布 12-04，但该项不是机场旅检或 BHS，不能作为可投目标；仍可使用该站国别筛选搜设备词。",
+        "access_state": "公开列表可读，原公告待回查"
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "hamad-fastpass-sita",
+      "linked_resource_id": null,
+      "country": "卡塔尔",
+      "track": "passenger",
+      "subtype": "生物识别通行",
+      "title": "Hamad Fast Pass · SITA 生物识别通行",
+      "status": "delivered",
+      "source_url": "https://www.sita.aero/about-us/pressroom/news-releases/hamad-international-airport-rolls-out-biometric-travel-across-more-than-700-touchpoints-one-of-the-largest-rollouts-of-its-kind-globally/",
+      "published_at": "2026-07-06",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Hamad International Airport",
+        "owner": "Hamad International Airport / Qatar Airways",
+        "supplier": "SITA（技术合作方）",
+        "components": "值机、行李自助托运、自动安检闸机及登机的面部核验；700 多个触点为整条旅程口径",
+        "amount": "",
+        "amount_scope": "生物识别项目金额未公开",
+        "spares_supplier": "",
+        "note": "机场和 SITA 于 2026-07 宣布服务投入使用。这里的安检是身份核验通行，不是 CT 安检机、安检门或爆炸物检测设备；不要把 700 多个触点写成安检设备数量。",
+        "evidence_urls": [
+          "https://www.qatarairways.com/en/fast-pass.html",
+          "https://www.youtube.com/watch?v=6nKs_-26OEQ"
+        ]
+      }
+    },
+    {
+      "kind": "video",
+      "item_key": "hamad-fastpass-showcase",
+      "linked_resource_id": null,
+      "country": "卡塔尔",
+      "track": "passenger",
+      "subtype": "生物识别通行",
+      "title": "Hamad Fast Pass：运营机场的落地展示",
+      "status": "project_showcase",
+      "source_url": "https://www.youtube.com/watch?v=6nKs_-26OEQ",
+      "published_at": "2026-07-07",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Hamad International Airport",
+        "supplier": "SITA（官网证实技术合作）",
+        "video_url": "https://www.youtube.com/watch?v=6nKs_-26OEQ",
+        "thumbnail_url": "https://i.ytimg.com/vi/6nKs_-26OEQ/hqdefault.jpg",
+        "publisher": "HIA Qatar · 机场官方频道",
+        "note": "机场官方展示已经运行的 Fast Pass；供应商由 SITA 原公告核实。画面是身份核验通行体验，不作为 CT 安检设备或行李安检系统交付视频。",
+        "evidence_urls": [
+          "https://www.sita.aero/about-us/pressroom/news-releases/hamad-international-airport-rolls-out-biometric-travel-across-more-than-700-touchpoints-one-of-the-largest-rollouts-of-its-kind-globally/"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "bahrain-analogic-security-maintenance",
+      "linked_resource_id": null,
+      "country": "巴林",
+      "track": "passenger",
+      "subtype": "安检系统集成",
+      "title": "BIA 旅检安检设备维保 · Analogic",
+      "status": "renewed",
+      "source_url": "https://www.aci-asiapac.aero/media-centre/news/bahrain-airport-company-renews-partnership-with-analogic-on-the-aidelines-of-gateway-gulf-2026",
+      "published_at": "2026-11-02",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Bahrain International Airport",
+        "owner": "Bahrain Airport Company",
+        "supplier": "Leidos Security Detection & Automation UK Ltd.（Analogic 集团）",
+        "components": "机场旅客安检设备的维护与技术支持，具体机型未披露",
+        "amount": "",
+        "amount_scope": "本次续约金额未公开",
+        "spares_supplier": "",
+        "note": "BAC 于 2026-11 公告续约旅检设备维护，证明可跟踪的存量服务关系；未披露安检设备品牌清单、备件合同或此次续约金额。与 BHS 运维合同分开记录。",
+        "evidence_urls": [
+          "https://www.linkedin.com/company/bahrain-airport-company/"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "item_key": "kuwait-t2-smiths-cabin-ct",
+      "linked_resource_id": null,
+      "country": "科威特",
+      "track": "passenger",
+      "subtype": "随身行李 CT",
+      "title": "KWI T2 · Smiths Detection 70 台 CTiX 授标",
+      "status": "awarded",
+      "source_url": "https://www.smithsdetection.com/press-releases/smiths-detection-to-supply-security-screening-equipment-to-kuwait-international-airport-2/",
+      "published_at": "2021-03-26",
+      "observed_at": "2026-12-07",
+      "details": {
+        "airport": "Kuwait International Airport T2",
+        "owner": "Kuwait Ministry of Public Works",
+        "main_contractor": "Limak İnşaat",
+        "supplier": "Smiths Detection",
+        "components": "70 台 HI-SCAN 6040 CTiX 随身行李 CT 安检机（供应商公告合同范围）",
+        "amount": "",
+        "amount_scope": "旅检设备合同金额未公开",
+        "spares_supplier": "",
+        "note": "2021 年供应商公告证实旅检设备授标及数量；T2 当时仍在建，当前页面未核实全部设备已交付或启用。该数量不是 BHS 设备数量。",
+        "evidence_urls": [
+          "https://www.smithsdetection.com/press-releases/smiths-detection-to-supply-security-screening-equipment-to-kuwait-international-airport/"
+        ]
+      }
+    }
+  ]
+}

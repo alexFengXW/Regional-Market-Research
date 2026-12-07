@@ -60,6 +60,15 @@ def init():
           blocked_count INTEGER NOT NULL, discovered_count INTEGER NOT NULL,
           note TEXT NOT NULL DEFAULT ''
         );
+        CREATE TABLE IF NOT EXISTS curated_items (
+          id INTEGER PRIMARY KEY, kind TEXT NOT NULL, item_key TEXT NOT NULL UNIQUE,
+          linked_resource_id INTEGER REFERENCES resources(id), country TEXT NOT NULL,
+          track TEXT NOT NULL, subtype TEXT NOT NULL, title TEXT NOT NULL,
+          status TEXT NOT NULL, source_url TEXT NOT NULL, published_at TEXT,
+          observed_at TEXT NOT NULL, details_json TEXT NOT NULL,
+          updated_at TEXT NOT NULL
+        );
+        CREATE INDEX IF NOT EXISTS curated_kind_country ON curated_items(kind,country);
         ''')
         columns={r['name'] for r in con.execute('PRAGMA table_info(resources)')}
         for name,ddl in [('bhs_scope',"TEXT NOT NULL DEFAULT 'unclassified'"),
@@ -102,9 +111,56 @@ def state(include_archived=False):
         events = records(con,'SELECT e.*,r.title AS resource_title,r.country,r.category,r.bhs_scope,r.section,r.is_active AS resource_active FROM events e JOIN resources r ON r.id=e.resource_id WHERE e.observed_at>=? ORDER BY e.observed_at DESC,e.id DESC LIMIT 80',(today()+'T',))
         runs = records(con,'SELECT * FROM runs ORDER BY id DESC LIMIT 10')
         all_events = con.execute('SELECT COUNT(*) FROM events e WHERE e.observed_at>=? AND e.kind IN (?,?)',(today()+'T','material','new_source')).fetchone()[0]
+        curated = records(con,'SELECT * FROM curated_items ORDER BY kind,published_at DESC,id DESC')
+        for item in curated: item['details']=json.loads(item.pop('details_json'))
     return {'resources':resources,'events_today':events,'runs':runs,
+            'curated':curated,
             'server_date':today(),'generated_at':now(),'today_changes':all_events,
             'timezone':'Asia/Shanghai'}
+
+CURATED_KINDS = {'tender_notice','portal_update','project_contact','historical_project','lead_opportunity','video'}
+CURATED_TRACKS = {'bhs','passenger','general'}
+
+def import_curated(payload):
+    """Upsert reviewed, evidence-linked research without changing daily resource checks."""
+    init()
+    if not isinstance(payload,dict) or not isinstance(payload.get('items'),list):
+        raise ValueError('整理资料必须是包含 items 数组的 JSON 对象')
+    if len(payload['items'])>300: raise ValueError('单次最多整理300条')
+    updated=0
+    with db() as con:
+        for row in payload['items']:
+            if not isinstance(row,dict): raise ValueError('每项须为对象')
+            for key in ('kind','item_key','country','track','subtype','title','status','source_url','details'):
+                if not row.get(key): raise ValueError('缺少整理资料字段: '+key)
+            if row['kind'] not in CURATED_KINDS or row['track'] not in CURATED_TRACKS:
+                raise ValueError('整理资料类型或方向无效')
+            if row['country'] not in COUNTRIES: raise ValueError('整理资料国家无效')
+            valid_url(row['source_url'])
+            details=row['details']
+            if not isinstance(details,dict): raise ValueError('details 须为对象')
+            for field in ('evidence_urls','contact_url','video_url','thumbnail_url'):
+                urls=details.get(field,[])
+                if not isinstance(urls,list): urls=[urls] if urls else []
+                for url in urls: valid_url(url)
+            rid=row.get('linked_resource_id')
+            if rid is not None and not con.execute('SELECT 1 FROM resources WHERE id=?',(rid,)).fetchone():
+                raise ValueError('关联资源不存在: '+str(rid))
+            if row['kind']=='tender_notice' and row['status']=='open':
+                if not details.get('official_notice_url') or not details.get('deadline'):
+                    raise ValueError('开放招标须有官方公告和截止日期')
+                valid_url(details['official_notice_url'])
+            values=(row['kind'],row['item_key'],rid,row['country'],row['track'],row['subtype'],row['title'],row['status'],row['source_url'],row.get('published_at'),row.get('observed_at') or today(),json.dumps(details,ensure_ascii=False,sort_keys=True))
+            old=con.execute('SELECT kind,item_key,linked_resource_id,country,track,subtype,title,status,source_url,published_at,observed_at,details_json FROM curated_items WHERE item_key=?',(row['item_key'],)).fetchone()
+            if old and tuple(old)==values: continue
+            con.execute('''INSERT INTO curated_items(kind,item_key,linked_resource_id,country,track,subtype,title,status,source_url,published_at,observed_at,details_json,updated_at)
+                           VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(item_key) DO UPDATE SET
+                           kind=excluded.kind,linked_resource_id=excluded.linked_resource_id,country=excluded.country,
+                           track=excluded.track,subtype=excluded.subtype,title=excluded.title,status=excluded.status,
+                           source_url=excluded.source_url,published_at=excluded.published_at,observed_at=excluded.observed_at,
+                           details_json=excluded.details_json,updated_at=excluded.updated_at''',values+(now(),))
+            updated+=1
+    return {'updated':updated,'submitted':len(payload['items'])}
 
 def history(resource_id):
     with db() as con:

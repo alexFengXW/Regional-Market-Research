@@ -94,4 +94,20 @@ class ImportRules(unittest.TestCase):
         storage.add_resource(distinct)
         self.assertEqual(storage.canonical_url(new['url']).split('?',1)[1],'id=42&lang=en')
 
+    def test_curated_candidate_preserves_resources_and_open_requires_official_proof(self):
+        before=storage.state()
+        item={'kind':'tender_notice','item_key':'test-airport-2026','country':'阿曼',
+              'track':'passenger','subtype':'安检机采购','title':'测试聚合线索',
+              'status':'candidate','source_url':'https://example.org/notice/42',
+              'published_at':'2026-11-01','observed_at':'2026-12-07',
+              'details':{'deadline':'2026-11-30','note':'原站尚未核实'}}
+        self.assertEqual(storage.import_curated({'items':[item]})['updated'],1)
+        self.assertEqual(storage.import_curated({'items':[item]})['updated'],0)
+        after=storage.state()
+        self.assertEqual(len(after['curated']),1)
+        self.assertEqual(len(after['resources']),len(before['resources']))
+        self.assertEqual(after['today_changes'],before['today_changes'])
+        with self.assertRaisesRegex(ValueError,'官方公告'):
+            storage.import_curated({'items':[{**item,'status':'open'}]})
+
 if __name__=='__main__':unittest.main()
