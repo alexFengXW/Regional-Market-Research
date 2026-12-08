@@ -31,7 +31,7 @@ let track='bhs',view=page==='tenders'?'notices':page==='leads'?'projects':page==
 function metric(label,value,accent=false){return `<div class="metric ${accent?'accent':''}"><small>${esc(label)}</small><strong>${esc(value)}</strong></div>`}
 function bhsProjectSignals(){
  const current=new Set(['planning','tracking','awarded','open','renewed','delivered','monitor']);
- const rows=[...items('lead_opportunity'),...items('tender_notice')].filter(x=>x.track==='bhs'&&recentEvidence(x)&&x.details.scope_grade==='explicit'&&current.has(x.status));
+ const rows=[...items('lead_opportunity'),...items('tender_notice')].filter(x=>x.track==='bhs'&&recentEvidence(x)&&x.details.scope_grade==='explicit'&&current.has(x.effective_status||x.status));
  const unique=new Map();for(const x of rows)unique.set(x.details.project_key||x.item_key,x);return [...unique.values()];
 }
 function renderMetrics(){
@@ -42,7 +42,7 @@ function renderMetrics(){
  const followupRows=items('lead_opportunity').filter(x=>x.track==='bhs'&&recentEvidence(x)&&x.details.scope_grade==='explicit'&&x.details.actionability==='followup'&&!['closed','cancelled'].includes(x.status));
  const followups=[...new Map(followupRows.map(x=>[x.details.project_key||x.item_key,x])).values()];
  const scopeWatch=items('lead_opportunity').filter(x=>x.track==='bhs'&&recentEvidence(x)&&x.details.scope_grade==='monitor'&&!['closed','cancelled'].includes(x.status)).length;
- const openBhs=notices.filter(x=>x.track==='bhs'&&x.status==='open'&&x.details.official_notice_url&&x.details.deadline).length;
+ const openBhs=notices.filter(x=>x.track==='bhs'&&(x.effective_status||x.status)==='open'&&x.details.official_notice_url&&x.details.deadline).length;
  const recentNotices=notices.filter(recentEvidence).length;
  const todayN=(data.today_feed||[]).length;
  const counts={home:[['今日更新',todayN+' 条'],['近两年明确 BHS 项目',`${projects.length} / 200`],['有明确跟进行动',`${followups.length} / 50`],['旅检视频',items('video').length+' 条'],['官方仍开放 BHS 标',openBhs+' 条',true]],
@@ -144,7 +144,7 @@ function card(r){
 function curatedCard(x){
  const d=x.details;const contactsFor=(d.contact_keys||[]).map(k=>items('project_contact').find(v=>v.item_key===k)).filter(Boolean);
  const contactLinks=contactsFor.map(c=>`${link(c.details.contact_url,c.details.organisation)}${c.details.email?` · <a href="mailto:${esc(c.details.email)}">${esc(c.details.email)}</a>`:''}${c.details.phone?` · <a href="tel:${esc(c.details.phone.replace(/[^+\d]/g,''))}">${esc(c.details.phone)}</a>`:''}`).join(' · ');
- return `<article class="card ${isToday(x.published_at)?'updated':''} ${TODAY_KEYS.has(x.item_key)?'today':''}"><div class="tag-row"><span class="tag">${esc(x.country)}</span><span class="tag">${track==='passenger'?'旅检':'BHS'}</span><span class="tag">${esc(x.subtype)}</span><span class="tag stage ${esc(x.status)}">${esc(STAGE[x.status]||x.status)}</span>${isToday(x.published_at)?'<span class="tag change">原站今日发布</span>':''}</div><h3>${link(x.source_url,x.title)}</h3><p class="summary">${esc(d.note)}</p>${contactLinks?`<div class="contact-line">公开触达：${contactLinks}</div>`:''}<div class="card-foot"><span>原站 ${esc(date(x.published_at))}</span>${x.kind==='tender_notice'?`<span>截止 ${esc(date(d.deadline))}</span>`:`<span>入库观察 ${esc(date(x.observed_at))}</span>`}<button data-detail="c:${esc(x.item_key)}">查看证据</button>${reportBtn('c:'+x.item_key,x.source_url)}</div></article>`;
+ return `<article class="card ${isToday(x.published_at)?'updated':''} ${TODAY_KEYS.has(x.item_key)?'today':''}"><div class="tag-row"><span class="tag">${esc(x.country)}</span><span class="tag">${track==='passenger'?'旅检':'BHS'}</span><span class="tag">${esc(x.subtype)}</span><span class="tag stage ${esc(x.effective_status||x.status)}">${esc(STAGE[x.effective_status||x.status]||x.effective_status||x.status)}</span>${isToday(x.published_at)?'<span class="tag change">原站今日发布</span>':''}${x.stale?`<span class="tag warn">证据 ${Math.round((x.evidence_age_days||0)/30)} 个月未更新</span>`:''}</div><h3>${link(x.source_url,x.title)}</h3><p class="summary">${esc(d.note)}</p>${contactLinks?`<div class="contact-line">公开触达：${contactLinks}</div>`:''}<div class="card-foot"><span>原站 ${esc(date(x.published_at))}</span>${x.kind==='tender_notice'?`<span>截止 ${esc(date(d.deadline))}</span>`:`<span>入库观察 ${esc(date(x.observed_at))}</span>`}<button data-detail="c:${esc(x.item_key)}">查看证据</button>${reportBtn('c:'+x.item_key,x.source_url)}</div></article>`;
 }
 function viewMatch(r){
  if(page==='leads')return view==='projects'?r.bhs_scope==='explicit':view==='specialists'?r.bhs_scope==='specialized':r.bhs_scope==='monitor';
@@ -165,7 +165,7 @@ function renderCards(){
  rows=rows.filter(({item:x,type})=>{
   if(source&&type==='resource'&&new URL(x.url).hostname.replace(/^www\./,'')!==source)return false;
   const parts=type==='resource'?bhsComponents(x):[];const subtypeValue=type==='curated'?x.subtype:'';
-  return matches({country:x.country,stage:page==='tenders'&&type==='resource'?tenderAccess(x.id)?.status:x.stage,status:x.status,subtype:subtypeValue,parts},[x.title,x.summary,x.url,x.source_url,x.country,x.subtype,x.details?.note,tenderAccess(x.id)?.note,...parts]);
+  return matches({country:x.country,stage:page==='tenders'&&type==='resource'?tenderAccess(x.id)?.status:x.stage,status:x.effective_status||x.status,subtype:subtypeValue,parts},[x.title,x.summary,x.url,x.source_url,x.country,x.subtype,x.details?.note,tenderAccess(x.id)?.note,...parts]);
  });
  if($('sort').value==='published')rows.sort((a,b)=>(b.item.source_published_at||b.item.published_at||'').localeCompare(a.item.source_published_at||a.item.published_at||''));
  else if($('sort').value==='checked')rows.sort((a,b)=>(b.item.checked_at||b.item.observed_at||'').localeCompare(a.item.checked_at||a.item.observed_at||''));

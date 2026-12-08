@@ -5,7 +5,7 @@ import re
 import sqlite3
 import bhs_taxonomy as bhs
 import regions
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from zoneinfo import ZoneInfo
@@ -265,7 +265,10 @@ def state(include_archived=False):
         all_events = con.execute("SELECT COUNT(*) FROM events e WHERE e.observed_at>=? AND e.kind='material'",(today()+'T',)).fetchone()[0]
         reports = report_summary(con)
         curated = records(con,'SELECT * FROM curated_items ORDER BY kind,published_at DESC,id DESC')
-        for item in curated: item['details']=json.loads(item.pop('details_json'))
+        for item in curated:
+            item['details']=json.loads(item.pop('details_json'))
+            item['effective_status'],item['status_note']=effective_status(item)
+            item['evidence_age_days'],item['stale']=evidence_age(item)
         tender_access = records(con,'''SELECT a.* FROM tender_access a JOIN resources r ON r.id=a.resource_id
                                        WHERE r.is_active=1 AND r.section='tender' ORDER BY a.resource_id''')
     return {'resources':resources,'events_today':events,'runs':runs,
@@ -273,6 +276,63 @@ def state(include_archived=False):
             'today_feed':today_feed(con),
             'server_date':today(),'generated_at':now(),'today_changes':all_events,'reports':reports,
             'timezone':'Asia/Shanghai'}
+
+def close_expired():
+    """Persist the deadline rule: a passed tender is closed, not a candidate."""
+    init()
+    today_s = today()
+    changed = []
+    with db() as con:
+        rows = records(con, "SELECT item_key,status,details_json FROM curated_items WHERE kind='tender_notice'")
+        for row in rows:
+            d = json.loads(row['details_json'] or '')
+            dl = (d.get('deadline') or '')[:10]
+            if dl and dl < today_s and row['status'] not in ('closed', 'cancelled', 'awarded'):
+                d['status_note'] = '截止 ' + dl + ' 已过，按截止日规则置为已截止'
+                d['closed_by_rule_at'] = now()
+                con.execute("UPDATE curated_items SET status='closed',details_json=? WHERE item_key=?",
+                            (json.dumps(d, ensure_ascii=False), row['item_key']))
+                changed.append(row['item_key'])
+    return {'closed': len(changed), 'items': changed}
+
+
+def evidence_age(item, day=None):
+    """How long since the source itself moved -- a 18-month-old lead is a档案, not a lead."""
+    if item.get('kind') not in ('lead_opportunity', 'tender_notice'):
+        return None, False
+    day = day or date.today()
+    raw = (item.get('published_at') or item.get('observed_at') or '')[:10]
+    try:
+        then = date.fromisoformat(raw)
+    except ValueError:
+        return None, False
+    days = (day - then).days
+    return days, days > 365
+
+
+def _deadline_of(item):
+    d = item.get('details') or {}
+    return (d.get('deadline') or '')[:10]
+
+
+def effective_status(item, day=None):
+    """Deadline is a fact; status is an opinion that goes stale.
+
+    A tender whose closing date already passed cannot still be "candidate" or
+    "open", whatever the record says. Projects (lead_opportunity) keep their
+    project status -- the airport is still being built after a bid closes.
+    """
+    day = day or today()
+    status = (item.get('status') or '').strip()
+    if item.get('kind') != 'tender_notice':
+        return status, ''
+    if status in ('closed', 'cancelled', 'awarded'):
+        return status, ''
+    dl = _deadline_of(item)
+    if dl and dl < day:
+        return 'closed', '截止 ' + dl + ' 已过'
+    return status, ''
+
 
 CURATED_KINDS = {'tender_notice','portal_update','project_contact','historical_project','lead_opportunity','video'}
 CURATED_TRACKS = {'bhs','passenger','general'}
