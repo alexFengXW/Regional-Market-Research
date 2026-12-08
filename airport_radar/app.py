@@ -138,6 +138,7 @@ def main():
     serve=sub.add_parser('serve');serve.add_argument('--port',type=int,default=8765)
     imp=sub.add_parser('import');imp.add_argument('json_file',type=Path)
     curate=sub.add_parser('curate');curate.add_argument('json_file',type=Path)
+    audit=sub.add_parser('audit-tenders');audit.add_argument('json_file',type=Path)
     sub.add_parser('rebuild');sub.add_parser('init')
     args=parser.parse_args()
     storage.init()
@@ -146,6 +147,9 @@ def main():
         build_static();print(json.dumps(result,ensure_ascii=False));return
     if args.command=='curate':
         result=storage.import_curated(json.loads(args.json_file.read_text(encoding='utf-8')))
+        build_static();print(json.dumps(result,ensure_ascii=False));return
+    if args.command=='audit-tenders':
+        result=storage.import_tender_access(json.loads(args.json_file.read_text(encoding='utf-8')))
         build_static();print(json.dumps(result,ensure_ascii=False));return
     build_static()
     if args.command in ('init','rebuild'): print('首页、四个子页及数据库已就绪');return

@@ -1,0 +1,612 @@
+{
+  "audit_date": "2026-12-08",
+  "scope": "本轮开始时启用的75条招标层资源；此为公开可读性审计，不是全量12国招标核查",
+  "audits": [
+    {
+      "resource_id": 8,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "可读取公共采购局公告表的编号、采购人、标题及开标时间；本轮可见 12 月 7 日公告，未见明确机场 BHS 包件。",
+      "evidence_url": "https://www.ppa.gov.lb/en/tenders"
+    },
+    {
+      "resource_id": 10,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "民航采购主体入口可见，但页面没有独立的该主体最新公告清单；需回到公共采购局主表按采购人查询。",
+      "evidence_url": "https://www.ppa.gov.lb/en/procuring-entity-details/94"
+    },
+    {
+      "resource_id": 11,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "可读取 CDR 项目采购表和期限；需继续按机场与设备范围逐项核对。",
+      "evidence_url": "https://cdr.gov.lb/en-US/Procurment.aspx"
+    },
+    {
+      "resource_id": 15,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "塞浦路斯电子采购高级搜索 URL 本轮无法读取；需要手工交互或换官方接口。",
+      "evidence_url": "https://www.eprocurement.gov.cy/epps/prepareAdvancedSearch.do?type=cft"
+    },
+    {
+      "resource_id": 16,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "可见 Hermes 的租车服务招标，截止 2026-12-17 16:00 当地时间；它并非 BHS 或旅检设备。",
+      "evidence_url": "https://www.hermesairports.com/corporate/doing-business-with-us/business-opportunities",
+      "sample_title": "Car Rental Services at Larnaka and Pafos International Airports",
+      "sample_deadline": "2026-12-17"
+    },
+    {
+      "resource_id": 18,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "TED 网页要求 JavaScript 与反机器人验证；替代的开放 API 文档另见资源 #94，本轮未查询公告。",
+      "evidence_url": "https://ted.europa.eu/en/"
+    },
+    {
+      "resource_id": 22,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "伊拉克 ITP 首页返回无可读正文；不能判断有无新公告。",
+      "evidence_url": "https://itp.iq/"
+    },
+    {
+      "resource_id": 23,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "官方说明页可读，但不是当前公告列表。",
+      "evidence_url": "https://mop.gov.iq/archives/35920"
+    },
+    {
+      "resource_id": 28,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "JONEPS 首页返回无可读正文；搜索索引可能找到个别单条，不能完成全表核查。",
+      "evidence_url": "https://www.joneps.gov.jo/"
+    },
+    {
+      "resource_id": 29,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "AIG 招标路径本轮无法访问。",
+      "evidence_url": "https://www.aig.aero/en/tenders/"
+    },
+    {
+      "resource_id": 30,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "AIG 登记路径本轮无法访问。",
+      "evidence_url": "https://www.aig.aero/en/tenders-form/"
+    },
+    {
+      "resource_id": 31,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "约旦民航局招标路径本轮无法访问。",
+      "evidence_url": "https://carc.gov.jo/en/tenders"
+    },
+    {
+      "resource_id": 37,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "科威特 DGCA 公告表可见项目名称、日期及截止日；本轮未从可见标题确认 BHS 包件。",
+      "evidence_url": "https://www.dgca.gov.kw/Tenders"
+    },
+    {
+      "resource_id": 38,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "CAPT 首页可读最新开标项目和日期，12 月 6 日有公开项目摘要；详细范围仍须打开原公告。",
+      "evidence_url": "https://capt.gov.kw/en/"
+    },
+    {
+      "resource_id": 39,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "科威特政府转接 CAPT 旧入口本轮无法访问；可改看 CAPT 首页。",
+      "evidence_url": "https://e.gov.kw/sites/kgoenglish/Pages/eServices/CTC/OrgAdvertisements.aspx"
+    },
+    {
+      "resource_id": 44,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "沙特 Etimad 公开检索触发图形验证码；本轮不能读取结果。",
+      "evidence_url": "https://tenders.etimad.sa/"
+    },
+    {
+      "resource_id": 51,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "巴林公开看板可读最近 7 条截断标题、编号和剩余时间，能比较公开快照；完整采购范围需进入公告。",
+      "evidence_url": "https://etendering.tenderboard.gov.bh/Tenders/publicDash?CTRL_STRDIRECTION=LTR",
+      "sample_title": "613/2026/BTB 等 7 条公开预览"
+    },
+    {
+      "resource_id": 52,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "巴林机场供应商路径本轮无法访问。",
+      "evidence_url": "https://bacadmin.bahrainairport.bh/corporate/suppliers"
+    },
+    {
+      "resource_id": 57,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "卡塔尔 Monaqasat 公告路径本轮无法访问。",
+      "evidence_url": "https://monaqasat.mof.gov.qa/TendersOnlineServices/AvailableMinistriesTenders/1"
+    },
+    {
+      "resource_id": 58,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "卡塔尔民航局招标路径本轮无法访问。",
+      "evidence_url": "https://www.caa.gov.qa/en/current-tenders"
+    },
+    {
+      "resource_id": 59,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "卡航采购说明可读；具体 RFQ 需进入供应商账户。",
+      "evidence_url": "https://www.qatarairways.com/en/eprocurement.html"
+    },
+    {
+      "resource_id": 63,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "DAEP 开放合同表目前明确显示 No contracts found；只代表该公开表当前没有列出的合同。",
+      "evidence_url": "https://www.daep.gov.ae/en/open-contracts",
+      "sample_title": "No contracts found"
+    },
+    {
+      "resource_id": 64,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "迪拜机场供应商说明可读；DABID 的竞标列表须进入供应商流程。",
+      "evidence_url": "https://dubaiairports.ae/corporate/business-opportunities/suppliers"
+    },
+    {
+      "resource_id": 65,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "阿布扎比机场采购说明可读，项目列表为动态组件，本轮未取得可比较公告行。",
+      "evidence_url": "https://www.adairports.ae/en/Partners/Procurement"
+    },
+    {
+      "resource_id": 66,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "阿联酋联邦采购说明可读，但不是机场当前公告清单。",
+      "evidence_url": "https://mof.gov.ae/en/public-finance/government-procurement/digital-procurement-platform/"
+    },
+    {
+      "resource_id": 67,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "eSupply 首页可见当前机会入口，公开提取只显示动态 0 占位；不能把该值当成没有标。",
+      "evidence_url": "https://esupply.dubai.gov.ae/web/"
+    },
+    {
+      "resource_id": 68,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "阿联酋政府采购总览 URL 返回无可读正文；不作为招标清单。",
+      "evidence_url": "https://u.ae/en/information-and-services/business/public-private-people-partnership/ppp/government-tendering-and-awarding"
+    },
+    {
+      "resource_id": 75,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "阿曼招标局公开面板可读累计统计，未得到带标题和日期的当前公告清单。",
+      "evidence_url": "https://etendering.tenderboard.gov.om/product/publicDash?CTRL_STRDIRECTION=LTR"
+    },
+    {
+      "resource_id": 84,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "2024 年亚丁机场行李输送历史公告可读，属于已结束单条公告，不能从这页跟踪新标。",
+      "evidence_url": "https://cama-aden.org/archives/3861"
+    },
+    {
+      "resource_id": 90,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "世界银行采购页可见筛选入口，但结果 Loading；本轮不能验证当前公告全集。",
+      "evidence_url": "https://projects.worldbank.org/en/projects-operations/procurement"
+    },
+    {
+      "resource_id": 91,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "世界银行机会页可见搜索入口，但动态结果未加载。",
+      "evidence_url": "https://projects.worldbank.org/en/projects-operations/opportunities"
+    },
+    {
+      "resource_id": 92,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "EBRD ECEPP 采购门户本轮无法访问。",
+      "evidence_url": "https://ecepp.ebrd.com/"
+    },
+    {
+      "resource_id": 93,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "AIIB 采购列表页面可见筛选控件，当前结果行未加载。",
+      "evidence_url": "https://www.aiib.org/en/opportunities/business/project-procurement/list.html"
+    },
+    {
+      "resource_id": 94,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "TED 搜索 API 文档可读，具备后续程序化查询条件；本轮未执行 API 检索，不能当成已取得塞浦路斯公告。",
+      "evidence_url": "https://docs.ted.europa.eu/api/latest/search.html"
+    },
+    {
+      "resource_id": 114,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "机场专题页可读公开条目的标题、地区、截止日和平台编号；未见可据此确认的 BHS 公开标，详情及文件可能受限。",
+      "evidence_url": "https://www.tendersontime.com/syria-tenders/airport-tenders/"
+    },
+    {
+      "resource_id": 116,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "AIG 旧版招标链接本轮无法访问。",
+      "evidence_url": "https://www.aig.aero/English/Our-Business/Pages/Tenders.aspx"
+    },
+    {
+      "resource_id": 117,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "GACA 旧版招标链接本轮无法访问。",
+      "evidence_url": "https://www.gaca.gov.sa/web/en-gb/page/tenders"
+    },
+    {
+      "resource_id": 118,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "Riyadh Airports 供应商门户本轮无法访问。",
+      "evidence_url": "https://tendering.riyadhairports.com/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true"
+    },
+    {
+      "resource_id": 119,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "旧网址返回 404，已找到官方新路径 /Tenders/PublicTenders/；该页可打开搜索控件，但公告行仍未加载。",
+      "evidence_url": "https://www.tenderboard.gov.bh/Tenders/PublicTenders/"
+    },
+    {
+      "resource_id": 120,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "卡航 eSourcing 登录说明可读，具体邀请和 RFQ 须登录。",
+      "evidence_url": "https://esourcing.qatarairways.com.qa/"
+    },
+    {
+      "resource_id": 121,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "Dubai Airports DABID 当前机会 URL 本轮无法访问。",
+      "evidence_url": "https://www.dabid.dubaiairports.ae/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true"
+    },
+    {
+      "resource_id": 122,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "Oman Airports 的 Tenders 页实际提供供应商注册/登录入口，没有公开招标明细表。",
+      "evidence_url": "https://www.omanairports.co.om/en/content/tenders"
+    },
+    {
+      "resource_id": 123,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "也门国别页可读公开条目标题、截止日和平台编号；详情及文件仍可能要求登录。",
+      "evidence_url": "https://www.tendersontime.com/yemen-tenders/"
+    },
+    {
+      "resource_id": 124,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "TendersInfo 叙利亚国别 URL 本轮无法读取；不能据此推断无标。",
+      "evidence_url": "https://www.tendersinfo.com/global-syria-tenders.php"
+    },
+    {
+      "resource_id": 125,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "黎巴嫩国别页可读公开公告 ID、标题、平台发布日期和截止日；预览可能是全行业，BHS/旅检范围与开放状态须回查采购人。",
+      "evidence_url": "https://www.tendersinfo.com/global-lebanon-tenders.php"
+    },
+    {
+      "resource_id": 126,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "伊拉克国别页可读公开公告 ID、标题、平台发布日期和截止日；预览可能是全行业，BHS/旅检范围与开放状态须回查采购人。",
+      "evidence_url": "https://www.tendersinfo.com/global-iraq-tenders.php"
+    },
+    {
+      "resource_id": 127,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "约旦国别页可读公开公告 ID、标题、平台发布日期和截止日；预览可能是全行业，BHS/旅检范围与开放状态须回查采购人。",
+      "evidence_url": "https://www.tendersinfo.com/global-jordan-tenders.php"
+    },
+    {
+      "resource_id": 128,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "科威特国别页可读公开公告 ID、标题、平台发布日期和截止日；预览可能是全行业，BHS/旅检范围与开放状态须回查采购人。",
+      "evidence_url": "https://www.tendersinfo.com/global-kuwait-tenders.php"
+    },
+    {
+      "resource_id": 129,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "沙特阿拉伯国别页可读公开公告 ID、标题、平台发布日期和截止日；预览可能是全行业，BHS/旅检范围与开放状态须回查采购人。",
+      "evidence_url": "https://www.tendersinfo.com/global-saudi-arabia-tenders.php"
+    },
+    {
+      "resource_id": 130,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "巴林国别页可读公开公告 ID、标题、平台发布日期和截止日；预览可能是全行业，BHS/旅检范围与开放状态须回查采购人。",
+      "evidence_url": "https://www.tendersinfo.com/global-bahrain-tenders.php"
+    },
+    {
+      "resource_id": 131,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "卡塔尔国别页可读公开公告 ID、标题、平台发布日期和截止日；预览可能是全行业，BHS/旅检范围与开放状态须回查采购人。",
+      "evidence_url": "https://www.tendersinfo.com/global-qatar-tenders.php"
+    },
+    {
+      "resource_id": 132,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "TendersInfo 阿联酋国别 URL 本轮无法读取；不能据此推断无标。",
+      "evidence_url": "https://www.tendersinfo.com/global-uae-tenders.php"
+    },
+    {
+      "resource_id": 133,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "阿曼国别页可读公开公告 ID、标题、平台发布日期和截止日；预览可能是全行业，BHS/旅检范围与开放状态须回查采购人。",
+      "evidence_url": "https://www.tendersinfo.com/global-oman-tenders.php"
+    },
+    {
+      "resource_id": 134,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "也门国别页可读公开公告 ID、标题、平台发布日期和截止日；预览可能是全行业，BHS/旅检范围与开放状态须回查采购人。",
+      "evidence_url": "https://www.tendersinfo.com/global-yemen-tenders.php"
+    },
+    {
+      "resource_id": 135,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "黎巴嫩页面可读公开标题、截止日和平台编号，可比较新增条目；不直接显示原始发布日期，完整详情及文件可能需登录。",
+      "evidence_url": "https://www.tendersontime.com/lebanon-tenders/"
+    },
+    {
+      "resource_id": 136,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "伊拉克页面可读公开标题、截止日和平台编号，可比较新增条目；不直接显示原始发布日期，完整详情及文件可能需登录。",
+      "evidence_url": "https://www.tendersontime.com/iraq-tenders/"
+    },
+    {
+      "resource_id": 137,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "约旦页面可读公开标题、截止日和平台编号，可比较新增条目；不直接显示原始发布日期，完整详情及文件可能需登录。",
+      "evidence_url": "https://www.tendersontime.com/jordan-tenders/"
+    },
+    {
+      "resource_id": 138,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "科威特页面可读公开标题、截止日和平台编号，可比较新增条目；不直接显示原始发布日期，完整详情及文件可能需登录。",
+      "evidence_url": "https://www.tendersontime.com/kuwait-tenders/"
+    },
+    {
+      "resource_id": 139,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "沙特阿拉伯页面可读公开标题、截止日和平台编号，可比较新增条目；不直接显示原始发布日期，完整详情及文件可能需登录。",
+      "evidence_url": "https://www.tendersontime.com/saudi-arabia-tenders/"
+    },
+    {
+      "resource_id": 140,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "巴林页面可读公开标题、截止日和平台编号，可比较新增条目；不直接显示原始发布日期，完整详情及文件可能需登录。",
+      "evidence_url": "https://www.tendersontime.com/bahrain-tenders/"
+    },
+    {
+      "resource_id": 141,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "卡塔尔页面可读公开标题、截止日和平台编号，可比较新增条目；不直接显示原始发布日期，完整详情及文件可能需登录。",
+      "evidence_url": "https://www.tendersontime.com/qatar-tenders/"
+    },
+    {
+      "resource_id": 142,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "阿联酋页面可读公开标题、截止日和平台编号，可比较新增条目；不直接显示原始发布日期，完整详情及文件可能需登录。",
+      "evidence_url": "https://www.tendersontime.com/uae-tenders/"
+    },
+    {
+      "resource_id": 143,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "阿曼页面可读公开标题、截止日和平台编号，可比较新增条目；不直接显示原始发布日期，完整详情及文件可能需登录。",
+      "evidence_url": "https://www.tendersontime.com/oman-tenders/"
+    },
+    {
+      "resource_id": 144,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "UNGM 提供受益国家和采购类型筛选，但本轮未取得动态结果列表。",
+      "evidence_url": "https://www.ungm.org/Public/Notice"
+    },
+    {
+      "resource_id": 145,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "中东航空页可读约 69 条聚合预览及国家、发布日期、截止日；包含 12 国之外项目，机场和 BHS 范围必须回查采购人。",
+      "evidence_url": "https://www.globaltenders.com/middle-east/me-aviation-tenders",
+      "sample_title": "69 Live Notices for Middle East aviation tenders"
+    },
+    {
+      "resource_id": 146,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "IsDB 当前筛选 URL 本轮无法读取。",
+      "evidence_url": "https://www.isdb.org/project-procurement/tenders?loc=BF&tender_type=&status=active"
+    },
+    {
+      "resource_id": 148,
+      "status": "blocked",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "直接打开目标 URL",
+      "note": "InstantMarkets 当前链接默认美国筛选且本轮无法访问，未证实能筛本项目 12 国；本轮归档，不再显示为启用招标入口。",
+      "evidence_url": "https://www.instantmarkets.com/q/baggage_handling_system?ot=Bid%20Notification,Pre-Bid%20Notification,Award,Contract&pg=1&c=us&os=Active,Archived&defaultSearch=true"
+    },
+    {
+      "resource_id": 149,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "全球机场基础设施页可读公告预览，但默认结果跨国且噪声高；应优先使用国别页复核。",
+      "evidence_url": "https://www.tendersinfo.com/global-infrastructure-airports-tenders.php"
+    },
+    {
+      "resource_id": 150,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "全球机场建设页可读公告预览，但多为跑道/一般土建，不能直接当作 BHS 机会。",
+      "evidence_url": "https://www.tendersinfo.com/global-airport-construction-tenders.php"
+    },
+    {
+      "resource_id": 171,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "TendersInfo 国家目录可读，能进入目标国列表；目录本身不是公告清单。",
+      "evidence_url": "https://www.tendersinfo.com/tenders-by-country.php"
+    },
+    {
+      "resource_id": 172,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "塞浦路斯国别页可读公开公告 ID、标题、平台发布日期和截止日；预览可能是全行业，BHS/旅检范围与开放状态须回查采购人。",
+      "evidence_url": "https://www.tendersinfo.com/global-cyprus-tenders.php"
+    },
+    {
+      "resource_id": 173,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "塞浦路斯页面可读公开标题、截止日和平台编号，可比较新增条目；不直接显示原始发布日期，完整详情及文件可能需登录。",
+      "evidence_url": "https://www.tendersontime.com/cyprus-tenders/airport-tenders/"
+    },
+    {
+      "resource_id": 174,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "中东机场页可读约 31 条聚合预览及国家、发布日期、截止日；许多只是机场服务或非设备工程。",
+      "evidence_url": "https://www.globaltenders.com/tenders-middle-east/middle-east-airports-tenders",
+      "sample_title": "31 Live Notices for Middle East airports tenders"
+    },
+    {
+      "resource_id": 175,
+      "status": "partial",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "入口与动态页面检查",
+      "note": "全球 BHS 标签页可打开，但公开结果出现与行李系统无关的印度拖拉机采购；须换用目标国目录并回查原站。",
+      "evidence_url": "https://www.tendersinfo.com/global-baggage-handling-system-tenders.php"
+    },
+    {
+      "resource_id": 183,
+      "status": "list",
+      "observed_at": "2026-12-08T11:03:49+08:00",
+      "method": "公开列表快照",
+      "note": "Middle East 页可按国别查看公开预览，含平台编号和截止日；未可靠显示原始发布日期，完整详情受账户限制。",
+      "evidence_url": "https://www.tendersarabia.com/tenders/middle-east/"
+    }
+  ]
+}

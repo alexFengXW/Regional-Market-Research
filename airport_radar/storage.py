@@ -69,6 +69,19 @@ def init():
           updated_at TEXT NOT NULL
         );
         CREATE INDEX IF NOT EXISTS curated_kind_country ON curated_items(kind,country);
+        CREATE TABLE IF NOT EXISTS tender_access (
+          resource_id INTEGER PRIMARY KEY REFERENCES resources(id),
+          status TEXT NOT NULL CHECK(status IN ('list','partial','blocked')),
+          observed_at TEXT NOT NULL, method TEXT NOT NULL,
+          note TEXT NOT NULL, evidence_url TEXT NOT NULL,
+          sample_title TEXT, sample_date TEXT, sample_deadline TEXT
+        );
+        CREATE TABLE IF NOT EXISTS source_links (
+          owner_kind TEXT NOT NULL, owner_key TEXT NOT NULL,
+          role TEXT NOT NULL, url TEXT NOT NULL, canonical_url TEXT NOT NULL,
+          PRIMARY KEY(owner_kind,owner_key,role,url)
+        );
+        CREATE INDEX IF NOT EXISTS source_links_canonical ON source_links(canonical_url);
         ''')
         columns={r['name'] for r in con.execute('PRAGMA table_info(resources)')}
         for name,ddl in [('bhs_scope',"TEXT NOT NULL DEFAULT 'unclassified'"),
@@ -98,6 +111,7 @@ def init():
             section=bhs.section_for(row['category'],row['bhs_scope'])
             stage=bhs.KNOWN_STAGES.get(row['id'],bhs.stage_for(section,row['bhs_scope']))
             con.execute('UPDATE resources SET section=?,stage=? WHERE id=?',(section,stage,row['id']))
+        sync_source_links(con)
 
 def records(con, sql, args=()):
     return [dict(r) for r in con.execute(sql,args).fetchall()]
@@ -113,8 +127,10 @@ def state(include_archived=False):
         all_events = con.execute('SELECT COUNT(*) FROM events e WHERE e.observed_at>=? AND e.kind IN (?,?)',(today()+'T','material','new_source')).fetchone()[0]
         curated = records(con,'SELECT * FROM curated_items ORDER BY kind,published_at DESC,id DESC')
         for item in curated: item['details']=json.loads(item.pop('details_json'))
+        tender_access = records(con,'''SELECT a.* FROM tender_access a JOIN resources r ON r.id=a.resource_id
+                                       WHERE r.is_active=1 AND r.section='tender' ORDER BY a.resource_id''')
     return {'resources':resources,'events_today':events,'runs':runs,
-            'curated':curated,
+            'curated':curated,'tender_access':tender_access,
             'server_date':today(),'generated_at':now(),'today_changes':all_events,
             'timezone':'Asia/Shanghai'}
 
@@ -160,6 +176,7 @@ def import_curated(payload):
                            source_url=excluded.source_url,published_at=excluded.published_at,observed_at=excluded.observed_at,
                            details_json=excluded.details_json,updated_at=excluded.updated_at''',values+(now(),))
             updated+=1
+        sync_source_links(con)
     return {'updated':updated,'submitted':len(payload['items'])}
 
 def history(resource_id):
@@ -187,6 +204,62 @@ def canonical_url(value):
     query = sorted((key, val) for key, val in parse_qsl(url.query, keep_blank_values=True)
                    if not key.lower().startswith('utm_') and key.lower() not in TRACKING_QUERY_KEYS)
     return urlunsplit(('https', netloc, url.path.rstrip('/') or '/', urlencode(query), ''))
+
+def sync_source_links(con):
+    """Index every stored source and evidence URL without turning evidence into monitored resources."""
+    expected=set()
+    def add(kind,key,role,url):
+        if not isinstance(url,str) or not url.startswith('https://'): return
+        try: canonical=canonical_url(url)
+        except ValueError: return
+        expected.add((kind,str(key),role,url,canonical))
+    def nested(kind,key,role,value):
+        if isinstance(value,str): add(kind,key,role,value)
+        elif isinstance(value,list):
+            for i,part in enumerate(value): nested(kind,key,f'{role}[{i}]',part)
+        elif isinstance(value,dict):
+            for field,part in value.items(): nested(kind,key,f'{role}.{field}',part)
+    for row in con.execute('SELECT id,url,evidence_url FROM resources'):
+        add('resource',row['id'],'url',row['url'])
+        add('resource',row['id'],'evidence_url',row['evidence_url'])
+    for row in con.execute('SELECT id,evidence_url FROM events'):
+        add('event',row['id'],'evidence_url',row['evidence_url'])
+    for row in con.execute('SELECT item_key,source_url,details_json FROM curated_items'):
+        add('curated',row['item_key'],'source_url',row['source_url'])
+        nested('curated',row['item_key'],'details',json.loads(row['details_json']))
+    for row in con.execute('SELECT resource_id,evidence_url FROM tender_access'):
+        add('tender_access',row['resource_id'],'evidence_url',row['evidence_url'])
+    existing=set(tuple(r) for r in con.execute('SELECT owner_kind,owner_key,role,url,canonical_url FROM source_links'))
+    if expected==existing: return
+    con.executemany('DELETE FROM source_links WHERE owner_kind=? AND owner_key=? AND role=? AND url=?',
+                    [(kind,key,role,url) for kind,key,role,url,_ in existing-expected])
+    con.executemany('INSERT OR IGNORE INTO source_links VALUES (?,?,?,?,?)',expected-existing)
+
+def import_tender_access(payload):
+    """Audit public readability separately from successful source checks and BHS bid verification."""
+    init()
+    rows=payload.get('audits') if isinstance(payload,dict) else None
+    if not isinstance(rows,list): raise ValueError('招标入口核查须包含 audits 数组')
+    with db() as con:
+        active={r['id'] for r in con.execute("SELECT id FROM resources WHERE is_active=1 AND section='tender'")}
+        provided=[r.get('resource_id') for r in rows]
+        if len(provided)!=len(set(provided)) or set(provided)!=active:
+            raise ValueError(f'招标入口核查必须覆盖全部启用招标资源；缺少 {sorted(active-set(provided))}，多出 {sorted(set(provided)-active)}')
+        for row in rows:
+            if row.get('status') not in ('list','partial','blocked'): raise ValueError('入口状态无效')
+            for key in ('observed_at','method','note','evidence_url'):
+                if not row.get(key): raise ValueError('入口核查缺少 '+key)
+            valid_url(row['evidence_url'])
+            if len(row['note'])>600: raise ValueError('入口说明过长')
+            values=(row['resource_id'],row['status'],row['observed_at'],row['method'],row['note'],
+                    row['evidence_url'],row.get('sample_title'),row.get('sample_date'),row.get('sample_deadline'))
+            con.execute('''INSERT INTO tender_access VALUES (?,?,?,?,?,?,?,?,?) ON CONFLICT(resource_id) DO UPDATE SET
+                status=excluded.status,observed_at=excluded.observed_at,method=excluded.method,
+                note=excluded.note,evidence_url=excluded.evidence_url,sample_title=excluded.sample_title,
+                sample_date=excluded.sample_date,sample_deadline=excluded.sample_deadline''',values)
+        sync_source_links(con)
+    return {'audited':len(rows),'list':sum(r['status']=='list' for r in rows),
+            'partial':sum(r['status']=='partial' for r in rows),'blocked':sum(r['status']=='blocked' for r in rows)}
 
 def canonical_duplicate(con, url, except_id=None):
     key = canonical_url(url)
@@ -254,6 +327,7 @@ def add_resource(data,origin='人工维护',con=None):
     with db() as c:
         rid=insert(c)
         _event(c,rid,'new_source','人工新增监测来源',obj['summary'],obj['evidence_url'] or obj['url'],obj['source_published_at'],timestamp,'new:'+obj['url'])
+        sync_source_links(c)
         return rid
 
 def edit_resource(resource_id,data):
@@ -287,6 +361,7 @@ def edit_resource(resource_id,data):
                 raise ValueError('已核实摘要需要证据链接')
         cur=con.execute('UPDATE resources SET '+','.join(f'{k}=?' for k in obj)+' WHERE id=?',tuple(obj.values())+(resource_id,))
         if cur.rowcount==0: raise ValueError('找不到资源')
+        sync_source_links(con)
 
 def _event(c,rid,kind,headline,detail,evidence,published,observed,key):
     c.execute('INSERT OR IGNORE INTO events(resource_id,kind,headline,detail,evidence_url,published_at,observed_at,event_key) VALUES (?,?,?,?,?,?,?,?)',
@@ -359,4 +434,5 @@ def import_batch(payload):
         if checks or discovered:
             con.execute('INSERT INTO runs(run_date,created_at,changed_count,unchanged_count,blocked_count,discovered_count,note) VALUES (?,?,?,?,?,?,?)',
                         (today(),timestamp,counts['changed'],counts['unchanged'],counts['blocked'],counts['discovered'],str(payload.get('note',''))[:1000]))
+        sync_source_links(con)
     return counts
