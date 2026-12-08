@@ -35,29 +35,26 @@ function bhsProjectSignals(){
  const unique=new Map();for(const x of rows)unique.set(x.details.project_key||x.item_key,x);return [...unique.values()];
 }
 function renderMetrics(){
- const tenders=data.resources.filter(r=>r.section==='tender');
- const portals=tenders.filter(r=>r.bhs_scope!=='explicit');
- const notices=items('tender_notice');const history=items('historical_project');
- const projects=bhsProjectSignals();
- const followupRows=items('lead_opportunity').filter(x=>x.track==='bhs'&&recentEvidence(x)&&x.details.scope_grade==='explicit'&&x.details.actionability==='followup'&&!['closed','cancelled'].includes(x.status));
- const followups=[...new Map(followupRows.map(x=>[x.details.project_key||x.item_key,x])).values()];
- const scopeWatch=items('lead_opportunity').filter(x=>x.track==='bhs'&&recentEvidence(x)&&x.details.scope_grade==='monitor'&&!['closed','cancelled'].includes(x.status)).length;
+ // The box row is gone; only the two numbers that change daily sit next to the
+ // 今日更新 heading. Everything else moved into the one-line notice below.
+ const notices=items('tender_notice');
  const openBhs=notices.filter(x=>x.track==='bhs'&&(x.effective_status||x.status)==='open'&&x.details.official_notice_url&&x.details.deadline).length;
- const recentNotices=notices.filter(recentEvidence).length;
  const todayN=(data.today_feed||[]).length;
- const counts={home:[['今日更新',todayN+' 条'],['近两年明确 BHS 项目',`${projects.length} / 200`],['有明确跟进行动',`${followups.length} / 50`],['旅检视频',items('video').length+' 条'],['官方仍开放 BHS 标',openBhs+' 条',true]],
-  leads:[['今日更新',todayN+' 条'],['近两年明确 BHS 项目',`${projects.length} / 200`],['有明确跟进行动',`${followups.length} / 50`],['BHS 范围待确认',scopeWatch+' 条'],['旅检视频',items('video').length+' 条',true]],
-  tenders:[['今日更新',todayN+' 条'],['官方仍开放 BHS 标',openBhs+' 条',true],['近两年具体公告',recentNotices+' 条'],['入口动态（含已截止）',items('portal_update').length+' 条'],['公开列表可读',(data.tender_access||[]).filter(x=>x.status==='list').length+' 个'],['本轮受限',(data.tender_access||[]).filter(x=>x.status==='blocked').length+' 个']],
-  history:[['今日更新',todayN+' 条'],['已归档案例',history.length+' 个'],['覆盖国家',new Set(history.map(x=>x.country)).size+' / 12'],['BHS 案例',history.filter(x=>x.track==='bhs').length+' 个'],['已披露系统合同额',history.filter(x=>x.details.amount).length+' 个',true]],
-  economy:[['今日更新',todayN+' 条'],['研究范围','12 国'],['经济来源',data.resources.filter(x=>x.section==='economy'&&x.category==='经济').length+' 条'],['国别资料',data.resources.filter(x=>x.section==='economy').length+' 条'],['最近核查',date(data.generated_at)]]};
- $('metrics').innerHTML=(counts[page]||[]).map(x=>metric(...x)).join('');
+ $('today-summary').innerHTML=
+  `<span class="sum"><small>今日更新</small><b>${todayN}</b>条</span>`+
+  `<span class="sum${openBhs?' accent':''}"><small>官方仍开放 BHS 标</small><b>${openBhs}</b>条</span>`;
 }
 function renderNotice(){
  const count=bhsProjectSignals().length;
  const followupRows=items('lead_opportunity').filter(x=>x.track==='bhs'&&recentEvidence(x)&&x.details.scope_grade==='explicit'&&x.details.actionability==='followup'&&!['closed','cancelled'].includes(x.status));
  const followups=[...new Map(followupRows.map(x=>[x.details.project_key||x.item_key,x])).values()].length;
  const notes={home:`近两年明确 BHS 项目 ${count}/200；有明确跟进行动 ${followups}/50。范围待核和非机场扫描设备单列，第三方聚合公告不冒充已确认招标。`,leads:`默认只看 ${RECENT_CUTOFF} 以来有原站日期的项目；可切换全部日期。当前明确 BHS 项目 ${count}/200，其中 ${followups} 条有下一步跟进动作；范围待核另列。`,tenders:'招标网站按“公开列表可读 / 仅入口或部分 / 本轮受限”筛选。公开预览能提示新增条目；BHS 范围、是否仍开放须以采购人原公告为准。',history:'金额、设备供应商和备件只在项目证据能支持时填写。',economy:'国别数据按统计期和原始发布日期查看。'};
- $('notice').textContent=notes[page]||'';
+ let text=notes[page]||'';
+ if(page==='tenders'){
+  const a=data.tender_access||[];const n=st=>a.filter(x=>x.status===st).length;
+  text+=` 当前入口审计：可读 ${n('list')} 个 · 仅入口/部分 ${n('partial')} 个 · 受限 ${n('blocked')} 个。`;
+ }
+ $('notice').textContent=text;
 }
 function spotCard(f){
  const ph=esc(String(f.country||'·').slice(0,2));
