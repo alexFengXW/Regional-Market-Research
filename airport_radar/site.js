@@ -41,11 +41,12 @@ function renderMetrics(){
  const scopeWatch=items('lead_opportunity').filter(x=>x.track==='bhs'&&recentEvidence(x)&&x.details.scope_grade==='monitor'&&!['closed','cancelled'].includes(x.status)).length;
  const openBhs=notices.filter(x=>x.track==='bhs'&&x.status==='open'&&x.details.official_notice_url&&x.details.deadline).length;
  const recentNotices=notices.filter(recentEvidence).length;
- const counts={home:[['近两年明确 BHS 项目',`${projects.length} / 200`],['有明确跟进行动',`${followups.length} / 50`],['旅检视频',items('video').length+' 条'],['官方仍开放 BHS 标',openBhs+' 条',true]],
-  leads:[['近两年明确 BHS 项目',`${projects.length} / 200`],['有明确跟进行动',`${followups.length} / 50`],['BHS 范围待确认',scopeWatch+' 条'],['旅检视频',items('video').length+' 条',true]],
-  tenders:[['官方仍开放 BHS 标',openBhs+' 条',true],['近两年具体公告',recentNotices+' 条'],['公开列表可读',(data.tender_access||[]).filter(x=>x.status==='list').length+' 个'],['本轮受限',(data.tender_access||[]).filter(x=>x.status==='blocked').length+' 个']],
-  history:[['已归档案例',history.length+' 个'],['覆盖国家',new Set(history.map(x=>x.country)).size+' / 12'],['BHS 案例',history.filter(x=>x.track==='bhs').length+' 个'],['已披露系统合同额',history.filter(x=>x.details.amount).length+' 个',true]],
-  economy:[['研究范围','12 国'],['经济来源',data.resources.filter(x=>x.section==='economy'&&x.category==='经济').length+' 条'],['国别资料',data.resources.filter(x=>x.section==='economy').length+' 条'],['最近核查',date(data.generated_at)]]};
+ const todayN=(data.today_feed||[]).length;
+ const counts={home:[['今日更新',todayN+' 条'],['近两年明确 BHS 项目',`${projects.length} / 200`],['有明确跟进行动',`${followups.length} / 50`],['旅检视频',items('video').length+' 条'],['官方仍开放 BHS 标',openBhs+' 条',true]],
+  leads:[['今日更新',todayN+' 条'],['近两年明确 BHS 项目',`${projects.length} / 200`],['有明确跟进行动',`${followups.length} / 50`],['BHS 范围待确认',scopeWatch+' 条'],['旅检视频',items('video').length+' 条',true]],
+  tenders:[['今日更新',todayN+' 条'],['官方仍开放 BHS 标',openBhs+' 条',true],['近两年具体公告',recentNotices+' 条'],['公开列表可读',(data.tender_access||[]).filter(x=>x.status==='list').length+' 个'],['本轮受限',(data.tender_access||[]).filter(x=>x.status==='blocked').length+' 个']],
+  history:[['今日更新',todayN+' 条'],['已归档案例',history.length+' 个'],['覆盖国家',new Set(history.map(x=>x.country)).size+' / 12'],['BHS 案例',history.filter(x=>x.track==='bhs').length+' 个'],['已披露系统合同额',history.filter(x=>x.details.amount).length+' 个',true]],
+  economy:[['今日更新',todayN+' 条'],['研究范围','12 国'],['经济来源',data.resources.filter(x=>x.section==='economy'&&x.category==='经济').length+' 条'],['国别资料',data.resources.filter(x=>x.section==='economy').length+' 条'],['最近核查',date(data.generated_at)]]};
  $('metrics').innerHTML=(counts[page]||[]).map(x=>metric(...x)).join('');
 }
 function renderNotice(){
@@ -55,14 +56,17 @@ function renderNotice(){
  const notes={home:`近两年明确 BHS 项目 ${count}/200；有明确跟进行动 ${followups}/50。范围待核和非机场扫描设备单列，第三方聚合公告不冒充已确认招标。`,leads:`默认只看 ${RECENT_CUTOFF} 以来有原站日期的项目；可切换全部日期。当前明确 BHS 项目 ${count}/200，其中 ${followups} 条有下一步跟进动作；范围待核另列。`,tenders:'招标网站按“公开列表可读 / 仅入口或部分 / 本轮受限”筛选。公开预览能提示新增条目；BHS 范围、是否仍开放须以采购人原公告为准。',history:'金额、设备供应商和备件只在项目证据能支持时填写。',economy:'国别数据按统计期和原始发布日期查看。'};
  $('notice').textContent=notes[page]||'';
 }
-function spotCard(eyebrow,title,note,url,cta){return `<article class="spot"><div class="spot-visual" aria-hidden="true"></div><div class="spot-body"><span class="eyetag">${esc(eyebrow)}</span><h3>${esc(title)}</h3><p>${esc(note)}</p>${link(url,cta)}</div></article>`}
+function spotCard(f){
+ const ph=esc(String(f.country||'·').slice(0,2));
+ const img=f.thumb?`<img loading="lazy" src="${esc(f.thumb)}" alt="${esc(f.country)} 来源配图" onerror="this.style.display='none'">`:`<span class="ph">${ph}</span>`;
+ return `<article class="spot ${esc(f.accent||'news')}"><div class="spot-img">${img}<span class="country-chip">${esc(f.country)}</span></div><div class="spot-body"><span class="eyetag">${esc(f.label)}</span><h3>${esc(f.title)}</h3><p>${esc(f.note)}</p>${link(f.url,f.cta)}</div></article>`;
+}
+const TODAY_KEYS=new Set((data.today_feed||[]).map(f=>f.key));
 function renderSpotlight(){
- let cards=[];
- if(page==='home')cards=[spotCard('11/26 官方更新 · BHS','DWC 主干行李系统与隧道进入施工推进','最新合同批次包含 BHS 隧道配套；此前 BHS 系统包已授标。',items('lead_opportunity').find(x=>x.item_key==='dwc-bhs-backbone-2026')?.source_url,'查看业主公告'),spotCard('12/01 试运行准备 · BHS','伊拉克卡尔巴拉机场','运营方披露机场配置现代 BHS；跟进调试、维保和备件渠道，不等于设备招标。',items('lead_opportunity').find(x=>x.item_key==='karbala-bhs-commissioning-2026')?.source_url,'查看项目与联系'),spotCard('第三方招标 · 已截止','约旦 Rapiscan 扫描设备维保','聚合站发现 10 月记录；机场范围未核，11/03 截止，原站详情受限。',items('tender_notice').find(x=>x.item_key==='jordan-rapiscan-baggage-scanner-maintenance-2026')?.source_url,'查看聚合记录')];
- if(page==='leads')cards=[spotCard('11/26 官方更新 · BHS','DWC 主干行李系统与隧道','关注后续系统接口、设备与分包采购公告；当前没有据此确认的新开放标。',items('lead_opportunity').find(x=>x.item_key==='dwc-bhs-backbone-2026')?.source_url,'查看业主公告'),spotCard('12/01 试运行准备 · BHS','卡尔巴拉机场调试与维保跟进','机场运营方列出公开邮箱和电话；可询问 BHS 工程/采购负责人，设备招标尚未发现。',items('lead_opportunity').find(x=>x.item_key==='karbala-bhs-commissioning-2026')?.source_url,'查看公开触达'),spotCard('11/15 扩建 · 范围待核','叙利亚阿勒颇机场','扩建已进入实施；原公告未写 BHS 包件，因此只作监测线索。',items('lead_opportunity').find(x=>x.item_key==='aleppo-airport-expansion-bhs-monitor-2026')?.source_url,'查看官方消息')];
- if(page==='tenders')cards=[spotCard('约旦 · 第三方汇总','Rapiscan 行李扫描设备维保','TendersOnTime / GlobalTenders 收录；截止日期页面有冲突且已过，未确认机场用途。',items('tender_notice').find(x=>x.item_key==='jordan-rapiscan-baggage-scanner-maintenance-2026')?.source_url,'查看聚合公告'),spotCard('阿曼 · 第三方汇总','Muscat / Salalah HBS 与 CBS 系统','RFQ 29079 截止 2026-08-13；采购人详细页受限，状态不是开放。',items('tender_notice').find(x=>x.item_key==='oman-rfq-29079-bhs')?.source_url,'查看聚合公告'),spotCard('黎巴嫩 · 官方采购','贝鲁特机场关键系统设计监理','咨询范围列有 BHS 与手提行李 CT；5/07 截止，属于咨询服务而非设备招标。',items('tender_notice').find(x=>x.item_key==='beirut-cdr-critical-systems-consultancy-2026')?.source_url,'查看 CDR 公告')];
- if(page==='history')cards=[spotCard('科威特 · BHS','T2 BEUMER / T4 Leonardo','两套不同航站楼系统，供应商和组件有原始公告。',items('historical_project').find(x=>x.item_key==='kuwait-t4')?.source_url,'查看公告'),spotCard('卡塔尔 · 旅检','Hamad 既有安检设备 C2 升级','Smiths 项目案例明确 52 台既有设备升级。',items('historical_project').find(x=>x.item_key==='hamad-screening')?.source_url,'查看案例'),spotCard('阿联酋 · BHS','DXB 高层控制升级','Vanderlande 官方发布已完成软件升级。',items('historical_project').find(x=>x.item_key==='dxb-hlc')?.source_url,'查看成果')];
- $('spotlight').hidden=!cards.length;$('spot-subtitle').textContent='来源日期见原文；这里是今天整理的导航，不代表今天新发布';$('spot-cards').innerHTML=cards.join('');
+ const feed=data.today_feed||[];
+ $('spotlight').hidden=false;
+ $('spot-subtitle').textContent=feed.length?`今日最值得打开的 ${feed.length} 条 · 左右滑动查看更多`:'';
+ $('spot-cards').innerHTML=feed.length?feed.map(spotCard).join(''):'<article class="spot-empty">今日无行业讯息</article>';
 }
 function renderFeed(){
  const events=data.events_today.filter(e=>isToday(e.observed_at)&&['material','new_source'].includes(e.kind));
@@ -136,7 +140,7 @@ function card(r){
 function curatedCard(x){
  const d=x.details;const contactsFor=(d.contact_keys||[]).map(k=>items('project_contact').find(v=>v.item_key===k)).filter(Boolean);
  const contactLinks=contactsFor.map(c=>`${link(c.details.contact_url,c.details.organisation)}${c.details.email?` · <a href="mailto:${esc(c.details.email)}">${esc(c.details.email)}</a>`:''}${c.details.phone?` · <a href="tel:${esc(c.details.phone.replace(/[^+\d]/g,''))}">${esc(c.details.phone)}</a>`:''}`).join(' · ');
- return `<article class="card ${isToday(x.published_at)?'updated':''}"><div class="tag-row"><span class="tag">${esc(x.country)}</span><span class="tag">${track==='passenger'?'旅检':'BHS'}</span><span class="tag">${esc(x.subtype)}</span><span class="tag stage ${esc(x.status)}">${esc(STAGE[x.status]||x.status)}</span>${isToday(x.published_at)?'<span class="tag change">原站今日发布</span>':''}</div><h3>${link(x.source_url,x.title)}</h3><p class="summary">${esc(d.note)}</p>${contactLinks?`<div class="contact-line">公开触达：${contactLinks}</div>`:''}<div class="card-foot"><span>原站 ${esc(date(x.published_at))}</span>${x.kind==='tender_notice'?`<span>截止 ${esc(date(d.deadline))}</span>`:`<span>入库观察 ${esc(date(x.observed_at))}</span>`}<button data-detail="c:${esc(x.item_key)}">查看证据</button></div></article>`;
+ return `<article class="card ${isToday(x.published_at)?'updated':''} ${TODAY_KEYS.has(x.item_key)?'today':''}"><div class="tag-row"><span class="tag">${esc(x.country)}</span><span class="tag">${track==='passenger'?'旅检':'BHS'}</span><span class="tag">${esc(x.subtype)}</span><span class="tag stage ${esc(x.status)}">${esc(STAGE[x.status]||x.status)}</span>${isToday(x.published_at)?'<span class="tag change">原站今日发布</span>':''}</div><h3>${link(x.source_url,x.title)}</h3><p class="summary">${esc(d.note)}</p>${contactLinks?`<div class="contact-line">公开触达：${contactLinks}</div>`:''}<div class="card-foot"><span>原站 ${esc(date(x.published_at))}</span>${x.kind==='tender_notice'?`<span>截止 ${esc(date(d.deadline))}</span>`:`<span>入库观察 ${esc(date(x.observed_at))}</span>`}<button data-detail="c:${esc(x.item_key)}">查看证据</button></div></article>`;
 }
 function viewMatch(r){
  if(page==='leads')return view==='projects'?r.bhs_scope==='explicit':view==='specialists'?r.bhs_scope==='specialized':r.bhs_scope==='monitor';

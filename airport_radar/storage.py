@@ -1,6 +1,7 @@
 """SQLite persistence and idempotent daily imports for the airport resource radar."""
 import hashlib
 import json
+import re
 import sqlite3
 import bhs_taxonomy as bhs
 import regions
@@ -122,6 +123,66 @@ def init():
             con.execute('UPDATE resources SET region=? WHERE id=?',(regions.region_of(row['country']),row['id']))
         sync_source_links(con)
 
+def _feed_item(x, accent, label, cta, note=None):
+    d = x.get('details') or {}
+    title = (x['title'] or '')[:90]
+    text = note or d.get('note') or d.get('latest_title') or d.get('summary') or ''
+    return {'key': x['item_key'], 'kind': x['kind'], 'accent': accent,
+            'country': x['country'], 'title': title,
+            'note': re.sub(r'\s+', ' ', str(text))[:180],
+            'url': d.get('official_notice_url') or x.get('source_url') or '',
+            'image_source': x.get('source_url') or d.get('official_notice_url') or '',
+            'cta': cta, 'date': (x.get('published_at') or x.get('observed_at') or '')[:10],
+            'label': label, 'status': x.get('status') or ''}
+
+
+def today_feed(con, limit=12):
+    """The handful of items worth opening today: open tenders first, then active
+    leads, then fresh portal/news updates. Closed tenders never enter this rail --
+    they stay in the stats below."""
+    from datetime import date, timedelta
+    today_s = today()
+
+    def cut(days):
+        return (date.fromisoformat(today_s) - timedelta(days=days)).isoformat()
+
+    rows = []
+    for r in con.execute('SELECT * FROM curated_items'):
+        item = dict(r)
+        try:
+            item['details'] = json.loads(item.pop('details_json') or '')
+        except Exception:  # noqa: BLE001
+            item['details'] = {}
+        rows.append(item)
+
+    def pub(x):
+        return (x.get('published_at') or '')[:10]
+
+    feed, seen = [], set()
+
+    def add(item):
+        if item['key'] in seen or not item['url']:
+            return
+        seen.add(item['key'])
+        feed.append(item)
+
+    for x in sorted(rows, key=lambda v: (v['details'].get('deadline') or '9999')):
+        if x['kind'] == 'tender_notice' and x['status'] == 'open':
+            dl = (x['details'].get('deadline') or '')[:10]
+            if dl and dl >= today_s:
+                add(_feed_item(x, 'tender', '开放招标 · 截止 ' + dl, '查看原公告'))
+    for x in sorted(rows, key=lambda v: pub(v), reverse=True):
+        if x['kind'] == 'lead_opportunity' and x['status'] in ('tracking', 'monitor') and pub(x) >= cut(60):
+            add(_feed_item(x, 'lead', '项目线索 · ' + pub(x), '查看项目与联系'))
+    for x in sorted(rows, key=lambda v: (v.get('observed_at') or ''), reverse=True):
+        if x['kind'] == 'portal_update' and (x.get('observed_at') or '')[:10] >= cut(14):
+            add(_feed_item(x, 'portal', '采购入口 · ' + pub(x), '查看入口'))
+    if not feed:
+        for x in sorted(rows, key=lambda v: (v.get('observed_at') or ''), reverse=True)[:3]:
+            add(_feed_item(x, 'news', '资料更新', '查看资料'))
+    return feed[:limit]
+
+
 def records(con, sql, args=()):
     return [dict(r) for r in con.execute(sql,args).fetchall()]
 
@@ -140,6 +201,7 @@ def state(include_archived=False):
                                        WHERE r.is_active=1 AND r.section='tender' ORDER BY a.resource_id''')
     return {'resources':resources,'events_today':events,'runs':runs,
             'curated':curated,'tender_access':tender_access,
+            'today_feed':today_feed(con),
             'server_date':today(),'generated_at':now(),'today_changes':all_events,
             'timezone':'Asia/Shanghai'}
 

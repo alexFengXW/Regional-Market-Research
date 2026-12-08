@@ -27,7 +27,7 @@ PAGES={
     'leads':('leads.html','项目线索 / 持续跟踪','PROJECT WATCH',
              'BHS 与旅检分开筛选，直接查看业主、公开供应商入口和项目阶段。'),
     'tenders':('tenders.html','招标 / 采购动态','PROCUREMENT SIGNALS',
-               '先看有编号、范围和截止日的公告，再进入完整招标网站目录。'),
+               ''),
     'economy':('economy.html','国别窗口 / 经济与局势','COUNTRY INTELLIGENCE',
                '从经济数据、政治局势、发展战略和历史背景了解每个市场。'),
     'history':('history.html','过往项目 / 装机地图','INSTALLED BASE',
@@ -63,6 +63,12 @@ def region_bar_html():
 def build_static():
     import base64
     state=storage.state()
+    try:
+        import thumbs
+        thumbs.attach(state.get('today_feed') or [])
+    except Exception:  # noqa: BLE001
+        for item in state.get('today_feed') or []:
+            item.setdefault('thumb', None)
     snapshot=json.dumps(state,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     terms=json.dumps({'components':bhs.COMPONENTS,'terms':bhs.SEARCH_TERMS,'general':bhs.GENERAL_BHS},ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     logo=base64.b64encode((ROOT/'logo.png').read_bytes()).decode('ascii')
