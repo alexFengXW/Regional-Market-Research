@@ -37,7 +37,7 @@ FONT_REG = [r'C:\Windows\Fonts\msyh.ttc', r'C:\Windows\Fonts\segoeui.ttf',
             r'C:\Windows\Fonts\arial.ttf']
 
 
-def _get(url, timeout=12):
+def _get(url, timeout=6):
     req = urllib.request.Request(url, headers={'User-Agent': UA,
                                                'Accept': 'image/*,text/html;q=0.9,*/*;q=0.8'})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -182,8 +182,14 @@ def thumb_for(key, page_url, country=''):
     return f'thumbs/{name}' if _tile(dest, country, host, name) else None
 
 
-def attach(items, workers=6):
-    """Fill item['thumb'] in place for every feed card."""
+def attach(items, workers=8, budget=25):
+    """Fill item['thumb'] in place, but never let image fetching stall a rebuild.
+
+    With 40+ cards a slow publisher would otherwise block the daily run for
+    minutes; anything unfinished at the deadline simply gets the brand tile.
+    """
+    from concurrent.futures import as_completed, TimeoutError as FTimeout
+
     def work(it):
         try:
             it['thumb'] = thumb_for(it.get('key') or it.get('title', ''),
@@ -194,5 +200,21 @@ def attach(items, workers=6):
             it['thumb'] = None
             it['thumb_tile'] = False
         return it
+
+    if not items:
+        return items
+    done = set()
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        return list(pool.map(work, items))
+        futures = {pool.submit(work, it): it for it in items}
+        try:
+            for fut in as_completed(futures, timeout=budget):
+                done.add(id(futures[fut]))
+        except FTimeout:
+            pass
+    for it in items:
+        if id(it) not in done:
+            name = hashlib.sha1((it.get('key') or it.get('title', '')).encode('utf-8')).hexdigest()[:12] + '.jpg'
+            host = urllib.parse.urlparse(it.get('image_source') or it.get('url') or '').netloc
+            it['thumb'] = f'thumbs/{name}' if _tile(THUMB_DIR / name, it.get('country') or '', host, name) else None
+            it['thumb_tile'] = True
+    return items

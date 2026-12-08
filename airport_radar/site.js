@@ -39,18 +39,12 @@ function renderMetrics(){
  // 今日更新 heading. Everything else moved into the one-line notice below.
  const notices=items('tender_notice');
  const openBhs=notices.filter(x=>x.track==='bhs'&&(x.effective_status||x.status)==='open'&&x.details.official_notice_url&&x.details.deadline).length;
- const todayN=(data.today_feed||[]).length;
+ const todayN=((data.feeds&&data.feeds[page])||data.today_feed||[]).length;
  $('today-summary').innerHTML=
   `<span class="sum"><small>今日更新</small><b>${todayN}</b>条</span>`+
   `<span class="sum${openBhs?' accent':''}"><small>官方仍开放 BHS 标</small><b>${openBhs}</b>条</span>`;
 }
-function renderNotice(){
- const count=bhsProjectSignals().length;
- const followupRows=items('lead_opportunity').filter(x=>x.track==='bhs'&&recentEvidence(x)&&x.details.scope_grade==='explicit'&&x.details.actionability==='followup'&&!['closed','cancelled'].includes(x.status));
- const followups=[...new Map(followupRows.map(x=>[x.details.project_key||x.item_key,x])).values()].length;
- const notes={home:`近两年明确 BHS 项目 ${count}/200；有明确跟进行动 ${followups}/50。范围待核和非机场扫描设备单列，第三方聚合公告不冒充已确认招标。`,leads:`默认只看 ${RECENT_CUTOFF} 以来有原站日期的项目；可切换全部日期。当前明确 BHS 项目 ${count}/200，其中 ${followups} 条有下一步跟进动作；范围待核另列。`,tenders:'招标网站按“公开列表可读 / 仅入口或部分 / 本轮受限”筛选。公开预览能提示新增条目；BHS 范围、是否仍开放须以采购人原公告为准。',history:'金额、设备供应商和备件只在项目证据能支持时填写。',economy:'国别数据按统计期和原始发布日期查看。'};
- // 说明行已按要求移除，各页顶部不再输出任何提示文案。
-}
+function renderNotice(){/* 说明行已按要求移除，口径写进各区块标题与详情 */}
 function spotCard(f){
  const ph=esc(String(f.country||'·').slice(0,2));
  const img=f.thumb?`<img loading="lazy" src="${esc(f.thumb)}" alt="${esc(f.country)} 来源配图" onerror="this.style.display='none'">`:`<span class="ph">${ph}</span>`;
@@ -62,7 +56,9 @@ function renderSpotlight(){
  const SUB={home:'跨线索、招标与国别要闻',leads:'最新扩建、改造与翻新线索',tenders:'新开启的招标公告与 BHS 采购入口',economy:'区域内各国重要新闻',history:'近期装机与合同动态'};
  $('spotlight').hidden=false;
  $('spot-subtitle').textContent=feed.length?`${SUB[page]||'今日更新'} · 共 ${feed.length} 条 · 左右滑动查看更多`:'';
- $('spot-cards').innerHTML=feed.length?feed.map(spotCard).join(''):'<article class="spot-empty">今日无行业讯息</article>';
+ const EMPTY={leads:'今日无新增扩建 / 翻新线索',tenders:'今日无新开启的招标',economy:'今日无重要新闻',history:'今日无新装机证据'};
+ const emptyText=EMPTY[page]||'今日无行业讯息';
+ $('spot-cards').innerHTML=feed.length?feed.map(spotCard).join(''):`<article class="spot-empty">${emptyText}</article>`;
 }
 function renderFeed(){
  const events=data.events_today.filter(e=>isToday(e.observed_at)&&e.kind==='material');

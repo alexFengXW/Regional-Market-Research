@@ -287,12 +287,23 @@ def today_feed(con, scope='home', limit=None):
             label = '跨国动态 · ' + pub(x) if x['details'].get('cross_border') else '国别要闻 · ' + pub(x)
             add(_feed_item(x, 'news', label, '查看原文'))
 
+    def add_history(days=180):
+        for x in sorted(rows, key=lambda v: pub(v), reverse=True):
+            if x['kind'] != 'historical_project' or pub(x) < cut(days):
+                continue
+            d = x['details'] or {}
+            if not (d.get('components') or d.get('supplier')):
+                continue
+            add(_feed_item(x, 'news', '装机证据 · ' + pub(x), '查看装机与合同'))
+
     if scope == 'leads':
         add_leads()
     elif scope == 'tenders':
         add_tenders(); add_portals()
     elif scope == 'economy':
         add_news()
+    elif scope == 'history':
+        add_history()
     else:
         add_tenders(); add_leads(); add_news(); add_portals()
     return feed[:limit] if limit else feed
@@ -322,7 +333,7 @@ def state(include_archived=False):
     return {'resources':resources,'events_today':events,'runs':runs,
             'curated':curated,'tender_access':tender_access,
             'today_feed':today_feed(con,'home'),
-            'feeds':{k:today_feed(con,k) for k in ('home','leads','tenders','economy')},
+            'feeds':{k:today_feed(con,k) for k in ('home','leads','tenders','economy','history')},
             'server_date':today(),'generated_at':now(),'today_changes':all_events,'reports':reports,
             'countries':country_profiles(),
             'timezone':'Asia/Shanghai'}

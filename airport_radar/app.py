@@ -183,6 +183,7 @@ def main():
     audit=sub.add_parser('audit-tenders');audit.add_argument('json_file',type=Path)
     rep=sub.add_parser('import-reports');rep.add_argument('path',type=Path,nargs='?',default=ROOT/'reports-inbox')
     sub.add_parser('rebuild');sub.add_parser('init');sub.add_parser('close-expired')
+    ci=sub.add_parser('country-import');ci.add_argument('path',type=Path)
     args=parser.parse_args()
     storage.init()
     if args.command=='import':

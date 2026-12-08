@@ -53,6 +53,9 @@ def fetch(country_en, topic, days):
             when = None
         if not title or not link or (when and when < cutoff):
             continue
+        src = (item.findtext('source') or '').strip()
+        if src and title.endswith(' - ' + src):
+            title = title[: -(len(src) + 3)].strip()
         out.append({'title': title, 'url': link, 'source': (item.findtext('source') or '').strip(),
                     'published_at': when.astimezone().strftime('%Y-%m-%d') if when else '',
                     'snippet': re.sub(r'<[^>]+>', '', item.findtext('description') or '')[:300]})
@@ -90,8 +93,11 @@ def main():
         per[iso] = len(rows)
         for row in rows:
             key = 'news-' + iso + '-' + hashlib.sha1(row['url'].encode()).hexdigest()[:10]
+            note = row['snippet'] or ''
+            if note.startswith(row['title'][:20]):
+                note = note[len(row['title']):].strip(' -–—:')
             details = {
-                'note': row['snippet'] or row['title'],
+                'note': note or row['source'] or '',
                 'publisher': row['source'],
                 'cross_border': row['cross_border'],
                 'evidence_urls': [row['url']],
