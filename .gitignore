@@ -233,3 +233,4 @@ candidates-*.json
 
 # Chromium runtime for the optional browser fallback (never commit)
 .browsers/
+deep-*.json

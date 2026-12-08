@@ -126,12 +126,15 @@ def annotate(item, body, text, source=''):
     if mt:
         item['page_title'] = re.sub(r'\s+', ' ', mt.group(1)).strip()[:160]
     lowered = text.lower()
-    if any(marker in (body or '').lower() for marker in BLOCK_MARKERS):
-        item['status'] = 'blocked'
-        item['note'] = '页面含验证码/反爬/登录提示'
-    elif len(text) < 400:
+    # Blocked detection mirrors browser_fetch's refined logic: only use visible text,
+    # not raw HTML (which carries stray markers in &lt;noscript&gt;). Pages with real
+    # body text over 1500 chars are not captcha pages regardless of form labels.
+    if len(text) < 400:
         item['status'] = 'blocked'
         item['note'] = f'可读正文过短({len(text)}字)，疑为动态渲染或空壳页'
+    elif len(text) < 1500 and any(marker in lowered for marker in BLOCK_MARKERS):
+        item['status'] = 'blocked'
+        item['note'] = '页面含验证码/反爬/登录提示'
     else:
         item['status'] = 'readable'
         item['fingerprint'] = fingerprint(text)
@@ -183,6 +186,7 @@ def apply_rendered(item, res):
     html = res.get('html') or ''
     text = clean_text(html) if html else (res.get('text') or '')
     annotate(item, html, text, source='浏览器渲染')
+    item['html'] = html
     return item
 
 
@@ -217,6 +221,7 @@ def scan_one(row):
         except LookupError:
             body = raw.decode('utf-8', 'ignore')
         annotate(out, body, clean_text(body))
+        out['html'] = body
     except urllib.error.HTTPError as exc:
         out['http'] = exc.code
         out['status'] = 'blocked'
@@ -310,6 +315,8 @@ def main():
     ap.add_argument('--browser-workers', type=int, default=4)
     ap.add_argument('--browser-timeout', type=int, default=30)
     ap.add_argument('--ids', default='', help='comma-separated resource ids to scan')
+    ap.add_argument('--depth', type=int, default=1,
+                    help='follow tender links one level deep (0 disables)')
     ap.add_argument('--headed', action='store_true',
                     help='show the Chromium window (manual CAPTCHA retry)')
     ap.add_argument('--wait', type=int, default=0,
@@ -381,7 +388,22 @@ def main():
     elif use_browser and todo:
         print('browser fallback skipped: module not importable', flush=True)
 
+    deep = None
+    if args.depth >= 1:
+        try:
+            import depth_probe
+            deep = depth_probe.probe(con, results, stamp)
+            (ROOT / f'deep-{date_str}.json').write_text(
+                json.dumps({'date': date_str, 'generated_at': stamp, **deep},
+                           ensure_ascii=False, indent=1), encoding='utf-8')
+            print(f"depth-1: probed {deep['probed']} linked pages, "
+                  f"{len(deep['findings'])} with BHS/旅检 命中, skipped {deep['skipped']}",
+                  flush=True)
+        except Exception as exc:  # noqa: BLE001
+            print(f'depth pass failed: {type(exc).__name__}: {exc}', flush=True)
+
     for item in results:
+        item.pop('html', None)
         save_snapshot(con, item, stamp)
 
     daily, cand = build_outputs(results, prev, stamp, date_str, total_active,

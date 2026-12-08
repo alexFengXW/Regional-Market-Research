@@ -3,6 +3,7 @@ import hashlib
 import json
 import sqlite3
 import bhs_taxonomy as bhs
+import regions
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
@@ -45,6 +46,7 @@ def init():
           bhs_note TEXT NOT NULL DEFAULT '',
           section TEXT NOT NULL DEFAULT 'unclassified',
           stage TEXT NOT NULL DEFAULT 'unknown',
+          region TEXT NOT NULL DEFAULT 'me12',
           created_at TEXT NOT NULL, updated_at TEXT NOT NULL, added_at TEXT NOT NULL
         );
         CREATE TABLE IF NOT EXISTS events (
@@ -111,6 +113,13 @@ def init():
             section=bhs.section_for(row['category'],row['bhs_scope'])
             stage=bhs.KNOWN_STAGES.get(row['id'],bhs.stage_for(section,row['bhs_scope']))
             con.execute('UPDATE resources SET section=?,stage=? WHERE id=?',(section,stage,row['id']))
+        # Region dimension: created for databases that predate it, then backfilled so
+        # every existing row carries an explicit region instead of an implicit one.
+        cols={r[1] for r in con.execute('PRAGMA table_info(resources)')}
+        if 'region' not in cols:
+            con.execute("ALTER TABLE resources ADD COLUMN region TEXT NOT NULL DEFAULT 'me12'")
+        for row in con.execute("SELECT id,country,region FROM resources WHERE region='' OR region IS NULL"):
+            con.execute('UPDATE resources SET region=? WHERE id=?',(regions.region_of(row['country']),row['id']))
         sync_source_links(con)
 
 def records(con, sql, args=()):

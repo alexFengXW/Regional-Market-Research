@@ -8,6 +8,7 @@
 | --- | --- |
 | 本地仓库 | 见定时任务提示词中的仓库路径，分支 `main` |
 | 数据库 | `airport_radar/radar.sqlite3`（唯一现状基准，禁止用 `seed.json` 覆盖） |
+| 区域 | 当前仅 `region='me12'`（中东 12 国）；非洲/欧洲/亚太/中亚/美洲为占位，新增来源时写对应 region 即可 |
 | 远端 | `https://github.com/alexFengXW/Regional-Market-Research.git` |
 | 推送令牌 | 读取 `~/.wpscomate/agent/secrets/github_token`（纯文本，仅令牌本体），**禁止**写入仓库任何文件 |
 | 工作日历 | Asia/Shanghai，`date +%F` 为当日日期 |
@@ -42,12 +43,21 @@ python daily_sweep.py
 
 HTTP 读完后再跑一轮：只针对 `needs_browser()` 判为可救的受限来源（正文过短、验证码提示、403/429/5xx、超时/连接重置），用真实 Chromium 重读一次，能读到就按 `readable` 计并参与指纹比对。
 
-- 耗时：约 4–5 分钟（179 条全量，HTTP 段 + 浏览器段）；
+- 耗时：约 5–6 分钟（179 条全量，HTTP 段 + 浏览器段 + 链接跟随）；
 - 关闭：`python daily_sweep.py --no-browser`（纯标准库环境自动等价于此）；
 - 并发/超时：`--browser-workers 4`、`--browser-timeout 30`；
 - Chromium 运行时查找顺序：`PLAYWRIGHT_BROWSERS_PATH` → 仓库下 `.browsers/` → `%LOCALAPPDATA%\ms-playwright`（`.browsers/` 已 gitignore，不要提交）。
 
-### 2.2 人工验证重试（对应旧爬虫的 Interactive retry）
+### 2.2 链接跟随（一层，替代旧爬虫的 depth=1）
+
+招标门户的入口页通常只有标题，范围、编号、截止日在详情页。扫描结束后对 `section=tender` 且可读的来源，从已抓到的 HTML 里挑最多 6 条"像公告"的链接（锚文本或 URL 命中 tender/bid/rfq/notic/مناقصة…，排除登录/隐私/关于等噪声），按 robots.txt 放行情况逐条读取；读不到再用 Chromium 补一次。
+
+- 产物：`deep-YYYY-MM-DD.json`（含 `parent_resource_id`、命中词、上下文片段）；
+- 去重：`link_seen` 表记录已读链接，7 天内不重复抓取；同一 URL 被多个门户引用只读一次；
+- 判定：命中词必须与机场语境（airport/terminal/طيران/مطار/baggage）相邻 400 字内，否则判为噪声——避免把"影像设备""公路养护"这类含 x-ray 的无关公告当成 BHS；
+- 关闭：`--depth 0`。
+
+### 2.3 人工验证重试（对应旧爬虫的 Interactive retry）
 
 遇到 Cloudflare/验证码站点，用可见窗口人工过一次：
 

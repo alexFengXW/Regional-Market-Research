@@ -77,7 +77,7 @@ python app.py serve --port 8765
 
 ## 每日更新
 
-机械化覆盖由 [`daily_sweep.py`](daily_sweep.py) 完成：遍历全部 `is_active=1` 资源，记录可读性与正文指纹（SQLite `page_snapshots`），输出全覆盖 `daily-YYYY-MM-DD.json` 与待复核 `candidates-YYYY-MM-DD.json`；它只写 `blocked` / `unchanged`，不会自动生成 `changed` 事件。首轮 HTTP 读不出的来源，再由可选的 [`browser_fetch.py`](browser_fetch.py) 用真实 Chromium 重读（正文过短、验证码提示、403/429/5xx、超时/连接重置），机制与原 Pteris 扫描器一致，同样只负责“读得到”；需要人工过验证码时用 `--headed --wait`，不在无人值守轮次使用。Playwright 或 Chromium 缺失时自动跳过，核心流程仍是标准库。定向检索、门槛判定、`curated` 写入与 README 口径修正按 [`DAILY_RUNBOOK.md`](DAILY_RUNBOOK.md) 复核完成。
+机械化覆盖由 [`daily_sweep.py`](daily_sweep.py) 完成：遍历全部 `is_active=1` 资源，记录可读性与正文指纹（SQLite `page_snapshots`），输出全覆盖 `daily-YYYY-MM-DD.json` 与待复核 `candidates-YYYY-MM-DD.json`；它只写 `blocked` / `unchanged`，不会自动生成 `changed` 事件。首轮 HTTP 读不出的来源，再由可选的 [`browser_fetch.py`](browser_fetch.py) 用真实 Chromium 重读（正文过短、验证码提示、403/429/5xx、超时/连接重置），机制与原 Pteris 扫描器一致，同样只负责“读得到”；需要人工过验证码时用 `--headed --wait`，不在无人值守轮次使用。Playwright 或 Chromium 缺失时自动跳过，核心流程仍是标准库。招标层再进一步：可读来源的入口页里挑最多 6 条公告链接跟一层（[`depth_probe.py`](depth_probe.py)），HTTP 读不到用 Chromium 补，命中词须与机场语境相邻 400 字内才算证据，7 天内不重复抓同一链接。资源表带 `region` 字段（[`regions.py`](regions.py)）；当前全部为 `me12`，其他区域在页面顶部显示为空占位，接入时只填数据不改结构。定向检索、门槛判定、`curated` 写入与 README 口径修正按 [`DAILY_RUNBOOK.md`](DAILY_RUNBOOK.md) 复核完成。
 
 参照 [`DAILY_TASK_PROMPT.md`](DAILY_TASK_PROMPT.md) 搜索和核对，生成包含 `checks`、`new_resources` 的 JSON，经后台审核导入，或运行：
 

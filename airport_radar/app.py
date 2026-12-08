@@ -11,6 +11,7 @@ from urllib.parse import parse_qs, urlparse
 
 import storage
 import bhs_taxonomy as bhs
+import regions
 
 ROOT=Path(__file__).resolve().parent
 TOKEN_FILE=ROOT/'.admin_token'
@@ -41,6 +42,24 @@ def token():
         TOKEN_FILE.chmod(0o600)
     return TOKEN_FILE.read_text(encoding='utf-8').strip()
 
+def region_bar_html():
+    """Region chips: one real region today, the rest as explicit empty placeholders."""
+    con = storage.db()
+    try:
+        counts = {r[0]: r[1] for r in con.execute(
+            "SELECT region, COUNT(*) FROM resources WHERE is_active=1 GROUP BY region")}
+    finally:
+        con.close()
+    out = []
+    for chip in regions.placeholder_summary(counts):
+        cls = 'region-chip active' if chip['active'] else 'region-chip soon'
+        title = '' if chip['active'] else ' title="占位：该区域尚未接入来源"'
+        out.append(f'<span class="{cls}"{title}>{chip["name"]} <b>{chip["count"]}</b></span>')
+    out.append('<span class="region-note">当前只收录中东 12 国资源；其他区域为占位，'
+               '按 resources.region 字段填充后自动计入</span>')
+    return ''.join(out)
+
+
 def build_static():
     import base64
     state=storage.state()
@@ -59,6 +78,7 @@ def build_static():
             '__PAGE_KIND__':kind,'__PAGE_TITLE__':title,
             '__PAGE_EYEBROW__':eyebrow,'__PAGE_DESC__':description,
             '__PAGE_SCRIPT__':script,
+            '__REGION_BAR__':region_bar_html(),
         }.items(): html=html.replace(token,value)
         (ROOT/filename).write_text(html,encoding='utf-8')
 
