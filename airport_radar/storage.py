@@ -86,6 +86,13 @@ def init():
             resolution TEXT
         );
         CREATE INDEX IF NOT EXISTS link_reports_open ON link_reports(status,url);
+        CREATE TABLE IF NOT EXISTS country_profiles (
+            iso TEXT PRIMARY KEY,
+            name_zh TEXT NOT NULL,
+            name_en TEXT,
+            payload TEXT NOT NULL,
+            updated_at TEXT NOT NULL
+        );
         CREATE TABLE IF NOT EXISTS removed_links (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
             url TEXT NOT NULL,
@@ -168,6 +175,8 @@ def _feed_item(x, accent, label, cta, note=None):
 BHS_FEED_RE = re.compile(
     r'(baggage|\bbhs\b|\bhbs\b|\bcbis\b|screening|x-?ray|\bct\b|\beds\b|carousel|'
     r'conveyor|sortation|reclaim|jetway|行李|安检|旅检|托运|分拣)', re.I)
+EXPANSION_RE = re.compile(r'(expansion|expand|upgrade|renovat|refurbish|new terminal|terminal [0-9]|'
+                          r'master plan|greenfield|扩建|扩容|翻新|改造|新建航站楼|航站楼)', re.I)
 DEAD_STATUS = ('outside_scope', 'closed', 'cancelled', 'awarded', 'delivered', 'excluded')
 
 
@@ -195,13 +204,24 @@ def _feed_relevant(item):
     return True
 
 
-def today_feed(con, limit=12):
-    """The handful of items worth opening today: open BHS tenders first, then
-    active BHS leads, then fresh BHS-specific portal updates.
+def _expansion_relevant(item):
+    """Leads scope also takes airport works that never spell out BHS."""
+    d = item.get('details') or {}
+    if d.get('scope_grade') in ('excluded', 'background'):
+        return False
+    if item.get('status') in DEAD_STATUS:
+        return False
+    blob = ' '.join(str(v) for v in (item.get('title'), d.get('note'), d.get('airport'),
+                                     d.get('latest_title')) if v)
+    return bool(EXPANSION_RE.search(blob))
 
-    Closed tenders, non-BHS portal notices (car rental, canteen, cleaning) and
-    items with no screening/baggage scope never enter this rail -- they stay in
-    the stats bar below, where "expired" is fine.
+
+def today_feed(con, scope='home', limit=None):
+    """What belongs in the 今日更新 rail for a given section.
+
+    Every page has its own rail: leads show the newest expansion/refurbishment
+    leads, tenders show newly opened notices, economy shows country news.
+    The number of cards is not capped; the filter is what keeps it honest.
     """
     from datetime import date, timedelta
     today_s = today()
@@ -229,25 +249,53 @@ def today_feed(con, limit=12):
         seen.add(item['key'])
         feed.append(item)
 
-    for x in sorted(rows, key=lambda v: (v['details'].get('deadline') or '9999')):
-        if x['kind'] == 'tender_notice' and x['status'] == 'open':
+    def add_tenders():
+        for x in sorted(rows, key=lambda v: (v['details'].get('deadline') or '9999')):
+            if x['kind'] != 'tender_notice' or x['status'] != 'open':
+                continue
             dl = (x['details'].get('deadline') or '')[:10]
             if dl and dl >= today_s and _feed_relevant(x):
                 add(_feed_item(x, 'tender', '开放招标 · 截止 ' + dl, '查看原公告'))
-    for x in sorted(rows, key=lambda v: pub(v), reverse=True):
-        if x['kind'] == 'lead_opportunity' and x['status'] in ('tracking', 'monitor') and pub(x) >= cut(60):
+
+    def add_leads(days=90):
+        for x in sorted(rows, key=lambda v: pub(v), reverse=True):
+            if x['kind'] != 'lead_opportunity':
+                continue
+            if x['status'] not in ('tracking', 'monitor', 'planning', 'awarded', 'renewed', 'delivered'):
+                continue
+            if pub(x) < cut(days):
+                continue
             if _feed_relevant(x):
                 add(_feed_item(x, 'lead', '项目线索 · ' + pub(x), '查看项目与联系'))
-    for x in sorted(rows, key=lambda v: (v.get('observed_at') or ''), reverse=True):
-        if x['kind'] == 'portal_update' and (x.get('observed_at') or '')[:10] >= cut(14):
-            d = x['details']
-            dl = (d.get('deadline') or '')[:10]
+            elif scope == 'leads' and _expansion_relevant(x):
+                add(_feed_item(x, 'lead', '扩建/翻新线索 · 范围待核 · ' + pub(x), '查看项目与联系'))
+
+    def add_portals():
+        for x in sorted(rows, key=lambda v: (v.get('observed_at') or ''), reverse=True):
+            if x['kind'] != 'portal_update' or (x.get('observed_at') or '')[:10] < cut(14):
+                continue
+            dl = (x['details'].get('deadline') or '')[:10]
             if dl and dl < today_s:
                 continue
-            if not _feed_relevant(x):
+            if _feed_relevant(x):
+                add(_feed_item(x, 'portal', '采购入口 · ' + pub(x), '查看入口'))
+
+    def add_news(days=3):
+        for x in sorted(rows, key=lambda v: pub(v), reverse=True):
+            if x['kind'] != 'country_news' or pub(x) < cut(days):
                 continue
-            add(_feed_item(x, 'portal', '采购入口 · ' + pub(x), '查看入口'))
-    return feed[:limit]
+            label = '跨国动态 · ' + pub(x) if x['details'].get('cross_border') else '国别要闻 · ' + pub(x)
+            add(_feed_item(x, 'news', label, '查看原文'))
+
+    if scope == 'leads':
+        add_leads()
+    elif scope == 'tenders':
+        add_tenders(); add_portals()
+    elif scope == 'economy':
+        add_news()
+    else:
+        add_tenders(); add_leads(); add_news(); add_portals()
+    return feed[:limit] if limit else feed
 
 
 
@@ -273,8 +321,10 @@ def state(include_archived=False):
                                        WHERE r.is_active=1 AND r.section='tender' ORDER BY a.resource_id''')
     return {'resources':resources,'events_today':events,'runs':runs,
             'curated':curated,'tender_access':tender_access,
-            'today_feed':today_feed(con),
+            'today_feed':today_feed(con,'home'),
+            'feeds':{k:today_feed(con,k) for k in ('home','leads','tenders','economy')},
             'server_date':today(),'generated_at':now(),'today_changes':all_events,'reports':reports,
+            'countries':country_profiles(),
             'timezone':'Asia/Shanghai'}
 
 def close_expired():
@@ -334,7 +384,7 @@ def effective_status(item, day=None):
     return status, ''
 
 
-CURATED_KINDS = {'tender_notice','portal_update','project_contact','historical_project','lead_opportunity','video'}
+CURATED_KINDS = {'country_news','tender_notice','portal_update','project_contact','historical_project','lead_opportunity','video'}
 CURATED_TRACKS = {'bhs','passenger','general'}
 
 def import_curated(payload):
@@ -487,6 +537,38 @@ def append_evidence(item_key, url, note=''):
         con.execute('UPDATE curated_items SET details_json=? WHERE item_key=?',
                     (json.dumps(d, ensure_ascii=False), item_key))
         return True
+
+COUNTRY_ISO = {'叙利亚': 'sy', '黎巴嫩': 'lb', '塞浦路斯': 'cy', '伊拉克': 'iq',
+               '约旦': 'jo', '科威特': 'kw', '沙特阿拉伯': 'sa', '巴林': 'bh',
+               '卡塔尔': 'qa', '阿联酋': 'ae', '阿曼': 'om', '也门': 'ye'}
+
+
+def upsert_country(profile):
+    init()
+    iso = profile.get('iso') or COUNTRY_ISO.get(profile.get('name_zh'))
+    if not iso:
+        raise ValueError('缺少国家代码')
+    with db() as con:
+        con.execute('INSERT INTO country_profiles(iso,name_zh,name_en,payload,updated_at) VALUES (?,?,?,?,?) '
+                    'ON CONFLICT(iso) DO UPDATE SET name_zh=excluded.name_zh,name_en=excluded.name_en,'
+                    'payload=excluded.payload,updated_at=excluded.updated_at',
+                    (iso, profile.get('name_zh', ''), profile.get('name_en', ''),
+                     json.dumps(profile, ensure_ascii=False), now()))
+    return iso
+
+
+def country_profiles():
+    init()
+    with db() as con:
+        rows = records(con, 'SELECT * FROM country_profiles ORDER BY rowid')
+    out = []
+    for row in rows:
+        data = json.loads(row['payload'])
+        data['iso'] = row['iso']
+        data['updated_at'] = row['updated_at']
+        out.append(data)
+    return out
+
 
 def history(resource_id):
     with db() as con:

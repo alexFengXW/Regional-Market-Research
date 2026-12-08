@@ -87,6 +87,11 @@ def build_static():
             '__REGION_BAR__':region_bar_html(),
         }.items(): html=html.replace(token,value)
         (ROOT/filename).write_text(html,encoding='utf-8')
+    try:
+        import country_pages
+        country_pages.build(state['curated'],state.get('countries') or [])
+    except Exception as exc:  # noqa: BLE001
+        print('国别页生成跳过:',exc)
 
 class Handler(BaseHTTPRequestHandler):
     server_version='AirportRadar/1.0'
