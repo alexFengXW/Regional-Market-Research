@@ -23,15 +23,15 @@ STATIC={path:(name,'text/html; charset=utf-8') for path,name in {
 STATIC['/logo.png']=('logo.png','image/png')
 PAGES={
     'home':('index.html','中东 12 国机场项目雷达','BHS + PASSENGER SCREENING',
-            'BHS、旅检项目、招标公告和历史装机，进入页面即可查来源和触达入口。'),
+            ''),
     'leads':('leads.html','项目线索 / 持续跟踪','PROJECT WATCH',
-             'BHS 与旅检分开筛选，直接查看业主、公开供应商入口和项目阶段。'),
+             ''),
     'tenders':('tenders.html','招标 / 采购动态','PROCUREMENT SIGNALS',
                ''),
     'economy':('economy.html','国别窗口 / 经济与局势','COUNTRY INTELLIGENCE',
-               '从经济数据、政治局势、发展战略和历史背景了解每个市场。'),
+               ''),
     'history':('history.html','过往项目 / 装机地图','INSTALLED BASE',
-               '从多方证据查 BHS 与旅检装机、厂商、运维和已公开的合同信息。'),
+               ''),
 }
 
 def token():
@@ -82,7 +82,7 @@ def build_static():
             '__HERO_DATA__':'data:image/svg+xml;base64,'+hero,
             '__STATE_JSON__':snapshot,'__KEYWORDS_JSON__':terms,
             '__PAGE_KIND__':kind,'__PAGE_TITLE__':title,
-            '__PAGE_EYEBROW__':eyebrow,'__PAGE_DESC__':description,
+            '__PAGE_EYEBROW__':eyebrow,'__PAGE_DESC__':f'<p class="hero-desc">{description}</p>' if description else '',
             '__PAGE_SCRIPT__':script,
             '__REGION_BAR__':region_bar_html(),
         }.items(): html=html.replace(token,value)
