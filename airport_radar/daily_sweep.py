@@ -317,6 +317,9 @@ def main():
     ap.add_argument('--ids', default='', help='comma-separated resource ids to scan')
     ap.add_argument('--depth', type=int, default=1,
                     help='follow tender links one level deep (0 disables)')
+    ap.add_argument('--captcha-interactive', action='store_true',
+                    help='after the headless pass, pop up a browser to let '
+                         'the user solve captchas for sources still blocked')
     ap.add_argument('--headed', action='store_true',
                     help='show the Chromium window (manual CAPTCHA retry)')
     ap.add_argument('--wait', type=int, default=0,
@@ -401,6 +404,29 @@ def main():
                   flush=True)
         except Exception as exc:  # noqa: BLE001
             print(f'depth pass failed: {type(exc).__name__}: {exc}', flush=True)
+
+    # Interactive captcha: pop up Chromium for sources still blocked
+    # with a captcha marker after the headless pass is done.
+    if args.captcha_interactive and browser_fetch is not None:
+        captcha_todo = [it for it in results if it['status'] == 'blocked'
+                        and '验证码' in (it.get('note') or '')]
+        if captcha_todo:
+            print(f'\n人工验证: {len(captcha_todo)} 条需要手动过验证码，弹出浏览器...')
+            print('请在浏览器中完成验证后回到终端，不要关闭打开的标签页。', flush=True)
+            try:
+                # Interleave: render + user solves, one page at a time
+                for it in captcha_todo:
+                    print(f'  [{it["resource_id"]}] {it["title"][:34]} -> {it["url"][:60]}', flush=True)
+                    res = browser_fetch.render_urls(
+                        [it['url']], concurrency=1, timeout=args.browser_timeout,
+                        headed=True, wait_ms=(args.wait or 90) * 1000)
+                    if res.get(it['url']) and res[it['url']].get('ok'):
+                        apply_rendered(it, res[it['url']])
+                        print(f'    -> readable, {len(it.get("text",""))} chars', flush=True)
+                    else:
+                        print(f'    -> 仍无法读取', flush=True)
+            except Exception as exc:
+                print(f'人工验证中断: {type(exc).__name__}: {exc}', flush=True)
 
     for item in results:
         item.pop('html', None)

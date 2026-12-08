@@ -83,13 +83,13 @@ def extract(html, base, limit=MAX_LINKS):
             score += 1
         if REL.search(href) or REL.search(text):
             score += 1
-        if score < 2:
+        if score < 1:
             continue
         seen.add(key)
         scored.append((score, {'url': url, 'text': text[:80]}))
     scored.sort(key=lambda x: -x[0])
     out, uniq = [], set()
-    for _, link in scored:
+    for sc, link in scored:
         if link['url'] in uniq:
             continue
         uniq.add(link['url'])
@@ -169,7 +169,20 @@ def probe(con, results, stamp, max_links=MAX_LINKS, concurrency=6, use_browser=T
         if not html:
             continue
         base = item.get('final_url') or item['url']
-        for link in extract(html, base, max_links):
+        links = extract(html, base, max_links)
+        # When the plain-HTTP page is a JS shell with zero qualifying links,
+        # do a quick headless render — exactly what the crawler always does
+        # before extracting links.
+        if not links and use_browser and ds.browser_fetch is not None:
+            try:
+                ready, _ = ds.browser_fetch.available()
+                if ready:
+                    res = ds.browser_fetch.render_urls([base], concurrency=1, timeout=25)
+                    if res.get(base) and res[base].get('ok'):
+                        links = extract(res[base].get('html') or '', base, max_links)
+            except Exception:  # noqa: BLE001
+                pass
+        for link in links:
             if not robots_ok(base, urllib.parse.urlparse(link['url']).path or '/'):
                 skipped += 1
                 continue
