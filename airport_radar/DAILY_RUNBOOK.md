@@ -11,7 +11,7 @@
 | 远端 | `https://github.com/alexFengXW/Regional-Market-Research.git` |
 | 推送令牌 | 读取 `~/.wpscomate/agent/secrets/github_token`（纯文本，仅令牌本体），**禁止**写入仓库任何文件 |
 | 工作日历 | Asia/Shanghai，`date +%F` 为当日日期 |
-| Python | 3.10+，仅标准库，无需安装依赖 |
+| Python | 3.10+；核心扫描仅标准库。可选 Playwright + Chromium 用于浏览器兜底（缺就自动跳过） |
 
 ## 1. 同步仓库
 
@@ -36,7 +36,26 @@ python daily_sweep.py
 - `candidates-YYYY-MM-DD.json`：需人工/AI 复核的候选（正文指纹变化或命中 BHS/旅检关键词）。
 - SQLite `page_snapshots` 表：来源内容指纹，用于次日比对，不覆盖 `resources`。
 
-脚本退出码：`0` 覆盖完整；`1` 用了 `--limit` 的部分运行；`2` 覆盖数不符。**非 0 时不要导入**，先报告。
+脚本退出码：`0` 覆盖完整；`1` 用了 `--limit`/`--ids` 的部分运行；`2` 覆盖数不符。**非 0 时不要导入**，先报告。
+
+### 2.1 浏览器兜底（默认开启）
+
+HTTP 读完后再跑一轮：只针对 `needs_browser()` 判为可救的受限来源（正文过短、验证码提示、403/429/5xx、超时/连接重置），用真实 Chromium 重读一次，能读到就按 `readable` 计并参与指纹比对。
+
+- 耗时：约 4–5 分钟（179 条全量，HTTP 段 + 浏览器段）；
+- 关闭：`python daily_sweep.py --no-browser`（纯标准库环境自动等价于此）；
+- 并发/超时：`--browser-workers 4`、`--browser-timeout 30`；
+- Chromium 运行时查找顺序：`PLAYWRIGHT_BROWSERS_PATH` → 仓库下 `.browsers/` → `%LOCALAPPDATA%\ms-playwright`（`.browsers/` 已 gitignore，不要提交）。
+
+### 2.2 人工验证重试（对应旧爬虫的 Interactive retry）
+
+遇到 Cloudflare/验证码站点，用可见窗口人工过一次：
+
+```bash
+python daily_sweep.py --ids 57,59 --headed --wait 90
+```
+
+窗口保持打开 `--wait` 秒（默认 0），人工完成验证后自动抓取正文并按同样规则判定。**只补当天被挡的来源**，不要在全量扫描里开 `--headed`。此类站点次日大概率仍需人工，不要写入 `verified` 结论。
 
 ## 3. 复核候选与定向检索（判断层）
 

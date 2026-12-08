@@ -31,6 +31,11 @@ from zoneinfo import ZoneInfo
 
 import bhs_taxonomy as tx
 
+try:  # optional: Chromium rendering + PDF text, used only where HTTP fails
+    import browser_fetch
+except Exception:  # noqa: BLE001
+    browser_fetch = None
+
 ROOT = Path(__file__).resolve().parent
 DB = ROOT / 'radar.sqlite3'
 TZ = ZoneInfo('Asia/Shanghai')
@@ -60,6 +65,9 @@ for w in SCREEN_TERMS:
     TERMS.setdefault(w.lower(), '旅检')
 
 SHORT_OK = {'bhs', 'eds', 'etd', 'sbd', 'ics', 'ebs', 'brs', 'plc'}
+# HTTP codes worth a second attempt in a real browser (a bare urllib request is often
+# refused while the same URL opens normally in Chromium).
+RETRY_HTTP = {403, 406, 429, 500, 502, 503, 520, 521, 522, 523}
 print_lock = threading.Lock()
 _ASCII_WORD = re.compile(r'[a-z0-9][a-z0-9 &/\-]{0,24}')
 
@@ -92,6 +100,13 @@ def fingerprint(text):
     return hashlib.sha256(body.encode('utf-8', 'ignore')).hexdigest()[:32]
 
 
+def pdf_text_of(raw: bytes) -> str:
+    """Extract text from a PDF body; empty string when the library is unavailable."""
+    if browser_fetch is not None:
+        return browser_fetch.pdf_text(raw)
+    return ''
+
+
 def fetch(url):
     req = urllib.request.Request(url, headers={
         'User-Agent': UA,
@@ -102,6 +117,73 @@ def fetch(url):
         ctype = (resp.headers.get('Content-Type') or '').lower()
         raw = resp.read(MAX_BYTES)
         return resp.status, resp.geturl(), ctype, raw
+
+
+def annotate(item, body, text, source=''):
+    """Fill readability, page title, fingerprint and keyword evidence from page text."""
+    item['chars'] = len(text)
+    mt = re.search(r'(?is)<title[^>]*>(.*?)</title>', body or '')
+    if mt:
+        item['page_title'] = re.sub(r'\s+', ' ', mt.group(1)).strip()[:160]
+    lowered = text.lower()
+    if any(marker in (body or '').lower() for marker in BLOCK_MARKERS):
+        item['status'] = 'blocked'
+        item['note'] = '页面含验证码/反爬/登录提示'
+    elif len(text) < 400:
+        item['status'] = 'blocked'
+        item['note'] = f'可读正文过短({len(text)}字)，疑为动态渲染或空壳页'
+    else:
+        item['status'] = 'readable'
+        item['fingerprint'] = fingerprint(text)
+        item['note'] = source
+    counts = {}
+    for term, comp in TERMS.items():
+        if len(term) < 3 and term not in SHORT_OK:
+            continue
+        n = len(PATTERNS[term].findall(lowered))
+        if n:
+            counts[term] = {'n': n, 'component': comp}
+    item['hits'] = counts
+    item['snippets'] = []
+    for term, _ in sorted(counts.items(), key=lambda kv: -kv[1]['n'])[:4]:
+        found = PATTERNS[term].search(lowered)
+        if found:
+            pos = found.start()
+            item['snippets'].append({'term': term,
+                                     'text': text[max(0, pos - 110): pos + 170]})
+    return item
+
+
+def needs_browser(item):
+    """Only sources that failed for a reason a real browser can plausibly fix."""
+    if item['status'] != 'blocked':
+        return False
+    note = item.get('note') or ''
+    if '正文过短' in note or '验证码' in note:
+        return True
+    if item.get('http') in RETRY_HTTP:
+        return True
+    # A bare urllib request is also refused by TLS/connection resets that a real
+    # browser handles; those surface as exception names in the note.
+    return any(k in note for k in ('Timeout', 'URLError', 'ConnectionReset',
+                                   'SSLError', 'RemoteDisconnected', 'ConnectionError'))
+
+
+def apply_rendered(item, res):
+    """Merge a Chromium-rendered result into an existing blocked record."""
+    item['via'] = 'browser'
+    if res.get('http'):
+        item['http'] = res['http']
+    if res.get('final_url'):
+        item['final_url'] = res['final_url']
+    if res.get('pdf') is not None:
+        item['page_title'] = item['url'].rsplit('/', 1)[-1][:120]
+        annotate(item, '', res.get('text') or '', source='浏览器读取PDF')
+        return item
+    html = res.get('html') or ''
+    text = clean_text(html) if html else (res.get('text') or '')
+    annotate(item, html, text, source='浏览器渲染')
+    return item
 
 
 def scan_one(row):
@@ -115,6 +197,12 @@ def scan_one(row):
         status, final, ctype, raw = fetch(url)
         out['http'] = status
         out['final_url'] = final
+        if 'pdf' in ctype:
+            # Many notices are published as a PDF only: read its text rather than
+            # recording the URL as an unreadable source.
+            out['page_title'] = url.rsplit('/', 1)[-1][:120]
+            annotate(out, '', pdf_text_of(raw), source='PDF')
+            return out
         if 'html' not in ctype and 'xml' not in ctype and 'text' not in ctype:
             out['status'] = 'blocked'
             out['note'] = f'非HTML内容({ctype.split(";")[0] or "unknown"})'
@@ -128,35 +216,7 @@ def scan_one(row):
             body = raw.decode(charset, 'ignore')
         except LookupError:
             body = raw.decode('utf-8', 'ignore')
-        text = clean_text(body)
-        out['chars'] = len(text)
-        mt = re.search(r'(?is)<title[^>]*>(.*?)</title>', body)
-        if mt:
-            out['page_title'] = re.sub(r'\s+', ' ', mt.group(1)).strip()[:160]
-        lowered = text.lower()
-        lowered_html = body.lower()
-        if any(marker in lowered_html for marker in BLOCK_MARKERS):
-            out['status'] = 'blocked'
-            out['note'] = '页面含验证码/反爬/登录提示'
-        elif len(text) < 400:
-            out['status'] = 'blocked'
-            out['note'] = f'可读正文过短({len(text)}字)，疑为动态渲染或空壳页'
-        else:
-            out['status'] = 'readable'
-            out['fingerprint'] = fingerprint(text)
-        counts = {}
-        for term, comp in TERMS.items():
-            if len(term) < 3 and term not in SHORT_OK:
-                continue
-            n = len(PATTERNS[term].findall(lowered))
-            if n:
-                counts[term] = {'n': n, 'component': comp}
-        out['hits'] = counts
-        for term, _ in sorted(counts.items(), key=lambda kv: -kv[1]['n'])[:4]:
-            pos = PATTERNS[term].search(lowered).start() if PATTERNS[term].search(lowered) else -1
-            if pos >= 0:
-                out['snippets'].append({'term': term,
-                                        'text': text[max(0, pos - 110): pos + 170]})
+        annotate(out, body, clean_text(body))
     except urllib.error.HTTPError as exc:
         out['http'] = exc.code
         out['status'] = 'blocked'
@@ -221,7 +281,8 @@ def build_outputs(results, prev, stamp, date_str, total_active, summaries=None):
         # Never overwrite a curated summary with boilerplate: keep the editorial
         # text and only fall back to a mechanical note for empty/placeholder rows.
         existing = (summaries.get(rid) or '').strip()
-        if existing and not existing.startswith('可读取，正文'):
+        placeholder = ('可读取，正文', '本次访问受阻')
+        if existing and not existing.startswith(placeholder):
             summary = existing
         else:
             summary = (f"可读取，正文 {item['chars']} 字；本次未确认新的 BHS/旅检公告。"
@@ -242,6 +303,17 @@ def main():
     ap.add_argument('--limit', type=int, default=0)
     ap.add_argument('--date', default='')
     ap.add_argument('--workers', type=int, default=8)
+    ap.add_argument('--browser', dest='browser', action='store_true', default=None,
+                    help='retry HTTP-blocked sources in Chromium (default: auto)')
+    ap.add_argument('--no-browser', dest='browser', action='store_false',
+                    help='skip the Chromium fallback pass')
+    ap.add_argument('--browser-workers', type=int, default=4)
+    ap.add_argument('--browser-timeout', type=int, default=30)
+    ap.add_argument('--ids', default='', help='comma-separated resource ids to scan')
+    ap.add_argument('--headed', action='store_true',
+                    help='show the Chromium window (manual CAPTCHA retry)')
+    ap.add_argument('--wait', type=int, default=0,
+                    help='seconds to leave each page open for manual verification')
     args = ap.parse_args()
     date_str = args.date or today_str()
     stamp = datetime.now(TZ).isoformat(timespec='seconds')
@@ -255,6 +327,10 @@ def main():
         'SELECT id,country,section,bhs_scope,priority,title,url,summary FROM resources '
         'WHERE is_active=1 ORDER BY id')]
     total_active = len(rows)
+    if args.ids:
+        wanted = {int(x) for x in args.ids.split(',') if x.strip().isdigit()}
+        rows = [r for r in rows if r['id'] in wanted]
+        print(f'!! ID FILTER: {len(rows)} of {total_active} active sources', flush=True)
     if args.limit:
         rows = rows[:args.limit]
         print(f'!! PARTIAL RUN: {len(rows)} of {total_active} active sources', flush=True)
@@ -263,6 +339,48 @@ def main():
     started = time.time()
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         results = list(pool.map(scan_one, rows))
+
+    # Second pass: only the sources plain HTTP cannot read (JS shells, bot walls,
+    # 403/429/503). One real Chromium reads what the crawler would have read.
+    use_browser = args.browser
+    if use_browser is None:
+        use_browser = browser_fetch is not None
+    todo = [it for it in results if needs_browser(it)]
+    if use_browser and todo and browser_fetch is not None:
+        ready, detail = browser_fetch.available()
+        if ready:
+            print(f'\nbrowser fallback: {len(todo)} blocked sources -> Chromium', flush=True)
+            done = [0]
+
+            def _progress(res):
+                done[0] += 1
+                flag = 'ok  ' if res['ok'] else 'fail'
+                print(f"  [{done[0]}/{len(todo)}] {flag} {res['http']} "
+                      f"{len(res.get('text') or '')} {res['url'][:88]}", flush=True)
+
+            try:
+                rendered = browser_fetch.render_urls(
+                    [it['url'] for it in todo],
+                    concurrency=1 if args.headed else args.browser_workers,
+                    timeout=args.browser_timeout,
+                    headed=args.headed,
+                    wait_ms=args.wait * 1000,
+                    on_result=_progress)
+            except Exception as exc:  # noqa: BLE001
+                print(f'browser fallback failed: {type(exc).__name__}: {exc}', flush=True)
+                rendered = {}
+            recovered = 0
+            for it in todo:
+                res = rendered.get(it['url'])
+                if res and res.get('ok'):
+                    apply_rendered(it, res)
+                    recovered += it['status'] == 'readable'
+            print(f'browser fallback recovered {recovered}/{len(todo)}', flush=True)
+        else:
+            print(f'browser fallback unavailable: {detail}', flush=True)
+    elif use_browser and todo:
+        print('browser fallback skipped: module not importable', flush=True)
+
     for item in results:
         save_snapshot(con, item, stamp)
 
@@ -278,7 +396,7 @@ def main():
     print(f"\nreadable {readable} / blocked {blocked} / elapsed {time.time() - started:.0f}s")
     print(f"candidates for review: {len(cand['candidates'])}")
     print(f"written: daily-{date_str}.json, candidates-{date_str}.json")
-    if args.limit:
+    if args.limit or args.ids:
         print('PARTIAL RUN -- do not import as full-day coverage')
         return 1
     if readable + blocked != total_active:

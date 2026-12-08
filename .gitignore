@@ -230,3 +230,6 @@ daily-*.json
 
 # local review artifacts
 candidates-*.json
+
+# Chromium runtime for the optional browser fallback (never commit)
+.browsers/
