@@ -139,7 +139,21 @@ async def _render_all(urls, concurrency=4, timeout_ms=25000, settle_ms=1200,
                                 on_result(item)
                             return item
                     if wait_ms:
-                        await page.wait_for_timeout(wait_ms)
+                        # Manual verification: poll instead of sleeping a fixed time,
+                        # so the run moves on as soon as the person finishes.
+                        waited = 0
+                        while waited < wait_ms:
+                            await page.wait_for_timeout(1500)
+                            waited += 1500
+                            try:
+                                probe = await page.evaluate(
+                                    "document.body ? document.body.innerText : ''")
+                            except Exception:  # noqa: BLE001
+                                probe = ''
+                            probe = re.sub(r'\s+', ' ', probe or '')
+                            if len(probe) > 400 and not any(
+                                    m in probe.lower() for m in BLOCK_MARKERS):
+                                break
                     else:
                         await page.wait_for_timeout(settle_ms)
                         try:
