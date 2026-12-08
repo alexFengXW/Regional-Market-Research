@@ -8,7 +8,8 @@ import storage
 
 class ImportRules(unittest.TestCase):
     def setUp(self):
-        self.tmp=tempfile.TemporaryDirectory()
+        # Windows may still hold the SQLite WAL handle briefly; cleanup errors are harmless.
+        self.tmp=tempfile.TemporaryDirectory(ignore_cleanup_errors=True)
         self.old_db=storage.DB
         storage.DB=Path(self.tmp.name)/'test.sqlite3'
         storage.init()

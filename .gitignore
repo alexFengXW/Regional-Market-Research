@@ -227,3 +227,6 @@ __marimo__/
 *.sqlite3-wal
 *.sqlite3-shm
 daily-*.json
+
+# local review artifacts
+candidates-*.json

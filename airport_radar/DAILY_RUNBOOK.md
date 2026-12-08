@@ -1,0 +1,155 @@
+# 每日自动化运行手册（BHS / 旅检雷达）
+
+本文件是每日定时任务的**唯一操作说明**。执行定时任务的 agent 没有历史对话记忆，按本文件顺序执行即可。
+
+## 0. 环境与不变项
+
+| 项 | 值 |
+| --- | --- |
+| 本地仓库 | 见定时任务提示词中的仓库路径，分支 `main` |
+| 数据库 | `airport_radar/radar.sqlite3`（唯一现状基准，禁止用 `seed.json` 覆盖） |
+| 远端 | `https://github.com/alexFengXW/Regional-Market-Research.git` |
+| 推送令牌 | 读取 `~/.wpscomate/agent/secrets/github_token`（纯文本，仅令牌本体），**禁止**写入仓库任何文件 |
+| 工作日历 | Asia/Shanghai，`date +%F` 为当日日期 |
+| Python | 3.10+，仅标准库，无需安装依赖 |
+
+## 1. 同步仓库
+
+```bash
+cd <repo>
+git checkout main
+git pull --ff-only origin main
+```
+
+若 `git pull` 因本地改动失败：**停止**，不要 `reset --hard`、不要丢弃任何改动，直接报告冲突文件。
+
+## 2. 全量覆盖扫描（机械层）
+
+```bash
+cd airport_radar
+python daily_sweep.py
+```
+
+产物：
+
+- `daily-YYYY-MM-DD.json`：当日**全部启用资源**各一条 `checks`（`blocked` 或 `unchanged`）。
+- `candidates-YYYY-MM-DD.json`：需人工/AI 复核的候选（正文指纹变化或命中 BHS/旅检关键词）。
+- SQLite `page_snapshots` 表：来源内容指纹，用于次日比对，不覆盖 `resources`。
+
+脚本退出码：`0` 覆盖完整；`1` 用了 `--limit` 的部分运行；`2` 覆盖数不符。**非 0 时不要导入**，先报告。
+
+## 3. 复核候选与定向检索（判断层）
+
+### 3.1 候选复核
+
+读 `candidates-YYYY-MM-DD.json`，逐条判断：
+
+- 优先看 `section=tender` 且关键词落在招标公告标题/编号/截止日附近的条目；
+- 只是导航、页脚、广告、语言切换造成的指纹变化 → 忽略；
+- 机场扩建/航站楼翻新字样但没有行李系统范围 → 不能升级为 BHS 线索，最多记 `monitor`；
+- 聚合站（TendersOnTime、TendersInfo、GlobalTenders、TendersArabia）只作发现入口，**必须**回到采购人原公告核对编号、范围、截止日；回查不到只能写"待核"。
+
+### 3.2 定向检索（补线索）
+
+用检索工具补充以下两类，每天各 1—2 组查询即可，不要重复昨日已入库内容：
+
+1. 12 国机场**扩建/改造/新航站楼/航站楼翻新** 且原始资料写明行李系统（BHS / baggage handling）；
+2. **明确 BHS / 旅检（HBS、EDS、CT、安检通道）招标公告**，含 CPV 34961000/34961100/38581000 或当地采购平台的对应编号。
+
+检索词按国家 + 设备组合，覆盖英文、阿文；只采纳能打开原文、且日期在近 30 天内的条目。
+
+### 3.3 判定门槛（与主 README 一致）
+
+- `explicit`：原始公告/业主报告/一手供应商资料明确写出行李系统范围（规划、历史合同、已截止公告都可以算，但**不等于当前可投**）。
+- `specialized`：BHS 专业厂商或专题资料；单个项目仍须回查采购人。
+- `monitor`：采购门户或机场网站入口，未证实存在 BHS 招标。
+- `context`：经济、局势、战略、历史资料。
+- `excluded`：纯跑道、公路、停车场、无 BHS 披露的土建。
+
+## 4. 写入数据库
+
+### 4.1 覆盖核查结果
+
+```bash
+python app.py import daily-YYYY-MM-DD.json
+```
+
+导入前确认 `checks` 条目数 = 本轮启用资源数（脚本已保证）；输出 JSON 里的 `changed/unchanged/blocked/discovered` 计数要记入当日摘要。
+
+### 4.2 实体线索（仅在确证后）
+
+按 `curated-YYYY-MM-DD.json` 的 `items` 结构写文件，再执行：
+
+```bash
+python app.py curate curated-YYYY-MM-DD.json
+```
+
+字段要点：
+
+- `kind`：`tender_notice` / `portal_update` / `project_contact` / `historical_project` / `lead_opportunity` / `video`；
+- `track`：`bhs` 或 `passenger`；`country` 必须在 12 国 + 跨区域内；
+- `item_key` 稳定唯一（建议 `国家-采购人-编号`），保证重复运行时幂等；
+- `status=open` 的 `tender_notice` **必须**有 `details.official_notice_url` 与 `details.deadline`，且确为采购人原公告；
+- 金额、供应商、联系人只写能核实的原文，缺就留空，不推断。
+
+### 4.3 新增监测来源
+
+只有"能按中东/12 国筛选"的招标入口才可写入 `new_resources`；只出现 BHS 关键词但无法筛国家的页面不入库。
+
+## 5. 重建与校验
+
+```bash
+python app.py rebuild
+python -m unittest discover -s . -p 'test_*.py' -v
+```
+
+`rebuild` 重建五页 HTML。测试失败 → 不提交，报告失败用例。
+
+校验清单：
+
+1. 五个 HTML 均存在且体积合理；
+2. `daily-YYYY-MM-DD.json` 的 `checks` 去重数 = 启用资源数；
+3. 无来源被误标为 `changed`（机械层不会产生 `changed`）；
+4. 开放的 BHS 标数量与公告实际可投状态一致。
+
+## 6. 更新 README 口径
+
+改根 `README.md` 与 `airport_radar/README.md` 中的：当日日期段落（新增一段 200 字以内的当日结论）、启用/归档来源总数、`curated_items` 总数、线索进度（近两年明确 BHS / 目标 200）、开放 BHS 标数量（无则写 0）。
+
+只改数字与当日段落，**不要**重写历史段落，不要删除既有证据说明。
+
+## 7. 提交与推送
+
+```bash
+cd <repo>
+git add -A
+git commit -m "Daily sweep YYYY-MM-DD: <一句话结论>"
+git push https://x-access-token:$(cat ~/.wpscomate/agent/secrets/github_token)@github.com/alexFengXW/Regional-Market-Research.git main
+```
+
+推送后**必须**把远端 URL 还原为无令牌形式，避免令牌写进 `.git/config`：
+
+```bash
+git remote set-url origin https://github.com/alexFengXW/Regional-Market-Research.git
+```
+
+推送失败（非快进）→ 先 `git pull --rebase origin main` 重试一次；仍失败则停止并报告，禁止 `push --force`。
+
+## 8. 交付摘要（写入定时任务对话）
+
+固定五段，中文，不超过 300 字：
+
+1. 覆盖：启用 N 条，可读 a / 受限 b，未尝试 0；
+2. 实质变化：X 条（逐条一句话）；
+3. 新增线索：M 条（国家 + 采购人 + 阶段）；
+4. 开放 BHS / 旅检标：数量，无则写"0，未核实到经原公告证实的开放标"；
+5. 提交：commit 短哈希 + 推送状态。
+
+## 9. 禁止事项
+
+- 禁止用 `seed.json` 或旧 `daily-*.json` 覆盖数据库；
+- 禁止把 `blocked` 写成"无变化"；
+- 禁止把聚合站条目当作已确认招标；
+- 禁止编造金额、截止日、联系人；
+- 禁止 `git push --force`、`git reset --hard`、删除历史文件；
+- 禁止把令牌写入仓库文件、提交信息或日志。

@@ -2185,6 +2185,62 @@
         ],
         "access_note": "聚合网站详情可读；采购文件需在 JONEPS 登录/原站查找。官方历史附件仅作为场景辨析参考，不推断等同于本次采购。"
       }
-    }
-  ]
+    },
+{
+  "kind": "lead_opportunity",
+  "item_key": "lebanon-kleiat-airport-opening-2026",
+  "country": "黎巴嫩",
+  "track": "bhs",
+  "subtype": "机场开航 / BHS 范围待确认",
+  "title": "黎巴嫩克莱亚特机场 12 月开航：追踪航站楼行李与安检系统来源",
+  "status": "monitor",
+  "source_url": "https://www.usnews.com/news/world/articles/2026-11-25/in-lebanon-the-opening-of-a-second-airport-reflects-political-shifts",
+  "published_at": "2026-11-25",
+  "details": {
+    "access_note": "Reuters 报道经 US News 转载可读；机场系统范围未披露，需待运营方或采购公告。",
+    "actionability": "monitor",
+    "airport": "Rene Mouawad Airport (Kleiat / Qlayaat)",
+    "buyer": "黎巴嫩公共工程与交通部；Sky Lounge（四年特许经营，PPP）",
+    "components": [
+      "待核实"
+    ],
+    "evidence_urls": [
+      "https://www.khaleejtimes.com/world/mena/lebanon-plans-to-open-its-second-international-airport-within-months",
+      "https://www.usnews.com/news/world/articles/2026-11-25/in-lebanon-the-opening-of-a-second-airport-reflects-political-shifts"
+    ],
+    "follow_up_action": "跟踪 Sky Lounge 与黎巴嫩民航局的开航前设备采购、行李输送/安检设备来源；只有出现明确行李系统或旅检范围后才升级为 BHS 线索。",
+    "note": "Reuters 2026-11-25 报道该军用机场改建民航，计划 12 月开航，私营方投资 500 万—600 万美元，首个航站楼由机库改建，初期航线为土耳其、埃及、约旦；Khaleej Times 2026-06-06 报道由 Sky Lounge 承接改造，首年约 11.4 万人次。两篇均未披露行李处理系统或旅检设备范围，属机场开航监测线索，不计入已确认 BHS 项目数量。",
+    "project_key": "kleiat-airport-opening-2026",
+    "scope_grade": "monitor"
+  }
+},
+{
+  "kind": "lead_opportunity",
+  "item_key": "syria-qamishli-latakia-reopening-2026",
+  "country": "叙利亚",
+  "track": "bhs",
+  "subtype": "机场复航 / BHS 范围待确认",
+  "title": "叙利亚卡米什利 12 月复航、拉塔基亚 2027 复航：机场修复阶段跟踪",
+  "status": "monitor",
+  "source_url": "https://sana.sy/en/investment/2361215/",
+  "published_at": "2026-11-23",
+  "details": {
+    "access_note": "SANA 官方稿可读；机场系统与设备包件未披露。",
+    "actionability": "monitor",
+    "airport": "Qamishli International Airport；Latakia Airport；Deir Ezzor International Airport",
+    "buyer": "叙利亚民航与航空运输总局（GACAAT）",
+    "components": [
+      "待核实"
+    ],
+    "evidence_urls": [
+      "https://sana.sy/en/investment/2361215/",
+      "https://sana.sy/en/syria/2342426/"
+    ],
+    "follow_up_action": "跟踪民航总局与 ICAO/WFP 的设备升级清单、复航前招标及机场运营方公开信息；出现行李系统或旅检设备范围后转正式线索。",
+    "note": "SANA 2026-11-23 报道 ICAO 与 WFP 签署 105 万美元协议升级叙利亚导航设施，并称卡米什利机场计划 2026 年 12 月复航、拉塔基亚机场 2027 年复航。该协议范围为导航与进近设备，未涉及行李处理系统或旅客安检；属机场修复阶段的监测线索，不计入已确认 BHS 项目。",
+    "project_key": "syria-airport-reopening-2026-2027",
+    "scope_grade": "monitor"
+  }
+}
+]
 }
