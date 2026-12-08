@@ -35,6 +35,9 @@ FONT_BOLD = [r'C:\Windows\Fonts\msyhbd.ttc', r'C:\Windows\Fonts\segoeuib.ttf',
              r'C:\Windows\Fonts\arialbd.ttf']
 FONT_REG = [r'C:\Windows\Fonts\msyh.ttc', r'C:\Windows\Fonts\segoeui.ttf',
             r'C:\Windows\Fonts\arial.ttf']
+ISO = {'叙利亚': 'sy', '黎巴嫩': 'lb', '塞浦路斯': 'cy', '伊拉克': 'iq', '约旦': 'jo',
+       '科威特': 'kw', '沙特阿拉伯': 'sa', '巴林': 'bh', '卡塔尔': 'qa', '阿联酋': 'ae',
+       '阿曼': 'om', '也门': 'ye'}
 
 
 def _get(url, timeout=6):
@@ -54,31 +57,64 @@ def _font(paths, size):
     return ImageFont.load_default()
 
 
+def _upgrade_url(url):
+    """WordPress-style ``-300x200`` thumbnails usually have a full-size sibling."""
+    return re.sub(r'-\d{2,4}x\d{2,4}(?=\.[a-z]{3,4}(?:$|\?))', '', url)
+
+
 def _page_candidates(page_url):
-    """All share-image candidates on the page, best guess first."""
+    """Every plausible lead image on the page, best guess first."""
     try:
         raw, ctype = _get(page_url, timeout=15)
     except Exception:  # noqa: BLE001
         return []
     if 'html' not in ctype and 'xml' not in ctype:
         return []
-    html = raw.decode('utf-8', 'ignore')[:600_000]
+    html = raw.decode('utf-8', 'ignore')[:900_000]
     found = []
+
+    def add(url):
+        if not url:
+            return
+        url = url.strip().replace('&amp;', '&')
+        if url.startswith('//'):
+            url = 'https:' + url
+        elif url.startswith('/'):
+            url = urllib.parse.urljoin(page_url, url)
+        if not url.startswith('http'):
+            return
+        for candidate in (_upgrade_url(url), url):
+            if candidate not in found:
+                found.append(candidate)
+
     for pat in (r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)',
                 r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image',
                 r'<meta[^>]+name=["\']twitter:image(?::src)?["\'][^>]+content=["\']([^"\']+)',
                 r'<link[^>]+rel=["\']image_src["\'][^>]+href=["\']([^"\']+)',
-                r'<link[^>]+rel=["\']apple-touch-icon[^"\']*["\'][^>]+href=["\']([^"\']+)'):
+                r'"image"\s*:\s*\{[^}]*"url"\s*:\s*"([^"]+)"',
+                r'"image"\s*:\s*"([^"]+\.(?:jpg|jpeg|png|webp))"'):
         for m in re.finditer(pat, html, re.I):
-            url = urllib.parse.urljoin(page_url, m.group(1))
-            if url not in found:
-                found.append(url)
+            add(m.group(1))
+
+    for m in re.finditer(r'<img[^>]+>', html, re.I):
+        tag = m.group(0)
+        if re.search(r'(logo|icon|sprite|avatar|placeholder|badge)', tag, re.I):
+            continue
+        for attr in (r'srcset=["\']([^"\']+)', r'data-src=["\']([^"\']+)', r'src=["\']([^"\']+)'):
+            hit = re.search(attr, tag, re.I)
+            if not hit:
+                continue
+            value = hit.group(1).split(',')[0].strip().split(' ')[0]
+            if re.search(r'\.(svg|gif)$', value, re.I):
+                continue
+            add(value)
+            break
+
     parsed = urllib.parse.urlparse(page_url)
     found += [f'{parsed.scheme}://{parsed.netloc}/favicon.ico',
               f'https://icons.duckduckgo.com/ip3/{parsed.netloc}.ico',
               f'https://www.google.com/s2/favicons?domain={parsed.netloc}&sz=128']
-    return found
-
+    return found[:24]
 
 def _logo_like(img) -> bool:
     """Logos sit on a flat background; photos do not. Cheap 8-colour histogram."""
@@ -107,34 +143,98 @@ def _is_tile(name):
         return False
 
 
-def _tile(dest, country, host, name=''):
-    """A deliberately designed placeholder: sharp type beats a blurry screenshot."""
+TONE = {'lead': ((12, 92, 112), (8, 58, 74)),
+        'tender': ((18, 74, 104), (9, 46, 66)),
+        'economy': ((20, 84, 88), (9, 52, 58)),
+        'history': ((26, 88, 96), (12, 60, 66))}
+
+
+def _motif(draw, w, h, kind, tint=(255, 255, 255), shift=0, seed=0):
+    """A small flat illustration of what the card is about, not just type."""
+    a1 = tint + (46,)
+    a2 = tint + (26,)
+    cx, cy = w - 108 + shift, h // 2
+
+    if kind == 'tender':
+        draw.rounded_rectangle([cx - 62, cy - 68, cx + 40, cy + 62], 8, outline=a1, width=3)
+        for i in range(4):
+            y = cy - 40 + i * 20
+            draw.line([(cx - 40, y), (cx + 4 if i < 3 else cx + 18, y)], fill=a2, width=4)
+        draw.ellipse([cx - 4, cy + 4, cx + 52, cy + 60], outline=(180, 185, 5, 150), width=5)
+        draw.ellipse([cx + 12, cy + 20, cx + 36, cy + 44], fill=(180, 185, 5, 90))
+    elif kind == 'economy':
+        base = cy + 62
+        base_h = (46, 78, 62, 104, 88)
+        heights = tuple(max(24, x + ((seed >> (i * 3)) % 5 - 2) * 9) for i, x in enumerate(base_h))
+        for i, hh in enumerate(heights):
+            x = cx - 88 + i * 36
+            draw.rounded_rectangle([x, base - hh, x + 20, base], 4, fill=a2 if i % 2 else a1)
+        pts = [(cx - 88 + i * 36 + 10, base - hh - 16) for i, hh in enumerate(heights)]
+        draw.line(pts, fill=(180, 185, 5, 190), width=4, joint='curve')
+        for x, y in pts:
+            draw.ellipse([x - 4, y - 4, x + 4, y + 4], fill=(180, 185, 5, 220))
+    elif kind == 'history':
+        draw.rounded_rectangle([cx - 92, cy + 26, cx + 84, cy + 52], 13, fill=a2)
+        for i, dx in enumerate((-58, -6, 46)):
+            draw.rounded_rectangle([cx + dx - 20, cy - 32, cx + dx + 20, cy + 26], 7, outline=a1, width=3)
+            draw.line([(cx + dx, cy - 26), (cx + dx, cy + 18)], fill=a2, width=3)
+    else:
+        draw.ellipse([cx - 96, cy - 96, cx + 96, cy + 96], outline=a2, width=2)
+        draw.ellipse([cx - 66, cy - 66, cx + 66, cy + 66], outline=a2, width=2)
+        draw.arc([cx - 92, cy - 92, cx + 92, cy + 92], 205, 335, fill=(180, 185, 5, 170), width=4)
+        draw.line([(cx - 118, cy + 74), (cx + 118, cy + 74)], fill=a1, width=5)
+        draw.rectangle([cx - 26, cy - 34, cx + 22, cy + 74], fill=(9, 40, 54, 210))
+        draw.rectangle([cx - 26, cy - 34, cx + 22, cy - 20], fill=a1)
+        draw.rectangle([cx - 14, cy + 4, cx + 10, cy + 74], fill=a2)
+        draw.line([(cx + 2, cy - 66), (cx + 2, cy - 34)], fill=a1, width=4)
+
+
+def _fit(draw, text, paths, size, max_width, floor=26):
+    while size > floor:
+        font = _font(paths, size)
+        if draw.textlength(text, font=font) <= max_width:
+            return font
+        size -= 3
+    return _font(paths, floor)
+
+
+def _tile(dest, country, host, name='', kind='', seed='', publisher=''):
+    """Designed stand-in: a flat illustration of the subject plus short type."""
     w, h = SIZE
     img = Image.new('RGB', SIZE)
-    draw = ImageDraw.Draw(img)
-    tones = [(12, 92, 112), (16, 74, 104), (26, 82, 88), (10, 66, 84), (22, 88, 96)]
-    base = tones[abs(hash((country or '') + (host or ''))) % len(tones)]
+    draw = ImageDraw.Draw(img, 'RGBA')
+    top, bottom = TONE.get(kind or 'lead', TONE['lead'])
     for y in range(h):
         t = y / h
-        draw.line([(0, y), (w, y)],
-                  fill=(int(base[0] + 5 * t), int(base[1] * (1 - .62 * t)), int(base[2] * (1 - .58 * t))))
-    for i, (cx, cy, r) in enumerate(((w - 70, 54, 96), (w - 150, h - 30, 62))):
-        draw.ellipse([cx - r, cy - r, cx + r, cy + r],
-                     outline=(255, 255, 255, 26) if i == 0 else (255, 255, 255, 16), width=2)
-    draw.rectangle([0, h - 4, w, h], fill=(180, 185, 5))
-    title = (country or '待定')[:12]
-    f_big = _font(FONT_BOLD, 62)
-    f_small = _font(FONT_REG, 21)
-    draw.text((42, h // 2 - 34), title, font=f_big, fill=(255, 255, 255))
-    label = re.sub(r'^(www|careers|jobs)\.', '', host or '')[:34]
-    if label:
-        draw.text((44, h // 2 + 42), label, font=f_small, fill=(206, 232, 236))
+        draw.line([(0, y), (w, y)], fill=(int(top[0] + (bottom[0] - top[0]) * t),
+                                          int(top[1] + (bottom[1] - top[1]) * t),
+                                          int(top[2] + (bottom[2] - top[2]) * t)))
+    digest = hashlib.sha1(str(seed).encode()).hexdigest()
+    _motif(draw, w, h, kind or 'lead', shift=int(digest[:2], 16) % 34 - 17,
+           seed=int(digest[2:8], 16))
+
+    label = (country or '待定').strip()
+    flag = THUMB_DIR / 'flags' / (ISO.get(label, '') + '.png')
+    if ISO.get(label) and flag.exists():
+        try:
+            chip = Image.open(flag).convert('RGB').resize((44, 30), Image.LANCZOS)
+            img.paste(chip, (60, 54))
+            draw.rectangle([59, 53, 104, 85], outline=(255, 255, 255, 90), width=1)
+        except Exception:  # noqa: BLE001
+            pass
+    draw.rectangle([40, 104, 46, 176], fill=(180, 185, 5))
+    font = _fit(draw, label, FONT_BOLD, 54, 300)
+    draw.text((62, 108), label, font=font, fill=(255, 255, 255))
+    host_label = publisher or ''
+    if not host_label:
+        host_label = re.sub(r'^(www|careers|jobs)\.', '', host or '')[:26]
+    if host_label:
+        draw.text((62, 176), host_label[:30], font=_font(FONT_REG, 19), fill=(198, 226, 231))
     dest.parent.mkdir(parents=True, exist_ok=True)
-    img.save(dest, 'JPEG', quality=86, optimize=True)
+    img.save(dest, 'JPEG', quality=88, optimize=True)
     if name:
         _mark_tile(name)
     return True
-
 
 def _cover(raw, dest):
     try:
@@ -155,7 +255,7 @@ def _cover(raw, dest):
     return True
 
 
-def thumb_for(key, page_url, country=''):
+def thumb_for(key, page_url, country='', kind='', publisher=''):
     if not page_url:
         return None
     name = hashlib.sha1(key.encode('utf-8')).hexdigest()[:12] + '.jpg'
@@ -179,10 +279,10 @@ def thumb_for(key, page_url, country=''):
             continue
         if _cover(raw, dest):
             return f'thumbs/{name}'
-    return f'thumbs/{name}' if _tile(dest, country, host, name) else None
+    return f'thumbs/{name}' if _tile(dest, country, host, name, kind, key, publisher) else None
 
 
-def attach(items, workers=8, budget=25):
+def attach(items, workers=8, budget=None):
     """Fill item['thumb'] in place, but never let image fetching stall a rebuild.
 
     With 40+ cards a slow publisher would otherwise block the daily run for
@@ -194,7 +294,8 @@ def attach(items, workers=8, budget=25):
         try:
             it['thumb'] = thumb_for(it.get('key') or it.get('title', ''),
                                     it.get('image_source') or it.get('url'),
-                                    it.get('country') or '')
+                                    it.get('country') or '', it.get('accent') or '',
+                                    it.get('publisher') or '')
             it['thumb_tile'] = bool(it['thumb']) and _is_tile(it['thumb'].split('/')[-1])
         except Exception:  # noqa: BLE001
             it['thumb'] = None
@@ -203,6 +304,7 @@ def attach(items, workers=8, budget=25):
 
     if not items:
         return items
+    budget = budget or float(os.environ.get('THUMB_BUDGET', '25'))
     done = set()
     with ThreadPoolExecutor(max_workers=workers) as pool:
         futures = {pool.submit(work, it): it for it in items}
@@ -215,6 +317,6 @@ def attach(items, workers=8, budget=25):
         if id(it) not in done:
             name = hashlib.sha1((it.get('key') or it.get('title', '')).encode('utf-8')).hexdigest()[:12] + '.jpg'
             host = urllib.parse.urlparse(it.get('image_source') or it.get('url') or '').netloc
-            it['thumb'] = f'thumbs/{name}' if _tile(THUMB_DIR / name, it.get('country') or '', host, name) else None
+            it['thumb'] = f'thumbs/{name}' if _tile(THUMB_DIR / name, it.get('country') or '', host, name, it.get('accent') or '', it.get('key') or '', it.get('publisher') or '') else None
             it['thumb_tile'] = True
     return items

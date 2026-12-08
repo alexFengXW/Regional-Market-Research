@@ -60,12 +60,29 @@ def region_bar_html():
     return ''.join(out)
 
 
+def attach_all_thumbs(state):
+    """Every page rail needs art, not just the home feed."""
+    buckets = [state.get('today_feed') or []]
+    buckets += [v for v in (state.get('feeds') or { }).values() if v]
+    known = { }
+    import thumbs
+    for bucket in buckets:
+        fresh = [x for x in bucket if x.get('key') not in known]
+        if fresh:
+            thumbs.attach(fresh)
+        for x in bucket:
+            hit = known.get(x.get('key'))
+            if hit:
+                x['thumb'], x['thumb_tile'] = hit
+            else:
+                known[x.get('key')] = (x.get('thumb'), x.get('thumb_tile'))
+
 def build_static():
     import base64
     state=storage.state()
     try:
         import thumbs
-        thumbs.attach(state.get('today_feed') or [])
+        attach_all_thumbs(state)
     except Exception:  # noqa: BLE001
         for item in state.get('today_feed') or []:
             item.setdefault('thumb', None)

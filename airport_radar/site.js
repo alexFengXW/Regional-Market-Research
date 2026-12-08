@@ -5,7 +5,7 @@ const COUNTRIES = ['叙利亚','黎巴嫩','塞浦路斯','伊拉克','约旦','
 const BHS_PARTS = ['值机托运/自助托运','行李输送','分拣/转运','到达提取','安检/HBS/EDS','BRS/追踪','控制/集成','维保/升级'];
 const PASSENGER_PARTS = ['安检区改造','随身行李 CT','安检机采购','安检门 / 人身检查','爆炸物痕量 / 液体检测','检查区升级','到达行李检查','安检系统集成','生物识别通行'];
 const STAGE = {tracking:'持续跟进',planning:'规划中',awarded:'已授标',closed:'已截止',cancelled:'已取消',candidate:'聚合站线索 · 原站待核',open:'开放中',portal:'采购入口',source:'动态来源',background:'背景资料',monitor:'范围待核',delivered:'已交付',renewed:'维保续约',unknown:'待核实',outside_scope:'非目标标',verified:'可触达',project_showcase:'项目落地展示',project_interview:'项目访谈',product_demo:'设备演示'};
-const TOPICS = [['all','全部资料'],['经济','经济统计'],['局势','政治局势'],['战略','发展战略'],['历史','历史资料'],['概况','国别概况']];
+const TOPICS = [['news','今日要闻'],['all','观察入口'],['经济','经济统计'],['局势','政治局势'],['战略','发展战略'],['历史','历史资料'],['概况','国别概况']];
 const esc = x => String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const REPORTED = (window.__SNAPSHOT__ && window.__SNAPSHOT__.reports && window.__SNAPSHOT__.reports.open_urls) || {};
 const reported = url => REPORTED[url] || 0;
@@ -27,7 +27,7 @@ const ACCESS_LABEL = {list:'公开列表可读',partial:'仅入口 / 部分',blo
 const bhsComponents = r => {try{return JSON.parse(r.bhs_components||'[]')}catch{return []}};
 const thirdParty = r => /聚合|第三方/.test(r.source_type)||/tendersinfo|tendersontime|globaltenders|instantmarkets|tendersarabia|protenders/.test(r.url);
 const international = r => r.source_type==='国际机构';
-let track='bhs',view=page==='tenders'?'notices':page==='leads'?'projects':page==='economy'?'all':'projects',subtype='';
+let track='bhs',view=page==='tenders'?'notices':page==='leads'?'projects':page==='economy'?'news':'projects',subtype='';
 function metric(label,value,accent=false){return `<div class="metric ${accent?'accent':''}"><small>${esc(label)}</small><strong>${esc(value)}</strong></div>`}
 function bhsProjectSignals(){
  const current=new Set(['planning','tracking','awarded','open','renewed','delivered','monitor']);
@@ -78,7 +78,8 @@ function pageRows(){return data.resources.filter(r=>r.section===({leads:'lead',t
 function renderCountries(){
  const grid=$('country-grid');if(!['economy','history'].includes(page)){grid.hidden=true;return}
  grid.hidden=false;const selected=$('country').value;
- grid.innerHTML=COUNTRIES.map(c=>{const n=page==='history'?items('historical_project').filter(x=>x.country===c&&x.track===track).length:pageRows().filter(x=>x.country===c).length;return `<button class="country-tile ${selected===c?'active':''}" data-country="${esc(c)}"><strong>${esc(c)}</strong><span>${n?`${n} 条有证据资料`:page==='history'?'装机证据待补':'暂无国别资料'}</span></button>`}).join('');
+ const iso=name=>((data.countries||[]).find(c=>c.name_zh===name)|| { }).iso||'';
+ grid.innerHTML=COUNTRIES.map(c=>{const n=page==='history'?items('historical_project').filter(x=>x.country===c&&x.track===track).length:pageRows().filter(x=>x.country===c).length;const flag=iso(c)?`<img loading="lazy" src="thumbs/flags/${esc(iso(c))}.png" alt="">`:'';return `<button class="country-tile ${selected===c?'active':''}" data-country="${esc(c)}">${flag}<strong>${esc(c)}</strong><span class="n">${n||'—'}</span></button>`}).join('');
  grid.querySelectorAll('button').forEach(b=>b.onclick=()=>{$('country').value=b.dataset.country;renderBody()});
 }
 function renderTracks(){
@@ -103,8 +104,8 @@ function renderSubtypes(){
 }
 function options(el,choices){const old=el.value;el.innerHTML=choices.map(([a,b])=>`<option value="${esc(a)}">${esc(b)}</option>`).join('');if(choices.some(x=>x[0]===old))el.value=old}
 function renderFilters(){
- const title={leads:'可跟进项目',tenders:view==='notices'?'公开公告 · 截止状态':'招标网站目录',history:'已落地项目与历史授标',economy:'国家观察入口'};
- const sub={leads:'按方向与设备细分查找近两年项目；卡片显示公开业主联系渠道和下一步动作。',tenders:view==='notices'?'第三方聚合公告标出国家、发布日期、截止日和原站复核结果。':'按公开列表可读性、国家和平台筛选；每个入口显示本轮访问结果。',history:'供应商、总包、合同金额与备件字段按证据填写。',economy:'选择国家和主题，按原站日期判断时效。'};
+ const title={leads:'可跟进项目',tenders:view==='notices'?'公开公告 · 截止状态':'招标网站目录',history:'已落地项目与历史授标',economy:view==='news'?'区域要闻 · 按国查看':view==='all'?'要闻与观察入口':'国家观察入口'};
+ const sub={leads:'按方向与设备细分查找近两年项目；卡片显示公开业主联系渠道和下一步动作。',tenders:view==='notices'?'第三方聚合公告标出国家、发布日期、截止日和原站复核结果。':'按公开列表可读性、国家和平台筛选；每个入口显示本轮访问结果。',history:'供应商、总包、合同金额与备件字段按证据填写。',economy:view==='news'?'每条附原站配图，点标题看原文；跨国事件标「跨国动态」。':'统计机构与官方入口，按可读性与主题筛选。'};
  $('work-title').textContent=title[page];$('work-subtitle').textContent=sub[page];
  const stageChoices=page==='leads'&&view==='projects'?[['','全部阶段'],['tracking','持续跟进'],['planning','规划中'],['awarded','已授标'],['monitor','范围待核']]:page==='tenders'&&view==='notices'?[['','全部状态'],['open','开放中'],['closed','已截止'],['cancelled','已取消'],['candidate','聚合站待核']]:page==='tenders'?[['','全部访问状态'],['list','公开列表可读'],['partial','仅入口 / 部分'],['blocked','本轮受限']]:[['','全部阶段']];
  options($('stage-filter'),stageChoices);$('stage-filter').hidden=stageChoices.length===1;
@@ -113,7 +114,7 @@ function renderFilters(){
  options($('source-filter'),sourceChoices);$('source-filter').hidden=sourceChoices.length===1;
  $('date-filter').hidden=!(page==='leads'&&view==='projects'||page==='tenders'&&view==='notices');
  $('sort').hidden=page==='history';
- $('search').placeholder=page==='economy'?'国家、经济指标、局势关键词':page==='history'?'机场、供应商、部件':'机场、项目、采购人或网站';
+ $('search').placeholder=page==='economy'?'国家、事件、局势关键词':page==='history'?'机场、供应商、部件':'机场、项目、采购人或网站';
  $('list-hint').textContent=page==='tenders'&&view!=='notices'?'入口可读性是本轮快照，不等于已核实开放 BHS 标':page==='history'?'空白字段表示无可靠项目证据':page==='leads'?'监测入口不等于已确认 BHS 包件':'聚合站线索须回查原站';
 }
 function matches(item,keys){const term=$('search').value.trim().toLowerCase(),country=$('country').value,stage=$('stage-filter').value;
@@ -133,7 +134,14 @@ function card(r){
 function curatedCard(x){
  const d=x.details;const contactsFor=(d.contact_keys||[]).map(k=>items('project_contact').find(v=>v.item_key===k)).filter(Boolean);
  const contactLinks=contactsFor.map(c=>`${link(c.details.contact_url,c.details.organisation)}${c.details.email?` · <a href="mailto:${esc(c.details.email)}">${esc(c.details.email)}</a>`:''}${c.details.phone?` · <a href="tel:${esc(c.details.phone.replace(/[^+\d]/g,''))}">${esc(c.details.phone)}</a>`:''}`).join(' · ');
- return `<article class="card ${isToday(x.published_at)?'updated':''} ${TODAY_KEYS.has(x.item_key)?'today':''}"><div class="tag-row"><span class="tag">${esc(x.country)}</span><span class="tag">${track==='passenger'?'旅检':'BHS'}</span><span class="tag">${esc(x.subtype)}</span><span class="tag stage ${esc(x.effective_status||x.status)}">${esc(STAGE[x.effective_status||x.status]||x.effective_status||x.status)}</span>${isToday(x.published_at)?'<span class="tag change">原站今日发布</span>':''}${x.stale?`<span class="tag warn">证据 ${Math.round((x.evidence_age_days||0)/30)} 个月未更新</span>`:''}</div><h3>${link(x.source_url,x.title)}</h3><p class="summary">${esc(d.note)}</p>${contactLinks?`<div class="contact-line">公开触达：${contactLinks}</div>`:''}<div class="card-foot"><span>原站 ${esc(date(x.published_at))}</span>${x.kind==='tender_notice'?`<span>截止 ${esc(date(d.deadline))}</span>`:`<span>入库观察 ${esc(date(x.observed_at))}</span>`}<button data-detail="c:${esc(x.item_key)}">查看证据</button>${reportBtn('c:'+x.item_key,x.source_url)}</div></article>`;
+ const flagIso=((data.countries||[]).find(c=>c.name_zh===x.country)||{ }).iso;
+ const clean=v=>esc(String(v||'').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim());
+ const thumb=x.kind==='country_news'&&flagIso
+  ? `<div class="card-thumb flag"><img loading="lazy" src="thumbs/flags/${esc(flagIso)}.png" alt="${esc(x.country)}国旗"></div>`
+  : x.thumb?`<div class="card-thumb"><img loading="lazy" src="${esc(x.thumb)}" alt="${esc(x.country)} 配图" onerror="this.parentNode.style.display='none'"></div>`:'';
+ return `<article class="card ${isToday(x.published_at)?'updated':''} ${TODAY_KEYS.has(x.item_key)?'today':''}">${thumb}<div class="tag-row">${x.kind==='country_news'
+  ? `<span class="tag">${esc(x.country)}</span><span class="tag">国别要闻</span>${d.cross_border?'<span class="tag change">跨国动态</span>':''}`
+  : `<span class="tag">${esc(x.country)}</span><span class="tag">${track==='passenger'?'旅检':'BHS'}</span><span class="tag">${esc(x.subtype)}</span><span class="tag stage ${esc(x.effective_status||x.status)}">${esc(STAGE[x.effective_status||x.status]||x.effective_status||x.status)}</span>`}${isToday(x.published_at)?'<span class="tag change">原站今日发布</span>':''}${x.stale?`<span class="tag warn">证据 ${Math.round((x.evidence_age_days||0)/30)} 个月未更新</span>`:''}</div><h3>${link(x.source_url,x.title)}</h3><p class="summary">${clean(d.note)}</p>${contactLinks?`<div class="contact-line">公开触达：${contactLinks}</div>`:''}<div class="card-foot"><span>原站 ${esc(date(x.published_at))}</span>${x.kind==='tender_notice'?`<span>截止 ${esc(date(d.deadline))}</span>`:`<span>入库观察 ${esc(date(x.observed_at))}</span>`}<button data-detail="c:${esc(x.item_key)}">查看证据</button>${reportBtn('c:'+x.item_key,x.source_url)}</div></article>`;
 }
 function viewMatch(r){
  if(page==='leads')return view==='projects'?r.bhs_scope==='explicit':view==='specialists'?r.bhs_scope==='specialized':r.bhs_scope==='monitor';
@@ -149,7 +157,9 @@ function renderCards(){
  }else if(page==='tenders'){
   if(view==='notices')rows=items('tender_notice').filter(x=>x.track===track&&passesDateFilter(x)).map(x=>({type:'curated',item:x}));
   else rows=pageRows().filter(r=>r.bhs_scope!=='explicit'&&viewMatch(r)).map(r=>({type:'resource',item:r}));
- }else rows=pageRows().filter(viewMatch).map(r=>({type:'resource',item:r}));
+ }else if(page==='economy'&&view==='news')rows=items('country_news').filter(passesDateFilter).map(x=>({type:'curated',item:x}));
+ else if(page==='economy'&&view==='all')rows=[...items('country_news').filter(passesDateFilter).map(x=>({type:'curated',item:x})),...pageRows().filter(viewMatch).map(r=>({type:'resource',item:r}))];
+ else rows=pageRows().filter(viewMatch).map(r=>({type:'resource',item:r}));
  const source=$('source-filter').value;
  rows=rows.filter(({item:x,type})=>{
   if(source&&type==='resource'&&new URL(x.url).hostname.replace(/^www\./,'')!==source)return false;
@@ -160,7 +170,7 @@ function renderCards(){
  else if($('sort').value==='checked')rows.sort((a,b)=>(b.item.checked_at||b.item.observed_at||'').localeCompare(a.item.checked_at||a.item.observed_at||''));
  else rows.sort((a,b)=>page==='tenders'&&view!=='notices'?({list:0,partial:1,blocked:2}[tenderAccess(a.item.id)?.status]??3)-({list:0,partial:1,blocked:2}[tenderAccess(b.item.id)?.status]??3):Number(isToday(b.item.last_change_at))-Number(isToday(a.item.last_change_at))||({tracking:0,planning:1,monitor:2,open:0,closed:3,awarded:4,portal:5}[a.item.stage||a.item.status]??5)-({tracking:0,planning:1,monitor:2,open:0,closed:3,awarded:4,portal:5}[b.item.stage||b.item.status]??5)||(b.item.source_published_at||b.item.published_at||'').localeCompare(a.item.source_published_at||a.item.published_at||''));
  $('results').textContent=`匹配 ${rows.length} 条`;
- $('cards').hidden=false;$('history-cards').hidden=true;
+ $('cards').hidden=false;$('history-cards').hidden=true;$('cards').classList.toggle('econ',page==='economy');
  $('cards').innerHTML=rows.length?rows.map(({item,type})=>type==='resource'?card(item):curatedCard(item)).join(''):'<div class="no-results">当前筛选下没有经证据支持的条目；可切换方向或查看全部网站入口。</div>';
  bindDetails($('cards'));
 }
@@ -237,18 +247,42 @@ document.addEventListener('DOMContentLoaded',()=>{
  flushQueue();
 });
 function levelClass(l){const t=String(l||'');return /高/.test(t)?'high':/局部|中/.test(t)?'mid':''}
+function renderEconBand(){
+ const band=$('econ-band');if(!band)return;
+ band.hidden=page!=='economy';if(page!=='economy')return;
+ const cs=(data.countries||[]).filter(c=>c.metrics);
+ const gdp=cs.reduce((a,c)=>a+(c.metrics.gdp_bn||0),0);
+ const gs=cs.map(c=>c.metrics.growth).filter(v=>v!=null);
+ const gavg=gs.length?gs.reduce((a,b)=>a+b,0)/gs.length:null;
+ const risk=cs.filter(c=>c.metrics.risk==='high').length;
+ $('k-count').textContent=cs.length;
+ $('k-gdp').textContent=(gdp/1000).toFixed(2);
+ $('k-growth').textContent=(gavg==null?'–':(gavg>0?'+':'')+gavg.toFixed(1)+'%');
+ $('k-risk').textContent=risk;
+ const max=Math.max(...cs.map(c=>c.metrics.gdp_bn||0),1);
+ $('gdp-bars').innerHTML=cs.slice().sort((a,b)=>(b.metrics.gdp_bn||0)-(a.metrics.gdp_bn||0)).map(c=>{
+  const v=c.metrics.gdp_bn||0;
+  return `<div class="gbar ${esc(c.metrics.risk)}"><span class="nm">${esc(c.name_zh)}</span><span class="track"><i style="width:${Math.max(2,Math.round(v/max*100))}%"></i></span><b>${v>=1000?(v/1000).toFixed(1)+'k':Math.round(v)}</b></div>`;
+ }).join('');
+}
 function renderCountryProfiles(){
  const box=$('country-profiles');if(!box)return;
  box.hidden=page!=='economy';
  if(page!=='economy')return;
- const trim=v=>String(v||'待核实').split(/[；;]/)[0].replace(/（[^）]*）/g,'').replace(/（.*$/,'').trim();
+ const RISK={high:'高风险',mid:'局部风险',low:'总体稳定'};
+ const num=(v,d=1)=>v==null?'–':(Math.round(v*Math.pow(10,d))/Math.pow(10,d)).toLocaleString('en-US');
+ const cap=v=>String(v||'').split(/[（(]/)[0].trim();
  $('country-cards').innerHTML=(data.countries||[]).map(function(c){
-  const gdp=trim(c.gdp_usd_bn), pop=trim(c.population);
-  return '<a class="country-card" href="country-'+esc(c.iso)+'.html">'
-   +'<b>'+esc(c.name_zh)+'</b>'
-   +'<small>'+esc(c.name_en||'')+' · 首都 '+esc(c.capital||'待核实')+'</small>'
-   +'<i>GDP '+esc(gdp)+'<br>人口 '+esc(pop)+'</i>'
-   +'<span class="lvl '+levelClass(c.security_level)+'">'+esc(c.security_level||'待核实')+'</span></a>';
+  const m=c.metrics||{},g=m.growth;
+  return '<a class="ccard" href="country-'+esc(c.iso)+'.html">'
+   +'<div class="ccard-top"><img loading="lazy" src="thumbs/flags/'+esc(c.iso)+'.png" alt="'+esc(c.name_zh)+'国旗">'
+   +'<div><b>'+esc(c.name_zh)+'</b><small>'+esc(c.name_en||'')+' · '+esc(cap(c.capital)||'待核实')+'</small></div></div>'
+   +'<div class="ccard-nums">'
+   +'<div><small>GDP</small><b>'+num(m.gdp_bn,0)+'</b><i>十亿美元</i></div>'
+   +'<div><small>人均</small><b>'+num(m.gdp_pc?m.gdp_pc/1000:null,1)+'</b><i>万美元</i></div>'
+   +'<div><small>增速</small><b class="'+(g==null?'':g>=0?'up':'down')+'">'+(g==null?'–':(g>0?'+':'')+g.toFixed(1))+'</b><i>%</i></div>'
+   +'</div>'
+   +'<div class="ccard-foot"><span class="risk '+esc(m.risk||'')+'">'+esc(RISK[m.risk]||c.security_level||'待核实')+'</span><span>国别专页 →</span></div></a>';
  }).join('');
 }
 function renderBody(){renderTracks();renderTabs();renderSubtypes();renderFilters();renderCountries();renderVideo();renderCards()}
@@ -261,7 +295,7 @@ function setup(){
   ['search','country','stage-filter','source-filter','date-filter','sort'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',()=>{if(id==='country')renderCountries();renderCards()}));
  }
  $('close-detail').onclick=()=>$('detail').close();$('detail').onclick=e=>{if(e.target===$('detail'))$('detail').close()};
- renderMetrics();renderNotice();renderSpotlight();renderCountryProfiles();renderFeed();if(page==='home')renderVideo();else renderBody();
+ renderMetrics();renderNotice();renderEconBand();renderSpotlight();renderCountryProfiles();renderFeed();if(page==='home')renderVideo();else renderBody();
 }
 setup();
 if(location.protocol!=='file:')fetch('/api/state',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(x=>{if(!x)return;Object.assign(data,x);setup()}).catch(()=>{});

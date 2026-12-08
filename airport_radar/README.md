@@ -60,6 +60,7 @@ python app.py serve --port 8765
 访问 `http://127.0.0.1:8765/`、`/leads.html`、`/tenders.html`、`/history.html`、`/economy.html` 和 `/admin.html`。后台可新增、编辑来源，导入每日核查 JSON，以及导入 `curated-2026-12-08.json` 结构的公告、触达、历史项目和视频线索。招标入口可读性单独使用 `audit-tenders` 命令导入。按 `item_key` 幂等更新，`python app.py curate curated-2026-12-08.json` 可从命令行导入；每次写入重建五页。服务只监听 `127.0.0.1`。
 
 ## 数据口径
+- 经济页结构：区域概览 → 今日要闻 → 国别卡（国旗 / GDP / 人均 / 增速 / 风险）→ 国家观察入口；每条要闻带原站配图或本地示意图。
 
 `section` 表示前台页面：`lead`、`tender`、`economy`、`hidden`。`stage` 表示进度，例如 `tracking`、`planning`、`open`、`closed`、`awarded`、`portal`。`bhs_scope` 是独立的证据强度：
 

@@ -169,7 +169,8 @@ def _feed_item(x, accent, label, cta, note=None):
             'url': d.get('official_notice_url') or x.get('source_url') or '',
             'image_source': x.get('source_url') or d.get('official_notice_url') or '',
             'cta': cta, 'date': (x.get('published_at') or x.get('observed_at') or '')[:10],
-            'label': label, 'status': x.get('status') or ''}
+            'label': label, 'status': x.get('status') or '',
+            'publisher': d.get('publisher') or ''}
 
 
 BHS_FEED_RE = re.compile(
@@ -313,6 +314,16 @@ def today_feed(con, scope='home', limit=None):
 def records(con, sql, args=()):
     return [dict(r) for r in con.execute(sql,args).fetchall()]
 
+THUMB_DIR = Path(__file__).resolve().parent / 'thumbs'
+
+def cached_thumb(key):
+    """Reuse a thumbnail already fetched for the rail; never fetch during rebuild."""
+    try:
+        name = hashlib.sha1(str(key).encode('utf-8')).hexdigest()[:12] + '.jpg'
+    except Exception:  # noqa: BLE001
+        return None
+    return f'thumbs/{name}' if (THUMB_DIR / name).exists() else None
+
 def state(include_archived=False):
     init()
     with db() as con:
@@ -328,6 +339,7 @@ def state(include_archived=False):
             item['details']=json.loads(item.pop('details_json'))
             item['effective_status'],item['status_note']=effective_status(item)
             item['evidence_age_days'],item['stale']=evidence_age(item)
+            item['thumb']=cached_thumb(item['item_key'])
         tender_access = records(con,'''SELECT a.* FROM tender_access a JOIN resources r ON r.id=a.resource_id
                                        WHERE r.is_active=1 AND r.section='tender' ORDER BY a.resource_id''')
     return {'resources':resources,'events_today':events,'runs':runs,
@@ -568,6 +580,39 @@ def upsert_country(profile):
     return iso
 
 
+_NUM = re.compile(r'[-+]?\d[\d,]*\.?\d*')
+_UNIT = re.compile(r'([\d,.]+)\s*(万亿美元|亿美元|十亿美元|万美元|美元|亿|万)')
+_PCT = re.compile(r'([-+]?\d+(?:\.\d+)?)\s*%')
+_FACTOR = {'万亿美元': 1000.0, '亿美元': 0.1, '十亿美元': 1.0,
+           '万美元': 10000.0, '美元': 1.0, '亿': 100000000.0, '万': 10000.0}
+
+def _scaled(text, allowed):
+    """First number with the unit that immediately follows it, normalised."""
+    for m in _UNIT.finditer(str(text or '')):
+        unit = m.group(2)
+        if unit not in allowed:
+            continue
+        try:
+            val = float(m.group(1).replace(',', ''))
+        except ValueError:
+            continue
+        return round(val * _FACTOR[unit], 3)
+    return None
+
+def country_metrics(data):
+    """Numbers the page can draw with; raw Chinese strings stay untouched."""
+    level = str(data.get('security_level') or '')
+    risk = 'high' if '高' in level else 'mid' if ('局部' in level or '中' in level) else 'low'
+    pct = _PCT.search(str(data.get('gdp_growth') or ''))
+    return {
+        'gdp_bn': _scaled(data.get('gdp_usd_bn'), {'万亿美元', '亿美元', '十亿美元'}),
+        'gdp_pc': _scaled(data.get('gdp_per_capita_usd'), {'万美元', '美元'}),
+        'pop': _scaled(data.get('population'), {'亿', '万'}),
+        'growth': float(pct.group(1)) if pct else None,
+        'risk': risk,
+    }
+
+
 def country_profiles():
     init()
     with db() as con:
@@ -577,6 +622,7 @@ def country_profiles():
         data = json.loads(row['payload'])
         data['iso'] = row['iso']
         data['updated_at'] = row['updated_at']
+        data['metrics'] = country_metrics(data)
         out.append(data)
     return out
 
