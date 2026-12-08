@@ -62,7 +62,7 @@ function renderNotice(){
 function spotCard(f){
  const ph=esc(String(f.country||'·').slice(0,2));
  const img=f.thumb?`<img loading="lazy" src="${esc(f.thumb)}" alt="${esc(f.country)} 来源配图" onerror="this.style.display='none'">`:`<span class="ph">${ph}</span>`;
- return `<article class="spot ${esc(f.accent||'news')}"><div class="spot-img">${img}<span class="country-chip">${esc(f.country)}</span></div><div class="spot-body"><span class="eyetag">${esc(f.label)}</span><h3>${esc(f.title)}</h3><p>${esc(f.note)}</p><div class="spot-foot">${link(f.url,f.cta)}${reportBtn(f.key,f.url)}</div></div></article>`;
+ return `<article class="spot ${esc(f.accent||'news')}"><div class="spot-img">${img}${f.thumb_tile?'':`<span class="country-chip">${esc(f.country)}</span>`}</div><div class="spot-body"><span class="eyetag">${esc(f.label)}</span><h3>${esc(f.title)}</h3><p>${esc(f.note)}</p><div class="spot-foot">${link(f.url,f.cta)}${reportBtn(f.key,f.url)}</div></div></article>`;
 }
 const TODAY_KEYS=new Set((data.today_feed||[]).map(f=>f.key));
 function renderSpotlight(){

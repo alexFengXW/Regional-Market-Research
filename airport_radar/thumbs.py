@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import hashlib
 import io
+import json
 import os
 import re
 import urllib.parse
@@ -27,6 +28,7 @@ THUMB_DIR = ROOT / 'thumbs'
 UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36')
 SIZE = (640, 360)
+MANIFEST = ROOT / 'thumbs' / 'kinds.json'
 MAX_BYTES = 4_000_000
 SHARP_WIDTH = 470          # below this a photo looks soft once cropped to the card
 FONT_BOLD = [r'C:\Windows\Fonts\msyhbd.ttc', r'C:\Windows\Fonts\segoeuib.ttf',
@@ -88,7 +90,24 @@ def _logo_like(img) -> bool:
         return False
 
 
-def _tile(dest, country, host):
+def _mark_tile(name):
+    try:
+        data = json.loads(MANIFEST.read_text(encoding='utf-8')) if MANIFEST.exists() else {}
+    except Exception:  # noqa: BLE001
+        data = {}
+    data[name] = 'tile'
+    MANIFEST.parent.mkdir(parents=True, exist_ok=True)
+    MANIFEST.write_text(json.dumps(data), encoding='utf-8')
+
+
+def _is_tile(name):
+    try:
+        return json.loads(MANIFEST.read_text(encoding='utf-8')).get(name) == 'tile'
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def _tile(dest, country, host, name=''):
     """A deliberately designed placeholder: sharp type beats a blurry screenshot."""
     w, h = SIZE
     img = Image.new('RGB', SIZE)
@@ -112,6 +131,8 @@ def _tile(dest, country, host):
         draw.text((44, h // 2 + 42), label, font=f_small, fill=(206, 232, 236))
     dest.parent.mkdir(parents=True, exist_ok=True)
     img.save(dest, 'JPEG', quality=86, optimize=True)
+    if name:
+        _mark_tile(name)
     return True
 
 
@@ -158,7 +179,7 @@ def thumb_for(key, page_url, country=''):
             continue
         if _cover(raw, dest):
             return f'thumbs/{name}'
-    return f'thumbs/{name}' if _tile(dest, country, host) else None
+    return f'thumbs/{name}' if _tile(dest, country, host, name) else None
 
 
 def attach(items, workers=6):
@@ -168,8 +189,10 @@ def attach(items, workers=6):
             it['thumb'] = thumb_for(it.get('key') or it.get('title', ''),
                                     it.get('image_source') or it.get('url'),
                                     it.get('country') or '')
+            it['thumb_tile'] = bool(it['thumb']) and _is_tile(it['thumb'].split('/')[-1])
         except Exception:  # noqa: BLE001
             it['thumb'] = None
+            it['thumb_tile'] = False
         return it
     with ThreadPoolExecutor(max_workers=workers) as pool:
         return list(pool.map(work, items))
