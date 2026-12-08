@@ -123,6 +123,9 @@ class Handler(BaseHTTPRequestHandler):
             try: rid=int(parse_qs(parsed.query)['resource_id'][0])
             except (KeyError,ValueError,IndexError): return self.respond(400,{'error':'资源ID无效'})
             return self.respond(200,{'events':storage.history(rid)})
+        if path=='/api/reports':
+            if not self.authorized(): return
+            return self.respond(200, {'summary':storage.report_summary(),'open':storage.open_reports()})
         if path=='/api/export':
             if not self.authorized(): return
             raw=json.dumps(storage.state(include_archived=True),ensure_ascii=False,indent=2).encode('utf-8')
@@ -133,6 +136,14 @@ class Handler(BaseHTTPRequestHandler):
             return self.respond(200,raw,content_type)
         self.respond(404,{'error':'未找到页面'})
     def do_POST(self):
+        if self.path == '/api/report':
+            try:
+                payload = self.json_body()
+                result = storage.add_report(payload.get('url'), payload.get('target'),
+                                            payload.get('reason', 'dead'), payload.get('note'))
+                return self.respond(201, result)
+            except (ValueError, json.JSONDecodeError) as exc:
+                return self.respond(400, {'error': str(exc)})
         if not self.authorized(): return
         try:
             payload=self.json_body()
@@ -165,6 +176,7 @@ def main():
     imp=sub.add_parser('import');imp.add_argument('json_file',type=Path)
     curate=sub.add_parser('curate');curate.add_argument('json_file',type=Path)
     audit=sub.add_parser('audit-tenders');audit.add_argument('json_file',type=Path)
+    rep=sub.add_parser('import-reports');rep.add_argument('path',type=Path,nargs='?',default=ROOT/'reports-inbox')
     sub.add_parser('rebuild');sub.add_parser('init')
     args=parser.parse_args()
     storage.init()
@@ -174,6 +186,19 @@ def main():
     if args.command=='curate':
         result=storage.import_curated(json.loads(args.json_file.read_text(encoding='utf-8')))
         build_static();print(json.dumps(result,ensure_ascii=False));return
+    if args.command=='import-reports':
+        files=[]
+        if args.path.is_dir(): files=sorted(args.path.glob('*.json'))
+        elif args.path.is_file(): files=[args.path]
+        added=dup=bad=0
+        for f in files:
+            try: payload=json.loads(f.read_text(encoding='utf-8'))
+            except (ValueError,OSError): bad+=1; continue
+            for row in (payload if isinstance(payload,list) else payload.get('reports',[])):
+                try: r=storage.add_report(row.get('url'),row.get('target'),row.get('reason','dead'),row.get('note'))
+                except ValueError: bad+=1; continue
+                added+=0 if r['duplicate'] else 1; dup+=1 if r['duplicate'] else 0
+        print(json.dumps({'files':len(files),'added':added,'duplicate':dup,'invalid':bad},ensure_ascii=False));return
     if args.command=='audit-tenders':
         result=storage.import_tender_access(json.loads(args.json_file.read_text(encoding='utf-8')))
         build_static();print(json.dumps(result,ensure_ascii=False));return

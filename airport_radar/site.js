@@ -7,6 +7,9 @@ const PASSENGER_PARTS = ['安检区改造','随身行李 CT','安检机采购','
 const STAGE = {tracking:'持续跟进',planning:'规划中',awarded:'已授标',closed:'已截止',cancelled:'已取消',candidate:'聚合站线索 · 原站待核',open:'开放中',portal:'采购入口',source:'动态来源',background:'背景资料',monitor:'范围待核',delivered:'已交付',renewed:'维保续约',unknown:'待核实',outside_scope:'非目标标',verified:'可触达',project_showcase:'项目落地展示',project_interview:'项目访谈',product_demo:'设备演示'};
 const TOPICS = [['all','全部资料'],['经济','经济统计'],['局势','政治局势'],['战略','发展战略'],['历史','历史资料'],['概况','国别概况']];
 const esc = x => String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const REPORTED = (window.__SNAPSHOT__ && window.__SNAPSHOT__.reports && window.__SNAPSHOT__.reports.open_urls) || {};
+const reported = url => REPORTED[url] || 0;
+const reportBtn = (target,url,extra='') => { const n=reported(url); return `<button class="report-link${n?' flagged':''}" data-report="${esc(target)}" data-url="${esc(url)}" title="链接打不开或访问被拒时点这里反馈">${n?`已报告 ${n} 次`:'报告问题'}${extra}</button>`; };
 const link = (url,label) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>` : '';
 const date = x => x ? String(x).slice(0,10) : '未披露';
 const today = data.server_date;
@@ -59,7 +62,7 @@ function renderNotice(){
 function spotCard(f){
  const ph=esc(String(f.country||'·').slice(0,2));
  const img=f.thumb?`<img loading="lazy" src="${esc(f.thumb)}" alt="${esc(f.country)} 来源配图" onerror="this.style.display='none'">`:`<span class="ph">${ph}</span>`;
- return `<article class="spot ${esc(f.accent||'news')}"><div class="spot-img">${img}<span class="country-chip">${esc(f.country)}</span></div><div class="spot-body"><span class="eyetag">${esc(f.label)}</span><h3>${esc(f.title)}</h3><p>${esc(f.note)}</p>${link(f.url,f.cta)}</div></article>`;
+ return `<article class="spot ${esc(f.accent||'news')}"><div class="spot-img">${img}<span class="country-chip">${esc(f.country)}</span></div><div class="spot-body"><span class="eyetag">${esc(f.label)}</span><h3>${esc(f.title)}</h3><p>${esc(f.note)}</p><div class="spot-foot">${link(f.url,f.cta)}${reportBtn(f.key,f.url)}</div></div></article>`;
 }
 const TODAY_KEYS=new Set((data.today_feed||[]).map(f=>f.key));
 function renderSpotlight(){
@@ -69,11 +72,12 @@ function renderSpotlight(){
  $('spot-cards').innerHTML=feed.length?feed.map(spotCard).join(''):'<article class="spot-empty">今日无行业讯息</article>';
 }
 function renderFeed(){
- const events=data.events_today.filter(e=>isToday(e.observed_at)&&['material','new_source'].includes(e.kind));
+ const events=data.events_today.filter(e=>isToday(e.observed_at)&&e.kind==='material');
  const relevant=page==='home'?events:events.filter(e=>e.section===({leads:'lead',tenders:'tender',economy:'economy'}[page]));
- $('today').hidden=!relevant.length;
- $('feed-subtitle').textContent=`${relevant.length} 条数据库实质变化 / 新来源`;
- $('feed').innerHTML=relevant.slice(0,6).map(e=>`<article class="feed-item ${e.kind==='new_source'?'added':''}"><small>${esc(e.country)} · ${e.kind==='material'?'实质变化':'新来源'}</small><b>${esc(e.headline)}</b><p>${esc(e.resource_title)}</p>${link(e.evidence_url,'查看证据')}</article>`).join('');
+ $('today').hidden=false;
+ $('feed-subtitle').textContent=relevant.length?`${relevant.length} 条数据库实质变化（新增来源不计入）`:'新增来源、入口补充不视为实质进展';
+ if(!relevant.length){$('feed').innerHTML='<div class="empty-feed">今日无实质进展：没有项目的招标状态、BHS 范围或原站证据发生变化。</div>';return}
+ $('feed').innerHTML=relevant.slice(0,6).map(e=>`<article class="feed-item"><small>${esc(e.country)} · ${e.kind==='material'?'实质变化':'新来源'}</small><b>${esc(e.headline)}</b><p>${esc(e.resource_title)}</p>${link(e.evidence_url,'查看证据')}</article>`).join('');
 }
 function renderVideo(){
  const show=page==='home'||((page==='leads'||page==='history')&&track==='passenger');
@@ -135,12 +139,12 @@ function card(r){
  const contact=page==='leads'?contacts(r.id):[];const update=page==='tenders'?portalUpdate(r.id):null;const access=page==='tenders'?tenderAccess(r.id):null;
  let brief=page==='tenders'&&update?`<div class="portal-spot ${update.status==='outside_scope'?'outside':''}"><b>${esc(update.details.latest_title)}</b><span>${esc(update.details.note)}</span><br><small>原站 ${esc(date(update.published_at))} · 截止 ${esc(date(update.details.deadline))} · 观察 ${esc(date(update.observed_at))}</small> ${link(update.source_url,'该站条目')}</div>`:`<p class="summary">${esc(r.summary)}</p>`;
  if(access)brief+=`<p class="access-note">${esc(access.note)}</p>`;
- return `<article class="card ${isChanged?'updated':isNew?'new':''}"><div class="tag-row"><span class="tag">${esc(r.country)}</span><span class="tag stage ${esc(r.stage)}">${esc(tag||'入口')}</span>${page==='tenders'?`<span class="tag">${thirdParty(r)?'第三方':international(r)?'国际机构':'官方 / 业主'}</span>${access?`<span class="tag access-${esc(access.status)}">${esc(ACCESS_LABEL[access.status])}</span>`:''}`:''}${isChanged?'<span class="tag change">今日实质进展</span>':''}</div><h3>${link(r.url,r.title)}</h3>${brief}${contact.length?`<div class="contact-line">可触达：${contact.map(c=>link(c.details.contact_url,c.details.organisation)).join(' · ')}</div>`:''}<div class="card-foot"><span>${page==='tenders'&&access?'入口审计 '+esc(date(access.observed_at)):'发布 '+esc(date(r.source_published_at))}</span><span>${page==='tenders'?'原站成功核查':'核查'} ${esc(date(r.checked_at))}</span><button data-detail="r:${r.id}">查看证据</button></div></article>`;
+ return `<article class="card ${isChanged?'updated':isNew?'new':''}"><div class="tag-row"><span class="tag">${esc(r.country)}</span><span class="tag stage ${esc(r.stage)}">${esc(tag||'入口')}</span>${page==='tenders'?`<span class="tag">${thirdParty(r)?'第三方':international(r)?'国际机构':'官方 / 业主'}</span>${access?`<span class="tag access-${esc(access.status)}">${esc(ACCESS_LABEL[access.status])}</span>`:''}`:''}${isChanged?'<span class="tag change">今日实质进展</span>':''}</div><h3>${link(r.url,r.title)}</h3>${brief}${contact.length?`<div class="contact-line">可触达：${contact.map(c=>link(c.details.contact_url,c.details.organisation)).join(' · ')}</div>`:''}<div class="card-foot"><span>${page==='tenders'&&access?'入口审计 '+esc(date(access.observed_at)):'发布 '+esc(date(r.source_published_at))}</span><span>${page==='tenders'?'原站成功核查':'核查'} ${esc(date(r.checked_at))}</span><button data-detail="r:${r.id}">查看证据</button>${reportBtn('r:'+r.id,r.url)}</div></article>`;
 }
 function curatedCard(x){
  const d=x.details;const contactsFor=(d.contact_keys||[]).map(k=>items('project_contact').find(v=>v.item_key===k)).filter(Boolean);
  const contactLinks=contactsFor.map(c=>`${link(c.details.contact_url,c.details.organisation)}${c.details.email?` · <a href="mailto:${esc(c.details.email)}">${esc(c.details.email)}</a>`:''}${c.details.phone?` · <a href="tel:${esc(c.details.phone.replace(/[^+\d]/g,''))}">${esc(c.details.phone)}</a>`:''}`).join(' · ');
- return `<article class="card ${isToday(x.published_at)?'updated':''} ${TODAY_KEYS.has(x.item_key)?'today':''}"><div class="tag-row"><span class="tag">${esc(x.country)}</span><span class="tag">${track==='passenger'?'旅检':'BHS'}</span><span class="tag">${esc(x.subtype)}</span><span class="tag stage ${esc(x.status)}">${esc(STAGE[x.status]||x.status)}</span>${isToday(x.published_at)?'<span class="tag change">原站今日发布</span>':''}</div><h3>${link(x.source_url,x.title)}</h3><p class="summary">${esc(d.note)}</p>${contactLinks?`<div class="contact-line">公开触达：${contactLinks}</div>`:''}<div class="card-foot"><span>原站 ${esc(date(x.published_at))}</span>${x.kind==='tender_notice'?`<span>截止 ${esc(date(d.deadline))}</span>`:`<span>入库观察 ${esc(date(x.observed_at))}</span>`}<button data-detail="c:${esc(x.item_key)}">查看证据</button></div></article>`;
+ return `<article class="card ${isToday(x.published_at)?'updated':''} ${TODAY_KEYS.has(x.item_key)?'today':''}"><div class="tag-row"><span class="tag">${esc(x.country)}</span><span class="tag">${track==='passenger'?'旅检':'BHS'}</span><span class="tag">${esc(x.subtype)}</span><span class="tag stage ${esc(x.status)}">${esc(STAGE[x.status]||x.status)}</span>${isToday(x.published_at)?'<span class="tag change">原站今日发布</span>':''}</div><h3>${link(x.source_url,x.title)}</h3><p class="summary">${esc(d.note)}</p>${contactLinks?`<div class="contact-line">公开触达：${contactLinks}</div>`:''}<div class="card-foot"><span>原站 ${esc(date(x.published_at))}</span>${x.kind==='tender_notice'?`<span>截止 ${esc(date(d.deadline))}</span>`:`<span>入库观察 ${esc(date(x.observed_at))}</span>`}<button data-detail="c:${esc(x.item_key)}">查看证据</button>${reportBtn('c:'+x.item_key,x.source_url)}</div></article>`;
 }
 function viewMatch(r){
  if(page==='leads')return view==='projects'?r.bhs_scope==='explicit':view==='specialists'?r.bhs_scope==='specialized':r.bhs_scope==='monitor';
@@ -195,6 +199,54 @@ async function openDetail(key){
  }
  $('detail-content').innerHTML=html;$('detail').showModal();
 }
+
+// ---- 链接问题反馈 -------------------------------------------------------
+const REPORT_KEY='radar.reportQueue.v1';
+const queue=()=>{try{return JSON.parse(localStorage.getItem(REPORT_KEY)||'[]')}catch{return []}};
+const saveQueue=q=>localStorage.setItem(REPORT_KEY,JSON.stringify(q));
+function toast(msg){const t=$('toast');if(!t)return;t.textContent=msg;t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('on'),3200)}
+async function submitReport(payload){
+ if(location.protocol==='file:'){const q=queue();q.push(payload);saveQueue(q);return {queued:true}}
+ const r=await fetch('/api/report',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+ if(!r.ok)throw new Error('提交失败');
+ return r.json();
+}
+async function flushQueue(){
+ if(location.protocol==='file:')return;
+ const q=queue();if(!q.length)return;const keep=[];
+ for(const p of q){try{await submitReport(p)}catch{keep.push(p)}}
+ saveQueue(keep);
+ if(keep.length<q.length)toast(`已提交 ${q.length-keep.length} 条链接问题反馈`);
+}
+document.addEventListener('click',async e=>{
+ const btn=e.target.closest('[data-report]');
+ if(!btn)return;
+ e.preventDefault();
+ const form=$('report-form');
+ form.dataset.target=btn.dataset.report;form.dataset.url=btn.dataset.url;
+ $('report-url').textContent=btn.dataset.url;
+ $('report-note').value='';
+ $('report-dialog').showModal();
+});
+document.addEventListener('DOMContentLoaded',()=>{
+ const form=$('report-form');
+ if(!form)return;
+ form.addEventListener('submit',async ev=>{
+  ev.preventDefault();
+  const payload={url:form.dataset.url,target:form.dataset.target,reason:$('report-reason').value,note:$('report-note').value.trim()};
+  const btn=$('report-submit');btn.disabled=true;
+  try{
+   const res=await submitReport(payload);
+   $('report-dialog').close();
+   document.querySelectorAll(`[data-report="${CSS.escape(form.dataset.target)}"]`).forEach(b=>{b.classList.add('flagged');b.textContent='已反馈'});
+   toast(res&&res.queued?'已记录在本机：用 python app.py serve 打开平台后会自动提交':'已提交，下次平台更新会重新核查该链接');
+  }catch(err){toast('提交失败：'+(err.message||'请改用本地服务打开'))}
+  btn.disabled=false;
+ });
+ $('report-cancel').onclick=()=>$('report-dialog').close();
+ $('report-dialog').onclick=e=>{if(e.target===$('report-dialog'))$('report-dialog').close()};
+ flushQueue();
+});
 function renderBody(){renderTracks();renderTabs();renderSubtypes();renderFilters();renderCountries();renderVideo();renderCards()}
 function setup(){
  document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===page)a.classList.add('current')});

@@ -93,3 +93,13 @@ python -m unittest discover -s . -p 'test_*.py' -v
 `app.py` 提供本地 HTTP 接口与静态重建；`storage.py` 管理 SQLite、导入与去重；`bhs_taxonomy.py` 提供分类和词表；`curated-2026-12-08.json` 是本轮证据条目备份；`site.template.html`、`site.js` 与 `hero-*.svg` 生成五页；`admin.html` 是维护界面；`radar.sqlite3` 是当前台账；`tender-access-2026-12-08.json` 是逐站可读性审计备份。Logo 为用户提供的原图。
 
 公开仓库不要提交 `.admin_token`、登录凭证或受限招标文件。部署至公司内网前需接入企业身份认证、TLS、权限、审计和备份；遇到验证码、登录或付费限制时使用正规注册或人工核查。
+
+## 每日脚本
+
+| 脚本 | 用途 |
+|---|---|
+| `daily_sweep.py` | 全量覆盖扫描，产出 `daily-日期.json` / `candidates-日期.json`；禁止抽样替代全量 |
+| `macro_scan.py` | 宏观线索播种：Google News RSS + MEED / Zawya / Airport Technology / GCR，产出 `macro-日期.json` 供人工核实 |
+| `link_health.py` | 复查用户报告的失效链接；`--apply` 时停用来源、替换证据、无替代则删除线索 |
+| `thumbs.py` | 今日更新卡片配图，抓 `og:image`，缺图用发布方图标放品牌底图；只缓存到 `thumbs/`，不入库 |
+| `app.py` | `rebuild` 出静态页、`import` 导入核查结果、`curate` 导入研究结论、`import-reports` 导入离线反馈、`serve` 本机服务 |

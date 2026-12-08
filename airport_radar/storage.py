@@ -72,6 +72,35 @@ def init():
           updated_at TEXT NOT NULL
         );
         CREATE INDEX IF NOT EXISTS curated_kind_country ON curated_items(kind,country);
+        CREATE TABLE IF NOT EXISTS link_reports (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            url TEXT NOT NULL,
+            target TEXT,
+            reason TEXT NOT NULL,
+            note TEXT,
+            reported_at TEXT NOT NULL,
+            status TEXT NOT NULL DEFAULT 'open',
+            attempts INTEGER NOT NULL DEFAULT 0,
+            last_checked_at TEXT,
+            last_error TEXT,
+            resolution TEXT
+        );
+        CREATE INDEX IF NOT EXISTS link_reports_open ON link_reports(status,url);
+        CREATE TABLE IF NOT EXISTS removed_links (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            url TEXT NOT NULL,
+            target TEXT,
+            reason TEXT,
+            replacement_url TEXT,
+            note TEXT,
+            removed_at TEXT NOT NULL
+        );
+        CREATE TABLE IF NOT EXISTS curated_removed (
+            item_key TEXT PRIMARY KEY,
+            payload TEXT NOT NULL,
+            reason TEXT,
+            removed_at TEXT NOT NULL
+        );
         CREATE TABLE IF NOT EXISTS tender_access (
           resource_id INTEGER PRIMARY KEY REFERENCES resources(id),
           status TEXT NOT NULL CHECK(status IN ('list','partial','blocked')),
@@ -194,7 +223,8 @@ def state(include_archived=False):
         # retired source is no longer part of the active resource cards.
         events = records(con,'SELECT e.*,r.title AS resource_title,r.country,r.category,r.bhs_scope,r.section,r.is_active AS resource_active FROM events e JOIN resources r ON r.id=e.resource_id WHERE e.observed_at>=? ORDER BY e.observed_at DESC,e.id DESC LIMIT 80',(today()+'T',))
         runs = records(con,'SELECT * FROM runs ORDER BY id DESC LIMIT 10')
-        all_events = con.execute('SELECT COUNT(*) FROM events e WHERE e.observed_at>=? AND e.kind IN (?,?)',(today()+'T','material','new_source')).fetchone()[0]
+        all_events = con.execute("SELECT COUNT(*) FROM events e WHERE e.observed_at>=? AND e.kind='material'",(today()+'T',)).fetchone()[0]
+        reports = report_summary(con)
         curated = records(con,'SELECT * FROM curated_items ORDER BY kind,published_at DESC,id DESC')
         for item in curated: item['details']=json.loads(item.pop('details_json'))
         tender_access = records(con,'''SELECT a.* FROM tender_access a JOIN resources r ON r.id=a.resource_id
@@ -202,7 +232,7 @@ def state(include_archived=False):
     return {'resources':resources,'events_today':events,'runs':runs,
             'curated':curated,'tender_access':tender_access,
             'today_feed':today_feed(con),
-            'server_date':today(),'generated_at':now(),'today_changes':all_events,
+            'server_date':today(),'generated_at':now(),'today_changes':all_events,'reports':reports,
             'timezone':'Asia/Shanghai'}
 
 CURATED_KINDS = {'tender_notice','portal_update','project_contact','historical_project','lead_opportunity','video'}
@@ -249,6 +279,115 @@ def import_curated(payload):
             updated+=1
         sync_source_links(con)
     return {'updated':updated,'submitted':len(payload['items'])}
+
+REPORT_REASONS = {'dead':'打不开 / 404','denied':'访问被拒绝 / 403','login':'需要登录或验证','moved':'跳到无关页面','stale':'内容过期 / 与描述不符'}
+
+def add_report(url, target='', reason='dead', note=''):
+    """User-submitted broken-link feedback. Kept out of curated_items on purpose."""
+    init()
+    url = (url or '').strip()
+    if not re.match(r'^https?://', url):
+        raise ValueError('链接格式不正确')
+    if reason not in REPORT_REASONS:
+        raise ValueError('问题类型无效')
+    with db() as con:
+        recent = con.execute("SELECT id FROM link_reports WHERE url=? AND status='open' AND reported_at>?",
+                             (url, (now()[:13]))).fetchone()
+        if recent:
+            return {'id': recent['id'], 'duplicate': True}
+        cur = con.execute('INSERT INTO link_reports(url,target,reason,note,reported_at) VALUES (?,?,?,?,?)',
+                          (url, target or '', reason, (note or '').strip()[:500], now()))
+        return {'id': cur.lastrowid, 'duplicate': False}
+
+def report_summary(con=None):
+    own = con is None
+    if own:
+        init(); con = sqlite3.connect(str(DB)); con.row_factory = sqlite3.Row
+    try:
+        rows = con.execute("SELECT url,COUNT(*) n FROM link_reports WHERE status!='resolved' GROUP BY url").fetchall()
+        total = con.execute("SELECT COUNT(*) FROM link_reports WHERE status='open'").fetchone()[0]
+        fixed = con.execute("SELECT COUNT(*) FROM link_reports WHERE status='resolved'").fetchone()[0]
+        return {'open_urls': {r['url']: r['n'] for r in rows}, 'open': total, 'resolved': fixed}
+    finally:
+        if own: con.close()
+
+def open_reports():
+    init()
+    with db() as con:
+        return records(con, "SELECT * FROM link_reports WHERE status='open' ORDER BY url,id")
+
+def close_report(report_id, status, error='', resolution=''):
+    with db() as con:
+        con.execute('UPDATE link_reports SET status=?,attempts=attempts+1,last_checked_at=?,last_error=?,resolution=? WHERE id=?',
+                    (status, now(), (error or '')[:300], resolution, report_id))
+
+def curated_by_url(url):
+    """Curated items that lean on a URL, either as source or as supporting evidence."""
+    init()
+    with db() as con:
+        rows = records(con, 'SELECT * FROM curated_items')
+    hits = []
+    for row in rows:
+        d = json.loads(row.pop('details_json'))
+        urls = [row.get('source_url')] + list(d.get('evidence_urls') or [])
+        if url in [u for u in urls if u]:
+            row['details'] = d
+            hits.append(row)
+    return hits
+
+def replacement_candidates(country, dead_url, limit=8):
+    init()
+    with db() as con:
+        return records(con, """SELECT id,title,url,country,section,summary,last_check_outcome
+                               FROM resources WHERE is_active=1 AND country=? AND url<>?
+                               AND COALESCE(last_check_outcome,'')='ok'
+                               ORDER BY priority DESC, id LIMIT ?""", (country, dead_url, limit))
+
+def resource_by_url(url):
+    init()
+    with db() as con:
+        row = con.execute('SELECT id FROM resources WHERE url=? LIMIT 1', (url,)).fetchone()
+        return row['id'] if row else None
+
+def deactivate_resource(rid, note=''):
+    init()
+    with db() as con:
+        con.execute('UPDATE resources SET is_active=0 WHERE id=?', (rid,))
+        con.execute('INSERT INTO removed_links(url,target,reason,note,removed_at) SELECT url,?,?,?,? FROM resources WHERE id=?',
+                    ('r:%d' % rid, '自动核查连续失败', note, now(), rid))
+
+def record_removal(url, target, reason, replacement='', note=''):
+    init()
+    with db() as con:
+        con.execute('INSERT INTO removed_links(url,target,reason,replacement_url,note,removed_at) VALUES (?,?,?,?,?,?)',
+                    (url, target, reason, replacement, note, now()))
+
+def remove_curated(item_key, reason):
+    """Drop a lead whose evidence cannot be replaced; keep an audit copy first."""
+    init()
+    with db() as con:
+        row = con.execute('SELECT * FROM curated_items WHERE item_key=?', (item_key,)).fetchone()
+        if not row:
+            return False
+        con.execute('INSERT OR REPLACE INTO curated_removed(item_key,payload,reason,removed_at) VALUES (?,?,?,?)',
+                    (item_key, json.dumps(dict(row), ensure_ascii=False), reason, now()))
+        con.execute('DELETE FROM curated_items WHERE item_key=?', (item_key,))
+        return True
+
+def append_evidence(item_key, url, note=''):
+    init()
+    with db() as con:
+        row = con.execute('SELECT details_json FROM curated_items WHERE item_key=?', (item_key,)).fetchone()
+        if not row:
+            return False
+        d = json.loads(row['details_json'])
+        d['evidence_urls'] = list(d.get('evidence_urls') or []) + [url]
+        d['evidence_replaced_at'] = now()
+        if note:
+            d['evidence_note'] = note
+        con.execute('UPDATE curated_items SET details_json=? WHERE item_key=?',
+                    (json.dumps(d, ensure_ascii=False), item_key))
+        return True
 
 def history(resource_id):
     with db() as con:

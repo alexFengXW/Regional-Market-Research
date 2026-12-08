@@ -41,7 +41,8 @@ class ImportRules(unittest.TestCase):
             b=storage.import_batch({'checks':[check],'new_resources':[new]})
         self.assertEqual((a['changed'],a['discovered']),(1,1))
         self.assertEqual((b['changed'],b['discovered'],b['duplicates']),(0,0,2))
-        self.assertEqual(storage.state()['today_changes'],initial+2)
+        # 新增监测来源只补充入口，不计入实质进展；只有 material 变化计数。
+        self.assertEqual(storage.state()['today_changes'],initial+1)
 
     def test_unrelated_runway_and_road_leads_are_archived(self):
         visible={r['id']:r for r in storage.state()['resources']}
