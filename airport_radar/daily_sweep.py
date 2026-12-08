@@ -193,8 +193,9 @@ def save_snapshot(con, item, stamp):
     con.commit()
 
 
-def build_outputs(results, prev, stamp, date_str, total_active):
+def build_outputs(results, prev, stamp, date_str, total_active, summaries=None):
     checks, candidates = [], []
+    summaries = summaries or {}
     for item in results:
         rid = item['resource_id']
         hits = sum(v['n'] for v in item['hits'].values())
@@ -217,9 +218,15 @@ def build_outputs(results, prev, stamp, date_str, total_active):
         if moved or hits:
             candidates.append({**item, 'fingerprint_moved': moved,
                                'first_seen': old is None, 'reasons': reason})
-        checks.append({'resource_id': rid, 'outcome': 'unchanged',
-                       'summary': (f"可读取，正文 {item['chars']} 字；本次未确认新的 BHS/旅检公告。"
-                                   f"关键词命中 {hits} 处，仅作候选，未计为实质进展。")})
+        # Never overwrite a curated summary with boilerplate: keep the editorial
+        # text and only fall back to a mechanical note for empty/placeholder rows.
+        existing = (summaries.get(rid) or '').strip()
+        if existing and not existing.startswith('可读取，正文'):
+            summary = existing
+        else:
+            summary = (f"可读取，正文 {item['chars']} 字；本次未确认新的 BHS/旅检公告。"
+                       f"关键词命中 {hits} 处，仅作候选，未计为实质进展。")
+        checks.append({'resource_id': rid, 'outcome': 'unchanged', 'summary': summary})
     daily = {'note': f'{date_str} 每日覆盖扫描：启用来源 {total_active} 条，全部尝试访问',
              'checks': checks, 'new_resources': []}
     cand = {'date': date_str, 'generated_at': stamp,
@@ -245,7 +252,7 @@ def main():
     con.row_factory = sqlite3.Row
     ensure_schema(con)
     rows = [dict(r) for r in con.execute(
-        'SELECT id,country,section,bhs_scope,priority,title,url FROM resources '
+        'SELECT id,country,section,bhs_scope,priority,title,url,summary FROM resources '
         'WHERE is_active=1 ORDER BY id')]
     total_active = len(rows)
     if args.limit:
@@ -259,7 +266,8 @@ def main():
     for item in results:
         save_snapshot(con, item, stamp)
 
-    daily, cand = build_outputs(results, prev, stamp, date_str, total_active)
+    daily, cand = build_outputs(results, prev, stamp, date_str, total_active,
+                                {r['id']: r['summary'] for r in rows})
     (ROOT / f'daily-{date_str}.json').write_text(
         json.dumps(daily, ensure_ascii=False, indent=1), encoding='utf-8')
     (ROOT / f'candidates-{date_str}.json').write_text(
