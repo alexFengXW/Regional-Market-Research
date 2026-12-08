@@ -47,7 +47,7 @@ function renderMetrics(){
  const todayN=(data.today_feed||[]).length;
  const counts={home:[['今日更新',todayN+' 条'],['近两年明确 BHS 项目',`${projects.length} / 200`],['有明确跟进行动',`${followups.length} / 50`],['旅检视频',items('video').length+' 条'],['官方仍开放 BHS 标',openBhs+' 条',true]],
   leads:[['今日更新',todayN+' 条'],['近两年明确 BHS 项目',`${projects.length} / 200`],['有明确跟进行动',`${followups.length} / 50`],['BHS 范围待确认',scopeWatch+' 条'],['旅检视频',items('video').length+' 条',true]],
-  tenders:[['今日更新',todayN+' 条'],['官方仍开放 BHS 标',openBhs+' 条',true],['近两年具体公告',recentNotices+' 条'],['公开列表可读',(data.tender_access||[]).filter(x=>x.status==='list').length+' 个'],['本轮受限',(data.tender_access||[]).filter(x=>x.status==='blocked').length+' 个']],
+  tenders:[['今日更新',todayN+' 条'],['官方仍开放 BHS 标',openBhs+' 条',true],['近两年具体公告',recentNotices+' 条'],['入口动态（含已截止）',items('portal_update').length+' 条'],['公开列表可读',(data.tender_access||[]).filter(x=>x.status==='list').length+' 个'],['本轮受限',(data.tender_access||[]).filter(x=>x.status==='blocked').length+' 个']],
   history:[['今日更新',todayN+' 条'],['已归档案例',history.length+' 个'],['覆盖国家',new Set(history.map(x=>x.country)).size+' / 12'],['BHS 案例',history.filter(x=>x.track==='bhs').length+' 个'],['已披露系统合同额',history.filter(x=>x.details.amount).length+' 个',true]],
   economy:[['今日更新',todayN+' 条'],['研究范围','12 国'],['经济来源',data.resources.filter(x=>x.section==='economy'&&x.category==='经济').length+' 条'],['国别资料',data.resources.filter(x=>x.section==='economy').length+' 条'],['最近核查',date(data.generated_at)]]};
  $('metrics').innerHTML=(counts[page]||[]).map(x=>metric(...x)).join('');

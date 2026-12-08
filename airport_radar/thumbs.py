@@ -1,9 +1,13 @@
 """Publisher images for the "今日更新" rail.
 
-Each card shows a real picture from the source page (og:image, twitter:image) and
-falls back to the publisher's icon. Files are cached under ``thumbs/`` next to the
-HTML pages so the offline snapshot keeps working; nothing is written to SQLite and
-nothing is committed as evidence -- these are decorative only.
+Order of preference:
+1. the page's own share image (og:image / twitter:image / image_src) when it is
+   large enough to look sharp at card size;
+2. a designed brand tile with crisp type when the only image available is a
+   small logo or a low-resolution banner.
+
+Files live under ``thumbs/`` next to the HTML so the offline snapshot works.
+Nothing is written to SQLite: these are decoration, never evidence.
 """
 from __future__ import annotations
 
@@ -16,14 +20,19 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 THUMB_DIR = ROOT / 'thumbs'
 UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36')
-SIZE = (480, 270)
-MAX_BYTES = 2_500_000
+SIZE = (640, 360)
+MAX_BYTES = 4_000_000
+SHARP_WIDTH = 470          # below this a photo looks soft once cropped to the card
+FONT_BOLD = [r'C:\Windows\Fonts\msyhbd.ttc', r'C:\Windows\Fonts\segoeuib.ttf',
+             r'C:\Windows\Fonts\arialbd.ttf']
+FONT_REG = [r'C:\Windows\Fonts\msyh.ttc', r'C:\Windows\Fonts\segoeui.ttf',
+            r'C:\Windows\Fonts\arial.ttf']
 
 
 def _get(url, timeout=12):
@@ -33,42 +42,40 @@ def _get(url, timeout=12):
         return resp.read(MAX_BYTES), (resp.headers.get('Content-Type') or '').lower()
 
 
-def _apple_icon(page_url):
+def _font(paths, size):
+    for p in paths:
+        if Path(p).exists():
+            try:
+                return ImageFont.truetype(p, size)
+            except OSError:
+                continue
+    return ImageFont.load_default()
+
+
+def _page_candidates(page_url):
+    """All share-image candidates on the page, best guess first."""
     try:
-        raw, ctype = _get(page_url)
+        raw, ctype = _get(page_url, timeout=15)
     except Exception:  # noqa: BLE001
-        return None
+        return []
     if 'html' not in ctype and 'xml' not in ctype:
-        return None
-    html = raw.decode('utf-8', 'ignore')[:400_000]
-    m = re.search(r'<link[^>]+rel=["\']apple-touch-icon[^"\']*["\'][^>]+href=["\']([^"\']+)', html, re.I)
-    return urllib.parse.urljoin(page_url, m.group(1)) if m else None
-
-
-def _og_image(page_url):
-    try:
-        raw, ctype = _get(page_url)
-    except Exception:  # noqa: BLE001
-        return None
-    if 'html' not in ctype and 'xml' not in ctype:
-        return None
-    html = raw.decode('utf-8', 'ignore')[:400_000]
-    for pat in (r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)',
-                r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\']([^"\']+)',
-                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image'):
-        m = re.search(pat, html, re.I)
-        if m:
-            return urllib.parse.urljoin(page_url, m.group(1))
-    return None
-
-
-def _favicon(page_url):
+        return []
+    html = raw.decode('utf-8', 'ignore')[:600_000]
+    found = []
+    for pat in (r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)',
+                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image',
+                r'<meta[^>]+name=["\']twitter:image(?::src)?["\'][^>]+content=["\']([^"\']+)',
+                r'<link[^>]+rel=["\']image_src["\'][^>]+href=["\']([^"\']+)',
+                r'<link[^>]+rel=["\']apple-touch-icon[^"\']*["\'][^>]+href=["\']([^"\']+)'):
+        for m in re.finditer(pat, html, re.I):
+            url = urllib.parse.urljoin(page_url, m.group(1))
+            if url not in found:
+                found.append(url)
     parsed = urllib.parse.urlparse(page_url)
-    host = parsed.netloc
-    return [f'{parsed.scheme}://{host}/favicon.ico',
-            f'{parsed.scheme}://{host}/apple-touch-icon.png',
-            f'https://icons.duckduckgo.com/ip3/{host}.ico',
-            f'https://www.google.com/s2/favicons?domain={host}&sz=128']
+    found += [f'{parsed.scheme}://{parsed.netloc}/favicon.ico',
+              f'https://icons.duckduckgo.com/ip3/{parsed.netloc}.ico',
+              f'https://www.google.com/s2/favicons?domain={parsed.netloc}&sz=128']
+    return found
 
 
 def _logo_like(img) -> bool:
@@ -81,51 +88,86 @@ def _logo_like(img) -> bool:
         return False
 
 
-def _save(raw, dest: Path) -> bool:
+def _tile(dest, country, host):
+    """A deliberately designed placeholder: sharp type beats a blurry screenshot."""
+    w, h = SIZE
+    img = Image.new('RGB', SIZE)
+    draw = ImageDraw.Draw(img)
+    tones = [(12, 92, 112), (16, 74, 104), (26, 82, 88), (10, 66, 84), (22, 88, 96)]
+    base = tones[abs(hash((country or '') + (host or ''))) % len(tones)]
+    for y in range(h):
+        t = y / h
+        draw.line([(0, y), (w, y)],
+                  fill=(int(base[0] + 5 * t), int(base[1] * (1 - .62 * t)), int(base[2] * (1 - .58 * t))))
+    for i, (cx, cy, r) in enumerate(((w - 70, 54, 96), (w - 150, h - 30, 62))):
+        draw.ellipse([cx - r, cy - r, cx + r, cy + r],
+                     outline=(255, 255, 255, 26) if i == 0 else (255, 255, 255, 16), width=2)
+    draw.rectangle([0, h - 4, w, h], fill=(180, 185, 5))
+    title = (country or '待定')[:12]
+    f_big = _font(FONT_BOLD, 62)
+    f_small = _font(FONT_REG, 21)
+    draw.text((42, h // 2 - 34), title, font=f_big, fill=(255, 255, 255))
+    label = re.sub(r'^(www|careers|jobs)\.', '', host or '')[:34]
+    if label:
+        draw.text((44, h // 2 + 42), label, font=f_small, fill=(206, 232, 236))
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    img.save(dest, 'JPEG', quality=86, optimize=True)
+    return True
+
+
+def _cover(raw, dest):
     try:
         img = Image.open(io.BytesIO(raw)).convert('RGB')
     except Exception:  # noqa: BLE001
         return False
     w, h = img.size
-    if w < 24 or h < 24:
+    if w < 24 or h < 24 or w < SHARP_WIDTH:
         return False
-    target = SIZE[0] / SIZE[1]
     cover = max(SIZE[0] / w, SIZE[1] / h)
     img = img.resize((max(1, int(w * cover)), max(1, int(h * cover))), Image.LANCZOS)
     left = (img.width - SIZE[0]) // 2
     top = (img.height - SIZE[1]) // 2
     img = img.crop((left, top, left + SIZE[0], top + SIZE[1]))
+    img = img.filter(ImageFilter.UnsharpMask(radius=1.1, percent=55, threshold=3))
     dest.parent.mkdir(parents=True, exist_ok=True)
-    img.save(dest, 'JPEG', quality=72, optimize=True)
+    img.save(dest, 'JPEG', quality=78, optimize=True)
     return True
 
 
-def thumb_for(key: str, page_url: str) -> str | None:
-    """Return a path relative to the HTML pages, or None when nothing usable."""
+def thumb_for(key, page_url, country=''):
     if not page_url:
         return None
     name = hashlib.sha1(key.encode('utf-8')).hexdigest()[:12] + '.jpg'
     dest = THUMB_DIR / name
     if dest.exists() and not os.environ.get('THUMB_REBUILD'):
         return f'thumbs/{name}'
-    candidates = [c for c in [_og_image(page_url), _apple_icon(page_url)]
-                  if c] + _favicon(page_url)
-    for src in candidates:
+    host = urllib.parse.urlparse(page_url).netloc
+    for src in _page_candidates(page_url):
         try:
             raw, ctype = _get(src)
-            if raw and ('image' in ctype or src.endswith(('.jpg', '.jpeg', '.png', '.ico', '.webp'))):
-                if _save(raw, dest):
-                    return f'thumbs/{name}'
         except Exception:  # noqa: BLE001
             continue
-    return None
+        if not raw or not ('image' in ctype or src.split('?')[0].endswith(
+                ('.jpg', '.jpeg', '.png', '.webp', '.ico'))):
+            continue
+        try:
+            probe = Image.open(io.BytesIO(raw))
+        except Exception:  # noqa: BLE001
+            continue
+        if probe.width < SHARP_WIDTH or _logo_like(probe):
+            continue
+        if _cover(raw, dest):
+            return f'thumbs/{name}'
+    return f'thumbs/{name}' if _tile(dest, country, host) else None
 
 
 def attach(items, workers=6):
     """Fill item['thumb'] in place for every feed card."""
     def work(it):
         try:
-            it['thumb'] = thumb_for(it.get('key') or it.get('title', ''), it.get('image_source') or it.get('url'))
+            it['thumb'] = thumb_for(it.get('key') or it.get('title', ''),
+                                    it.get('image_source') or it.get('url'),
+                                    it.get('country') or '')
         except Exception:  # noqa: BLE001
             it['thumb'] = None
         return it

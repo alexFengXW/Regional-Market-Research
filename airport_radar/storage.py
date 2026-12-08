@@ -165,10 +165,44 @@ def _feed_item(x, accent, label, cta, note=None):
             'label': label, 'status': x.get('status') or ''}
 
 
+BHS_FEED_RE = re.compile(
+    r'(baggage|\bbhs\b|\bhbs\b|\bcbis\b|screening|x-?ray|\bct\b|\beds\b|carousel|'
+    r'conveyor|sortation|reclaim|jetway|行李|安检|旅检|托运|分拣)', re.I)
+DEAD_STATUS = ('outside_scope', 'closed', 'cancelled', 'awarded', 'delivered', 'excluded')
+
+
+def _feed_relevant(item):
+    """Only BHS / passenger-screening items belong in the today rail.
+
+    The rail is the "open this now" surface: a car-rental tender or a staff
+    canteen EOI that merely lives on an airport procurement portal is noise,
+    however fresh it is.
+    """
+    d = item.get('details') or {}
+    if d.get('scope_grade') in ('excluded', 'background'):
+        return False
+    if item.get('status') in DEAD_STATUS:
+        return False
+    blob = ' '.join(str(v) for v in (
+        item.get('title'), d.get('note'), item.get('subtype'), d.get('latest_title'),
+        d.get('airport'), ' '.join(d.get('components') or []),
+        ' '.join(d.get('parts') or []),
+    ) if v)
+    if not BHS_FEED_RE.search(blob):
+        return False
+    if item.get('track') == 'general':
+        return False
+    return True
+
+
 def today_feed(con, limit=12):
-    """The handful of items worth opening today: open tenders first, then active
-    leads, then fresh portal/news updates. Closed tenders never enter this rail --
-    they stay in the stats below."""
+    """The handful of items worth opening today: open BHS tenders first, then
+    active BHS leads, then fresh BHS-specific portal updates.
+
+    Closed tenders, non-BHS portal notices (car rental, canteen, cleaning) and
+    items with no screening/baggage scope never enter this rail -- they stay in
+    the stats bar below, where "expired" is fine.
+    """
     from datetime import date, timedelta
     today_s = today()
 
@@ -198,18 +232,23 @@ def today_feed(con, limit=12):
     for x in sorted(rows, key=lambda v: (v['details'].get('deadline') or '9999')):
         if x['kind'] == 'tender_notice' and x['status'] == 'open':
             dl = (x['details'].get('deadline') or '')[:10]
-            if dl and dl >= today_s:
+            if dl and dl >= today_s and _feed_relevant(x):
                 add(_feed_item(x, 'tender', '开放招标 · 截止 ' + dl, '查看原公告'))
     for x in sorted(rows, key=lambda v: pub(v), reverse=True):
         if x['kind'] == 'lead_opportunity' and x['status'] in ('tracking', 'monitor') and pub(x) >= cut(60):
-            add(_feed_item(x, 'lead', '项目线索 · ' + pub(x), '查看项目与联系'))
+            if _feed_relevant(x):
+                add(_feed_item(x, 'lead', '项目线索 · ' + pub(x), '查看项目与联系'))
     for x in sorted(rows, key=lambda v: (v.get('observed_at') or ''), reverse=True):
         if x['kind'] == 'portal_update' and (x.get('observed_at') or '')[:10] >= cut(14):
+            d = x['details']
+            dl = (d.get('deadline') or '')[:10]
+            if dl and dl < today_s:
+                continue
+            if not _feed_relevant(x):
+                continue
             add(_feed_item(x, 'portal', '采购入口 · ' + pub(x), '查看入口'))
-    if not feed:
-        for x in sorted(rows, key=lambda v: (v.get('observed_at') or ''), reverse=True)[:3]:
-            add(_feed_item(x, 'news', '资料更新', '查看资料'))
     return feed[:limit]
+
 
 
 def records(con, sql, args=()):
