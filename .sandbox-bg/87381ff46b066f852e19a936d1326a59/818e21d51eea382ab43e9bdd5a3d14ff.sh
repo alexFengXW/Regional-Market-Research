@@ -1,0 +1,1 @@
+cd "C:/Users/Alexf/.wpscomate/agent/projects/bhs-radar/airport_radar" && cp daily-2026-12-09.json .partial-daily-2026-12-09.json.bak 2>/dev/null; python daily_sweep.py 2>&1 | tail -60

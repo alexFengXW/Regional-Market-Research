@@ -112,4 +112,46 @@ class ImportRules(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'官方公告'):
             storage.import_curated({'items':[{**item,'status':'open'}]})
 
-if __name__=='__main__':unittest.main()
+class FirstSeenRules(unittest.TestCase):
+    """今日更新 = 首次发现日是今天；老条目重导入不得回到首页。"""
+
+    def setUp(self):
+        self.tmp=tempfile.TemporaryDirectory(ignore_cleanup_errors=True)
+        self.old_db=storage.DB
+        storage.DB=Path(self.tmp.name)/'test.sqlite3'
+        storage.init()
+
+    def tearDown(self):
+        storage.DB=self.old_db
+        self.tmp.cleanup()
+
+    def _news(self, key, first_seen=None, title='阿曼机场安检通道改造'):
+        item={'kind':'country_news','item_key':key,'country':'阿曼','track':'general',
+              'subtype':'国别要闻','title':title,'status':'background',
+              'source_url':'https://example.com/'+key,'published_at':storage.today(),
+              'details':{'note':'旅检通道升级','cross_border':False}}
+        if first_seen:
+            item['first_seen']=first_seen
+        return item
+
+    def test_reimport_keeps_first_seen(self):
+        storage.import_curated({'items':[self._news('k1','2026-01-05')]})
+        storage.import_curated({'items':[self._news('k1','2026-01-05', title='改过标题也不许重排')]})
+        with storage.db() as con:
+            row=con.execute("SELECT first_seen,title FROM curated_items WHERE item_key='k1'").fetchone()
+        self.assertEqual(row['first_seen'],'2026-01-05')
+        self.assertEqual(row['title'],'改过标题也不许重排')
+
+    def test_old_items_leave_today_and_enter_archive(self):
+        storage.import_curated({'items':[self._news('old','2026-01-05'),
+                                         self._news('new',storage.today())]})
+        with storage.db() as con:
+            today=[x['key'] for x in storage.today_feed(con,'economy')]
+            archived=[x['key'] for day in storage.archive_feed(con,'economy',400) for x in day['items']]
+        self.assertIn('new',today)
+        self.assertNotIn('old',today)
+        self.assertIn('old',archived)
+
+
+if __name__=='__main__':
+    unittest.main()

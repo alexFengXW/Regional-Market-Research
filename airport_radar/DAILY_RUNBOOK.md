@@ -63,16 +63,21 @@ HTTP 读完后再跑一轮：只针对 `needs_browser()` 判为可救的受限�
 - 判定：命中词必须与机场语境（airport/terminal/طيران/مطار/baggage）相邻 400 字内，否则判为噪声——避免把"影像设备""公路养护"这类含 x-ray 的无关公告当成 BHS；
 - 关闭：`--depth 0`（全量更新时**不要关闭**）。
 
-### 2.3 人工验证重试（对应旧爬虫的 Interactive retry）
+### 2.3 人工验证重试（Cloudflare / 验证码必须回传给用户）
 
-遇到 Cloudflare/验证码站点，用可见窗口人工过一次：
+扫描结尾若出现「人工验证待办 N 条」，说明这些站点被挑战页拦住——**不是没更新，也不是死链**。
 
 ```bash
-python daily_sweep.py --ids 57,59 --headed --wait 90
+python captcha_open.py --file challenges-YYYY-MM-DD.json --wait 600
+# 用户点完验证后，脚本输出 captcha-resolved-YYYY-MM-DD.json
+python daily_sweep.py --ids <resolved_ids> --no-browser
 ```
 
-窗口保持打开 `--wait` 秒（默认 0），人工完成验证后自动抓取正文并按同样规则判定。**只补当天被挡的来源**，不要在全量扫描里开 `--headed`。此类站点次日大概率仍需人工，不要写入 `verified` 结论。
-
+要点：
+- 有头窗口用固定 profile（`.browsers/captcha-profile`），`cf_clearance` 才不会过完就丢；
+- 回扫只跑通过验证的那批 ID，结果并回当天 `daily-*.json` / `candidates-*.json`；
+- 未通过的保持 `blocked`，明天再试，不删源、不写成「无变化」；
+- 定时任务无人值守时，也必须把队列清单和上面两条命令写进日报，明确提示需要人工点一下。
 
 ## 2.4 宏观线索补搜（每日至少 3 条）
 
@@ -197,6 +202,23 @@ git remote set-url origin https://github.com/alexFengXW/Regional-Market-Research
 5. 提交：commit 短哈希 + 推送状态。
 
 
+## 2.10 旅检视频线索（每日 ≥5 条）
+
+与资源库扫描分开计数，来源是厂商官网、官方 YouTube、LinkedIn 项目帖、机场与民航局账号。
+
+```bash
+python video_scan.py --plan                            # 今天轮到的国家/厂商/关键词
+python video_scan.py --check videos-YYYY-MM-DD.json    # 校验：缺字段、国家不符、标题过短直接打回
+python video_scan.py --import videos-YYYY-MM-DD.json   # 合格才入库（kind=video, track=passenger）
+python video_scan.py --stats                           # 今天收了几条
+```
+
+红线：必须能看出机场旅检场景（安检通道、随身行李 CT/X 光、安检门、人体扫描、安检区改造）；
+纯宣传片、纯渲染动画、非机场安防不收；同一条视频只收一次（按 YouTube 视频 ID 去重）；
+不满 5 条就换国家、换厂商、换阿拉伯语检索词，禁止拿旧视频凑数。
+
+---
+
 ## 2.9 页面视觉与配图规范
 
 - **配图优先级**：原站 `og:image` / `twitter:image` / 正文首图 → 仍不合格才生成本地示意图。判定标准：宽度 ≥470px 且不是纯色块 logo。
@@ -216,10 +238,13 @@ git remote set-url origin https://github.com/alexFengXW/Regional-Market-Research
 
 ## 2.6 「今日更新」口径
 
-- 只收 **BHS / 旅客安检相关** 且仍在有效期内的事项：开放招标 → 在跟线索 → 近 14 天内的 BHS 专项采购入口动态。
-- 非目标（租车、食堂、保洁、发电机、培训、模拟机）即使页面很新，也**不得**进这一栏，只计入统计栏的「入口动态（含已截止）」。
+- **只收当天第一次进库的条目**：以 `curated_items.first_seen` 为准。重导入、补证据、改状态都不得
+  刷新 `first_seen`，否则旧线索会连续几天霸占首页。
+- 昨天及更早进库的条目自动下沉到页面底部「往日更新 · 按日归档」，按日期分组留档，不再占用今日位。
+- 只收 **BHS / 旅客安检相关** 且仍在有效期内的事项：开放招标 → 在跟线索 → 当天新出现的 BHS 专项入口动态。
+- 非目标（租车、食堂、保洁、发电机、培训、模拟机）即使页面很新，也**不得**进这一栏，只计入统计栏。
 - 已截止的公告同样不进该栏，留在下方统计与公告列表里。
-- 因此该栏允许少于 12 条，也允许为空；空时显示「今日无行业讯息」，禁止用无关条目凑满。
+- 该栏允许少于 12 条，也允许为空；空时显示「今日无行业讯息」，禁止用无关条目凑满。
 
 ## 2.7 线索与公告的质量红线
 

@@ -69,7 +69,7 @@ def init():
           track TEXT NOT NULL, subtype TEXT NOT NULL, title TEXT NOT NULL,
           status TEXT NOT NULL, source_url TEXT NOT NULL, published_at TEXT,
           observed_at TEXT NOT NULL, details_json TEXT NOT NULL,
-          updated_at TEXT NOT NULL
+          first_seen TEXT NOT NULL DEFAULT '', updated_at TEXT NOT NULL
         );
         CREATE INDEX IF NOT EXISTS curated_kind_country ON curated_items(kind,country);
         CREATE TABLE IF NOT EXISTS link_reports (
@@ -150,6 +150,11 @@ def init():
             section=bhs.section_for(row['category'],row['bhs_scope'])
             stage=bhs.KNOWN_STAGES.get(row['id'],bhs.stage_for(section,row['bhs_scope']))
             con.execute('UPDATE resources SET section=?,stage=? WHERE id=?',(section,stage,row['id']))
+        # 首次发现日期：今日更新只认它，observed_at 可能被重复导入刷新。
+        ccols = {r[1] for r in con.execute('PRAGMA table_info(curated_items)')}
+        if 'first_seen' not in ccols:
+            con.execute("ALTER TABLE curated_items ADD COLUMN first_seen TEXT NOT NULL DEFAULT ''")
+        con.execute("UPDATE curated_items SET first_seen=substr(COALESCE(NULLIF(observed_at,''),updated_at),1,10) WHERE first_seen='' OR first_seen IS NULL")
         # Region dimension: created for databases that predate it, then backfilled so
         # every existing row carries an explicit region instead of an implicit one.
         cols={r[1] for r in con.execute('PRAGMA table_info(resources)')}
@@ -217,15 +222,20 @@ def _expansion_relevant(item):
     return bool(EXPANSION_RE.search(blob))
 
 
-def today_feed(con, scope='home', limit=None):
-    """What belongs in the 今日更新 rail for a given section.
+def today_feed(con, scope='home', limit=None, on_day=None):
+    """今日更新：只收「当天第一次进库」的条目。
 
-    Every page has its own rail: leads show the newest expansion/refurbishment
-    leads, tenders show newly opened notices, economy shows country news.
-    The number of cards is not capped; the filter is what keeps it honest.
+    以前按 published_at 取近 90 天/近 3 天，结果同一条线索连续几天挂在首页。
+    现在以 first_seen 为准：今天新进库的才进 rail，昨天及更早的一律下沉到
+    archive_feed()，由页面底部统计区按日期展示。on_day 用于回放某一天
+    （归档区复用它生成历史分日视图）。
     """
     from datetime import date, timedelta
     today_s = today()
+    day_s = (on_day or today_s)[:10]
+
+    def is_new(x):
+        return (x.get('first_seen') or '')[:10] == day_s
 
     def cut(days):
         return (date.fromisoformat(today_s) - timedelta(days=days)).isoformat()
@@ -252,7 +262,7 @@ def today_feed(con, scope='home', limit=None):
 
     def add_tenders():
         for x in sorted(rows, key=lambda v: (v['details'].get('deadline') or '9999')):
-            if x['kind'] != 'tender_notice' or x['status'] != 'open':
+            if x['kind'] != 'tender_notice' or x['status'] != 'open' or not is_new(x):
                 continue
             dl = (x['details'].get('deadline') or '')[:10]
             if dl and dl >= today_s and _feed_relevant(x):
@@ -260,7 +270,7 @@ def today_feed(con, scope='home', limit=None):
 
     def add_leads(days=90):
         for x in sorted(rows, key=lambda v: pub(v), reverse=True):
-            if x['kind'] != 'lead_opportunity':
+            if x['kind'] != 'lead_opportunity' or not is_new(x):
                 continue
             if x['status'] not in ('tracking', 'monitor', 'planning', 'awarded', 'renewed', 'delivered'):
                 continue
@@ -273,7 +283,7 @@ def today_feed(con, scope='home', limit=None):
 
     def add_portals():
         for x in sorted(rows, key=lambda v: (v.get('observed_at') or ''), reverse=True):
-            if x['kind'] != 'portal_update' or (x.get('observed_at') or '')[:10] < cut(14):
+            if x['kind'] != 'portal_update' or not is_new(x):
                 continue
             dl = (x['details'].get('deadline') or '')[:10]
             if dl and dl < today_s:
@@ -283,14 +293,23 @@ def today_feed(con, scope='home', limit=None):
 
     def add_news(days=3):
         for x in sorted(rows, key=lambda v: pub(v), reverse=True):
-            if x['kind'] != 'country_news' or pub(x) < cut(days):
+            if x['kind'] != 'country_news' or not is_new(x):
                 continue
             label = '跨国动态 · ' + pub(x) if x['details'].get('cross_border') else '国别要闻 · ' + pub(x)
             add(_feed_item(x, 'news', label, '查看原文'))
 
+    def add_videos():
+        for x in sorted(rows, key=lambda v: pub(v), reverse=True):
+            if x['kind'] != 'video' or not is_new(x):
+                continue
+            d = x['details'] or {}
+            if not (d.get('video_url') or x['source_url']):
+                continue
+            add(_feed_item(x, 'news', '旅检视频 · ' + pub(x), '观看视频'))
+
     def add_history(days=180):
         for x in sorted(rows, key=lambda v: pub(v), reverse=True):
-            if x['kind'] != 'historical_project' or pub(x) < cut(days):
+            if x['kind'] != 'historical_project' or not is_new(x):
                 continue
             d = x['details'] or {}
             if not (d.get('components') or d.get('supplier')):
@@ -298,18 +317,34 @@ def today_feed(con, scope='home', limit=None):
             add(_feed_item(x, 'news', '装机证据 · ' + pub(x), '查看装机与合同'))
 
     if scope == 'leads':
-        add_leads()
+        add_leads(); add_videos()
     elif scope == 'tenders':
         add_tenders(); add_portals()
     elif scope == 'economy':
         add_news()
     elif scope == 'history':
-        add_history()
+        add_history(); add_videos()
     else:
-        add_tenders(); add_leads(); add_news(); add_portals()
+        add_tenders(); add_leads(); add_news(); add_portals(); add_videos()
     return feed[:limit] if limit else feed
 
 
+
+def archive_feed(con, scope='home', days=14):
+    """昨天及更早的今日更新，按日期下沉，供页面底部统计区展示。
+
+    与 today_feed 共用同一套相关性闸门，唯一区别是不再要求 first_seen 是今天，
+    因此归档里的条目和它们上首页那天看到的内容完全一致。
+    """
+    from datetime import date, timedelta
+    out = []
+    base = date.fromisoformat(today())
+    for i in range(1, days + 1):
+        d = (base - timedelta(days=i)).isoformat()
+        items = today_feed(con, scope, on_day=d)
+        if items:
+            out.append({'date': d, 'count': len(items), 'items': items})
+    return out
 
 def records(con, sql, args=()):
     return [dict(r) for r in con.execute(sql,args).fetchall()]
@@ -346,6 +381,7 @@ def state(include_archived=False):
             'curated':curated,'tender_access':tender_access,
             'today_feed':today_feed(con,'home'),
             'feeds':{k:today_feed(con,k) for k in ('home','leads','tenders','economy','history')},
+            'archives':{k:archive_feed(con,k) for k in ('home','leads','tenders','economy','history')},
             'server_date':today(),'generated_at':now(),'today_changes':all_events,'reports':reports,
             'countries':country_profiles(),
             'timezone':'Asia/Shanghai'}
@@ -439,11 +475,15 @@ def import_curated(payload):
                 if not details.get('official_notice_url') or not details.get('deadline'):
                     raise ValueError('开放招标须有官方公告和截止日期')
                 valid_url(details['official_notice_url'])
-            values=(row['kind'],row['item_key'],rid,row['country'],row['track'],row['subtype'],row['title'],row['status'],row['source_url'],row.get('published_at'),row.get('observed_at') or today(),json.dumps(details,ensure_ascii=False,sort_keys=True))
-            old=con.execute('SELECT kind,item_key,linked_resource_id,country,track,subtype,title,status,source_url,published_at,observed_at,details_json FROM curated_items WHERE item_key=?',(row['item_key'],)).fetchone()
+            # first_seen 是「这条第一次进库是哪天」，只写一次；后续重导入不得刷新，
+            # 否则旧线索会反复出现在今日更新里。补历史数据时由导入方显式给 first_seen。
+            first_seen=(row.get('first_seen') or (row.get('observed_at') or today()))[:10]
+            observed=row.get('observed_at') or today()
+            values=(row['kind'],row['item_key'],rid,row['country'],row['track'],row['subtype'],row['title'],row['status'],row['source_url'],row.get('published_at'),observed,json.dumps(details,ensure_ascii=False,sort_keys=True),first_seen)
+            old=con.execute('SELECT kind,item_key,linked_resource_id,country,track,subtype,title,status,source_url,published_at,observed_at,details_json,first_seen FROM curated_items WHERE item_key=?',(row['item_key'],)).fetchone()
             if old and tuple(old)==values: continue
-            con.execute('''INSERT INTO curated_items(kind,item_key,linked_resource_id,country,track,subtype,title,status,source_url,published_at,observed_at,details_json,updated_at)
-                           VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(item_key) DO UPDATE SET
+            con.execute('''INSERT INTO curated_items(kind,item_key,linked_resource_id,country,track,subtype,title,status,source_url,published_at,observed_at,details_json,first_seen,updated_at)
+                           VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(item_key) DO UPDATE SET
                            kind=excluded.kind,linked_resource_id=excluded.linked_resource_id,country=excluded.country,
                            track=excluded.track,subtype=excluded.subtype,title=excluded.title,status=excluded.status,
                            source_url=excluded.source_url,published_at=excluded.published_at,observed_at=excluded.observed_at,

@@ -48,6 +48,12 @@ BLOCK_MARKERS = (
     'unusual traffic', 'request blocked', 'incapsula', 'perimeterx', 'datadome',
     '请开启javascript', '访问受限',
 )
+# 这些标记意味着「人工过一下就还能读」，与登录墙、死链、内容页区分开。
+CHALLENGE_MARKERS = (
+    'just a moment', 'cf-challenge', 'cf_chl', 'challenge-platform', 'checking your browser',
+    'verify you are human', 'verify you are a human', 'unusual traffic', 'captcha',
+    'recaptcha', 'hcaptcha', 'ddos protection', '请稍候', '正在进行安全验证', '人机验证',
+)
 SCREEN_TERMS = (
     'passenger screening', 'security screening', 'security scanner', 'x-ray',
     'ct scanner', 'ctix', 'explosive detection', 'etd', 'wtmd', 'body scanner',
@@ -113,10 +119,20 @@ def fetch(url):
         'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
         'Accept-Language': 'en,ar;q=0.8,zh-CN;q=0.6',
     })
-    with urllib.request.urlopen(req, timeout=25) as resp:
-        ctype = (resp.headers.get('Content-Type') or '').lower()
-        raw = resp.read(MAX_BYTES)
-        return resp.status, resp.geturl(), ctype, raw
+    try:
+        with urllib.request.urlopen(req, timeout=25) as resp:
+            ctype = (resp.headers.get('Content-Type') or '').lower()
+            raw = resp.read(MAX_BYTES)
+            return resp.status, resp.geturl(), ctype, raw
+    except urllib.error.HTTPError as exc:
+        # 403/503 往往是 Cloudflare 挑战页：状态码是失败，正文里却是「请稍候」，
+        # 只有把正文读回来才能判断这是「要人过验证」而不是「站点没了」。
+        try:
+            raw = exc.read(MAX_BYTES)
+        except Exception:  # noqa: BLE001
+            raw = b''
+        ctype = (exc.headers.get('Content-Type') or '').lower() if exc.headers else ''
+        return exc.code, url, ctype, raw
 
 
 def annotate(item, body, text, source=''):
@@ -132,9 +148,14 @@ def annotate(item, body, text, source=''):
     if len(text) < 400:
         item['status'] = 'blocked'
         item['note'] = f'可读正文过短({len(text)}字)，疑为动态渲染或空壳页'
+        if item.get('http') in (403, 429, 503):
+            item['challenge'] = True
+            item['note'] = f'HTTP {item["http"]} 且正文过短，疑为人机验证拦截'
     elif len(text) < 1500 and any(marker in lowered for marker in BLOCK_MARKERS):
         item['status'] = 'blocked'
-        item['note'] = '页面含验证码/反爬/登录提示'
+        item['challenge'] = any(marker in lowered for marker in CHALLENGE_MARKERS)
+        item['note'] = ('页面含人机验证 / Cloudflare 挑战，需人工过验证'
+                        if item['challenge'] else '页面含登录墙或访问限制')
     else:
         item['status'] = 'readable'
         item['fingerprint'] = fingerprint(text)
@@ -439,11 +460,27 @@ def main():
     (ROOT / f'candidates-{date_str}.json').write_text(
         json.dumps(cand, ensure_ascii=False, indent=1), encoding='utf-8')
 
+    challenges = [it for it in results if it.get('challenge')]
+    ch_path = ROOT / f'challenges-{date_str}.json'
+    ch_path.write_text(json.dumps({
+        'date': date_str, 'generated_at': stamp, 'count': len(challenges),
+        'note': '人机验证队列：这些站点本轮被挑战页拦住，不是死链、不是无更新。'
+                '跑 captcha_open.py 弹窗人工过验证后再用 --ids 重扫。',
+        'items': [{'resource_id': it['resource_id'], 'country': it.get('country'),
+                   'title': it.get('title'), 'url': it['url'], 'http': it.get('http'),
+                   'note': it.get('note')} for it in challenges],
+    }, ensure_ascii=False, indent=1), encoding='utf-8')
+
     readable = cand['readable']
     blocked = cand['blocked']
     print(f"\nreadable {readable} / blocked {blocked} / elapsed {time.time() - started:.0f}s")
     print(f"candidates for review: {len(cand['candidates'])}")
     print(f"written: daily-{date_str}.json, candidates-{date_str}.json")
+    if challenges:
+        ids = ','.join(str(it['resource_id']) for it in challenges)
+        print(f"人工验证待办 {len(challenges)} 条 -> challenges-{date_str}.json")
+        print(f"  过验证: python captcha_open.py --file challenges-{date_str}.json")
+        print(f"  重扫:   python daily_sweep.py --ids {ids} --no-browser")
     if args.limit or args.ids:
         print('PARTIAL RUN -- do not import as full-day coverage')
         return 1

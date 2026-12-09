@@ -74,6 +74,21 @@ function renderVideo(){
  if(!show)return;
  $('video-cards').innerHTML=items('video').filter(x=>x.track==='passenger').sort((a,b)=>(b.published_at||'').localeCompare(a.published_at||'')).map(x=>{const d=x.details;const preview=d.thumbnail_url?`<img loading="lazy" src="${esc(d.thumbnail_url)}" alt="${esc(x.title)} 视频缩略图" onerror="this.style.display='none'">`:`<span class="poster">${esc(d.relevance_type||'公开视频')}<br>${esc(x.country)}</span>`;const evidence=d.project_url||d.evidence_urls?.[0]||x.source_url;return `<article class="video-card"><a class="frame" href="${esc(d.video_url||x.source_url)}" target="_blank" rel="noopener noreferrer">${preview}<span class="play" aria-hidden="true">▶</span></a><div class="info"><span class="eyetag">${esc(d.relevance_type||STAGE[x.status]||x.status)} · ${esc(x.country)}</span><h3>${esc(x.title)}</h3><p>${esc(d.publisher||'公开视频')} · 原站 ${esc(date(x.published_at))}</p><p>${esc(d.note)}</p><div class="video-links">${link(evidence,'项目/原始出处')} ${link(x.source_url,'视频页面')}</div></div></article>`}).join('');
 }
+function renderArchive(){
+ const groups=(data.archives&&data.archives[page])||[];
+ const box=$('archive'), list=$('archive-list');
+ if(!box||!list) return;
+ box.hidden=false;
+ if(!groups.length){$('archive-subtitle').textContent='暂无往日更新：昨天及更早新进库的条目会沉到这里，按日期分组。';list.innerHTML='';return}
+ const total=groups.reduce((n,g)=>n+g.count,0);
+ $('archive-subtitle').textContent=`昨日及更早新进库 ${total} 条 · 分 ${groups.length} 天 · 只做留档，不再占今日更新`;
+ list.innerHTML=groups.map(g=>{
+  const rows=g.items.map(f=>`<div class="arch-row"><span class="cty">${esc(f.country)}</span>`
+   +`<span class="ttl">${esc(f.title)}<em>${esc(f.label||'')}</em></span>`
+   +`${f.url?`<a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.cta||'查看')} ↗</a>`:'<span></span>'}</div>`).join('');
+  return `<div class="arch-day"><div class="arch-head"><b>${esc(g.date)}</b><span>${g.count} 条</span></div>${rows}</div>`;
+ }).join('');
+}
 function pageRows(){return data.resources.filter(r=>r.section===({leads:'lead',tenders:'tender',economy:'economy'}[page]))}
 function renderCountries(){
  const grid=$('country-grid');if(!['economy','history'].includes(page)){grid.hidden=true;return}
@@ -295,7 +310,8 @@ function setup(){
   ['search','country','stage-filter','source-filter','date-filter','sort'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',()=>{if(id==='country')renderCountries();renderCards()}));
  }
  $('close-detail').onclick=()=>$('detail').close();$('detail').onclick=e=>{if(e.target===$('detail'))$('detail').close()};
- renderMetrics();renderNotice();renderEconBand();renderSpotlight();renderCountryProfiles();renderFeed();if(page==='home')renderVideo();else renderBody();
+ renderMetrics();renderNotice();renderEconBand();renderSpotlight();renderCountryProfiles();renderFeed();if(page==='home')renderVideo();
+ renderArchive();if(page!=='home')renderBody();
 }
 setup();
 if(location.protocol!=='file:')fetch('/api/state',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(x=>{if(!x)return;Object.assign(data,x);setup()}).catch(()=>{});
