@@ -24,6 +24,7 @@ const contacts = id => items('project_contact').filter(x=>x.linked_resource_id==
 const portalUpdate = id => items('portal_update').find(x=>x.details.portal_resource_id===id);
 const tenderAccess = id => (data.tender_access||[]).find(x=>x.resource_id===id);
 const ACCESS_LABEL = {list:'公开列表可读',partial:'仅入口 / 部分',blocked:'本轮受限'};
+const CHECK_LABEL = {targeted_readable:'专项核查可读',baseline:'首次入库核实',unchanged:'已核查无实质变化',changed:'发现实质变化',blocked:'访问受限',pending:'待核查'};
 const bhsComponents = r => {try{return JSON.parse(r.bhs_components||'[]')}catch{return []}};
 const thirdParty = r => /聚合|第三方/.test(r.source_type)||/tendersinfo|tendersontime|globaltenders|instantmarkets|tendersarabia|protenders/.test(r.url);
 const international = r => r.source_type==='国际机构';
@@ -206,7 +207,7 @@ async function openDetail(key){
   if(contactRecords.length)html+=`<h3>公开触达</h3>${contactRecords.map(c=>`<p><b>${esc(c.details.organisation)}</b> · ${esc(c.details.role)}<br>${esc(c.details.note)}<br>${link(c.details.contact_url,'联系页面')} ${c.details.email?` · <a href="mailto:${esc(c.details.email)}">${esc(c.details.email)}</a>`:''}${c.details.phone?` · <a href="tel:${esc(c.details.phone.replace(/[^+\d]/g,''))}">${esc(c.details.phone)}</a>`:''}</p>`).join('')}`;
   html+=`<p>${link(x.source_url,'打开原始来源')} ${link(d.contact_url,'公开接洽入口')} ${link(d.video_url,'观看视频')}</p>`;
   if(d.evidence_urls?.length)html+=`<h3>交叉证据</h3>${d.evidence_urls.map((u,i)=>`<p>${link(u,'证据 '+(i+1))}</p>`).join('')}`;
- }else{const r=resource(Number(key.slice(2)));if(!r)return;html=`<h2>${esc(r.title)}</h2><p>${esc(r.summary)}</p><p>${esc(r.bhs_note||'')}</p><p><b>最近成功核查：</b>${esc(date(r.checked_at))}　<b>上次全量核查结果：</b>${esc(r.last_check_outcome)}</p><p>${link(r.url,'打开来源')} ${link(r.evidence_url,'摘要证据')}</p>`;
+ }else{const r=resource(Number(key.slice(2)));if(!r)return;html=`<h2>${esc(r.title)}</h2><p>${esc(r.summary)}</p><p>${esc(r.bhs_note||'')}</p><p><b>最近成功核查：</b>${esc(date(r.checked_at))}　<b>最近资源记录：</b>${esc(CHECK_LABEL[r.last_check_outcome]||r.last_check_outcome)}</p><p>${link(r.url,'打开来源')} ${link(r.evidence_url,'摘要证据')}</p>`;
   const audit=tenderAccess(r.id);if(audit)html+=`<h3>本轮招标入口可读性</h3><p><b>${esc(ACCESS_LABEL[audit.status])}</b> · ${esc(date(audit.observed_at))} · ${esc(audit.method)}</p><p>${esc(audit.note)}</p><p>${link(audit.evidence_url,'本轮入口证据')}</p>`;
   const c=contacts(r.id);if(c.length)html+=`<h3>公开触达</h3>${c.map(i=>`<p><b>${esc(i.details.role)}</b> · ${esc(i.details.organisation)}<br>${esc(i.details.note)}<br>${link(i.details.contact_url,'官网入口')} ${i.details.email?` · ${esc(i.details.email)}`:''}</p>`).join('')}`;
   if(location.protocol!=='file:'){try{const resp=await fetch('/api/history?resource_id='+r.id);if(resp.ok){const events=(await resp.json()).events;html+=`<h3>变更记录</h3>${events.slice(0,8).map(e=>`<div class="history-item">${esc(date(e.observed_at))} · ${esc(e.headline)} ${link(e.evidence_url,'证据')}</div>`).join('')}`}}catch(e){}}

@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-09",
+  "scope": "第三方招标入口专项搜集；非全量每日 checks，本轮不重写全库核查记录",
+  "baseline_main": "8b3e5dbe9f47a6916332b4f7dcb4207e45deb821",
+  "new_resources": [
+    {
+      "country": "阿曼",
+      "category": "招标",
+      "title": "TendersOnTime 阿曼机场招标公开列表",
+      "url": "https://www.tendersontime.com/oman-tenders/airport-tenders/",
+      "purpose": "按阿曼和机场主题发现可回查 Oman Airports 的设备公告",
+      "access": "公开标题、平台编号和截止日可读；公告原件与采购联系可能要求注册；采购人供应商门户需登录。",
+      "frequency": "每日",
+      "priority": "B",
+      "source_type": "第三方招标聚合平台",
+      "summary": "阿曼＋机场主题列表公开展示编号与截止日。2026-12-09 可见 Muscat 低压柴油发电机、Muscat/Salalah 磁带库、Duqm 冷机备件和 Muscat 离港控制系统；这些预览均未证明 BHS / 旅检设备采购，具体标须回查 Oman Airports。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.tendersontime.com/oman-tenders/airport-tenders/",
+      "source_published_at": null,
+      "bhs_scope": "monitor",
+      "bhs_components": [],
+      "bhs_note": "页面路径固定阿曼国家和机场主题；只有这两个筛选器的交集作为候选。",
+      "section": "tender",
+      "stage": "portal"
+    },
+    {
+      "country": "沙特阿拉伯",
+      "category": "招标",
+      "title": "TendersOnTime 沙特航空招标公开列表",
+      "url": "https://www.tendersontime.com/saudi-arabia-tenders/aviation-tenders/",
+      "purpose": "按沙特阿拉伯和航空主题发现设备采购候选并回查采购人",
+      "access": "公开标题、平台编号和截止日可读；详情与文件可能需注册，列表不能替代 Etimad 或机场业主原公告。",
+      "frequency": "每日",
+      "priority": "B",
+      "source_type": "第三方招标聚合平台",
+      "summary": "沙特阿拉伯＋航空主题列表公开预览编号与截止日。页面可见航空人员培训 TOT 153300794（标示截止 2026-12-10）和安保航空地勤服务 TOT 151566980（标示截止 2026-12-15）；均不属于 BHS 或机场旅检设备，须继续筛设备词和回查买方。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.tendersontime.com/saudi-arabia-tenders/aviation-tenders/",
+      "source_published_at": null,
+      "bhs_scope": "monitor",
+      "bhs_components": [],
+      "bhs_note": "页面路径固定沙特阿拉伯国家和航空主题；筛选 BHS/旅检词后仍须核采购人。",
+      "section": "tender",
+      "stage": "portal"
+    }
+  ],
+  "curated_items": [
+    {
+      "kind": "portal_update",
+      "item_key": "tinfo-saudi-aviation-20261207",
+      "linked_resource_id": null,
+      "country": "沙特阿拉伯",
+      "track": "general",
+      "subtype": "第三方航空招标",
+      "title": "TendersInfo 沙特：12 月 8 日国别列表",
+      "status": "outside_scope",
+      "source_url": "https://www.tendersinfo.com/global-saudi-arabia-tenders.php",
+      "published_at": "2026-12-08",
+      "observed_at": "2026-12-09",
+      "first_seen": "2026-12-07",
+      "details": {
+        "access_state": "国别公开列表可读；原始采购公告待回查",
+        "deadline": "2026-12-09",
+        "latest_title": "ID 541069992 · Asir 多部门备件；站内发布日期 12-08、截止 12-09",
+        "note": "国别列表确有 12 月 8 日新条目，但 Asir 备件未见机场/BHS 范围，排除于设备机会。保留沙特筛选入口，后续命中必须回查采购人。",
+        "portal_resource_id": 129,
+        "evidence_urls": [
+          "https://www.tendersinfo.com/global-saudi-arabia-tenders.php"
+        ]
+      }
+    },
+    {
+      "kind": "portal_update",
+      "item_key": "tendersarabia-20261207",
+      "linked_resource_id": null,
+      "country": "跨区域",
+      "track": "general",
+      "subtype": "第三方中东招标",
+      "title": "TendersArabia 中东：阿曼 CGI 服务预览",
+      "status": "outside_scope",
+      "source_url": "https://www.tendersarabia.com/tenders/middle-east/",
+      "published_at": null,
+      "observed_at": "2026-12-09",
+      "first_seen": "2026-12-07",
+      "details": {
+        "access_state": "Middle East 国别筛选与公开列表可读，细节受限",
+        "latest_title": "TA 153641071 · 阿曼 Madinat Al Irfan 总规 CGI 制作；标示截止 12-29",
+        "note": "中东列表页首条为规划项目视觉制作，并非机场行李/旅检设备；原站未可靠给出发布日期。该入口支持按本项目 12 国筛选，具体设备标仍需回查原公告。",
+        "portal_resource_id": 183,
+        "deadline": "2026-12-29",
+        "evidence_urls": [
+          "https://www.tendersarabia.com/tenders/middle-east/"
+        ]
+      }
+    },
+    {
+      "kind": "portal_update",
+      "item_key": "tot-oman-airport-20261207",
+      "linked_resource_id": 185,
+      "country": "阿曼",
+      "track": "general",
+      "subtype": "第三方机场招标",
+      "title": "TendersOnTime 阿曼机场：最新可读列表",
+      "status": "outside_scope",
+      "source_url": "https://www.tendersontime.com/oman-tenders/airport-tenders/",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-09",
+      "first_seen": "2026-12-07",
+      "details": {
+        "access_state": "阿曼＋机场公开预览可读，文件/原站可能需账户",
+        "deadline": "2026-12-20",
+        "latest_title": "TOT 153380871 · Muscat 离港控制系统；原站 12-03、标示截止 12-20",
+        "note": "列表还显示 Muscat 发电机、Muscat/Salalah 磁带库和 Duqm 冷机备件；离港控制系统属于机场 IT，不等于行李系统或旅检设备，均不计入目标开放标。",
+        "portal_resource_id": 185,
+        "evidence_urls": [
+          "https://www.tendersontime.com/oman-tenders/airport-tenders/",
+          "https://www.tendersontime.com/tenders-details/provision-local-departure-control-system-project-muscat-international-airport-9246807/",
+          "https://www.omanairports.co.om/en/content/tenders"
+        ]
+      }
+    },
+    {
+      "kind": "portal_update",
+      "item_key": "tot-saudi-aviation-20261209",
+      "linked_resource_id": 186,
+      "country": "沙特阿拉伯",
+      "track": "general",
+      "subtype": "第三方航空招标",
+      "title": "TendersOnTime 沙特航空公开预览",
+      "status": "outside_scope",
+      "source_url": "https://www.tendersontime.com/saudi-arabia-tenders/aviation-tenders/",
+      "published_at": null,
+      "observed_at": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "details": {
+        "portal_resource_id": 186,
+        "access_state": "沙特＋航空公开列表可读；文件可能需注册",
+        "latest_title": "TOT 153300794 · 航空人员培训（标示截止 12-10）",
+        "deadline": "2026-12-10",
+        "note": "页内还见 TOT 151566980 安保航空地勤服务（标示截止 12-15）；两项均非 BHS 或旅检设备，仅作为该站近期公布能力的例子。",
+        "evidence_urls": [
+          "https://www.tendersontime.com/saudi-arabia-tenders/aviation-tenders/"
+        ]
+      }
+    },
+    {
+      "kind": "tender_notice",
+      "item_key": "oman-rfq-29079-bhs",
+      "linked_resource_id": 143,
+      "country": "阿曼",
+      "track": "bhs",
+      "subtype": "安检/HBS/EDS",
+      "title": "Oman Airports HBS / CBS 系统采购 RFQ 29079",
+      "status": "closed",
+      "source_url": "https://www.tendersontime.com/tenders-details/supply-installation-testing-commissioning-hold-baggage-screening-hbs-and-cabin-baggage-screeni-8a16b92/",
+      "published_at": "2026-07-09",
+      "observed_at": "2026-12-09",
+      "first_seen": "2026-12-07",
+      "details": {
+        "actionability": "monitor",
+        "buyer": "Oman Airports（聚合站称）",
+        "deadline": "2026-08-13",
+        "evidence_urls": [
+          "https://www.omanairports.co.om/en/content/tenders",
+          "https://www.tendersontime.com/tenders-details/supply-installation-testing-commissioning-hold-baggage-screening-hbs-and-cabin-baggage-screeni-8a16b92/",
+          "https://www.tendersontime.com/tenders-details/supply-installation-testing-commissioning-hold-baggage-screening-hbs-and-cabin-baggage-screeni-892fecd/"
+        ],
+        "follow_up_action": "原站公告需登录核实；截止日 2026-08-13 已过，继续观察是否重发。",
+        "note": "TendersOnTime 两条记录分别列 TOT 143851213（6 月 23 日）及 144796562（7 月 9 日），采购编号均为 RFQ29079，不重复计数。公开页写 Muscat/Salalah 的 HBS/CBS 安装和集成、8 月 13 日截止；Oman Airports 原公告需供应商账户核实，仍按已截止候选保留。",
+        "project_key": "muscat-salalah-hbs-cbs-rfq-2026",
+        "reference": "RFQ 29079 / TOT 144796562",
+        "scope_grade": "aggregator_candidate",
+        "status_note": "截止 2026-08-13 已过，按截止日规则置为已截止",
+        "closed_by_rule_at": "2026-12-08T15:47:39+08:00"
+      }
+    }
+  ],
+  "targeted_access_resource_ids": [
+    129,
+    183,
+    185,
+    186
+  ],
+  "confirmed_open_bhs_passenger_notices": 0,
+  "excluded_samples": [
+    {
+      "title": "Muscat Local Departure Control System",
+      "url": "https://www.tendersontime.com/tenders-details/provision-local-departure-control-system-project-muscat-international-airport-9246807/",
+      "reason": "机场 IT / 离港控制，不是 BHS 或旅检设备；采购人门户需登录。"
+    },
+    {
+      "title": "HSIA Departure Baggage Handling display unit",
+      "url": "https://www.eprocure.gov.bd/resources/common/ViewTender.jsp?id=1369563",
+      "reason": "第三方关键词结果可能误标 Jordan；CAAB 官方原公告明确 Dhaka, Bangladesh，在本项目 12 国以外。"
+    },
+    {
+      "title": "TendersArabia TA 153641071",
+      "url": "https://www.tendersarabia.com/tenders/middle-east/",
+      "reason": "阿曼总规 CGI 制作，不是机场设备。"
+    }
+  ]
+}
