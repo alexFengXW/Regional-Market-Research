@@ -115,6 +115,18 @@ def init():
           note TEXT NOT NULL, evidence_url TEXT NOT NULL,
           sample_title TEXT, sample_date TEXT, sample_deadline TEXT
         );
+        CREATE TABLE IF NOT EXISTS captcha_queue (
+          url TEXT PRIMARY KEY,
+          resource_id INTEGER,
+          title TEXT NOT NULL DEFAULT '',
+          country TEXT NOT NULL DEFAULT '',
+          http_status INTEGER,
+          note TEXT NOT NULL DEFAULT '',
+          status TEXT NOT NULL DEFAULT 'pending',
+          first_seen TEXT NOT NULL,
+          last_seen TEXT NOT NULL,
+          resolved_at TEXT
+        );
         CREATE TABLE IF NOT EXISTS source_links (
           owner_kind TEXT NOT NULL, owner_key TEXT NOT NULL,
           role TEXT NOT NULL, url TEXT NOT NULL, canonical_url TEXT NOT NULL,
@@ -359,6 +371,60 @@ def cached_thumb(key):
         return None
     return f'thumbs/{name}' if (THUMB_DIR / name).exists() else None
 
+def record_challenges(items):
+    """把被 Cloudflare / 验证码拦下的来源记进库。
+
+    平台自身要能看见「待你过验证」——不能只在报告里说一句，也不能等用户
+    自己去翻日志。url 作主键：同一来源重复出现只更新状态，不刷日期。
+    """
+    init()
+    if not items:
+        return {'recorded': 0}
+    with db() as con:
+        n = 0
+        for it in items:
+            url = (it.get('url') or '').strip()
+            if not url:
+                continue
+            con.execute(
+                """INSERT INTO captcha_queue(url,resource_id,title,country,http_status,note,status,first_seen,last_seen)
+                   VALUES(?,?,?,?,?,?,'pending',?,?)
+                   ON CONFLICT(url) DO UPDATE SET
+                     resource_id=excluded.resource_id,title=excluded.title,country=excluded.country,
+                     http_status=excluded.http_status,note=excluded.note,last_seen=excluded.last_seen,
+                     status=CASE WHEN captcha_queue.status='resolved' THEN 'pending' ELSE captcha_queue.status END""",
+                (url, it.get('resource_id'), it.get('title') or '', it.get('country') or '',
+                 it.get('http'), it.get('note') or '', today(), now()))
+            n += 1
+    return {'recorded': n}
+
+
+def pending_challenges(con=None):
+    """还在等人过验证的来源清单（平台顶部提醒 + 人工回扫用）。"""
+    init()
+    def _run(c):
+        return records(c, "SELECT * FROM captcha_queue WHERE status='pending' "
+                           "ORDER BY COALESCE(resource_id,9999), first_seen, url")
+    if con is not None:
+        return _run(con)
+    with db() as c:
+        return _run(c)
+
+
+def resolve_challenges(urls):
+    """人工过完验证的来源标记为 resolved，平台提醒同步减少。"""
+    init()
+    urls = [u for u in (urls or []) if u]
+    if not urls:
+        return {'resolved': 0}
+    with db() as con:
+        n = 0
+        for u in urls:
+            cur = con.execute("UPDATE captcha_queue SET status='resolved', resolved_at=? "
+                              "WHERE url=?", (now(), u))
+            n += cur.rowcount or 0
+    return {'resolved': n}
+
 def state(include_archived=False):
     init()
     with db() as con:
@@ -377,11 +443,13 @@ def state(include_archived=False):
             item['thumb']=cached_thumb(item['item_key'])
         tender_access = records(con,'''SELECT a.* FROM tender_access a JOIN resources r ON r.id=a.resource_id
                                        WHERE r.is_active=1 AND r.section='tender' ORDER BY a.resource_id''')
+        challenges = pending_challenges(con)
     return {'resources':resources,'events_today':events,'runs':runs,
             'curated':curated,'tender_access':tender_access,
             'today_feed':today_feed(con,'home'),
             'feeds':{k:today_feed(con,k) for k in ('home','leads','tenders','economy','history')},
             'archives':{k:archive_feed(con,k) for k in ('home','leads','tenders','economy','history')},
+            'challenges':{'pending':len(challenges),'items':challenges},
             'server_date':today(),'generated_at':now(),'today_changes':all_events,'reports':reports,
             'countries':country_profiles(),
             'timezone':'Asia/Shanghai'}

@@ -301,6 +301,26 @@ function renderCountryProfiles(){
    +'<div class="ccard-foot"><span class="risk '+esc(m.risk||'')+'">'+esc(RISK[m.risk]||c.security_level||'待核实')+'</span><span>国别专页 →</span></div></a>';
  }).join('');
 }
+function renderChallenges(){
+ const box=$('challenge-banner');if(!box)return;
+ const ch=(data.challenges||{});const items_=ch.items||[];
+ if(!items_.length){box.hidden=true;box.innerHTML='';return;}
+ box.hidden=false;
+ const head=items_.slice(0,8).map(function(c){
+  const u=c.url||'';
+  return '<li><span class="cb-name">'+esc(c.title||c.url||'')+'</span>'
+   +(c.country?'<span class="cb-tag">'+esc(c.country)+'</span>':'')
+   +((c.http_status||c.http)?'<span class="cb-code">HTTP '+esc(c.http_status||c.http)+'</span>':'')
+   +(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">打开验证 ↗</a>':'')
+   +'</li>';
+ }).join('');
+ const more=items_.length>8?'<li class="cb-more">…另有 '+(items_.length-8)+' 个来源在清单里，见 challenges-notice 文件</li>':'';
+ box.innerHTML='<div class="cb-head"><b>需要你过验证的来源（'+items_.length+'）</b>'
+  +'<span>这些站点本轮被 Cloudflare / 验证码拦住，不是死链，也不是「无更新」。</span></div>'
+  +'<ul>'+head+more+'</ul>'
+  +'<div class="cb-foot">在浏览器里点「打开验证」过一下即可；日更任务随后会回扫这些来源补齐内容。'
+  +'需要代为处理时，用 <code>python captcha_open.py --from-db --limit 8 --wait 600</code> 弹窗处理。</div>';
+}
 function renderBody(){renderTracks();renderTabs();renderSubtypes();renderFilters();renderCountries();renderVideo();renderCards()}
 function setup(){
  document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===page)a.classList.add('current')});
@@ -311,7 +331,7 @@ function setup(){
   ['search','country','stage-filter','source-filter','date-filter','sort'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',()=>{if(id==='country')renderCountries();renderCards()}));
  }
  $('close-detail').onclick=()=>$('detail').close();$('detail').onclick=e=>{if(e.target===$('detail'))$('detail').close()};
- renderMetrics();renderNotice();renderEconBand();renderSpotlight();renderCountryProfiles();renderFeed();if(page==='home')renderVideo();
+ renderMetrics();renderNotice();renderEconBand();renderSpotlight();renderCountryProfiles();renderFeed();renderChallenges();if(page==='home')renderVideo();
  renderArchive();if(page!=='home')renderBody();
 }
 setup();

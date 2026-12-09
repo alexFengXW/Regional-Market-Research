@@ -236,3 +236,11 @@ candidates-*.json
 deep-*.json
 macro-*.json
 reports-inbox/
+
+# 旅检视频与人工验证的本地产物（含验证 cookie，不进仓库）
+videos-*.json
+captcha-*.json
+captcha-*.txt
+challenges-*.json
+challenges-notice-*.txt
+captcha-cookies.json

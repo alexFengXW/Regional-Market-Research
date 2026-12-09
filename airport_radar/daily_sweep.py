@@ -443,12 +443,49 @@ def main():
 
     daily, cand = build_outputs(results, prev, stamp, date_str, total_active,
                                 {r['id']: r['summary'] for r in rows})
-    (ROOT / f'daily-{date_str}.json').write_text(
-        json.dumps(daily, ensure_ascii=False, indent=1), encoding='utf-8')
-    (ROOT / f'candidates-{date_str}.json').write_text(
-        json.dumps(cand, ensure_ascii=False, indent=1), encoding='utf-8')
 
-    challenges = [it for it in results if it.get('challenge')]
+    # 回扫（--ids / --limit）不能把当天的全量结果覆盖掉：把新结果并回当天文件。
+    daily_path = ROOT / f'daily-{date_str}.json'
+    cand_path = ROOT / f'candidates-{date_str}.json'
+    if (args.ids or args.limit) and daily_path.exists():
+        try:
+            old_daily = json.loads(daily_path.read_text(encoding='utf-8'))
+            merged = {c['resource_id']: c for c in old_daily.get('checks', [])}
+            for c in daily.get('checks', []):
+                merged[c['resource_id']] = c
+            daily = dict(old_daily)
+            daily['checks'] = sorted(merged.values(), key=lambda c: c['resource_id'])
+            daily['note'] = (f"{date_str} 每日覆盖扫描：启用来源 {total_active} 条，"
+                             f"全部尝试访问（含人工验证后的回扫）")
+            if cand_path.exists():
+                old_cand = json.loads(cand_path.read_text(encoding='utf-8'))
+                keys = {(c.get('resource_id'), c.get('url', '')) for c in old_cand.get('candidates', [])}
+                for c in cand.get('candidates', []):
+                    if (c.get('resource_id'), c.get('url', '')) not in keys:
+                        old_cand.setdefault('candidates', []).append(c)
+                old_cand['readable'] = max(old_cand.get('readable', 0), cand.get('readable', 0))
+                old_cand['blocked'] = max(old_cand.get('blocked', 0), cand.get('blocked', 0))
+                cand = old_cand
+            print('回扫结果已并入当天文件', flush=True)
+        except Exception as exc:  # noqa: BLE001
+            print(f'  (并入当天文件失败: {type(exc).__name__}: {exc})', flush=True)
+
+    daily_path.write_text(json.dumps(daily, ensure_ascii=False, indent=1), encoding='utf-8')
+    cand_path.write_text(json.dumps(cand, ensure_ascii=False, indent=1), encoding='utf-8')
+
+    # 排序：招标与线索来源优先——这些站点被拦住，直接影响「有没有新公告」。
+    sec_rank = {'tender': 0, 'lead': 1, 'economy': 2, 'hidden': 3}
+    def _rank(it):
+        rid = it.get('resource_id')
+        sec = ''
+        try:
+            row = con.execute('SELECT section FROM resources WHERE id=?', (rid,)).fetchone()
+            sec = (row['section'] if row else '') or ''
+        except Exception:  # noqa: BLE001
+            sec = ''
+        return (sec_rank.get(sec, 9), it.get('country') or '', it.get('title') or '')
+
+    challenges = sorted([it for it in results if it.get('challenge')], key=_rank)
     ch_path = ROOT / f'challenges-{date_str}.json'
     ch_path.write_text(json.dumps({
         'date': date_str, 'generated_at': stamp, 'count': len(challenges),
@@ -458,6 +495,31 @@ def main():
                    'title': it.get('title'), 'url': it['url'], 'http': it.get('http'),
                    'note': it.get('note')} for it in challenges],
     }, ensure_ascii=False, indent=1), encoding='utf-8')
+
+    # 回传用户：队列既落盘也入库，平台顶部会出现「待你过验证」提醒，
+    # 同时生成一段可直接粘给用户的话，避免任务只留下一个文件名。
+    if challenges:
+        try:
+            import storage as _st
+            _st.record_challenges([{
+                'resource_id': it['resource_id'], 'url': it['url'], 'title': it.get('title'),
+                'country': it.get('country'), 'http': it.get('http'), 'note': it.get('note'),
+            } for it in challenges])
+        except Exception as exc:  # noqa: BLE001
+            print(f'  (挑战队列入库失败: {type(exc).__name__}: {exc})', flush=True)
+        ids_all = ','.join(str(it['resource_id']) for it in challenges)
+        head = challenges[:12]
+        lines = [f'有 {len(challenges)} 个来源被 Cloudflare / 验证码拦住，需要你点一下验证：', '']
+        for it in head:
+            lines.append(f"- [{it.get('country') or '—'}] {it.get('title') or ''} → {it['url']}"
+                         + (f"（HTTP {it.get('http')}）" if it.get('http') else ''))
+        if len(challenges) > len(head):
+            lines.append(f'…另有 {len(challenges) - len(head)} 条见 challenges-{date_str}.json')
+        lines += ['', '过验证（浏览器会弹出来）：',
+                  f'python captcha_open.py --file challenges-{date_str}.json --limit 6',
+                  '过完之后重扫这些来源：',
+                  f'python daily_sweep.py --ids {ids_all} --no-browser']
+        (ROOT / f'challenges-notice-{date_str}.txt').write_text('\n'.join(lines), encoding='utf-8')
 
     readable = cand['readable']
     blocked = cand['blocked']

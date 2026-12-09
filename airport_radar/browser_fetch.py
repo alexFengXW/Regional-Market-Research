@@ -20,6 +20,7 @@ visible window so a person can pass a CAPTCHA -- equivalent to the scanner's
 from __future__ import annotations
 
 import asyncio
+import json
 import os
 import re
 from pathlib import Path
@@ -96,13 +97,32 @@ async def _render_all(urls, concurrency=4, timeout_ms=25000, settle_ms=1200,
         os.environ['PLAYWRIGHT_BROWSERS_PATH'] = path
 
     async with async_playwright() as p:
-        browser = await p.chromium.launch(
-            headless=not headed,
-            args=['--disable-blink-features=AutomationControlled',
-                  '--disable-dev-shm-usage'])
-        context = await browser.new_context(
-            user_agent=UA, viewport={'width': 1440, 'height': 1000},
-            locale='en-US', ignore_https_errors=True)
+        # 首选人工验证用过的固定 profile：里面存着 cf_clearance，
+        # 同一批站点不必每天再让人点一次验证。
+        profile = Path(__file__).resolve().parent / '.browsers' / 'captcha-profile'
+        browser = None
+        if profile.is_dir():
+            try:
+                context = await p.chromium.launch_persistent_context(
+                    str(profile), headless=not headed,
+                    args=['--disable-blink-features=AutomationControlled',
+                          '--disable-dev-shm-usage'],
+                    user_agent=UA, viewport={'width': 1440, 'height': 1000},
+                    locale='en-US', ignore_https_errors=True)
+                print('  使用人工验证 profile 读取受限来源', flush=True)
+            except Exception as exc:  # noqa: BLE001
+                print(f'  (固定 profile 不可用，回退到干净会话: {type(exc).__name__}: {exc})', flush=True)
+                context = None
+        else:
+            context = None
+        if context is None:
+            browser = await p.chromium.launch(
+                headless=not headed,
+                args=['--disable-blink-features=AutomationControlled',
+                      '--disable-dev-shm-usage'])
+            context = await browser.new_context(
+                user_agent=UA, viewport={'width': 1440, 'height': 1000},
+                locale='en-US', ignore_https_errors=True)
 
         async def _route(route):
             try:
@@ -187,7 +207,13 @@ async def _render_all(urls, concurrency=4, timeout_ms=25000, settle_ms=1200,
                 return item
 
         await asyncio.gather(*(one(u) for u in urls))
-        await browser.close()
+        try:
+            if browser is not None:
+                await browser.close()
+            else:
+                await context.close()
+        except Exception:  # noqa: BLE001
+            pass
     return out
 
 
