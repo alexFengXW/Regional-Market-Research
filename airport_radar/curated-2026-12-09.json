@@ -1,0 +1,78 @@
+{
+  "items": [
+    {
+      "kind": "lead_opportunity",
+      "item_key": "iq-new-baghdad-airport-2026",
+      "country": "伊拉克",
+      "track": "bhs",
+      "subtype": "新建机场 · 选址/土地准备",
+      "title": "新巴格达国际机场进入选址与土地核查阶段（规划 2000 万人次）",
+      "status": "monitor",
+      "source_url": "https://www.wedoany.com/shortnews/529034.html",
+      "published_at": "2026-11-28",
+      "observed_at": "2026-12-09",
+      "details": {
+        "airport": "新巴格达国际机场（拟建，位于巴格达附近）",
+        "owner": "伊拉克国家投资委员会（NIC）牵头，总理办公室安全协调员参与联合技术委员会",
+        "stage": "2026-11-25 进入选址审查与土地准备；成立联合技术委员会做测绘、权属核查、地块边界确认",
+        "scope_grade": "monitor",
+        "scope_note": "原文只披露 2000 万人次/年的规划容量与投资开发模式，未披露航站楼系统或行李处理（BHS）范围，按 monitor 跟踪，不得视为 BHS 已确认。",
+        "amount": "未披露",
+        "note": "11-12 阿拉伯电视台（Al Arabiya）先报 20 万杜纳姆选址与 2000 万人次目标；11-28 维度网转述 NIC 会议进展。两源相互印证进入选址阶段，但均无 BHS 包件信息。此前 2025-10 授出的巴格达机场 PPP 改造合同已于 2026-06 被总理取消，本次为重新筹备的新建项目，两者不可混为一条。",
+        "evidence_urls": [
+          "https://www.wedoany.com/shortnews/529034.html",
+          "https://www.alarabiya.net/aswaq/iraq-economy/2026/11/12/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%AE%D8%B7%D8%B7-%D9%84%D8%A7%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D8%B7%D8%A7%D8%B1-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF"
+        ]
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "dwc-phase1-awards-2026-11",
+      "country": "阿联酋",
+      "track": "bhs",
+      "subtype": "航站楼土建包内含 BHS 主干网络",
+      "title": "马克图姆机场一期 565 亿迪拉姆新合同授出，西航站楼包含行李主干网络",
+      "status": "tracking",
+      "source_url": "https://www.thenationalnews.com/business/aviation/2026/11/26/dubai-awards-dh565bn-in-new-contracts-for-al-maktoum-airport/",
+      "published_at": "2026-11-26",
+      "observed_at": "2026-12-09",
+      "details": {
+        "airport": "Al Maktoum International Airport (DWC)",
+        "owner": "Dubai Aviation Engineering Projects (DAEP) / Dubai Airports",
+        "stage": "2026-11-26 授出约 AED 56.5bn 新合同，累计授标约 AED 80bn；首期 2032 年开通，1500 万人次",
+        "scope_grade": "explicit",
+        "scope_note": "西航站楼与 Concourse 1 地下结构包明确包含 main baggage handling backbone network；dubaipress 汇总表列明前期已授包件含 Automated People Mover 与 Baggage Handling systems 合同。土建包本身不等于新增 BHS 采购包，后续系统包件仍需单独跟踪。",
+        "amount": "AED 56.5bn（本批）；累计约 AED 80bn",
+        "note": "The National、Aviation Week、dubaipress 三源一致。衔接既有条目 dwc-bhs-backbone-2026（跟踪主干网络施工），本条记录 11-26 批量授标这一新阶段事件。",
+        "evidence_urls": [
+          "https://www.thenationalnews.com/business/aviation/2026/11/26/dubai-awards-dh565bn-in-new-contracts-for-al-maktoum-airport/",
+          "https://dubaipress.ae/business/al-maktoum-airport-contracts/",
+          "https://aviationweek.com/air-transport/airports-networks/dubais-35b-mega-airport-gathers-pace-dxb-traffic-slumps-28"
+        ]
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "damascus-airport-bhs-beltcon-2026",
+      "country": "叙利亚",
+      "track": "bhs",
+      "subtype": "供应商项目提及 · 范围待核",
+      "title": "BELTCON 展商页列大马士革机场为最新行李系统项目（范围与时间待核）",
+      "status": "monitor",
+      "source_url": "https://aci-na.german-pavilion.com/en/sites/exhibitors/143165",
+      "observed_at": "2026-12-09",
+      "details": {
+        "airport": "Damascus International Airport",
+        "owner": "待核实",
+        "stage": "供应商自述已交付项目，未披露合同时间、包件范围与金额",
+        "scope_grade": "specialized",
+        "scope_note": "原文：\"Latest projects are for Medina Airport and Damascus Airport.\" 仅说明是近期项目，未写设备范围、条数、金额、业主。按 monitor 入库，不可当已确认招标。",
+        "amount": "未披露",
+        "note": "同一页面列明 NEOM Bay（30 天内交付）、Red Sea、麦地那等项目，与已知记录可交叉印证该厂商为输送线/转盘类分包供应。大马士革机场项目需回查叙利亚民航局或总包方公告后再升级。",
+        "evidence_urls": [
+          "https://aci-na.german-pavilion.com/en/sites/exhibitors/143165"
+        ]
+      }
+    }
+  ]
+}

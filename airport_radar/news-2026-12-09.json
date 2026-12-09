@@ -1,0 +1,156 @@
+{
+  "items": [
+    {
+      "kind": "country_news",
+      "item_key": "news-sa-oecd-nonoil-20261208",
+      "country": "沙特阿拉伯",
+      "track": "general",
+      "subtype": "国别要闻",
+      "title": "OECD：非石油活动支撑沙特经济韧性，2026 年实际 GDP 预计收缩 2.7%",
+      "status": "published",
+      "source_url": "https://www.arabnews.com/business/oecd-non-oil-activities-bolster-saudi-economys-resilience-3015675",
+      "published_at": "2026-12-08",
+      "observed_at": "2026-12-09",
+      "details": {
+        "publisher": "Arab News（转 Asharq Al-Awsat）",
+        "note": "OECD 最新展望：2026 年财政赤字约占 GDP 4.8%，政府支出 28.8%；2027 年回弹 6%。与 BHS 采购预算节奏相关。",
+        "cross_border": false,
+        "topic": "country_news",
+        "evidence_urls": ["https://www.arabnews.com/business/oecd-non-oil-activities-bolster-saudi-economys-resilience-3015675"]
+      }
+    },
+    {
+      "kind": "country_news",
+      "item_key": "news-sa-imf-recovery-20261208",
+      "country": "沙特阿拉伯",
+      "track": "general",
+      "subtype": "国别要闻",
+      "title": "IMF：沙特与阿联酋 2026 下半年复苏超预期，海湾 2027 年增长更强",
+      "status": "published",
+      "source_url": "https://www.arabnews.com/business/saudi-arabia-uae-economic-recovery-exceeds-imf-expectations-3015628",
+      "published_at": "2026-12-08",
+      "observed_at": "2026-12-09",
+      "details": {
+        "publisher": "Arab News（转 Asharq Bloomberg）",
+        "note": "IMF 中东北非部主任 Azour 在阿布扎比金融周表态；沙特政府 2027 年预算把 2026 年 GDP 收缩由 3.6% 修正为 2.1%，预期 2027 年增长 10.9%。",
+        "cross_border": true,
+        "topic": "country_news",
+        "evidence_urls": ["https://www.arabnews.com/business/saudi-arabia-uae-economic-recovery-exceeds-imf-expectations-3015628"]
+      }
+    },
+    {
+      "kind": "country_news",
+      "item_key": "news-ae-ai-decree-20261208",
+      "country": "阿联酋",
+      "track": "general",
+      "subtype": "国别要闻",
+      "title": "阿联酋发布联邦法令规范联邦机构使用 AI 系统",
+      "status": "published",
+      "source_url": "https://www.wam.ae/en/article/c3ncxte-uae-government-issues-federal-decree-law",
+      "published_at": "2026-12-08",
+      "observed_at": "2026-12-09",
+      "details": {
+        "publisher": "WAM 阿联酋通讯社",
+        "note": "确立 AI 用于政府职能的法律框架与人工监督要求；对人脸/生物识别类旅客流程合规环境有间接影响。",
+        "cross_border": false,
+        "topic": "country_news",
+        "evidence_urls": ["https://www.wam.ae/en/article/c3ncxte-uae-government-issues-federal-decree-law"]
+      }
+    },
+    {
+      "kind": "country_news",
+      "item_key": "news-ae-condemn-khamis-20261208",
+      "country": "阿联酋",
+      "track": "general",
+      "subtype": "国别要闻",
+      "title": "阿联酋谴责胡塞袭击沙特 Khamis Mushait 加油站，海湾空域与航线持续受扰",
+      "status": "published",
+      "source_url": "https://www.khaleejtimes.com/uae/uae-condemns-houthi-drone-attack-gas-station-saudi-arabia-khamis-mushait",
+      "published_at": "2026-12-08",
+      "observed_at": "2026-12-09",
+      "details": {
+        "publisher": "Khaleej Times",
+        "note": "12-08 袭击造成 4 人受伤；此前数日利雅得 Al Faisaliah Tower 亦遭无人机袭击。区域冲突直接影响机场建设与设备到场节奏。",
+        "cross_border": true,
+        "topic": "country_news",
+        "evidence_urls": ["https://www.khaleejtimes.com/uae/uae-condemns-houthi-drone-attack-gas-station-saudi-arabia-khamis-mushait"]
+      }
+    },
+    {
+      "kind": "country_news",
+      "item_key": "news-iq-oil-power-plan-20261208",
+      "country": "伊拉克",
+      "track": "general",
+      "subtype": "国别要闻",
+      "title": "伊拉克向美国商会阐述 2028 年原油 650 万桶/日与电力目标",
+      "status": "published",
+      "source_url": "https://www.arabnews.com/energy/iraq-outlines-oil-electricity-ambitions-in-talks-with-us-business-council-3015642",
+      "published_at": "2026-12-08",
+      "observed_at": "2026-12-09",
+      "details": {
+        "publisher": "Arab News（转 INA）",
+        "note": "总理 Al-Zaidi 会见美伊商会代表团；国家发展计划（2024–2028）目标 2028 年全天供电、2030 年天然气自给。基建投资意愿与机场新建计划同源。",
+        "cross_border": true,
+        "topic": "country_news",
+        "evidence_urls": ["https://www.arabnews.com/energy/iraq-outlines-oil-electricity-ambitions-in-talks-with-us-business-council-3015642"]
+      }
+    },
+    {
+      "kind": "country_news",
+      "item_key": "news-qa-lng-umm-slal-20261208",
+      "country": "卡塔尔",
+      "track": "general",
+      "subtype": "国别要闻",
+      "title": "卡塔尔谴责其 LNG 船 Umm Slal 在海湾遭袭，要求伊朗停止敌对行动",
+      "status": "published",
+      "source_url": "https://peoplesdaily.pdnews.cn/world/er/30053729500",
+      "published_at": "2026-12-08",
+      "observed_at": "2026-12-09",
+      "details": {
+        "publisher": "新华社（People's Daily 转载）",
+        "note": "Nakilat 确认 12-07 船体受损、船员无伤；卡外交部称公然违反国际法。海湾航运与航空保险成本上行。",
+        "cross_border": true,
+        "topic": "country_news",
+        "evidence_urls": ["https://peoplesdaily.pdnews.cn/world/er/30053729500"]
+      }
+    },
+    {
+      "kind": "country_news",
+      "item_key": "news-om-muscat-project-20261208",
+      "country": "阿曼",
+      "track": "general",
+      "subtype": "国别要闻",
+      "title": "阿曼马斯喀特明日为新城市经济项目揭幕，LOGISTEX 2026 同期开幕",
+      "status": "published",
+      "source_url": "https://www.omanobserver.om/article/1200846/oman/community/hh-sayyid-bilarab-to-inaugurate-new-urban-economic-project-in-muscat-tomorrow",
+      "published_at": "2026-12-08",
+      "observed_at": "2026-12-09",
+      "details": {
+        "publisher": "Oman Observer（ONA）",
+        "note": "由马斯喀特省长主持揭幕，定位对接 Oman Vision 2040；同日 LOGISTEX 2026 在马斯喀特开幕，聚焦机场周边土地与物流投资。",
+        "cross_border": false,
+        "topic": "country_news",
+        "evidence_urls": ["https://www.omanobserver.om/article/1200846/oman/community/hh-sayyid-bilarab-to-inaugurate-new-urban-economic-project-in-muscat-tomorrow"]
+      }
+    },
+    {
+      "kind": "country_news",
+      "item_key": "news-kw-airspace-notam-20261208",
+      "country": "科威特",
+      "track": "general",
+      "subtype": "国别要闻",
+      "title": "科威特空域维持逐班审批至 12 月 30 日，科威特机场单跑道运行",
+      "status": "published",
+      "source_url": "https://www.thetraveler.org/kuwait-airspace-stays-restricted-as-gulf-flights-keep-moving/",
+      "published_at": "2026-12-08",
+      "observed_at": "2026-12-09",
+      "details": {
+        "publisher": "The Traveler",
+        "note": "NOTAM 有效期 11-30 至 12-30，所有进出与飞越需事先批准；15L/33R 因改造关闭，12-07/08 另因导航校验短时关闭 33L。T2 工地塔吊与混凝土站亦在 NOTAM 中。",
+        "cross_border": true,
+        "topic": "country_news",
+        "evidence_urls": ["https://www.thetraveler.org/kuwait-airspace-stays-restricted-as-gulf-flights-keep-moving/"]
+      }
+    }
+  ]
+}
