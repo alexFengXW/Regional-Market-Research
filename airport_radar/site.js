@@ -39,9 +39,9 @@ function renderMetrics(){
  // The box row is gone; only the two numbers that change daily sit next to the
  // 今日更新 heading. Everything else moved into the one-line notice below.
  const notices=items('tender_notice');
- const openBhs=notices.filter(x=>x.track==='bhs'&&(x.effective_status||x.status)==='open'&&x.details.official_notice_url&&x.details.deadline).length;
+ const openBhs=notices.filter(x=>x.status!=='outside_scope'&&x.details.scope_grade==='explicit'&&x.track==='bhs'&&(x.effective_status||x.status)==='open'&&x.details.official_notice_url&&x.details.deadline).length;
  const todayFeed=((data.feeds&&data.feeds[page])||data.today_feed||[]);
- const closedN=notices.filter(x=>x.status==='closed').length;
+ const closedN=notices.filter(x=>x.status==='closed'&&x.details.scope_grade==='explicit').length;
  const todayN=page==='tenders'?todayFeed.filter(x=>x.status!=='closed').length:todayFeed.length;
  $('today-summary').innerHTML=
   `<span class="sum"><small>今日更新</small><b>${todayN}</b>条</span>`+
@@ -50,9 +50,12 @@ function renderMetrics(){
 }
 function renderNotice(){/* 说明行已按要求移除，口径写进各区块标题与详情 */}
 function spotCard(f){
+ const tender=f.accent==='tender'||f.kind==='tender_notice';
  const ph=esc(String(f.country||'·').slice(0,2));
  const img=f.thumb?`<img loading="lazy" src="${esc(f.thumb)}" alt="${esc(f.country)} 来源配图" onerror="this.style.display='none'">`:`<span class="ph">${ph}</span>`;
- return `<article class="spot ${esc(f.accent||'news')}"><div class="spot-img">${img}${f.thumb_tile?'':`<span class="country-chip">${esc(f.country)}</span>`}</div><div class="spot-body"><span class="eyetag">${esc(f.label)}</span><h3>${esc(f.title)}</h3><p>${esc(f.note)}</p><div class="spot-foot">${link(f.url,f.cta)}${reportBtn(f.key,f.url)}</div></div></article>`;
+ const media=tender?'':`<div class="spot-img">${img}${f.thumb_tile?'':`<span class="country-chip">${esc(f.country)}</span>`}</div>`;
+ const cn=tender?`<span class="spot-cn">${esc(f.country)}</span>`:'';
+ return `<article class="spot ${esc(f.accent||'news')}${tender?' no-img':''}">${media}<div class="spot-body"><div class="spot-tags">${cn}<span class="eyetag">${esc(f.label)}</span></div><h3>${esc(f.title)}</h3><p>${esc(f.note)}</p><div class="spot-foot">${link(f.url,f.cta)}${reportBtn(f.key,f.url)}</div></div></article>`;
 }
 const TODAY_KEYS=new Set((data.today_feed||[]).map(f=>f.key));
 function renderSpotlight(){
@@ -111,7 +114,7 @@ function renderTracks(){
 function renderTabs(){
  let choices=[];
  if(page==='leads')choices=[['projects','项目机会'],['specialists','专业厂商'],['signals','机场动态入口']];
- if(page==='tenders')choices=[['notices',`具体公告（${items('tender_notice').length}）`],['portals',`全部招标入口（${pageRows().filter(r=>r.bhs_scope!=='explicit').length}）`],['aggregators','第三方平台'],['official','政府 / 机场'],['development','国际机构']];
+ if(page==='tenders')choices=[['notices',`具体公告（${items('tender_notice').filter(x=>x.status!=='outside_scope').length}）`],['portals',`全部招标入口（${pageRows().filter(r=>r.bhs_scope!=='explicit').length}）`],['aggregators','第三方平台'],['official','政府 / 机场'],['development','国际机构']];
  if(page==='economy')choices=TOPICS;
  $('view-tabs').hidden=page==='history';
  $('view-tabs').innerHTML=choices.map(([key,label])=>`<button class="${view===key?'active':''}" data-view="${esc(key)}" aria-pressed="${view===key}">${esc(label)}</button>`).join('');
@@ -176,7 +179,7 @@ function renderCards(){
   rows=existing.map(r=>({type:'resource',item:r}));
   if(view==='projects')rows.push(...items('lead_opportunity').filter(x=>x.track===track&&passesDateFilter(x)).map(x=>({type:'curated',item:x})));
  }else if(page==='tenders'){
-  if(view==='notices')rows=items('tender_notice').filter(x=>x.track===track&&passesDateFilter(x)).map(x=>({type:'curated',item:x}));
+  if(view==='notices')rows=items('tender_notice').filter(x=>x.status!=='outside_scope'&&x.track===track&&passesDateFilter(x)).map(x=>({type:'curated',item:x}));
   else rows=pageRows().filter(r=>r.bhs_scope!=='explicit'&&viewMatch(r)).map(r=>({type:'resource',item:r}));
  }else if(page==='economy'&&view==='news')rows=items('country_news').filter(passesDateFilter).map(x=>({type:'curated',item:x}));
  else if(page==='economy'&&view==='all')rows=[...items('country_news').filter(passesDateFilter).map(x=>({type:'curated',item:x})),...pageRows().filter(viewMatch).map(r=>({type:'resource',item:r}))];
@@ -306,26 +309,6 @@ function renderCountryProfiles(){
    +'<div class="ccard-foot"><span class="risk '+esc(m.risk||'')+'">'+esc(RISK[m.risk]||c.security_level||'待核实')+'</span><span>国别专页 →</span></div></a>';
  }).join('');
 }
-function renderChallenges(){
- const box=$('challenge-banner');if(!box)return;
- const ch=(data.challenges||{});const items_=ch.items||[];
- if(!items_.length){box.hidden=true;box.innerHTML='';return;}
- box.hidden=false;
- const head=items_.slice(0,8).map(function(c){
-  const u=c.url||'';
-  return '<li><span class="cb-name">'+esc(c.title||c.url||'')+'</span>'
-   +(c.country?'<span class="cb-tag">'+esc(c.country)+'</span>':'')
-   +((c.http_status||c.http)?'<span class="cb-code">HTTP '+esc(c.http_status||c.http)+'</span>':'')
-   +(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">打开验证 ↗</a>':'')
-   +'</li>';
- }).join('');
- const more=items_.length>8?'<li class="cb-more">…另有 '+(items_.length-8)+' 个来源在清单里，见 challenges-notice 文件</li>':'';
- box.innerHTML='<div class="cb-head"><b>需要你过验证的来源（'+items_.length+'）</b>'
-  +'<span>这些站点本轮被 Cloudflare / 验证码拦住，不是死链，也不是「无更新」。</span></div>'
-  +'<ul>'+head+more+'</ul>'
-  +'<div class="cb-foot">在浏览器里点「打开验证」过一下即可；日更任务随后会回扫这些来源补齐内容。'
-  +'需要代为处理时，用 <code>python captcha_open.py --from-db --limit 8 --wait 600</code> 弹窗处理。</div>';
-}
 function renderBody(){renderTracks();renderTabs();renderSubtypes();renderFilters();renderCountries();renderVideo();renderCards()}
 function setup(){
  document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===page)a.classList.add('current')});
@@ -336,7 +319,7 @@ function setup(){
   ['search','country','stage-filter','source-filter','date-filter','sort'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',()=>{if(id==='country')renderCountries();renderCards()}));
  }
  $('close-detail').onclick=()=>$('detail').close();$('detail').onclick=e=>{if(e.target===$('detail'))$('detail').close()};
- renderMetrics();renderNotice();renderEconBand();renderSpotlight();renderCountryProfiles();renderFeed();renderChallenges();if(page==='home')renderVideo();
+ renderMetrics();renderNotice();renderEconBand();renderSpotlight();renderCountryProfiles();renderFeed();if(page==='home')renderVideo();
  renderArchive();if(page!=='home')renderBody();
 }
 setup();

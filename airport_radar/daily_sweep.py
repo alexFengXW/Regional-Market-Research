@@ -343,8 +343,9 @@ def main():
     ap.add_argument('--depth', type=int, default=1,
                     help='follow tender links one level deep (0 disables)')
     ap.add_argument('--captcha-interactive', action='store_true',
-                    help='after the headless pass, pop up a browser to let '
-                         'the user solve captchas for sources still blocked')
+                    help='扫描结束后直接弹出浏览器，让用户当场过验证码')
+    ap.add_argument('--captcha-wait', type=int, default=240,
+                    help='弹窗后每条最长等待秒数（默认 240）')
     ap.add_argument('--headed', action='store_true',
                     help='show the Chromium window (manual CAPTCHA retry)')
     ap.add_argument('--wait', type=int, default=0,
@@ -434,8 +435,18 @@ def main():
     # （今天早上就卡了 49 分钟），而且用户根本看不到提示。这里只把队列落盘，
     # 由 captcha_open.py 统一弹窗、统一检测，过完再用 --ids 回扫。
     if args.captcha_interactive and challenges_pending(results):
-        print(f'\n人工验证队列已写入 challenges-{date_str}.json，'
-              f'请用 captcha_open.py 过验证后用 --ids 回扫', flush=True)
+        pending = challenges_pending(results)
+        print(f'\n人工验证队列已写入 challenges-{date_str}.json（{len(pending)} 条），'
+              f'现在弹出浏览器，请你在页面里点一下完成验证。', flush=True)
+        # 用户要求：遇到 Cloudflare / 验证码时由本地程序直接弹窗让人过，
+        # 而不是把清单贴在网页上。这里同步调用，过完立刻可以用 --ids 回扫。
+        try:
+            import subprocess
+            subprocess.run([sys.executable, str(ROOT / 'captcha_open.py'),
+                            '--file', f'challenges-{date_str}.json',
+                            '--wait', str(args.captcha_wait)], cwd=str(ROOT))
+        except Exception as exc:  # noqa: BLE001
+            print(f'弹窗失败: {type(exc).__name__}: {exc}', flush=True)
 
     for item in results:
         item.pop('html', None)

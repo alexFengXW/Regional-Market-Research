@@ -210,6 +210,10 @@ def _feed_relevant(item):
         return False
     if item.get('status') in DEAD_STATUS:
         return False
+    # 招标只看公告本身写明的设备范围：塔台屋面、玻璃隔断、银行网点这类
+    # 机场工程即使业主同一家，也不属于行李/安检设备。
+    if item.get('kind') == 'tender_notice' and d.get('scope_grade') != 'explicit':
+        return False
     blob = ' '.join(str(v) for v in (
         item.get('title'), d.get('note'), item.get('subtype'), d.get('latest_title'),
         d.get('airport'), ' '.join(d.get('components') or []),
@@ -228,6 +232,10 @@ def _expansion_relevant(item):
     if d.get('scope_grade') in ('excluded', 'background'):
         return False
     if item.get('status') in DEAD_STATUS:
+        return False
+    # 招标只看公告本身写明的设备范围：塔台屋面、玻璃隔断、银行网点这类
+    # 机场工程即使业主同一家，也不属于行李/安检设备。
+    if item.get('kind') == 'tender_notice' and d.get('scope_grade') != 'explicit':
         return False
     blob = ' '.join(str(v) for v in (item.get('title'), d.get('note'), d.get('airport'),
                                      d.get('latest_title')) if v)

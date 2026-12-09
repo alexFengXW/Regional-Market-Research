@@ -143,7 +143,13 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         parsed=urlparse(self.path); path=parsed.path
         if path=='/api/health': return self.respond(200,{'ok':True,'today':storage.today()})
-        if path=='/api/state': return self.respond(200,storage.state())
+        if path=='/api/state':
+            # 页面打开后会再取一次实时状态；这里如果不补缩略图，
+            # 通过本地服务看页面时今日卡的配图会全部变空。
+            snap=storage.state()
+            try: attach_all_thumbs(snap)
+            except Exception: pass
+            return self.respond(200,snap)
         if path=='/api/admin/state':
             if not self.authorized(): return
             return self.respond(200,storage.state(include_archived=True))

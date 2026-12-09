@@ -46,8 +46,6 @@ def _headline(value):
     basis = (m.group(2) if m and m.group(2) else '').strip() if m else ''
     if len(parts) > 1:
         basis = (basis + '；' if basis else '') + '、'.join(parts[1:])
-    if len(main) > 26:
-        main = main[:24] + '…'
     return main or MISSING, basis
 
 
@@ -64,7 +62,7 @@ def _kpi(p):
         main, basis = _headline(raw)
         tip = html.escape(str(raw or MISSING))[:400]
         out.append(f'<div title="{tip}"><small>{label}</small><b>{_e(main)}</b>'
-                   + (f'<em>{_e(basis if len(basis) <= 46 else basis[:44] + "…")}</em>' if basis else '')
+                   + (f'<em>{_e(basis)}</em>' if basis else '')
                    + '</div>')
     return ''.join(out)
 
@@ -180,7 +178,8 @@ def _airports(p):
 
 def _leads(p, curated):
     rows = [x for x in curated if x.get('country') == p.get('name_zh')
-            and x.get('kind') in ('lead_opportunity', 'tender_notice', 'project_contact')]
+            and x.get('kind') in ('lead_opportunity', 'tender_notice', 'project_contact')
+            and x.get('status') != 'outside_scope']
     rows = rows[:8]
     if not rows:
         return ''

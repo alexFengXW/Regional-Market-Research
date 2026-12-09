@@ -18,14 +18,16 @@ from datetime import date, datetime
 from pathlib import Path
 
 import daily_sweep
+import tender_scope
 
 ROOT = Path(__file__).resolve().parent
 UA = daily_sweep.UA
 
 TENDER_HINT = re.compile(r'(tender|bid|rfp|itb|eoi|rfq|procure|quotation|مناقص|عطاء|招标|采购|'
                          r'προσφορ|διαγωνισμ)', re.I)
-AIRPORT_HINT = re.compile(r'(airport|terminal|baggage|bhs|conveyor|check-?in|screening|'
-                          r'مطار|صالة|حقائب|αεροδρ|αποσκευ)', re.I)
+# 只有公告写明行李处理 / 旅客与行李安检设备才算在范围内；
+# “机场 / 航站楼”是场景，不是设备（见 tender_scope 的判定说明）。
+AIRPORT_HINT = re.compile(r'(airport|terminal|مطار|صالة|αεροδρ)', re.I)
 AGGREGATOR = re.compile(r'(tendersinfo|globaltenders|tendersontime|instantmarkets|tendersarabia|'
                         r'protenders|bidsinfo)', re.I)
 
@@ -137,6 +139,12 @@ def harvest(country, url, status):
     item['ref'] = find_ref(text)
     item['buyer'] = find_buyer(text, url)
     item['airport_hits'] = len(AIRPORT_HINT.findall(text))
+    got = tender_scope.classify(item['title'], text[:8000])
+    item['scope_grade'] = got['grade']
+    item['scope_terms'] = got['strong']
+    item['scope_reason'] = got['reason']
+    if got['grade'] != 'explicit':
+        item['note'] = got['reason']
     return item
 
 
@@ -163,8 +171,10 @@ def main():
                   f"{got['url'][:70]}", flush=True)
     args.out.write_text(json.dumps({'harvested_at': datetime.now().isoformat(timespec='seconds'),
                                     'items': results}, ensure_ascii=False, indent=1), encoding='utf-8')
-    ok = [r for r in results if r['readable'] and r['airport_hits'] > 0]
-    print(f'\n可读且与机场/行李相关：{len(ok)} / {len(results)} → {args.out}', flush=True)
+    ok = [r for r in results if r['readable'] and r.get('scope_grade') == 'explicit']
+    print(f'\n可读且公告写明行李/安检设备范围：{len(ok)} / {len(results)} → {args.out}', flush=True)
+    for r in ok:
+        print(f"  ✓ {r['country']:6s} deadline={r['deadline'] or '-':10s} {r['scope_terms'][:3]} {r['url'][:70]}", flush=True)
 
 
 def storage_db():

@@ -122,3 +122,11 @@ python -m unittest discover -s . -p 'test_*.py' -v
 | `link_health.py` | 复查用户报告的失效链接；`--apply` 时停用来源、替换证据、无替代则删除线索 |
 | `thumbs.py` | 今日更新卡片配图，抓 `og:image`，缺图用发布方图标放品牌底图；只缓存到 `thumbs/`，不入库 |
 | `app.py` | `rebuild` 出静态页、`import` 导入核查结果、`curate` 导入研究结论、`import-reports` 导入离线反馈、`serve` 本机服务 |
+
+## 2026-12-09 招标口径与呈现复核
+
+- 招标相关性由 `tender_scope.py` 判定：公告须写明 BHS/HBS、行李输送与分拣、值机托运、行李提取转盘、EDS/ETD/CT 等设备范围；「机场/航站楼」只是场景，不作为入选理由。人工搬运与行李服务特许走否决词，避免把搬运行李的劳务合同当成 BHS。
+- 已在库 28 条招标重判：保留 9 条（含 2 条贝鲁特、2 条亚丁、巴林 BIA 运维与 ETD/LEDS、Oman HBS/CBS、KWI 自动行李检查、约旦 Rapiscan 维保），移出 19 条并在 `status_note` 写清「机场工程但非行李/安检设备：…」。
+- 今日卡配图规则：招标卡不放图；项目线索、国家要闻必须有图（来源页 og:image 优先，没有就用国旗牌）。无图招标卡固定宽度 318px、与有图卡等高。
+- Cloudflare / 验证码不再贴到网页上：`daily_sweep.py --captcha-interactive` 扫描结束后直接调 `captcha_open.py` 弹窗，由人当场过验证，随后用 `--ids` 回扫。
+- 国别页 KPI 改三列等高、口径小字完整显示，不再用 `max-height` 截断。
