@@ -178,6 +178,10 @@ def annotate(item, body, text, source=''):
     return item
 
 
+def challenges_pending(results):
+    """还有站点停在挑战页上（要人点一下），而不是登录墙或死链。"""
+    return [it for it in results if it.get('challenge')]
+
 def needs_browser(item):
     """Only sources that failed for a reason a real browser can plausibly fix."""
     if item['status'] != 'blocked':
@@ -426,28 +430,12 @@ def main():
         except Exception as exc:  # noqa: BLE001
             print(f'depth pass failed: {type(exc).__name__}: {exc}', flush=True)
 
-    # Interactive captcha: pop up Chromium for sources still blocked
-    # with a captcha marker after the headless pass is done.
-    if args.captcha_interactive and browser_fetch is not None:
-        captcha_todo = [it for it in results if it['status'] == 'blocked'
-                        and '验证码' in (it.get('note') or '')]
-        if captcha_todo:
-            print(f'\n人工验证: {len(captcha_todo)} 条需要手动过验证码，弹出浏览器...')
-            print('请在浏览器中完成验证后回到终端，不要关闭打开的标签页。', flush=True)
-            try:
-                # Interleave: render + user solves, one page at a time
-                for it in captcha_todo:
-                    print(f'  [{it["resource_id"]}] {it["title"][:34]} -> {it["url"][:60]}', flush=True)
-                    res = browser_fetch.render_urls(
-                        [it['url']], concurrency=1, timeout=args.browser_timeout,
-                        headed=True, wait_ms=(args.wait or 90) * 1000)
-                    if res.get(it['url']) and res[it['url']].get('ok'):
-                        apply_rendered(it, res[it['url']])
-                        print(f'    -> readable, {len(it.get("text",""))} chars', flush=True)
-                    else:
-                        print(f'    -> 仍无法读取', flush=True)
-            except Exception as exc:
-                print(f'人工验证中断: {type(exc).__name__}: {exc}', flush=True)
+    # 人工验证不再在扫描进程里逐个等 90 秒：那种写法在无人值守时会一直挂着
+    # （今天早上就卡了 49 分钟），而且用户根本看不到提示。这里只把队列落盘，
+    # 由 captcha_open.py 统一弹窗、统一检测，过完再用 --ids 回扫。
+    if args.captcha_interactive and challenges_pending(results):
+        print(f'\n人工验证队列已写入 challenges-{date_str}.json，'
+              f'请用 captcha_open.py 过验证后用 --ids 回扫', flush=True)
 
     for item in results:
         item.pop('html', None)
