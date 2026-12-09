@@ -198,43 +198,79 @@ def _fit(draw, text, paths, size, max_width, floor=26):
     return _font(paths, floor)
 
 
+def _flag_plate(img, box_w, box_h, iso, pos):
+    """Paste a national flag at 3:2 with rounded corners and a soft edge."""
+    src = THUMB_DIR / 'flags' / f'{iso}.png'
+    if not src.exists():
+        return False
+    try:
+        flag = Image.open(src).convert('RGBA')
+    except Exception:  # noqa: BLE001
+        return False
+    # keep the flag's own aspect: fit it inside the plate box
+    ratio = min(box_w / flag.width, box_h / flag.height)
+    size = (max(1, int(flag.width * ratio)), max(1, int(flag.height * ratio)))
+    flag = flag.resize(size, Image.LANCZOS)
+    mask = Image.new('L', size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, size[0] - 1, size[1] - 1], 10, fill=255)
+    x, y = pos
+    # a soft drop shadow so the flag reads as a plate, not a pasted rectangle
+    shadow = Image.new('RGBA', (size[0] + 24, size[1] + 24), (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rounded_rectangle([10, 12, size[0] + 10, size[1] + 12], 12,
+                                             fill=(0, 0, 0, 90))
+    shadow = shadow.filter(ImageFilter.GaussianBlur(7))
+    img.paste(Image.alpha_composite(
+        Image.new('RGBA', shadow.size, (0, 0, 0, 0)), shadow), (x - 12, y - 12),
+        shadow.split()[-1])
+    img.paste(flag, (x, y), mask)
+    ImageDraw.Draw(img, 'RGBA').rounded_rectangle(
+        [x - 1, y - 1, x + size[0], y + size[1]], 10, outline=(255, 255, 255, 70), width=2)
+    return True
+
+
 def _tile(dest, country, host, name='', kind='', seed='', publisher=''):
-    """Designed stand-in: a flat illustration of the subject plus short type."""
+    """Stand-in card: the country's flag when the publisher offers no usable photo.
+
+    A flag is a real visual anchor for a reader scanning for "which country is
+    this"; a plate of initials is not. Items outside the twelve countries keep
+    the flat motif instead of inventing a flag.
+    """
     w, h = SIZE
-    img = Image.new('RGB', SIZE)
+    img = Image.new('RGBA', SIZE, (255, 255, 255, 255))
     draw = ImageDraw.Draw(img, 'RGBA')
     top, bottom = TONE.get(kind or 'lead', TONE['lead'])
     for y in range(h):
         t = y / h
         draw.line([(0, y), (w, y)], fill=(int(top[0] + (bottom[0] - top[0]) * t),
                                           int(top[1] + (bottom[1] - top[1]) * t),
-                                          int(top[2] + (bottom[2] - top[2]) * t)))
+                                          int(top[2] + (bottom[2] - top[2]) * t), 255))
     digest = hashlib.sha1(str(seed).encode()).hexdigest()
-    _motif(draw, w, h, kind or 'lead', shift=int(digest[:2], 16) % 34 - 17,
-           seed=int(digest[2:8], 16))
-
-    label = (country or '待定').strip()
-    flag = THUMB_DIR / 'flags' / (ISO.get(label, '') + '.png')
-    if ISO.get(label) and flag.exists():
-        try:
-            chip = Image.open(flag).convert('RGB').resize((44, 30), Image.LANCZOS)
-            img.paste(chip, (60, 54))
-            draw.rectangle([59, 53, 104, 85], outline=(255, 255, 255, 90), width=1)
-        except Exception:  # noqa: BLE001
-            pass
-    draw.rectangle([40, 104, 46, 176], fill=(180, 185, 5))
-    font = _fit(draw, label, FONT_BOLD, 54, 300)
-    draw.text((62, 108), label, font=font, fill=(255, 255, 255))
-    host_label = publisher or ''
-    if not host_label:
-        host_label = re.sub(r'^(www|careers|jobs)\.', '', host or '')[:26]
-    if host_label:
-        draw.text((62, 176), host_label[:30], font=_font(FONT_REG, 19), fill=(198, 226, 231))
+    label = (country or '').strip()
+    iso = ISO.get(label, '')
+    if iso and _flag_plate(img, 286, 200, iso, (56, 74)):
+        draw = ImageDraw.Draw(img, 'RGBA')
+        font = _fit(draw, label, FONT_BOLD, 46, 196, floor=28)
+        draw.text((372, 88), label, font=font, fill=(255, 255, 255))
+        draw.rectangle([372, 156, 412, 160], fill=(180, 185, 5))
+        sub = publisher or re.sub(r'^(www|careers|jobs)\.', '', host or '')[:24]
+        if sub:
+            draw.text((372, 174), sub[:24], font=_font(FONT_REG, 17), fill=(198, 226, 231))
+        draw.text((372, 202), '来源页无配图', font=_font(FONT_REG, 14), fill=(140, 178, 187))
+    else:
+        _motif(draw, w, h, kind or 'lead', shift=int(digest[:2], 16) % 34 - 17,
+               seed=int(digest[2:8], 16))
+        if label:
+            font = _fit(draw, label, FONT_BOLD, 48, 320, floor=26)
+            draw.text((56, 128), label, font=font, fill=(255, 255, 255))
+        sub = publisher or re.sub(r'^(www|careers|jobs)\.', '', host or '')[:26]
+        if sub:
+            draw.text((56, 196), sub[:30], font=_font(FONT_REG, 18), fill=(198, 226, 231))
     dest.parent.mkdir(parents=True, exist_ok=True)
-    img.save(dest, 'JPEG', quality=88, optimize=True)
+    img.convert('RGB').save(dest, 'JPEG', quality=88, optimize=True)
     if name:
         _mark_tile(name)
     return True
+
 
 def _cover(raw, dest):
     try:

@@ -2,6 +2,7 @@
 import argparse
 import hmac
 import json
+import re
 import os
 import secrets
 import sqlite3
@@ -21,6 +22,11 @@ STATIC={path:(name,'text/html; charset=utf-8') for path,name in {
     '/history.html':'history.html',
     '/admin.html':'admin.html'}.items()}
 STATIC['/logo.png']=('logo.png','image/png')
+# 国别页与配图在静态托管下直接可访问；本地预览也要能点开，否则经济页点进去是 404
+for _iso in ('sy','lb','cy','iq','jo','kw','sa','bh','qa','ae','om','ye'):
+    STATIC[f'/country-{_iso}.html']=(f'country-{_iso}.html','text/html; charset=utf-8')
+_MIME={'.jpg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.json':'application/json'}
+ASSET_DIRS=('thumbs','assets')
 PAGES={
     'home':('index.html','中东 12 国机场项目雷达','BHS + PASSENGER SCREENING',
             ''),
@@ -156,6 +162,12 @@ class Handler(BaseHTTPRequestHandler):
             name,content_type=STATIC[path]
             raw=(ROOT/name).read_bytes()
             return self.respond(200,raw,content_type)
+        # 缩略图、国旗与地图底图：只放行 thumbs/ 与 assets/ 下的静态文件
+        m=re.match(r'^/(thumbs|assets)/([\w./-]+)$', path)
+        if m and '..' not in m.group(2):
+            f=(ROOT/m.group(1)/m.group(2))
+            if f.is_file():
+                return self.respond(200,f.read_bytes(),_MIME.get(f.suffix.lower(),'application/octet-stream'))
         self.respond(404,{'error':'未找到页面'})
     def do_POST(self):
         if self.path == '/api/report':

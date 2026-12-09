@@ -97,6 +97,16 @@ python -m unittest discover -s . -p 'test_*.py' -v
 
 来源网址去重会忽略 `www.`、末尾斜杠、片段、参数顺序和 `utm_*` 等统计参数，同时保留项目编号等有意义参数；实质变化按 `event_key` 去重。`unchanged` 必须是本次确实核查且说明了结果；`blocked` 不得推断无更新。新增明确 BHS 来源必须填写部件和原始证据。外部扫描器的 CSV/JSON 是候选发现材料，当前导入接口只接收本项目的 `checks` / `new_resources` 格式；须先核对采购人公告、12 国范围、BHS 部件和截止日期，再转换导入。**尚未启用自动定时执行**；未来任务应读取最新版 `radar.sqlite3` 和代码，更新原库后重建五页，不能每天从 `seed.json` 重新开始。`seed.json` 只作为首次建库底稿，已有数据库时不要删除或覆盖。
 
+## 2026-12-09 招标扩量、配图与国别页改版
+
+招标不再只有「今日新开」：`tender_harvest.py` 从 `link_seen` 已抓到的官方采购详情页出发复核正文，产出 `tender-pool.json`；精选结果按 `kind='tender_notice'` 经 `app.py curate` 入库。**在招**条目必须同时给 `details.official_notice_url` 与 `deadline`，**已截止/过往**条目照实写 `status='closed'` 并给旧的 `first_seen`，因此只进「具体公告」与统计，不污染「今日更新」。招标页顶部三格口径为「今日更新（只算在招）/ 官方仍开放 BHS 标 / 已截止（累计）」。
+
+配图规则：来源页有可用 `og:image` 就用原图；没有则 `thumbs.py` 生成国旗牌（品牌底色 + 该国国旗 + 国名 + 发布方 + 「来源页无配图」），不再出现字母块占位。国旗素材在 `thumbs/flags/{iso}.png`，`site.js` 的国别入口同样直接引用。
+
+国别页改为「先图后文」：KPI 一格一个大数字，口径与括号依据缩到小字；行政区划换成 `country_maps.py` 用 Natural Earth `admin1` 生成的 `assets/maps/{iso}.svg` 分色地图加省份图例；机场表覆盖该国**全部**机场，四列为「机场 / 代码（IATA·ICAO）、建成年份、业主、运营与说明」，缺失写「待核实」。长篇国别说明拆成要点，其余收进 `<details>`。
+
+机场数据存在 `country_profiles.payload.major_airports`，每条字段 `name_zh / name_en / iata / icao / opened / owner / operator / pax / type / bhs / note / sources`；军用、停用机场保留并打标签，不与管理民航客流的口径混算。
+
 ## 文件与部署
 
 `app.py` 提供本地 HTTP 接口与静态重建；`storage.py` 管理 SQLite、导入与去重；`bhs_taxonomy.py` 提供分类和词表；`curated-2026-12-08.json` 是本轮证据条目备份；`site.template.html`、`site.js` 与 `hero-*.svg` 生成五页；`admin.html` 是维护界面；`radar.sqlite3` 是当前台账；`tender-access-2026-12-08.json` 是逐站可读性审计备份。Logo 为用户提供的原图。

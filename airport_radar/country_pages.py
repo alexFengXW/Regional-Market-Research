@@ -1,20 +1,25 @@
-"""Static per-country pages under the 经济 section.
+"""Country pages: visuals first, then text.
 
-One page per country: economy, politics, security, administrative divisions,
-airports and the leads that touch them. Content comes from ``country_profiles``
-which is filled from public sources with the year attached to every number.
+The 附件二 complaint was a grid of seven-line KPI cells followed by two columns
+of unbroken prose. This rewrite keeps the same evidence but changes the reading
+order: one big number per KPI tile, a province map instead of a name list, every
+airport of the country in one table (code / opened / owner), and the long
+country notes cut into short bullets with the rest folded away.
 """
 from __future__ import annotations
 
 import base64
 import html
+import json
 import re
 from pathlib import Path
 
 import storage
 
 ROOT = Path(__file__).resolve().parent
+MAP_DIR = ROOT / 'assets' / 'maps'
 MISSING = '待核实'
+FILLS = ['#0d5f70', '#12798c', '#1d93a6', '#3aa8a4', '#63b79f', '#93c496', '#c2d38c']
 
 
 def _e(value):
@@ -27,65 +32,150 @@ def _style():
     return m.group(1) if m else ''
 
 
+def _headline(value):
+    """Split "约 2,796 亿美元（2024，世界银行）；约 2,544 亿美元（2025）" into
+    a short headline and a provenance line, so a KPI cell can be read at a glance."""
+    if value in (None, ''):
+        return MISSING, ''
+    text = str(value).strip()
+    parts = re.split(r'[；;]\s*', text)
+    head = parts[0]
+    # keep the number, move the parenthetical basis to the small line
+    m = re.match(r'^(.*?)(?:（([^）]*)）)?$', head)
+    main = (m.group(1) if m else head).strip() if m else head
+    basis = (m.group(2) if m and m.group(2) else '').strip() if m else ''
+    if len(parts) > 1:
+        basis = (basis + '；' if basis else '') + '、'.join(parts[1:])
+    if len(main) > 26:
+        main = main[:24] + '…'
+    return main or MISSING, basis
+
+
 def _kpi(p):
-    rows = [('GDP（美元计价）', p.get('gdp_usd_bn'), ''), ('人均 GDP', p.get('gdp_per_capita_usd'), ''),
-            ('实际增速', p.get('gdp_growth'), ''), ('人口', p.get('population'), ''),
-            ('国土面积', p.get('area_km2'), ' 平方公里'), ('货币', p.get('currency'), '')]
+    rows = [('GDP（美元计价）', p.get('gdp_usd_bn'), ''),
+            ('人均 GDP', p.get('gdp_per_capita_usd'), ''),
+            ('实际增速', p.get('gdp_growth'), ''),
+            ('人口', p.get('population'), ''),
+            ('国土面积', p.get('area_km2'), ' 平方公里'),
+            ('货币', p.get('currency'), '')]
     out = []
     for label, value, suffix in rows:
-        v = MISSING if value in (None, '') else f'{value}{suffix}'
-        out.append(f'<div><small>{label}</small><b>{_e(v)}</b></div>')
+        raw = None if value in (None, '') else f'{value}{suffix}'
+        main, basis = _headline(raw)
+        tip = html.escape(str(raw or MISSING))[:400]
+        out.append(f'<div title="{tip}"><small>{label}</small><b>{_e(main)}</b>'
+                   + (f'<em>{_e(basis if len(basis) <= 46 else basis[:44] + "…")}</em>' if basis else '')
+                   + '</div>')
     return ''.join(out)
 
 
 def _chips(p):
-    chip = [('首都', p.get('capital')), ('货币', p.get('currency')), ('语言', p.get('languages'))]
-    return ''.join(f'<span>{_e(k)}：{_e(v)}</span>' for k, v in chip if v)
+    out = [f'<span>{_e(p.get("name_en"))}</span>']
+    for key, label in (('capital', ''), ('security_level', '局势：'), ('confidence', '核实度：')):
+        v = p.get(key)
+        if v:
+            out.append(f'<span>{label}{_e(v)}</span>')
+    langs = p.get('languages')
+    if langs:
+        out.append(f'<span>语言：{_e(langs)}</span>')
+    return ''.join(out)
 
 
 def _politics(p):
     rows = [('国家元首', p.get('head_of_state')), ('政府首脑', p.get('head_of_government')),
-            ('执政格局', p.get('ruling_party')), ('立法机构', p.get('legislature')),
-            ('最近/下次选举', p.get('next_election'))]
-    return ''.join(f'<dt>{k}</dt><dd>{_e(v)}</dd>' for k, v in rows)
+            ('执政党', p.get('ruling_party')), ('立法机构', p.get('legislature')),
+            ('下次选举', p.get('next_election'))]
+    return ''.join(f'<dt>{k}</dt><dd>{_e(v) if v else MISSING}</dd>' for k, v in rows)
+
+
+def _bullets(text, keep=3):
+    """Turn one long paragraph into a few bullets, folding the tail away."""
+    if not text:
+        return '<p class="cp-brief">待核实</p>'
+    parts = [x.strip() for x in re.split(r'(?<=[。！？])\s*', str(text)) if x.strip()]
+    if len(parts) <= keep:
+        return '<ul class="cp-brief">' + ''.join(f'<li>{_e(x)}</li>' for x in parts) + '</ul>'
+    head = ''.join(f'<li>{_e(x)}</li>' for x in parts[:keep])
+    tail = ''.join(f'<li>{_e(x)}</li>' for x in parts[keep:])
+    return (f'<ul class="cp-brief">{head}</ul>'
+            f'<details class="cp-more"><summary>其余 {len(parts) - keep} 句</summary>'
+            f'<ul class="cp-brief">{tail}</ul></details>')
 
 
 def _security(p):
-    extra = ''
-    cross = p.get('cross_border') or []
-    if cross:
-        extra = '<p>' + ''.join(
-            f'<span class="cp-tag">{_e(c.get("label"))}：{_e(c.get("note"))}</span>' for c in cross if isinstance(c, dict)
-        ) + '</p>'
-    return extra
-
-
-def _admin(p):
-    divs = p.get('admin_divisions') or []
-    if not divs:
-        return '<div class="cp-admin"><div><b>待核实</b><span>行政区划尚未录入</span></div></div>'
+    rows = p.get('cross_border') or []
+    if isinstance(rows, str):
+        return f'<p>{_e(rows)}</p>'
     out = []
-    for d in divs:
-        if isinstance(d, dict):
-            out.append(f'<div><b>{_e(d.get("name"))}</b><span>{_e(d.get("note") or d.get("capital") or "")}</span></div>')
-        else:
-            out.append(f'<div><b>{_e(d)}</b></div>')
-    return ''.join(out)
+    for r in rows:
+        if isinstance(r, dict):
+            out.append(f'<li><b>{_e(r.get("name"))}</b> {_e(r.get("note") or "")}</li>')
+        elif r:
+            out.append(f'<li>{_e(r)}</li>')
+    return f'<ul class="cp-brief">{"".join(out)}</ul>' if out else ''
+
+
+def _map(p):
+    iso = (p.get('iso') or '').lower()
+    svg = MAP_DIR / f'{iso}.svg'
+    names = []
+    idx = MAP_DIR / 'names.json'
+    if idx.exists():
+        try:
+            names = json.loads(idx.read_text(encoding='utf-8')).get(iso) or []
+        except ValueError:
+            names = []
+    if not svg.exists():
+        return ('<div class="cp-map-empty">待接入：该国防行政区划底图尚未生成</div>')
+    legend = ''.join(f'<span class="cp-leg"><i style="background:{FILLS[i % len(FILLS)]}"></i>'
+                     f'{_e(n)}</span>' for i, n in enumerate(names))
+    return (f'<div class="cp-map">{svg.read_text(encoding="utf-8")}'
+            f'<div class="cp-map-side"><div class="cp-leg-wrap">{legend}</div></div></div>')
 
 
 def _airports(p):
     rows = p.get('major_airports') or []
     if not rows:
-        return f'<p>{MISSING}：主要机场尚未录入。</p>'
+        return f'<p>{MISSING}：机场清单尚未录入。</p>'
+    civil = [a for a in rows if '军用' not in str(a.get('type') or '') and '停用' not in str(a.get('type') or '')]
     body = []
     for a in rows:
         if not isinstance(a, dict):
             continue
-        body.append('<tr><td><b>{}</b><br><span style="color:#6a848a;font-size:11.5px">{}</span></td>'
-                    '<td>{}</td><td>{}</td></tr>'.format(
-                        _e(a.get('name')), _e(a.get('iata') or ''), _e(a.get('note') or ''), _e(a.get('bhs') or '')))
-    return ('<table class="cp-air"><thead><tr><th>机场</th><th>说明</th><th>BHS / 安检关联</th></tr></thead>'
-            f'<tbody>{"".join(body)}</tbody></table>')
+        codes = ' · '.join(x for x in (a.get('iata'), a.get('icao')) if x and x != MISSING)
+        name = _e(a.get('name_zh'))
+        en = a.get('name_en')
+        owner = a.get('owner') or MISSING
+        op = a.get('operator') or ''
+        kind = a.get('type') or ''
+        badge = ''
+        if '军用' in str(kind):
+            badge = '<span class="cp-air-tag mil">军用</span>'
+        elif '停用' in str(kind) or '历史' in str(kind):
+            badge = '<span class="cp-air-tag old">已停用</span>'
+        note = a.get('note') or ''
+        pax = a.get('pax')
+        parts = [x.strip() for x in note.split('；') if x.strip()]
+        short = '；'.join(parts[:2])
+        if len(short) > 96:
+            short = short[:94] + '…'
+        extra = '；'.join(x for x in (f'客流 {pax}' if pax and pax != MISSING else '',
+                                      short) if x)
+        full = html.escape('；'.join(x for x in (f'客流 {pax}' if pax and pax != MISSING else '',
+                                                 note) if x))[:900]
+        body.append(
+            f'<tr><td><b>{name}</b>{badge}<br>'
+            f'<span class="cp-air-code">{_e(codes or "待核实")}</span>'
+            + (f'<br><span class="cp-air-en">{_e(en)}</span>' if en else '')
+            + f'</td><td class="cp-air-y">{_e(a.get("opened"))}</td>'
+            f'<td>{_e(owner)}'
+            + (f'<br><span class="cp-air-op">运营：{_e(op)}</span>' if op and op != owner else '')
+            + f'</td><td class="cp-air-note" title="{full}">{_e(extra) if extra else "—"}</td></tr>')
+    head = (f'<p class="cp-air-sum">共 <b>{len(rows)}</b> 座机场，其中 <b>{len(civil)}</b> 座民用 / 商业；'
+            f'代码、建成年份与业主逐条列示，缺失字段标「待核实」。</p>')
+    return (head + '<div class="cp-air-wrap"><table class="cp-air"><thead><tr>'
+            '<th>机场 / 代码</th><th>建成年份</th><th>业主</th><th>运营与说明</th>'
+            f'</tr></thead><tbody>{"".join(body)}</tbody></table></div>')
 
 
 def _leads(p, curated):
@@ -148,14 +238,14 @@ def build(curated=None, profiles=None):
             '__CAPITAL__': _e(p.get('capital')),
             '__CHIPS__': _chips(p),
             '__KPI__': _kpi(p),
-            '__ECONOMY_NOTE__': _e(p.get('economy_note')),
+            '__ECONOMY_NOTE__': _bullets(p.get('economy_note')),
             '__SECTORS__': ''.join(f'<span class="cp-tag">{_e(s)}</span>' for s in (p.get('key_sectors') or [])),
             '__POLITICS__': _politics(p),
             '__SECURITY_LEVEL__': _e(p.get('security_level')),
             '__SECURITY_NOTE__': _e(p.get('security_note')),
             '__CROSS_BORDER__': _security(p),
             '__ADMIN_NOTE__': _e(p.get('admin_note')),
-            '__ADMIN__': _admin(p),
+            '__ADMIN__': _map(p),
             '__AIRPORTS__': _airports(p),
             '__LEADS__': _leads(p, curated),
             '__CONFIDENCE__': _e(p.get('confidence')),

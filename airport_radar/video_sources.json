@@ -14,37 +14,18 @@
   ],
   "operators": [
     {"name": "迪拜机场 DXB", "youtube": "https://www.youtube.com/@DubaiAirports", "focus": "航站楼安检流程与设备展示"},
-    {"name": "卡塔尔/哈马德机场", "youtube": "https://www.youtube.com/@hamadintlairport", "focus": "安检区改造与新设备"},
-    {"name": "沙特利雅得机场", "youtube": "https://www.youtube.com/@riyadhairports", "focus": "新航站楼安检"},
-    {"name": "阿提哈德航空 Etihad", "youtube": "https://www.youtube.com/@EtihadAirways", "focus": "中转安检与旅客流程"},
-    {"name": "卡塔尔航空 Qatar Airways", "youtube": "https://www.youtube.com/@qatarairways", "focus": "中转安检与新机型"},
-    {"name": "科威特航空 Kuwait Airways", "youtube": "https://www.youtube.com/@KuwaitAirways", "focus": "机场安检与旅客流程"},
-    {"name": "海湾航空 Gulf Air", "youtube": "https://www.youtube.com/@GulfAir", "focus": "巴林机场旅检"},
-    {"name": "阿曼航空 Oman Air", "youtube": "https://www.youtube.com/@OmanAir", "focus": "马斯喀特机场旅检"},
-    {"name": "沙特 flynas", "youtube": "https://www.youtube.com/@flynas", "focus": "利雅得/吉达安检"},
-    {"name": "约旦皇家航空", "youtube": "https://www.youtube.com/@royaljordanian", "focus": "安检通道"},
-    {"name": "黎巴嫩中东航空", "youtube": "https://www.youtube.com/@MiddleEastAirlines", "focus": "贝鲁特机场安检"},
-    {"name": "塞浦路斯 Hermes 机场", "youtube": "https://www.youtube.com/@hermesairports", "focus": "拉纳卡/帕福斯安检"}
-  ],
-  "media": [
-    {"name": "Gulf News", "youtube": "https://www.youtube.com/@GulfNews", "focus": "机场安检报道"},
-    {"name": "The National", "youtube": "https://www.youtube.com/@TheNationalNews", "focus": "机场与安检报道"},
-    {"name": "Arab News", "youtube": "https://www.youtube.com/@ArabNewsEnglish", "focus": "机场基建报道"},
-    {"name": "Middle East Eye", "youtube": "https://www.youtube.com/@MiddleEastEye", "focus": "机场与旅检报道"},
-    {"name": "Khaleej Times", "youtube": "https://www.youtube.com/@KhaleejTimes", "focus": "机场报道"}
+    {"name": "卡塔尔航空/哈马德机场", "youtube": "https://www.youtube.com/@hamadintlairport", "focus": "安检区改造与新设备"},
+    {"name": "沙特 GACA / 利雅得机场", "youtube": "https://www.youtube.com/@riyadhairports", "focus": "新航站楼安检"}
   ],
   "query_templates": [
     "{country} airport security screening CT scanner 2026",
     "{country} airport passenger screening upgrade video",
-    "{country} airport baggage screening new terminal",
     "{country} مطار فحص المسافرين",
-    "{country} airport X-ray scanner installation",
     "airport carry-on CT security lane installation 2026",
     "site:linkedin.com {country} airport security screening project",
     "site:youtube.com {vendor} airport security screening"
   ],
   "countries": ["沙特阿拉伯", "阿联酋", "卡塔尔", "科威特", "巴林", "阿曼", "伊拉克", "约旦", "黎巴嫩", "叙利亚", "也门", "塞浦路斯"],
   "accept_domains": ["youtube.com", "youtu.be", "linkedin.com", "vimeo.com"],
-  "linkedin_note": "LinkedIn 公开帖需要登录，脚本抓不到。agent 用 --query 里 site:linkedin.com 的检索词拿到帖子 URL，再在用户已登录的浏览器里确认；拿不到就跳过并在摘要里写明，不许编。",
   "relevance_rule": "视频必须能看出是机场旅检场景（安检通道、随身行李 CT/X 光、安检门、人体扫描、安检区改造）；纯公司宣传片、纯产品渲染动画、与机场无关的安防视频不收。"
 }

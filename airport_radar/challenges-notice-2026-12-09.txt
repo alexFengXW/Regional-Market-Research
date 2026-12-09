@@ -1,0 +1,20 @@
+有 27 个来源被 Cloudflare / 验证码拦住，需要你点一下验证：
+
+- [也门] TendersOnTime也门招标 → https://www.tendersontime.com/yemen-tenders/（HTTP 403）
+- [伊拉克] TendersOnTime伊拉克国别 → https://www.tendersontime.com/iraq-tenders/（HTTP 403）
+- [卡塔尔] TendersOnTime卡塔尔国别 → https://www.tendersontime.com/qatar-tenders/（HTTP 403）
+- [叙利亚] TendersOnTime叙利亚机场招标 → https://www.tendersontime.com/syria-tenders/airport-tenders/（HTTP 403）
+- [塞浦路斯] TendersOnTime塞浦路斯机场招标 → https://www.tendersontime.com/cyprus-tenders/airport-tenders/（HTTP 403）
+- [巴林] TendersOnTime巴林国别 → https://www.tendersontime.com/bahrain-tenders/（HTTP 403）
+- [沙特阿拉伯] TendersOnTime沙特国别 → https://www.tendersontime.com/saudi-arabia-tenders/（HTTP 403）
+- [科威特] TendersOnTime科威特国别 → https://www.tendersontime.com/kuwait-tenders/（HTTP 403）
+- [科威特] 政府在线CAPT公告 → https://e.gov.kw/sites/kgoenglish/Pages/eServices/CTC/OrgAdvertisements.aspx（HTTP 403）
+- [约旦] AIG原始招标链接 → https://www.aig.aero/English/Our-Business/Pages/Tenders.aspx（HTTP 403）
+- [约旦] AIG招标登记 → https://www.aig.aero/en/tenders-form/（HTTP 403）
+- [约旦] AIG机场运营方招标栏 → https://www.aig.aero/en/tenders/（HTTP 403）
+…另有 15 条见 challenges-2026-12-09.json
+
+过验证（浏览器会弹出来）：
+python captcha_open.py --file challenges-2026-12-09.json --limit 6
+过完之后重扫这些来源：
+python daily_sweep.py --ids 123,136,141,114,173,140,139,138,39,116,30,29,137,143,142,63,65,135,180,41,97,103,104,13,24,25,62 --no-browser

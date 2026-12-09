@@ -40,10 +40,13 @@ function renderMetrics(){
  // 今日更新 heading. Everything else moved into the one-line notice below.
  const notices=items('tender_notice');
  const openBhs=notices.filter(x=>x.track==='bhs'&&(x.effective_status||x.status)==='open'&&x.details.official_notice_url&&x.details.deadline).length;
- const todayN=((data.feeds&&data.feeds[page])||data.today_feed||[]).length;
+ const todayFeed=((data.feeds&&data.feeds[page])||data.today_feed||[]);
+ const closedN=notices.filter(x=>x.status==='closed').length;
+ const todayN=page==='tenders'?todayFeed.filter(x=>x.status!=='closed').length:todayFeed.length;
  $('today-summary').innerHTML=
   `<span class="sum"><small>今日更新</small><b>${todayN}</b>条</span>`+
-  `<span class="sum${openBhs?' accent':''}"><small>官方仍开放 BHS 标</small><b>${openBhs}</b>条</span>`;
+  `<span class="sum${openBhs?' accent':''}"><small>官方仍开放 BHS 标</small><b>${openBhs}</b>条</span>`+
+  (page==='tenders'?`<span class="sum"><small>已截止（累计）</small><b>${closedN}</b>条</span>`:'');
 }
 function renderNotice(){/* 说明行已按要求移除，口径写进各区块标题与详情 */}
 function spotCard(f){
@@ -53,7 +56,9 @@ function spotCard(f){
 }
 const TODAY_KEYS=new Set((data.today_feed||[]).map(f=>f.key));
 function renderSpotlight(){
- const feed=(data.feeds&&data.feeds[page])||data.today_feed||[];
+ const rawFeed=(data.feeds&&data.feeds[page])||data.today_feed||[];
+ // 招标页今日区只放在招 / 新开公告；已截止与历史标在下方「具体公告」清单里按状态查看
+ const feed=page==='tenders'?rawFeed.filter(x=>x.status!=='closed'):rawFeed;
  const SUB={home:'跨线索、招标与国别要闻',leads:'最新扩建、改造与翻新线索',tenders:'新开启的招标公告与 BHS 采购入口',economy:'区域内各国重要新闻',history:'近期装机与合同动态'};
  $('spotlight').hidden=false;
  $('spot-subtitle').textContent=feed.length?`${SUB[page]||'今日更新'} · 共 ${feed.length} 条 · 左右滑动查看更多`:'';

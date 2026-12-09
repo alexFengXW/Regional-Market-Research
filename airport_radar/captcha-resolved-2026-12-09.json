@@ -1,0 +1,61 @@
+{
+ "resolved": [
+  {
+   "resource_id": 29,
+   "url": "https://www.aig.aero/en/tenders/",
+   "title": "AIG机场运营方招标栏",
+   "country": "约旦",
+   "note": "本次访问受阻：HTTP 403。保留上次成功核查时间，不据此推断无更新。",
+   "final_url": "https://www.aig.aero/en/tenders/"
+  },
+  {
+   "resource_id": 30,
+   "url": "https://www.aig.aero/en/tenders-form/",
+   "title": "AIG招标登记",
+   "country": "约旦",
+   "note": "本次访问受阻：HTTP 403。保留上次成功核查时间，不据此推断无更新。",
+   "final_url": "https://www.aig.aero/en/tenders-form/"
+  },
+  {
+   "resource_id": 39,
+   "url": "https://e.gov.kw/sites/kgoenglish/Pages/eServices/CTC/OrgAdvertisements.aspx",
+   "title": "政府在线CAPT公告",
+   "country": "科威特",
+   "note": "本次访问受阻：HTTP 403。保留上次成功核查时间，不据此推断无更新。",
+   "final_url": "https://e.gov.kw/sites/kgoenglish/Pages/eServices/CTC/OrgAdvertisements.aspx"
+  },
+  {
+   "resource_id": 116,
+   "url": "https://www.aig.aero/English/Our-Business/Pages/Tenders.aspx",
+   "title": "AIG原始招标链接",
+   "country": "约旦",
+   "note": "本次访问受阻：HTTP 403。保留上次成功核查时间，不据此推断无更新。",
+   "final_url": "https://www.aig.aero/English/Our-Business/Pages/Tenders.aspx"
+  },
+  {
+   "resource_id": 123,
+   "url": "https://www.tendersontime.com/yemen-tenders/",
+   "title": "TendersOnTime也门招标",
+   "country": "也门",
+   "note": "本次访问受阻：HTTP 403。保留上次成功核查时间，不据此推断无更新。",
+   "final_url": "https://www.tendersontime.com/yemen-tenders/?__cf_chl_rt_tk=CtmwITcagyrP7Ksu54Ju2Ddi804Net46igp6jpr_QOdtZPwV588KaYkZmcOnxob_kq0uFHSkxrfEyavoPnNCRaqmuDouI-kFWfipOI2A82w-xmpRzS-yDrTvKwZjrWZ-lGiWE82_mdSC3oW6npYATgylQl9KI2gm"
+  }
+ ],
+ "failed": [
+  {
+   "resource_id": 114,
+   "url": "https://www.tendersontime.com/syria-tenders/airport-tenders/",
+   "title": "TendersOnTime叙利亚机场招标",
+   "country": "叙利亚",
+   "note": "本次访问受阻：HTTP 403。保留上次成功核查时间，不据此推断无更新。",
+   "reason": "超时仍未通过验证"
+  }
+ ],
+ "resolved_ids": [
+  29,
+  30,
+  39,
+  116,
+  123
+ ]
+}

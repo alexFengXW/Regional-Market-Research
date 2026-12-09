@@ -449,6 +449,37 @@ def video_key(url):
     return 'video:' + re.sub(r'[^a-z0-9]+', '-', norm)[:80]
 
 
+# 标题里的「项目信号」不是关键词堆砌，而是「哪个机场/航站楼」+「什么安检设备」两件事
+# 至少各出现一个；纯讲解、ASMR、游戏与 Vlog 一律不算线索，避免为凑下限放水。
+NOISE = ('asmr', 'roleplay', 'relaxing', 'sleep', 'lofi', 'prank', 'gameplay',
+         'minecraft', 'fortnite', 'vlog', 'reaction')
+EXPLAINER = ('how does', 'how do ', 'what is', 'explained', 'explainer', 'animation',
+             'top 10', 'top 5', 'documentary', 'history of')
+NEWS = ('open', 'opens', 'opened', 'install', 'installs', 'installed', 'launch', 'launches',
+        'award', 'awarded', 'deploy', 'deploys', 'deliver', 'delivers', 'commission',
+        'commissioned', 'upgrade', 'upgrades', 'expand', 'expansion', 'unveil', 'handover',
+        'contract', 'signs', 'signed', 'test', 'tests', 'trial', 'trials', 'begin', 'begins')
+PLACE = ('airport', 'terminal', 'airside', 'landside', 'concourse', 'check-in hall',
+         'baggage hall', ' departure', 'arrival')
+EQUIP = ('baggage', 'bag ', 'bags', 'screening', 'scanner', 'scan lane', 'x-ray', 'xray',
+         'ct ', 'ct)', 'computed tomography', 'security lane', 'checkpoint', 'conveyor',
+         'bhs', 'hold baggage', 'explosive', 'eds', 'edds', 'tray', 'reject', 'sortation')
+
+
+def has_project_signal(title):
+    """True only when the title names a place and an equipment, and reads like news."""
+    text = ' ' + re.sub(r'\s+', ' ', (title or '').lower()) + ' '
+    if not text.strip():
+        return False
+    if any(w in text for w in NOISE):
+        return False
+    place = any(w in text for w in PLACE)
+    equip = any(w in text for w in EQUIP)
+    news = any(w in text for w in NEWS)
+    if any(w in text for w in EXPLAINER) and not news:
+        return False
+    return equip or (place and news)
+
 def validate(items):
     """把候选视频整理成 import_curated 认识的条目，并挑出不合格的。"""
     ok, bad = [], []
@@ -482,6 +513,8 @@ def validate(items):
             'evidence_urls': raw.get('evidence_urls') or [url],
             'components': raw.get('components') or [],
             'scope_grade': 'explicit',
+            # 只提示不拦截：厂商产品演示也算证据，但要在人读的时候一眼看出它偏「讲解」
+            'weak_signal': bool(title) and not has_project_signal(title),
         }
         ok.append({
             'kind': 'video',
@@ -603,7 +636,11 @@ def main():
     for b in bad:
         print(f"  ✗ {b['title'][:50]} -> {'；'.join(b['problems'])}")
     for o in ok:
-        print(f"  ✓ [{o['country']}] {o['title'][:56]}  ({o['details']['publisher']})")
+        flag = '⚠' if o['details'].get('weak_signal') else '✓'
+        print(f"  {flag} [{o['country']}] {o['title'][:56]}  ({o['details']['publisher']})")
+    weak = [o for o in ok if o['details'].get('weak_signal')]
+    if weak:
+        print(f'提示：{len(weak)} 条标题看不出具体机场/设备项目（偏讲解或产品演示），入库保留但需人工判断。')
     if args.do_import and ok:
         res = storage.import_curated({'items': ok})
         print(f"已入库 {res['updated']} 条")

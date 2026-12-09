@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09",
+ "queries": [
+  "Smiths Detection airport installation video",
+  "Rapiscan airport checkpoint CT",
+  "airport security screening queue CT lane 2026",
+  "Nuctech airport security screening",
+  "CATSA CT X-ray technology airport",
+  "airport baggage screening new terminal 2026",
+  "airport security screening new equipment 2026",
+  "melbourne airport new security screening",
+  "TSA CT scanner rules 2026"
+ ],
+ "fetched": 8,
+ "new": 11,
+ "items": [
+  {
+   "video_url": "https://www.youtube.com/watch?v=yvuZPtu2Pfo",
+   "title": "Border Security Checkpoint Solution | End-to-End Screening Animation",
+   "publisher": "@RapiscanSystems",
+   "published_at": "2026-07-14",
+   "observed_at": "2026-12-09",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/yvuZPtu2Pfo/hqdefault.jpg",
+   "note": "YouTube 频道 @RapiscanSystems 最新上传（RSS），用于跟踪该厂商/机场的旅检设备动态",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=yvuZPtu2Pfo"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频",
+   "_score": 1,
+   "_age_days": 148
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=Sbdnfe6FMNg",
+   "title": "Bradley International Airport opens expanded security checkpoint with additional lanes",
+   "publisher": "MassLive",
+   "published_at": "2026-10-10",
+   "observed_at": "2026-12-09",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/Sbdnfe6FMNg/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security screening queue CT lane 2026」命中；页面显示发布时间 2mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=Sbdnfe6FMNg"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=ragFFFhB6do",
+   "title": "‘Faster screening’: New CT X-ray machine comes to Edmonton International Airport",
+   "publisher": "CityNews",
+   "published_at": "2026-01-13",
+   "observed_at": "2026-12-09",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/ragFFFhB6do/hqdefault.jpg",
+   "note": "YouTube 搜索「CATSA CT X-ray technology airport」命中；页面显示发布时间 11mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=ragFFFhB6do"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=_AQAt_iFWKw",
+   "title": "One year of CT X-ray technology at Canadian airports",
+   "publisher": "CATSA | ACTSA",
+   "published_at": "2025-12-09",
+   "observed_at": "2026-12-09",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/_AQAt_iFWKw/hqdefault.jpg",
+   "note": "YouTube 搜索「CATSA CT X-ray technology airport」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=_AQAt_iFWKw"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=ODTtv_PRgo0",
+   "title": "Glide on through | First CT X-ray scanner deployed at Winnipeg Richardson International Airport",
+   "publisher": "CTV News",
+   "published_at": "2025-12-09",
+   "observed_at": "2026-12-09",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/ODTtv_PRgo0/hqdefault.jpg",
+   "note": "YouTube 搜索「CATSA CT X-ray technology airport」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=ODTtv_PRgo0"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=X_XyTDXgZmc",
+   "title": "NEW TSA CT Scanner Rules for 2026 – What Can Stay Inside Your Carry-On?",
+   "publisher": "Travel & Beyond",
+   "published_at": "2026-11-18",
+   "observed_at": "2026-12-09",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/X_XyTDXgZmc/hqdefault.jpg",
+   "note": "YouTube 搜索「TSA CT scanner rules 2026」命中；页面显示发布时间 3w ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=X_XyTDXgZmc"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=WpVqZntC1tY",
+   "title": "2026 Airport Changes: What TSA, Check-In & Security Look Like Now After 60",
+   "publisher": "Travel Easier After 60 with Jan",
+   "published_at": "2026-08-11",
+   "observed_at": "2026-12-09",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/WpVqZntC1tY/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security screening queue CT lane 2026」命中；页面显示发布时间 4mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=WpVqZntC1tY"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=h7EWqlKD1Gs",
+   "title": "New X-Ray Screening Equipment",
+   "publisher": "TVWAN Online",
+   "published_at": "2026-12-09",
+   "observed_at": "2026-12-09",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/h7EWqlKD1Gs/hqdefault.jpg",
+   "note": "YouTube 搜索「airport baggage screening new terminal 2026」命中；页面显示发布时间 16h ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=h7EWqlKD1Gs"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=qBOuAyWFeQY",
+   "title": "T1 Security Screening Upgrade - Sydney Airport",
+   "publisher": "Sydney Airport",
+   "published_at": "2026-04-13",
+   "observed_at": "2026-12-09",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/qBOuAyWFeQY/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security screening queue CT lane 2026」命中；页面显示发布时间 8mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=qBOuAyWFeQY"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=_C5RlWXJRzs",
+   "title": "New Terminal 1 Security Screening Experience",
+   "publisher": "Melbourne Airport",
+   "published_at": "2025-12-09",
+   "observed_at": "2026-12-09",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/_C5RlWXJRzs/hqdefault.jpg",
+   "note": "YouTube 搜索「airport baggage screening new terminal 2026」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=_C5RlWXJRzs"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=3q064DD66oY",
+   "title": "Melbourne Airport's new security screening",
+   "publisher": "CPB Contractors",
+   "published_at": "2025-12-09",
+   "observed_at": "2026-12-09",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/3q064DD66oY/hqdefault.jpg",
+   "note": "YouTube 搜索「melbourne airport new security screening」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=3q064DD66oY"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  }
+ ]
+}

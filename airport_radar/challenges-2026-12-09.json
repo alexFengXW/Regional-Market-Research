@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T10:44:21+08:00",
+ "count": 27,
+ "note": "人机验证队列：这些站点本轮被挑战页拦住，不是死链、不是无更新。跑 captcha_open.py 弹窗人工过验证后再用 --ids 重扫。",
+ "items": [
+  {
+   "resource_id": 123,
+   "country": "也门",
+   "title": "TendersOnTime也门招标",
+   "url": "https://www.tendersontime.com/yemen-tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 136,
+   "country": "伊拉克",
+   "title": "TendersOnTime伊拉克国别",
+   "url": "https://www.tendersontime.com/iraq-tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 141,
+   "country": "卡塔尔",
+   "title": "TendersOnTime卡塔尔国别",
+   "url": "https://www.tendersontime.com/qatar-tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 114,
+   "country": "叙利亚",
+   "title": "TendersOnTime叙利亚机场招标",
+   "url": "https://www.tendersontime.com/syria-tenders/airport-tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 173,
+   "country": "塞浦路斯",
+   "title": "TendersOnTime塞浦路斯机场招标",
+   "url": "https://www.tendersontime.com/cyprus-tenders/airport-tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 140,
+   "country": "巴林",
+   "title": "TendersOnTime巴林国别",
+   "url": "https://www.tendersontime.com/bahrain-tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 139,
+   "country": "沙特阿拉伯",
+   "title": "TendersOnTime沙特国别",
+   "url": "https://www.tendersontime.com/saudi-arabia-tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 138,
+   "country": "科威特",
+   "title": "TendersOnTime科威特国别",
+   "url": "https://www.tendersontime.com/kuwait-tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 39,
+   "country": "科威特",
+   "title": "政府在线CAPT公告",
+   "url": "https://e.gov.kw/sites/kgoenglish/Pages/eServices/CTC/OrgAdvertisements.aspx",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 116,
+   "country": "约旦",
+   "title": "AIG原始招标链接",
+   "url": "https://www.aig.aero/English/Our-Business/Pages/Tenders.aspx",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 30,
+   "country": "约旦",
+   "title": "AIG招标登记",
+   "url": "https://www.aig.aero/en/tenders-form/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 29,
+   "country": "约旦",
+   "title": "AIG机场运营方招标栏",
+   "url": "https://www.aig.aero/en/tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 137,
+   "country": "约旦",
+   "title": "TendersOnTime约旦国别",
+   "url": "https://www.tendersontime.com/jordan-tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 143,
+   "country": "阿曼",
+   "title": "TendersOnTime阿曼国别",
+   "url": "https://www.tendersontime.com/oman-tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 142,
+   "country": "阿联酋",
+   "title": "TendersOnTime阿联酋国别",
+   "url": "https://www.tendersontime.com/uae-tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 63,
+   "country": "阿联酋",
+   "title": "迪拜航空工程项目开放合同",
+   "url": "https://www.daep.gov.ae/en/open-contracts",
+   "http": 200,
+   "note": "浏览器渲染"
+  },
+  {
+   "resource_id": 65,
+   "country": "阿联酋",
+   "title": "阿布扎比机场采购",
+   "url": "https://www.adairports.ae/en/Partners/Procurement",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 135,
+   "country": "黎巴嫩",
+   "title": "TendersOnTime黎巴嫩国别",
+   "url": "https://www.tendersontime.com/lebanon-tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 180,
+   "country": "阿联酋",
+   "title": "马克图姆机场BHS官方分期方案（DAEP）",
+   "url": "https://www.daep.gov.ae/en/our-airports/al-maktoum-international-amia/amia-the-ultimate-airport/baggage-handling-system/",
+   "http": 403,
+   "note": "浏览器渲染"
+  },
+  {
+   "resource_id": 41,
+   "country": "科威特",
+   "title": "Kuwait Vision 2035",
+   "url": "https://www.mofa.gov.kw/en/pages/kuwait-vision-2035",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 97,
+   "country": "跨区域",
+   "title": "AP中东新闻",
+   "url": "https://apnews.com/hub/middle-east",
+   "http": 200,
+   "note": "浏览器渲染"
+  },
+  {
+   "resource_id": 103,
+   "country": "跨区域",
+   "title": "ICAO中东区域办",
+   "url": "https://www.icao.int/MID",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 104,
+   "country": "跨区域",
+   "title": "IMF中东与中亚数据集",
+   "url": "https://data.imf.org/en/datasets/IMF.MCD%3AMCDREO",
+   "http": 200,
+   "note": "浏览器渲染"
+  },
+  {
+   "resource_id": 13,
+   "country": "黎巴嫩",
+   "title": "黎巴嫩央行出版物",
+   "url": "https://bdl.gov.lb/publications.php",
+   "http": 200,
+   "note": "浏览器渲染"
+  },
+  {
+   "resource_id": 24,
+   "country": "伊拉克",
+   "title": "国家投资委员会交通项目",
+   "url": "https://investpromo.gov.iq/sectors/transportation-sector/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 25,
+   "country": "伊拉克",
+   "title": "国家投资委员会投资地图",
+   "url": "https://investpromo.gov.iq/investment-map/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 62,
+   "country": "卡塔尔",
+   "title": "Hamad机场扩建政府公报",
+   "url": "https://www.gco.gov.qa/en/media-centre/top-news/hamad-international-airport-completes-expansion-project/",
+   "http": 200,
+   "note": "浏览器渲染"
+  }
+ ]
+}

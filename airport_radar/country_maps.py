@@ -1,0 +1,110 @@
+"""Render one province map per country from Natural Earth admin-1.
+
+The country pages carry a wall of text today; a shape of the country with its
+provinces gives a reader an anchor in two seconds. Natural Earth is public
+domain, so the SVGs can live in the repository and the page stays offline-first.
+"""
+from __future__ import annotations
+
+import json
+import math
+from pathlib import Path
+
+from shapely.geometry import shape
+
+ROOT = Path(__file__).resolve().parent
+OUT = ROOT / 'assets' / 'maps'
+GEO = Path('C:/Users/Alexf/.wpscomate/agent/workspace/.scratch/2268a673-5f29-44f8-b981-60b17e31d7b9/geo/admin1_10m.geojson')
+CODES = {'sy': 'SYR', 'lb': 'LBN', 'cy': 'CYP', 'iq': 'IRQ', 'jo': 'JOR', 'kw': 'KWT',
+         'sa': 'SAU', 'bh': 'BHR', 'qa': 'QAT', 'ae': 'ARE', 'om': 'OMN', 'ye': 'YEM'}
+FILLS = ['#0d5f70', '#12798c', '#1d93a6', '#3aa8a4', '#63b79f', '#93c496', '#c2d38c']
+W, H = 560, 420
+PAD = 12
+
+
+def rings(geom, tol):
+    geom = geom.simplify(tol, preserve_topology=True)
+    polys = [geom] if geom.geom_type == 'Polygon' else list(getattr(geom, 'geoms', []))
+    out = []
+    for poly in polys:
+        ext = list(poly.exterior.coords)
+        out.append(ext)
+    return out
+
+
+def build(iso, code, feats):
+    geoms = []
+    for f in feats:
+        if f['properties'].get('adm0_a3') != code:
+            continue
+        try:
+            g = shape(f['geometry'])
+        except Exception:  # noqa: BLE001
+            continue
+        if g.is_empty:
+            continue
+        geoms.append((g, f['properties']))
+    if not geoms:
+        return None
+    minx = min(g.bounds[0] for g, _ in geoms)
+    miny = min(g.bounds[1] for g, _ in geoms)
+    maxx = max(g.bounds[2] for g, _ in geoms)
+    maxy = max(g.bounds[3] for g, _ in geoms)
+    # plate carrée with a cos(lat) correction: good enough at country scale and
+    # it keeps the natural "map" look without shipping a projection library
+    mid = math.radians((miny + maxy) / 2)
+    kx = math.cos(mid)
+    span_x = max((maxx - minx) * kx, 1e-6)
+    span_y = max(maxy - miny, 1e-6)
+    scale = min((W - 2 * PAD) / span_x, (H - 2 * PAD) / span_y)
+    off_x = (W - span_x * scale) / 2
+    off_y = (H - span_y * scale) / 2
+    used = set()
+    paths, labels = [], []
+    for i, (g, props) in enumerate(sorted(geoms, key=lambda t: -t[0].area)):
+        color = FILLS[i % len(FILLS)]
+        name = props.get('name_zh') or props.get('name_en') or props.get('name') or ''
+        for ring in rings(g, max(span_x, span_y) / 900):
+            pts = []
+            for x, y in ring:
+                px = off_x + (x - minx) * kx * scale
+                py = off_y + (maxy - y) * scale
+                pts.append(f'{px:.1f},{py:.1f}')
+            if len(pts) < 3:
+                continue
+            paths.append(f'<path d="M{"L".join(pts)}Z" fill="{color}" stroke="#ffffff" '
+                         f'stroke-width="1" stroke-linejoin="round"><title>{name}</title></path>')
+        # label only when the province is big enough on screen to hold text
+        if g.area / max((maxx - minx) * (maxy - miny), 1e-9) > 0.006:
+            rp = g.representative_point()
+            lx = off_x + (rp.x - minx) * kx * scale
+            ly = off_y + (maxy - rp.y) * scale
+            text = name.replace('省', '').replace('Governorate', '').replace('محافظة', '')
+            if text and text not in used:
+                used.add(text)
+                labels.append(f'<text x="{lx:.1f}" y="{ly:.1f}" font-size="9.5" fill="#ffffff" '
+                              f'fill-opacity=".92" text-anchor="middle" '
+                              f'style="paint-order:stroke;stroke:#0a4550;stroke-width:2.4px;'
+                              f'stroke-linejoin:round">{text}</text>')
+    svg = (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="行政区划示意图" '
+           f'xmlns="http://www.w3.org/2000/svg" class="cp-map-svg">'
+           f'<rect width="{W}" height="{H}" fill="#eef5f6" rx="14"/>'
+           + ''.join(paths) + ''.join(labels) + '</svg>')
+    return svg
+
+
+def main():
+    data = json.loads(GEO.read_text(encoding='utf-8'))
+    feats = data['features']
+    OUT.mkdir(parents=True, exist_ok=True)
+    for iso, code in CODES.items():
+        svg = build(iso, code, feats)
+        if not svg:
+            print(iso, 'no geometry')
+            continue
+        (OUT / f'{iso}.svg').write_text(svg, encoding='utf-8')
+        print(f'{iso}: {(OUT / f"{iso}.svg").stat().st_size / 1024:.0f} KB')
+
+
+if __name__ == '__main__':
+    main()
