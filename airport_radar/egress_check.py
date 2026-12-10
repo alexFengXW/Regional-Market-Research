@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""出口通道自检：判断招标站打不开是「网络出口被判」还是「站点本身挂了」。
+
+用法：
+    python egress_check.py            # 只查 tendersontime 12 国 + 对照组
+    python egress_check.py --verbose  # 打印每一页的状态
+
+判读：
+    招标站 403/挑战 + 对照组 200  -> 出口 IP 被 Cloudflare 判高风险（换节点/直连）
+    招标站 403/挑战 + 对照组 403  -> 整体网络异常
+    招标站 200                   -> 通道正常，可以跑 daily_sweep
+
+为什么需要它：本机长期挂着代理（fake-IP 198.18.x + 127.0.0.1:7892），
+所有请求都从代理节点出去。节点 IP 被 Cloudflare 标记时，日志里看起来像
+「站点改版 / 没更新」，实际是出口被拦。这条检查把两者分开。
+"""
+import argparse
+import sys
+import time
+
+import requests
+
+UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+      '(KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36')
+
+COUNTRIES = {
+    'sa': 'saudi-arabia', 'ae': 'uae', 'qa': 'qatar', 'om': 'oman',
+    'bh': 'bahrain', 'kw': 'kuwait', 'jo': 'jordan', 'iq': 'iraq',
+    'lb': 'lebanon', 'ye': 'yemen', 'sy': 'syria', 'cy': 'cyprus',
+}
+
+# 对照组：同为 Cloudflare 防护、但不针对我们行业的站点
+CONTROLS = ['https://nowsecure.nl/', 'https://discord.com/']
+
+
+def probe(url, timeout=15):
+    try:
+        r = requests.get(url, headers={'User-Agent': UA, 'Accept-Language': 'en-US,en;q=0.9'},
+                         timeout=timeout, allow_redirects=True)
+        body = r.text or ''
+        challenge = ('Just a moment' in body) or ('__cf_chl' in r.url) or ('正在进行安全验证' in body)
+        return r.status_code, len(body), challenge, r.url
+    except Exception as exc:  # noqa: BLE001
+        return None, 0, False, f'{type(exc).__name__}: {str(exc)[:60]}'
+
+
+def main():
+    ap = argparse.ArgumentParser(description='招标站出口通道自检')
+    ap.add_argument('--verbose', action='store_true')
+    ap.add_argument('--timeout', type=int, default=15)
+    args = ap.parse_args()
+
+    print('对照组：')
+    ctrl_ok = 0
+    for u in CONTROLS:
+        code, size, chal, _ = probe(u, args.timeout)
+        print(f'  {u:32s} {code} {size:7d} {"挑战" if chal else ""}')
+        if code == 200 and not chal:
+            ctrl_ok += 1
+
+    print('\n招标站（TendersOnTime 12 国）：')
+    blocked, ok = [], []
+    for iso, slug in COUNTRIES.items():
+        u = f'https://www.tendersontime.com/{slug}-tenders/'
+        code, size, chal, extra = probe(u, args.timeout)
+        if code == 200 and not chal:
+            ok.append(iso)
+            mark = 'OK'
+        elif chal:
+            blocked.append(iso)
+            mark = '挑战'
+        else:
+            blocked.append(iso)
+            mark = f'{code}'
+        if args.verbose:
+            print(f'  {iso} {u:58s} {mark}')
+        time.sleep(0.5)
+
+    print(f'  可读 {len(ok)} 国：{",".join(ok) or "无"}')
+    print(f'  受阻 {len(blocked)} 国：{",".join(blocked) or "无"}')
+
+    print('\n结论：')
+    if ok and not blocked:
+        print('  通道正常，直接跑 daily_sweep 即可。')
+        return 0
+    if blocked and ctrl_ok:
+        print('  出口 IP 被 Cloudflare 判高风险：对照组正常、招标站全被挑战。')
+        print('  处理：在代理客户端换一个节点（或对该域名走直连），再跑一次本命令确认。')
+        return 2
+    if blocked and not ctrl_ok:
+        print('  整体网络异常：对照组也不通，先检查代理/断网。')
+        return 3
+    print('  部分可读：见上面的国别清单。')
+    return 1 if blocked else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -24,7 +24,7 @@
    "observed_at": "2026-12-10",
    "country": "跨区域",
    "thumbnail_url": "https://i.ytimg.com/vi/XZAjIEapZVo/hqdefault.jpg",
-   "note": "YouTube 搜索「巴林 airport security screening CT scanner 2026」命中；页面显示发布时间 2mo ago",
+   "note": "美媒解读 2026 年机场 3D/CT 随身行李扫描新规下哪些物品会被拦，画面为安检通道 CT 机与开包复检流程",
    "evidence_urls": [
     "https://www.youtube.com/watch?v=XZAjIEapZVo"
    ],
@@ -40,25 +40,9 @@
    "observed_at": "2026-12-10",
    "country": "跨区域",
    "thumbnail_url": "https://i.ytimg.com/vi/I1YV6pcUoeE/hqdefault.jpg",
-   "note": "YouTube 搜索「阿曼 airport passenger screening upgrade video」命中；页面显示发布时间 2mo ago",
+   "note": "樟宜机场官方讲解旅客安检通道流程，画面含随身行李 X 光/CT 判图与安检门",
    "evidence_urls": [
     "https://www.youtube.com/watch?v=I1YV6pcUoeE"
-   ],
-   "components": [],
-   "relevance_type": "旅检视频",
-   "subtype": "旅检视频"
-  },
-  {
-   "video_url": "https://www.youtube.com/watch?v=xbM17XBP8Nk",
-   "title": "STOP Doing This at Airport Security (New 2026 Scanners)",
-   "publisher": "Jet Set Genius",
-   "published_at": "2026-06-13",
-   "observed_at": "2026-12-10",
-   "country": "跨区域",
-   "thumbnail_url": "https://i.ytimg.com/vi/xbM17XBP8Nk/hqdefault.jpg",
-   "note": "YouTube 搜索「巴林 airport security screening CT scanner 2026」命中；页面显示发布时间 6mo ago",
-   "evidence_urls": [
-    "https://www.youtube.com/watch?v=xbM17XBP8Nk"
    ],
    "components": [],
    "relevance_type": "旅检视频",
@@ -72,7 +56,7 @@
    "observed_at": "2026-12-10",
    "country": "跨区域",
    "thumbnail_url": "https://i.ytimg.com/vi/5p988-5dygk/hqdefault.jpg",
-   "note": "YouTube 搜索「阿曼 airport passenger screening upgrade video」命中；页面显示发布时间 11mo ago",
+   "note": "布里斯班机场官方演示新安检通道投用后的通行方式，画面为新一代 CT 随身行李安检线",
    "evidence_urls": [
     "https://www.youtube.com/watch?v=5p988-5dygk"
    ],
@@ -88,7 +72,7 @@
    "observed_at": "2026-12-10",
    "country": "阿联酋",
    "thumbnail_url": "https://i.ytimg.com/vi/BxjpVnV9KkY/hqdefault.jpg",
-   "note": "YouTube 搜索「Dubai airport CT scanner security screening installed」命中；页面显示发布时间 2y ago",
+   "note": "迪拜机场生物识别与新一代旅客安检/扫描设施规划报道，画面为航站楼安检区与刷脸通道",
    "evidence_urls": [
     "https://www.youtube.com/watch?v=BxjpVnV9KkY"
    ],
@@ -104,7 +88,7 @@
    "observed_at": "2026-12-10",
    "country": "跨区域",
    "thumbnail_url": "https://i.ytimg.com/vi/WFNeq47T2ck/hqdefault.jpg",
-   "note": "YouTube 搜索「Smiths Detection airport Middle East」命中；页面显示发布时间 9mo ago",
+   "note": "Smiths Detection 在 Wings India 2026 展出下一代 CT 行李安检设备，画面为 CT 机组与判图界面",
    "evidence_urls": [
     "https://www.youtube.com/watch?v=WFNeq47T2ck"
    ],
@@ -120,41 +104,9 @@
    "observed_at": "2026-12-10",
    "country": "跨区域",
    "thumbnail_url": "https://i.ytimg.com/vi/D1dy6dODJ3E/hqdefault.jpg",
-   "note": "YouTube 搜索「Abu Dhabi Zayed airport security screening upgrade」命中；页面显示发布时间 11mo ago",
+   "note": "悉尼机场 T2 航站楼旅客安检区升级改造完工介绍，画面为新安检通道与 CT 设备",
    "evidence_urls": [
     "https://www.youtube.com/watch?v=D1dy6dODJ3E"
-   ],
-   "components": [],
-   "relevance_type": "旅检视频",
-   "subtype": "旅检视频"
-  },
-  {
-   "video_url": "https://www.youtube.com/watch?v=kuMetrTcgrs",
-   "title": "Airport security screening tips",
-   "publisher": "CTV News",
-   "published_at": "2025-12-10",
-   "observed_at": "2026-12-10",
-   "country": "跨区域",
-   "thumbnail_url": "https://i.ytimg.com/vi/kuMetrTcgrs/hqdefault.jpg",
-   "note": "YouTube 搜索「Amman Queen Alia airport security screening」命中；页面显示发布时间 1y ago",
-   "evidence_urls": [
-    "https://www.youtube.com/watch?v=kuMetrTcgrs"
-   ],
-   "components": [],
-   "relevance_type": "旅检视频",
-   "subtype": "旅检视频"
-  },
-  {
-   "video_url": "https://www.youtube.com/watch?v=nyG8XAmtYeQ",
-   "title": "Why Airport Security Suddenly Got Better",
-   "publisher": "Real Engineering",
-   "published_at": "2024-12-10",
-   "observed_at": "2026-12-10",
-   "country": "跨区域",
-   "thumbnail_url": "https://i.ytimg.com/vi/nyG8XAmtYeQ/hqdefault.jpg",
-   "note": "YouTube 搜索「airport baggage CT scanner deployment Middle East」命中；页面显示发布时间 2y ago",
-   "evidence_urls": [
-    "https://www.youtube.com/watch?v=nyG8XAmtYeQ"
    ],
    "components": [],
    "relevance_type": "旅检视频",
@@ -168,7 +120,7 @@
    "observed_at": "2026-12-10",
    "country": "跨区域",
    "thumbnail_url": "https://i.ytimg.com/vi/5XeQF_LoUpQ/hqdefault.jpg",
-   "note": "YouTube 搜索「Smiths Detection airport Middle East」命中；页面显示发布时间 1y ago",
+   "note": "Smiths Detection SDX 10080 SCT 下一代托运行李与航空货运 CT 安检设备发布演示",
    "evidence_urls": [
     "https://www.youtube.com/watch?v=5XeQF_LoUpQ"
    ],
