@@ -280,3 +280,19 @@ python video_scan.py --stats                           # 今天收了几条
 | 解析口径 | 列表只有标题 + 截止日 + TOT 参考号（每页 10 条、无静态分页）；命中 `baggage/BHS/screening/x-ray/scanner` 等关键词才回源核细节 |
 
 **判读纪律不变**：列表页只作发现入口，中标/在招一律回采购人原公告；列表未出现 BHS 不等于没项目，只能写「本通道当日未见」。
+
+## 2.10 TendersArabia：免费的第二个招标聚合源（2026-12-10 实测）
+
+12 家聚合站实测下来，只有 TendersOnTime 和 TendersArabia 真能给出中东可读条目，二者数据**不同源**：同批 240 条 vs 228 条标题，交集仅 2 条（0.9%），因此必须两个都跑，不能互相替代。
+
+| 项 | 说明 |
+|---|---|
+| 入口 | `https://www.tendersarabia.com/tenders/<country-slug>/`，国别 slug 见脚本内 `COUNTRIES` |
+| 采集 | `python airport_radar/tendersarabia_scan.py --pages 2 --out .scratch/arabia-<date>.json` |
+| 成本 | 0（无 Cloudflare、无登录、无额度） |
+| 单页产出 | 每国每页约 10～30 条；12 国 × 2 页 ≈ 240 条 |
+| 字段 | 标题、截止日、TA 参考号、状态、摘要；**采购人详情需登录**，一律回原公告核 |
+| 过滤 | 脚本内置 `baggage/luggage/BHS/conveyor/sorter/screening/x-ray/scanner/carousel/check-in` 关键词 |
+| 首轮结果 | 240 条，关键词命中 0，与 TendersOnTime 结论一致 |
+
+**其他聚合站结论**（不必再试）：TendersInfo 列表在登录墙后、GlobalTenders 是 JS 空壳（付费渲染也无内容）、TenderNews 有页面无条目、BidAssist/InstantMarkets/ConstructionWeek 直接 403、World Bank 采购 API 可用但中东 baggage 命中 0、EBRD/AIIB/UNGM 不对中东机场发标。
