@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-10",
+ "channel": "zenrows",
+ "render": true,
+ "scope": {
+  "countries": 12,
+  "sectors": [
+   "airport-tenders",
+   "material-handling-equipment-tenders",
+   "security-equipment-tenders"
+  ],
+  "pages": 36
+ },
+ "requests": 36,
+ "credits_est": 180,
+ "pages_ok": 36,
+ "pages_failed": 0,
+ "preview_entries": 314,
+ "keyword_hits": 5,
+ "limitation": "TendersOnTime 免费预览每页仅约 10 条、采购人字段打码；付费通道只解决 Cloudflare，不解除预览深度限制。",
+ "verified_items": [
+  {
+   "country": "bahrain",
+   "ref": "402/2026/BTB (26/BAC/102026257/BTB)",
+   "tot_ref": "148908348",
+   "title": "Security Screening Equipment for the Conversion of Gates 19 and 20 to a Dedicated Holding Area",
+   "purchaser": "GULF AIR GROUP",
+   "published": "2026-09-10",
+   "deadline": "2026-10-14",
+   "cpv": [
+    "38581000 Baggage-scanning equipment",
+    "44212329 Security screens"
+   ],
+   "status": "closed",
+   "note": "截止日已过，不计入开放标"
+  },
+  {
+   "country": "lebanon",
+   "ref": "30000029746",
+   "tot_ref": "145845575",
+   "title": "Security Body scanner for Airport Security - IBG/Tax exempted",
+   "purchaser": "International Organization for Migration",
+   "published": "2026-07-24",
+   "deadline": "2026-08-03",
+   "status": "closed",
+   "note": "截止日已过；采购人为 IOM 而非机场运营方"
+  }
+ ],
+ "open_bhs": 0,
+ "open_security": 0,
+ "keyword_hits_detail": [
+  {
+   "name": "Security Screening Equipment for the Conversion of Gates 19 and 20 to a Dedicated Holding Area",
+   "ref": "148908348",
+   "start": "2026-10-04",
+   "loc": "Security Screening Equipment for the Conversion of Gates 19 and 20 to a Dedicated Holding Area",
+   "url": "https://www.tendersontime.com/tenders-details/security-screening-equipment-conversion-gates-19-and-20-dedicated-holding-area-8e0293c/",
+   "country": "bahrain",
+   "sector": "security-equipment-tenders"
+  },
+  {
+   "name": "Equipment rental (15-20 tonnes fork-lifts, 20-40 tonnes cranes, flatbeds, dump trucks, front end ...",
+   "ref": "6167482",
+   "start": "2016-04-28",
+   "loc": "Equipment rental (15-20 tonnes fork-lifts, 20-40 tonnes cranes, flatbeds, dump trucks, front end ...",
+   "url": "https://www.tendersontime.com/tenders-details/equipment-rental-15-20-tonnes-fork-lifts-20-40-tonnes-cranes-flatbeds-dump-trucks-front-end-5e1bba/",
+   "country": "iraq",
+   "sector": "material-handling-equipment-tenders"
+  },
+  {
+   "name": "Security Body scanner for Airport Security - IBG/Tax exempted",
+   "ref": "145845575",
+   "start": "2026-07-24",
+   "loc": "Security Body scanner for Airport Security - IBG/Tax exempted",
+   "url": "https://www.tendersontime.com/tenders-details/security-body-scanner-airport-security-ibgtax-exempted-8b16d47/",
+   "country": "lebanon",
+   "sector": "airport-tenders"
+  },
+  {
+   "name": "2026-0396 - Security Body Scanner for Airport Security - Ibg/Tax Exempted",
+   "ref": "145845217",
+   "start": "2026-07-24",
+   "loc": "2026-0396 - Security Body Scanner for Airport Security - Ibg/Tax Exempted",
+   "url": "https://www.tendersontime.com/tenders-details/2026-0396-security-body-scanner-airport-security-ibgtax-exempted-8b16be1/",
+   "country": "lebanon",
+   "sector": "airport-tenders"
+  },
+  {
+   "name": "Provision of Services for Handling and Transport of Materials / Equipments, to Meet the Needs of the National Guard (Didm / 04/2018)",
+   "ref": "25106459",
+   "start": "2018-07-29",
+   "loc": "Provision of Services for Handling and Transport of Materials / Equipments, to Meet the Needs of the National Guard (Didm / 04/2018)",
+   "url": "https://www.tendersontime.com/tenders-details/provision-services-handling-and-transport-materials-equipments-meet-needs-national-guard-didm-17f181b/",
+   "country": "cyprus",
+   "sector": "material-handling-equipment-tenders"
+  }
+ ]
+}
