@@ -45,6 +45,12 @@ PROVIDERS = {
         'key_file': 'zenrows_key',
         'env': 'ZENROWS_KEY',
     },
+    # Bright Data Unlocker：POST JSON，需要 zone 名
+    'brightdata': {
+        'endpoint': 'https://api.brightdata.com/request',
+        'key_file': 'brightdata_token',
+        'env': 'BRIGHTDATA_TOKEN',
+    },
 }
 
 
@@ -58,6 +64,27 @@ def load_key(provider, key_file=None):
     if os.path.exists(p):
         return open(p, encoding='utf-8').read().strip()
     return None
+
+
+def brightdata_request(key, zone, target, timeout=180):
+    import json as _json
+    payload = _json.dumps({'zone': zone, 'url': target, 'format': 'raw'}).encode()
+    req = urllib.request.Request(
+        PROVIDERS['brightdata']['endpoint'], data=payload,
+        headers={'Authorization': f'Bearer {key}', 'Content-Type': 'application/json',
+                 'User-Agent': UA})
+    t0 = time.time()
+    try:
+        r = urllib.request.urlopen(req, timeout=timeout)
+        return r.status, r.read(3000000).decode('utf-8', 'replace'), round(time.time() - t0, 1), None
+    except urllib.error.HTTPError as e:
+        try:
+            body = e.read(200000).decode('utf-8', 'replace')
+        except Exception:  # noqa: BLE001
+            body = ''
+        return e.code, body, round(time.time() - t0, 1), f'HTTP {e.code}'
+    except Exception as e:  # noqa: BLE001
+        return None, '', round(time.time() - t0, 1), f'{type(e).__name__}: {e}'
 
 
 def build_url(provider, key, target, render):
@@ -102,11 +129,23 @@ def main():
     ap.add_argument('--url')
     ap.add_argument('--out')
     ap.add_argument('--render', action='store_true', help='让服务端执行 JS（更贵，但能过 Turnstile）')
+    ap.add_argument('--zone', help='Bright Data 的 zone 名称（unlocker）')
     ap.add_argument('--all', action='store_true', help='抓全部 12 国列表页')
     ap.add_argument('--outdir', default='.')
     args = ap.parse_args()
 
     key = load_key(args.provider, args.key_file)
+    if args.provider == 'brightdata' and key and not args.zone:
+        zp = os.path.join(SECRETS, 'brightdata_zone')
+        if os.path.exists(zp):
+            args.zone = open(zp, encoding='utf-8').read().strip()
+    def do_fetch(target):
+        if args.provider == 'brightdata':
+            if not args.zone:
+                print('Bright Data 需要 --zone（Unlocker 区域名）')
+                return None, '', 0, 'missing zone'
+            return brightdata_request(key, args.zone, target)
+        return fetch(build_url(args.provider, key, target, args.render))
     if not key:
         print(f'缺少密钥：把 Key 存到 {os.path.join(SECRETS, PROVIDERS[args.provider]["key_file"])}')
         return 2
@@ -116,7 +155,7 @@ def main():
         ok = 0
         for i, slug in enumerate(COUNTRIES, 1):
             target = f'https://www.tendersontime.com/{slug}-tenders/'
-            code, body, secs, err = fetch(build_url(args.provider, key, target, args.render))
+            code, body, secs, err = do_fetch(target)
             if err:
                 print(f'[{i:2d}/12] {slug:14s} 失败 {err} ({secs}s)')
                 continue
@@ -134,7 +173,7 @@ def main():
     if not args.url:
         print('需要 --url 或 --all')
         return 2
-    code, body, secs, err = fetch(build_url(args.provider, key, args.url, args.render))
+    code, body, secs, err = do_fetch(args.url)
     if err:
         print(f'请求失败：{err} ({secs}s)')
         print(body[:300])
