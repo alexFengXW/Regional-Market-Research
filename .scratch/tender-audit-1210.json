@@ -1,0 +1,774 @@
+{
+ "audits": [
+  {
+   "resource_id": 8,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 566KB，命中 153 处招标词）",
+   "evidence_url": "https://www.ppa.gov.lb/en/tenders",
+   "observed_at": "2026-12-10T13:53:24+08:00",
+   "title": "公共采购局招标公告",
+   "country": "黎巴嫩"
+  },
+  {
+   "resource_id": 10,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 566KB，命中 37 处招标词）",
+   "evidence_url": "https://www.ppa.gov.lb/en/procuring-entity-details/94",
+   "observed_at": "2026-12-10T13:53:24+08:00",
+   "title": "公共采购局民航采购主体",
+   "country": "黎巴嫩"
+  },
+  {
+   "resource_id": 11,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 63KB，命中 62 处招标词）",
+   "evidence_url": "https://cdr.gov.lb/en-US/Procurment.aspx",
+   "observed_at": "2026-12-10T13:53:21+08:00",
+   "title": "重建与发展委员会CDR采购",
+   "country": "黎巴嫩"
+  },
+  {
+   "resource_id": 15,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 58KB，命中 26 处招标词）",
+   "evidence_url": "https://www.eprocurement.gov.cy/epps/prepareAdvancedSearch.do?type=cft",
+   "observed_at": "2026-12-10T13:53:20+08:00",
+   "title": "国家电子采购高级搜索",
+   "country": "塞浦路斯"
+  },
+  {
+   "resource_id": 16,
+   "status": "partial",
+   "method": "直连探测",
+   "note": "200（72KB，招标词仅 3 处），入口可开但读不到成规模条目",
+   "evidence_url": "https://www.hermesairports.com/corporate/doing-business-with-us/business-opportunities",
+   "observed_at": "2026-12-10T13:53:20+08:00",
+   "title": "Hermes商业机会",
+   "country": "塞浦路斯"
+  },
+  {
+   "resource_id": 18,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 205KB，命中 41 处招标词）",
+   "evidence_url": "https://ted.europa.eu/en/",
+   "observed_at": "2026-12-10T13:53:21+08:00",
+   "title": "欧盟TED官方公告",
+   "country": "塞浦路斯"
+  },
+  {
+   "resource_id": 22,
+   "status": "partial",
+   "method": "直连探测",
+   "note": "200 但页面仅 3881B，疑似 JS 壳或跳转页",
+   "evidence_url": "https://itp.iq/",
+   "observed_at": "2026-12-10T13:53:21+08:00",
+   "title": "政府统一招标平台ITP",
+   "country": "伊拉克"
+  },
+  {
+   "resource_id": 23,
+   "status": "partial",
+   "method": "直连探测",
+   "note": "200（131KB，招标词仅 0 处），入口可开但读不到成规模条目",
+   "evidence_url": "https://mop.gov.iq/archives/35920",
+   "observed_at": "2026-12-10T13:53:22+08:00",
+   "title": "规划部官方平台说明",
+   "country": "伊拉克"
+  },
+  {
+   "resource_id": 28,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "连接失败（URLError）",
+   "evidence_url": "https://www.joneps.gov.jo/",
+   "observed_at": "2026-12-10T13:53:41+08:00",
+   "title": "JONEPS国家电子采购",
+   "country": "约旦"
+  },
+  {
+   "resource_id": 29,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.aig.aero/en/tenders/",
+   "observed_at": "2026-12-10T13:53:21+08:00",
+   "title": "AIG机场运营方招标栏",
+   "country": "约旦"
+  },
+  {
+   "resource_id": 30,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.aig.aero/en/tenders-form/",
+   "observed_at": "2026-12-10T13:53:22+08:00",
+   "title": "AIG招标登记",
+   "country": "约旦"
+  },
+  {
+   "resource_id": 31,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "连接失败（URLError）",
+   "evidence_url": "https://carc.gov.jo/en/tenders",
+   "observed_at": "2026-12-10T13:53:41+08:00",
+   "title": "民航监管局招标",
+   "country": "约旦"
+  },
+  {
+   "resource_id": 37,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 270KB，命中 258 处招标词）",
+   "evidence_url": "https://www.dgca.gov.kw/Tenders",
+   "observed_at": "2026-12-10T13:53:30+08:00",
+   "title": "民航总局招标栏",
+   "country": "科威特"
+  },
+  {
+   "resource_id": 38,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 592KB，命中 104 处招标词）",
+   "evidence_url": "https://capt.gov.kw/en/",
+   "observed_at": "2026-12-10T13:53:25+08:00",
+   "title": "中央公共招标署CAPT",
+   "country": "科威特"
+  },
+  {
+   "resource_id": 39,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://e.gov.kw/sites/kgoenglish/Pages/eServices/CTC/OrgAdvertisements.aspx",
+   "observed_at": "2026-12-10T13:53:26+08:00",
+   "title": "政府在线CAPT公告",
+   "country": "科威特"
+  },
+  {
+   "resource_id": 44,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 347KB，命中 203 处招标词）",
+   "evidence_url": "https://tenders.etimad.sa/",
+   "observed_at": "2026-12-10T13:53:27+08:00",
+   "title": "Etimad公开招标检索",
+   "country": "沙特阿拉伯"
+  },
+  {
+   "resource_id": 51,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 173KB，命中 286 处招标词）",
+   "evidence_url": "https://etendering.tenderboard.gov.bh/Tenders/publicDash?CTRL_STRDIRECTION=LTR",
+   "observed_at": "2026-12-10T13:53:29+08:00",
+   "title": "官方电子招标公开面板",
+   "country": "巴林"
+  },
+  {
+   "resource_id": 52,
+   "status": "partial",
+   "method": "直连探测",
+   "note": "200（271KB，招标词仅 14 处），入口可开但读不到成规模条目",
+   "evidence_url": "https://bacadmin.bahrainairport.bh/corporate/suppliers",
+   "observed_at": "2026-12-10T13:53:27+08:00",
+   "title": "机场公司供应商入口",
+   "country": "巴林"
+  },
+  {
+   "resource_id": 57,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "连接失败（URLError）",
+   "evidence_url": "https://monaqasat.mof.gov.qa/TendersOnlineServices/AvailableMinistriesTenders/1",
+   "observed_at": "2026-12-10T13:53:28+08:00",
+   "title": "Monaqasat开放招标",
+   "country": "卡塔尔"
+  },
+  {
+   "resource_id": 58,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 31KB，命中 21 处招标词）",
+   "evidence_url": "https://www.caa.gov.qa/en/current-tenders",
+   "observed_at": "2026-12-10T13:53:30+08:00",
+   "title": "民航局当前招标",
+   "country": "卡塔尔"
+  },
+  {
+   "resource_id": 59,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 598KB，命中 114 处招标词）",
+   "evidence_url": "https://www.qatarairways.com/en/eprocurement.html",
+   "observed_at": "2026-12-10T13:53:30+08:00",
+   "title": "卡航官方采购说明",
+   "country": "卡塔尔"
+  },
+  {
+   "resource_id": 63,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.daep.gov.ae/en/open-contracts",
+   "observed_at": "2026-12-10T13:53:29+08:00",
+   "title": "迪拜航空工程项目开放合同",
+   "country": "阿联酋"
+  },
+  {
+   "resource_id": 64,
+   "status": "partial",
+   "method": "直连探测",
+   "note": "200（138KB，招标词仅 4 处），入口可开但读不到成规模条目",
+   "evidence_url": "https://dubaiairports.ae/corporate/business-opportunities/suppliers",
+   "observed_at": "2026-12-10T13:53:30+08:00",
+   "title": "迪拜机场供应商页面",
+   "country": "阿联酋"
+  },
+  {
+   "resource_id": 65,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.adairports.ae/en/Partners/Procurement",
+   "observed_at": "2026-12-10T13:53:30+08:00",
+   "title": "阿布扎比机场采购",
+   "country": "阿联酋"
+  },
+  {
+   "resource_id": 66,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 294KB，命中 123 处招标词）",
+   "evidence_url": "https://mof.gov.ae/en/public-finance/government-procurement/digital-procurement-platform/",
+   "observed_at": "2026-12-10T13:53:31+08:00",
+   "title": "联邦财政部采购平台",
+   "country": "阿联酋"
+  },
+  {
+   "resource_id": 67,
+   "status": "partial",
+   "method": "直连探测",
+   "note": "200（29KB，招标词仅 7 处），入口可开但读不到成规模条目",
+   "evidence_url": "https://esupply.dubai.gov.ae/web/",
+   "observed_at": "2026-12-10T13:53:32+08:00",
+   "title": "迪拜政府eSupply",
+   "country": "阿联酋"
+  },
+  {
+   "resource_id": 68,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 404",
+   "evidence_url": "https://u.ae/en/information-and-services/business/public-private-people-partnership/ppp/government-tendering-and-awarding",
+   "observed_at": "2026-12-10T13:53:33+08:00",
+   "title": "政府采购渠道总览",
+   "country": "阿联酋"
+  },
+  {
+   "resource_id": 75,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 227KB，命中 173 处招标词）",
+   "evidence_url": "https://etendering.tenderboard.gov.om/product/publicDash?CTRL_STRDIRECTION=LTR",
+   "observed_at": "2026-12-10T13:53:36+08:00",
+   "title": "国家招标局eTender公开面板",
+   "country": "阿曼"
+  },
+  {
+   "resource_id": 84,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 262KB，命中 20 处招标词）",
+   "evidence_url": "https://cama-aden.org/archives/3861",
+   "observed_at": "2026-12-10T13:53:34+08:00",
+   "title": "亚丁机场行李输送与值机柜台历史招标（9/2024）",
+   "country": "也门"
+  },
+  {
+   "resource_id": 90,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 30KB，命中 41 处招标词）",
+   "evidence_url": "https://projects.worldbank.org/en/projects-operations/procurement",
+   "observed_at": "2026-12-10T13:53:32+08:00",
+   "title": "世界银行采购公告",
+   "country": "跨区域"
+  },
+  {
+   "resource_id": 91,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 34KB，命中 26 处招标词）",
+   "evidence_url": "https://projects.worldbank.org/en/projects-operations/opportunities",
+   "observed_at": "2026-12-10T13:53:33+08:00",
+   "title": "世界银行未来采购机会",
+   "country": "跨区域"
+  },
+  {
+   "resource_id": 92,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 92KB，命中 26 处招标词）",
+   "evidence_url": "https://ecepp.ebrd.com/",
+   "observed_at": "2026-12-10T13:53:35+08:00",
+   "title": "EBRD ECEPP采购门户",
+   "country": "跨区域"
+  },
+  {
+   "resource_id": 93,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 71KB，命中 35 处招标词）",
+   "evidence_url": "https://www.aiib.org/en/opportunities/business/project-procurement/list.html",
+   "observed_at": "2026-12-10T13:53:33+08:00",
+   "title": "AIIB项目采购机会",
+   "country": "跨区域"
+  },
+  {
+   "resource_id": 94,
+   "status": "partial",
+   "method": "直连探测",
+   "note": "200（23KB，招标词仅 7 处），入口可开但读不到成规模条目",
+   "evidence_url": "https://docs.ted.europa.eu/api/latest/search.html",
+   "observed_at": "2026-12-10T13:53:34+08:00",
+   "title": "欧盟TED检索API说明",
+   "country": "跨区域"
+  },
+  {
+   "resource_id": 114,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.tendersontime.com/syria-tenders/airport-tenders/",
+   "observed_at": "2026-12-10T13:53:35+08:00",
+   "title": "TendersOnTime叙利亚机场招标",
+   "country": "叙利亚"
+  },
+  {
+   "resource_id": 116,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.aig.aero/English/Our-Business/Pages/Tenders.aspx",
+   "observed_at": "2026-12-10T13:53:34+08:00",
+   "title": "AIG原始招标链接",
+   "country": "约旦"
+  },
+  {
+   "resource_id": 117,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "连接失败（URLError）",
+   "evidence_url": "https://www.gaca.gov.sa/web/en-gb/page/tenders",
+   "observed_at": "2026-12-10T13:53:54+08:00",
+   "title": "GACA原始招标链接",
+   "country": "沙特阿拉伯"
+  },
+  {
+   "resource_id": 118,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 401 拒绝访问",
+   "evidence_url": "https://tendering.riyadhairports.com/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true",
+   "observed_at": "2026-12-10T13:53:36+08:00",
+   "title": "Riyadh Airports供应商门户",
+   "country": "沙特阿拉伯"
+  },
+  {
+   "resource_id": 119,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 86KB，命中 206 处招标词）",
+   "evidence_url": "https://www.tenderboard.gov.bh/Tenders/PublicTenders/",
+   "observed_at": "2026-12-10T13:53:40+08:00",
+   "title": "Tender Board原始公开招标页",
+   "country": "巴林"
+  },
+  {
+   "resource_id": 120,
+   "status": "partial",
+   "method": "直连探测",
+   "note": "200（38KB，招标词仅 10 处），入口可开但读不到成规模条目",
+   "evidence_url": "https://esourcing.qatarairways.com.qa/",
+   "observed_at": "2026-12-10T13:53:37+08:00",
+   "title": "Qatar Airways eSourcing",
+   "country": "卡塔尔"
+  },
+  {
+   "resource_id": 121,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 401 拒绝访问",
+   "evidence_url": "https://www.dabid.dubaiairports.ae/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true",
+   "observed_at": "2026-12-10T13:53:38+08:00",
+   "title": "Dubai Airports DABID",
+   "country": "阿联酋"
+  },
+  {
+   "resource_id": 122,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 26KB，命中 30 处招标词）",
+   "evidence_url": "https://www.omanairports.co.om/en/content/tenders",
+   "observed_at": "2026-12-10T13:53:40+08:00",
+   "title": "Oman Airports招标与供应商页",
+   "country": "阿曼"
+  },
+  {
+   "resource_id": 123,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.tendersontime.com/yemen-tenders/",
+   "observed_at": "2026-12-10T13:53:39+08:00",
+   "title": "TendersOnTime也门招标",
+   "country": "也门"
+  },
+  {
+   "resource_id": 124,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 118KB，命中 813 处招标词）",
+   "evidence_url": "https://www.tendersinfo.com/global-syria-tenders.php",
+   "observed_at": "2026-12-10T13:53:44+08:00",
+   "title": "TendersInfo叙利亚国别",
+   "country": "叙利亚"
+  },
+  {
+   "resource_id": 125,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 117KB，命中 799 处招标词）",
+   "evidence_url": "https://www.tendersinfo.com/global-lebanon-tenders.php",
+   "observed_at": "2026-12-10T13:53:42+08:00",
+   "title": "TendersInfo黎巴嫩国别",
+   "country": "黎巴嫩"
+  },
+  {
+   "resource_id": 126,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 117KB，命中 787 处招标词）",
+   "evidence_url": "https://www.tendersinfo.com/global-iraq-tenders.php",
+   "observed_at": "2026-12-10T13:53:42+08:00",
+   "title": "TendersInfo伊拉克国别",
+   "country": "伊拉克"
+  },
+  {
+   "resource_id": 127,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 114KB，命中 785 处招标词）",
+   "evidence_url": "https://www.tendersinfo.com/global-jordan-tenders.php",
+   "observed_at": "2026-12-10T13:53:44+08:00",
+   "title": "TendersInfo约旦国别",
+   "country": "约旦"
+  },
+  {
+   "resource_id": 128,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 116KB，命中 808 处招标词）",
+   "evidence_url": "https://www.tendersinfo.com/global-kuwait-tenders.php",
+   "observed_at": "2026-12-10T13:53:44+08:00",
+   "title": "TendersInfo科威特国别",
+   "country": "科威特"
+  },
+  {
+   "resource_id": 129,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 120KB，命中 783 处招标词）",
+   "evidence_url": "https://www.tendersinfo.com/global-saudi-arabia-tenders.php",
+   "observed_at": "2026-12-10T13:53:44+08:00",
+   "title": "TendersInfo沙特国别",
+   "country": "沙特阿拉伯"
+  },
+  {
+   "resource_id": 130,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 116KB，命中 806 处招标词）",
+   "evidence_url": "https://www.tendersinfo.com/global-bahrain-tenders.php",
+   "observed_at": "2026-12-10T13:53:44+08:00",
+   "title": "TendersInfo巴林国别",
+   "country": "巴林"
+  },
+  {
+   "resource_id": 131,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 91KB，命中 573 处招标词）",
+   "evidence_url": "https://www.tendersinfo.com/global-qatar-tenders.php",
+   "observed_at": "2026-12-10T13:53:45+08:00",
+   "title": "TendersInfo卡塔尔国别",
+   "country": "卡塔尔"
+  },
+  {
+   "resource_id": 132,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 117KB，命中 791 处招标词）",
+   "evidence_url": "https://www.tendersinfo.com/global-uae-tenders.php",
+   "observed_at": "2026-12-10T13:53:47+08:00",
+   "title": "TendersInfo阿联酋国别",
+   "country": "阿联酋"
+  },
+  {
+   "resource_id": 133,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 117KB，命中 789 处招标词）",
+   "evidence_url": "https://www.tendersinfo.com/global-oman-tenders.php",
+   "observed_at": "2026-12-10T13:53:46+08:00",
+   "title": "TendersInfo阿曼国别",
+   "country": "阿曼"
+  },
+  {
+   "resource_id": 134,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 117KB，命中 814 处招标词）",
+   "evidence_url": "https://www.tendersinfo.com/global-yemen-tenders.php",
+   "observed_at": "2026-12-10T13:53:46+08:00",
+   "title": "TendersInfo也门国别",
+   "country": "也门"
+  },
+  {
+   "resource_id": 135,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.tendersontime.com/lebanon-tenders/",
+   "observed_at": "2026-12-10T13:53:45+08:00",
+   "title": "TendersOnTime黎巴嫩国别",
+   "country": "黎巴嫩"
+  },
+  {
+   "resource_id": 136,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.tendersontime.com/iraq-tenders/",
+   "observed_at": "2026-12-10T13:53:45+08:00",
+   "title": "TendersOnTime伊拉克国别",
+   "country": "伊拉克"
+  },
+  {
+   "resource_id": 137,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.tendersontime.com/jordan-tenders/",
+   "observed_at": "2026-12-10T13:53:46+08:00",
+   "title": "TendersOnTime约旦国别",
+   "country": "约旦"
+  },
+  {
+   "resource_id": 138,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.tendersontime.com/kuwait-tenders/",
+   "observed_at": "2026-12-10T13:53:46+08:00",
+   "title": "TendersOnTime科威特国别",
+   "country": "科威特"
+  },
+  {
+   "resource_id": 139,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.tendersontime.com/saudi-arabia-tenders/",
+   "observed_at": "2026-12-10T13:53:46+08:00",
+   "title": "TendersOnTime沙特国别",
+   "country": "沙特阿拉伯"
+  },
+  {
+   "resource_id": 140,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.tendersontime.com/bahrain-tenders/",
+   "observed_at": "2026-12-10T13:53:46+08:00",
+   "title": "TendersOnTime巴林国别",
+   "country": "巴林"
+  },
+  {
+   "resource_id": 141,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.tendersontime.com/qatar-tenders/",
+   "observed_at": "2026-12-10T13:53:46+08:00",
+   "title": "TendersOnTime卡塔尔国别",
+   "country": "卡塔尔"
+  },
+  {
+   "resource_id": 142,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.tendersontime.com/uae-tenders/",
+   "observed_at": "2026-12-10T13:53:46+08:00",
+   "title": "TendersOnTime阿联酋国别",
+   "country": "阿联酋"
+  },
+  {
+   "resource_id": 143,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.tendersontime.com/oman-tenders/",
+   "observed_at": "2026-12-10T13:53:47+08:00",
+   "title": "TendersOnTime阿曼国别",
+   "country": "阿曼"
+  },
+  {
+   "resource_id": 144,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 144KB，命中 47 处招标词）",
+   "evidence_url": "https://www.ungm.org/Public/Notice",
+   "observed_at": "2026-12-10T13:53:48+08:00",
+   "title": "UNGM联合国全球采购",
+   "country": "跨区域"
+  },
+  {
+   "resource_id": 145,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 104KB，命中 660 处招标词）",
+   "evidence_url": "https://www.globaltenders.com/middle-east/me-aviation-tenders",
+   "observed_at": "2026-12-10T13:53:47+08:00",
+   "title": "GlobalTenders中东航空",
+   "country": "跨区域"
+  },
+  {
+   "resource_id": 146,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 38KB，命中 143 处招标词）",
+   "evidence_url": "https://www.isdb.org/project-procurement/tenders?loc=BF&tender_type=&status=active",
+   "observed_at": "2026-12-10T13:53:48+08:00",
+   "title": "IsDB伊斯兰开发银行项目采购",
+   "country": "跨区域"
+  },
+  {
+   "resource_id": 149,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 87KB，命中 485 处招标词）",
+   "evidence_url": "https://www.tendersinfo.com/global-infrastructure-airports-tenders.php",
+   "observed_at": "2026-12-10T13:53:49+08:00",
+   "title": "TendersInfo全球机场基础设施招标（可筛中东国家）",
+   "country": "跨区域"
+  },
+  {
+   "resource_id": 150,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 87KB，命中 486 处招标词）",
+   "evidence_url": "https://www.tendersinfo.com/global-airport-construction-tenders.php",
+   "observed_at": "2026-12-10T13:53:51+08:00",
+   "title": "TendersInfo全球机场建设招标（可筛中东国家）",
+   "country": "跨区域"
+  },
+  {
+   "resource_id": 171,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 262KB，命中 2375 处招标词）",
+   "evidence_url": "https://www.tendersinfo.com/tenders-by-country.php",
+   "observed_at": "2026-12-10T13:53:49+08:00",
+   "title": "TendersInfo国家与地区招标目录（含中东筛选）",
+   "country": "跨区域"
+  },
+  {
+   "resource_id": 172,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 118KB，命中 786 处招标词）",
+   "evidence_url": "https://www.tendersinfo.com/global-cyprus-tenders.php",
+   "observed_at": "2026-12-10T13:53:50+08:00",
+   "title": "TendersInfo塞浦路斯国别招标",
+   "country": "塞浦路斯"
+  },
+  {
+   "resource_id": 173,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.tendersontime.com/cyprus-tenders/airport-tenders/",
+   "observed_at": "2026-12-10T13:53:48+08:00",
+   "title": "TendersOnTime塞浦路斯机场招标",
+   "country": "塞浦路斯"
+  },
+  {
+   "resource_id": 174,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 97KB，命中 667 处招标词）",
+   "evidence_url": "https://www.globaltenders.com/tenders-middle-east/middle-east-airports-tenders",
+   "observed_at": "2026-12-10T13:53:49+08:00",
+   "title": "GlobalTenders中东机场招标",
+   "country": "跨区域"
+  },
+  {
+   "resource_id": 175,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 61KB，命中 261 处招标词）",
+   "evidence_url": "https://www.tendersinfo.com/global-baggage-handling-system-tenders.php",
+   "observed_at": "2026-12-10T13:53:53+08:00",
+   "title": "TendersInfo全球BHS招标（按国家筛选）",
+   "country": "跨区域"
+  },
+  {
+   "resource_id": 183,
+   "status": "list",
+   "method": "直连探测",
+   "note": "可读到公告列表（页面 182KB，命中 634 处招标词）",
+   "evidence_url": "https://www.tendersarabia.com/tenders/middle-east/",
+   "observed_at": "2026-12-10T13:53:50+08:00",
+   "title": "TendersArabia中东按国家招标目录",
+   "country": "跨区域"
+  },
+  {
+   "resource_id": 184,
+   "status": "partial",
+   "method": "直连探测",
+   "note": "200（13KB，招标词仅 52 处），入口可开但读不到成规模条目",
+   "evidence_url": "https://www.protenders.com/tenders",
+   "observed_at": "2026-12-10T13:53:52+08:00",
+   "title": "ProTenders 招标平台（中东项目与招标清单）",
+   "country": "跨区域"
+  },
+  {
+   "resource_id": 185,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.tendersontime.com/oman-tenders/airport-tenders/",
+   "observed_at": "2026-12-10T13:53:50+08:00",
+   "title": "TendersOnTime 阿曼机场招标公开列表",
+   "country": "阿曼"
+  },
+  {
+   "resource_id": 186,
+   "status": "blocked",
+   "method": "直连探测",
+   "note": "HTTP 403 拒绝访问",
+   "evidence_url": "https://www.tendersontime.com/saudi-arabia-tenders/aviation-tenders/",
+   "observed_at": "2026-12-10T13:53:51+08:00",
+   "title": "TendersOnTime 沙特航空招标公开列表",
+   "country": "沙特阿拉伯"
+  }
+ ]
+}
