@@ -1,0 +1,15 @@
+{
+ "resolved": [],
+ "failed": [
+  {
+   "resource_id": 139,
+   "country": "沙特阿拉伯",
+   "title": "TendersOnTime沙特国别",
+   "url": "https://www.tendersontime.com/saudi-arabia-tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截",
+   "reason": "超时仍未通过验证"
+  }
+ ],
+ "resolved_ids": []
+}
