@@ -2,7 +2,7 @@
 """出口通道自检：判断招标站打不开是「网络出口被判」还是「站点本身挂了」。
 
 用法：
-    python egress_check.py            # 只查 tendersontime 12 国 + 对照组
+    python egress_check.py            # 查 tendersontime 12 国 + 对照组
     python egress_check.py --verbose  # 打印每一页的状态
 
 判读：
@@ -13,12 +13,14 @@
 为什么需要它：本机长期挂着代理（fake-IP 198.18.x + 127.0.0.1:7892），
 所有请求都从代理节点出去。节点 IP 被 Cloudflare 标记时，日志里看起来像
 「站点改版 / 没更新」，实际是出口被拦。这条检查把两者分开。
+
+依赖：只用 Python 标准库（urllib），不需要装 requests，任何 venv 都能跑。
 """
 import argparse
 import sys
 import time
-
-import requests
+import urllib.error
+import urllib.request
 
 UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36')
@@ -33,15 +35,31 @@ COUNTRIES = {
 CONTROLS = ['https://nowsecure.nl/', 'https://discord.com/']
 
 
-def probe(url, timeout=15):
+def _fetch(url, timeout):
+    req = urllib.request.Request(url, headers={
+        'User-Agent': UA,
+        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+        'Accept-Language': 'en-US,en;q=0.9',
+    })
     try:
-        r = requests.get(url, headers={'User-Agent': UA, 'Accept-Language': 'en-US,en;q=0.9'},
-                         timeout=timeout, allow_redirects=True)
-        body = r.text or ''
-        challenge = ('Just a moment' in body) or ('__cf_chl' in r.url) or ('正在进行安全验证' in body)
-        return r.status_code, len(body), challenge, r.url
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.status, resp.read(300000).decode('utf-8', 'replace'), resp.geturl()
+    except urllib.error.HTTPError as exc:
+        try:
+            body = exc.read(300000).decode('utf-8', 'replace')
+        except Exception:  # noqa: BLE001
+            body = ''
+        return exc.code, body, url
     except Exception as exc:  # noqa: BLE001
-        return None, 0, False, f'{type(exc).__name__}: {str(exc)[:60]}'
+        return None, f'{type(exc).__name__}: {str(exc)[:60]}', url
+
+
+def probe(url, timeout=15):
+    code, body, final = _fetch(url, timeout)
+    if code is None:
+        return None, 0, False, body
+    challenge = ('Just a moment' in body) or ('__cf_chl' in final) or ('正在进行安全验证' in body)
+    return code, len(body), challenge, final
 
 
 def main():
@@ -71,10 +89,10 @@ def main():
             mark = '挑战'
         else:
             blocked.append(iso)
-            mark = f'{code}'
+            mark = f'{code} {extra[:40]}'
         if args.verbose:
             print(f'  {iso} {u:58s} {mark}')
-        time.sleep(0.5)
+        time.sleep(0.3)
 
     print(f'  可读 {len(ok)} 国：{",".join(ok) or "无"}')
     print(f'  受阻 {len(blocked)} 国：{",".join(blocked) or "无"}')
@@ -85,7 +103,7 @@ def main():
         return 0
     if blocked and ctrl_ok:
         print('  出口 IP 被 Cloudflare 判高风险：对照组正常、招标站全被挑战。')
-        print('  处理：在代理客户端换一个节点（或对该域名走直连），再跑一次本命令确认。')
+        print('  处理：在代理客户端换一个住宅/家宽节点，或改用手机热点，再跑一次本命令确认。')
         return 2
     if blocked and not ctrl_ok:
         print('  整体网络异常：对照组也不通，先检查代理/断网。')
