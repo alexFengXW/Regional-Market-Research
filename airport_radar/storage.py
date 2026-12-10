@@ -472,7 +472,7 @@ def close_expired():
         for row in rows:
             d = json.loads(row['details_json'] or '')
             dl = (d.get('deadline') or '')[:10]
-            if dl and dl < today_s and row['status'] not in ('closed', 'cancelled', 'awarded'):
+            if dl and dl < today_s and row['status'] not in ('closed', 'cancelled', 'awarded', 'outside_scope'):
                 d['status_note'] = '截止 ' + dl + ' 已过，按截止日规则置为已截止'
                 d['closed_by_rule_at'] = now()
                 con.execute("UPDATE curated_items SET status='closed',details_json=? WHERE item_key=?",
