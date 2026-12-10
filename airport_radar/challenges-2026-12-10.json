@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T08:32:23+08:00",
- "count": 30,
+ "generated_at": "2026-12-10T16:23:21+08:00",
+ "count": 31,
  "note": "人机验证队列：这些站点本轮被挑战页拦住，不是死链、不是无更新。跑 captcha_open.py 弹窗人工过验证后再用 --ids 重扫。",
  "items": [
   {
@@ -9,8 +9,8 @@
    "country": "黎巴嫩",
    "title": "黎巴嫩央行出版物",
    "url": "https://bdl.gov.lb/publications.php",
-   "http": 403,
-   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+   "http": 200,
+   "note": "浏览器渲染"
   },
   {
    "resource_id": 16,
@@ -89,8 +89,8 @@
    "country": "阿联酋",
    "title": "迪拜航空工程项目开放合同",
    "url": "https://www.daep.gov.ae/en/open-contracts",
-   "http": 200,
-   "note": "浏览器渲染"
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
   },
   {
    "resource_id": 65,
@@ -129,6 +129,14 @@
    "country": "叙利亚",
    "title": "TendersOnTime叙利亚机场招标",
    "url": "https://www.tendersontime.com/syria-tenders/airport-tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 116,
+   "country": "约旦",
+   "title": "AIG原始招标链接",
+   "url": "https://www.aig.aero/English/Our-Business/Pages/Tenders.aspx",
    "http": 403,
    "note": "HTTP 403 且正文过短，疑为人机验证拦截"
   },
@@ -226,7 +234,7 @@
    "title": "马克图姆机场BHS官方分期方案（DAEP）",
    "url": "https://www.daep.gov.ae/en/our-airports/al-maktoum-international-amia/amia-the-ultimate-airport/baggage-handling-system/",
    "http": 403,
-   "note": "浏览器渲染"
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
   },
   {
    "resource_id": 185,

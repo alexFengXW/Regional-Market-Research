@@ -1,77 +1,127 @@
 {
-  "items": [
-    {
-      "kind": "lead_opportunity",
-      "item_key": "sa-dmm-kfia-wsp-design-bhs-2026",
-      "country": "沙特阿拉伯",
-      "track": "bhs",
-      "subtype": "机场扩建 · 设计阶段（含 BHS 设计）",
-      "title": "达曼法赫德国王国际机场扩建：WSP 获设计合同，范围明确含行李处理系统",
-      "status": "monitor",
-      "source_url": "https://www.sbjbc.org/wsp-awarded-design-contract-for-king-fahd-international-airport-expansion",
-      "published_at": "2026-12-03",
-      "observed_at": "2026-12-10",
-      "details": {
-        "airport": "法赫德国王国际机场（KFIA，达曼）",
-        "owner": "达曼机场公司（Dammam Airports Company），沙特 Matarat 体系",
-        "stage": "2026-12 设计合同授出（WSP）；后续分期扩建施工与系统包招标尚未见公告",
-        "scope_grade": "explicit",
-        "scope_note": "报道明确列出设计范围含 baggage handling systems（行李处理系统）、旅客数字服务与航站楼导向系统，以及航站楼扩建与进出场道路改造；属设计与咨询阶段，BHS 设备包尚未招标。",
-        "amount": "未披露",
-        "note": "沙特英国联合商业理事会（SBJBC）2026-12-03 消息：WSP 中标 KFIA 扩建设计合同，范围写明含行李处理系统设计。按设计阶段记 monitor：设备采购包未出，不构成开放投标。同一报道给出 KFIA 2030 年 1930 万人次的分期扩容目标。",
-        "evidence_urls": [
-          "https://www.sbjbc.org/wsp-awarded-design-contract-for-king-fahd-international-airport-expansion"
-        ]
-      }
-    },
-    {
-      "kind": "lead_opportunity",
-      "item_key": "om-airports-35y-concession-2026",
-      "country": "阿曼",
-      "track": "bhs",
-      "subtype": "机场特许经营 · 运维主体变更",
-      "title": "阿曼民航局与阿曼机场公司签署 35 年特许经营：马斯喀特、萨拉拉、苏哈尔三场运维主体落定",
-      "status": "monitor",
-      "source_url": "https://omannews.gov.om/topics/en/80/show/131161/ona",
-      "published_at": "2026-10-05",
-      "observed_at": "2026-12-10",
-      "details": {
-        "airport": "马斯喀特国际机场、萨拉拉机场、苏哈尔机场",
-        "owner": "阿曼民航局（Civil Aviation Authority）授权，阿曼机场公司（Oman Airports）运营、管理与开发",
-        "stage": "2026-10-05 于民航投资论坛签署 35 年特许经营协议；BHS 运维合同现延至 2028 年",
-        "scope_grade": "context",
-        "scope_note": "协议覆盖机场运营、管理与开发，未逐项列设备包；结合现有 BHS 运维合同 2028 年到期，可据此跟踪特许经营期内的 BHS 运维/改造重新发包窗口。",
-        "amount": "未披露",
-        "note": "阿曼通讯社（ONA）2026-10-05 通稿，同场另签马斯喀特维修机库 20 年特许。此条补的是运维与投资主体框架，不等于已出现 BHS 招标；与既有 oman-mct-sll-bhs-lifecycle-2028 线索互补，不重复。",
-        "evidence_urls": [
-          "https://omannews.gov.om/topics/en/80/show/131161/ona"
-        ]
-      }
-    },
-    {
-      "kind": "lead_opportunity",
-      "item_key": "sa-ruh-ksia-bhs-early-packages-2026",
-      "country": "沙特阿拉伯",
-      "track": "bhs",
-      "subtype": "新建超级枢纽 · BHS 包早期采购（待原公告）",
-      "title": "利雅得萨勒曼国王国际机场（KSIA）：行业报告称专用行李处理包列入最早采购批次",
-      "status": "monitor",
-      "source_url": "https://www.researchandmarkets.com/report/africa-baggage-handling-market",
-      "published_at": "2026-12-07",
-      "observed_at": "2026-12-10",
-      "details": {
-        "airport": "萨勒曼国王国际机场（KSIA，利雅得，原哈立德国王机场场址）",
-        "owner": "萨勒曼国王国际机场开发公司（KSIADC），Bechtel 任三座航站楼交付伙伴",
-        "stage": "2026 年进入大批次发包；T6 启用/下部结构已授标（CCECC 联合体），BHS 专用包未见公开招标文件",
-        "scope_grade": "monitor",
-        "scope_note": "行业报告口径称 dedicated baggage-handling packages 属 KSIA 最早采购批次之一，容量目标对应 1.5–2 万件/小时分拣；尚无采购人原公告可核对包号、范围与截止日，按 monitor 处理，不作为已确认招标。",
-        "amount": "未披露（项目总投资口径数百亿美元级，勿引用为包件金额）",
-        "note": "2026-12-07 行业报告与 2026-09-02 项目跟踪文章两处提到 KSIA 的 BHS 早期包，但均非采购人发布的招标公告。后续须回查 KSIADC / Etimad 原公告再升级等级。",
-        "evidence_urls": [
-          "https://www.researchandmarkets.com/report/africa-baggage-handling-market",
-          "https://saudimobilityconsulting.com/insights/articles/inside-king-salman-airports-race-to-massive-scale-2026-king-salman-international-airport-terminal-packages"
-        ]
-      }
-    }
-  ]
+ "items": [
+  {
+   "kind": "lead_opportunity",
+   "item_key": "sa-dmm-kfia-wsp-design-bhs-2026",
+   "country": "沙特阿拉伯",
+   "track": "bhs",
+   "subtype": "机场扩建 · 设计阶段（含 BHS 设计）",
+   "title": "达曼法赫德国王国际机场扩建：WSP 获设计合同，范围明确含行李处理系统",
+   "status": "monitor",
+   "source_url": "https://www.sbjbc.org/wsp-awarded-design-contract-for-king-fahd-international-airport-expansion",
+   "published_at": "2026-12-03",
+   "observed_at": "2026-12-10",
+   "details": {
+    "airport": "法赫德国王国际机场（KFIA，达曼）",
+    "owner": "达曼机场公司（Dammam Airports Company），沙特 Matarat 体系",
+    "stage": "2026-12 设计合同授出（WSP）；后续分期扩建施工与系统包招标尚未见公告",
+    "scope_grade": "explicit",
+    "scope_note": "报道明确列出设计范围含 baggage handling systems（行李处理系统）、旅客数字服务与航站楼导向系统，以及航站楼扩建与进出场道路改造；属设计与咨询阶段，BHS 设备包尚未招标。",
+    "amount": "未披露",
+    "note": "沙特英国联合商业理事会（SBJBC）2026-12-03 消息：WSP 中标 KFIA 扩建设计合同，范围写明含行李处理系统设计。按设计阶段记 monitor：设备采购包未出，不构成开放投标。同一报道给出 KFIA 2030 年 1930 万人次的分期扩容目标。",
+    "evidence_urls": [
+     "https://www.sbjbc.org/wsp-awarded-design-contract-for-king-fahd-international-airport-expansion"
+    ]
+   }
+  },
+  {
+   "kind": "lead_opportunity",
+   "item_key": "om-airports-35y-concession-2026",
+   "country": "阿曼",
+   "track": "bhs",
+   "subtype": "机场特许经营 · 运维主体变更",
+   "title": "阿曼民航局与阿曼机场公司签署 35 年特许经营：马斯喀特、萨拉拉、苏哈尔三场运维主体落定",
+   "status": "monitor",
+   "source_url": "https://omannews.gov.om/topics/en/80/show/131161/ona",
+   "published_at": "2026-10-05",
+   "observed_at": "2026-12-10",
+   "details": {
+    "airport": "马斯喀特国际机场、萨拉拉机场、苏哈尔机场",
+    "owner": "阿曼民航局（Civil Aviation Authority）授权，阿曼机场公司（Oman Airports）运营、管理与开发",
+    "stage": "2026-10-05 于民航投资论坛签署 35 年特许经营协议；BHS 运维合同现延至 2028 年",
+    "scope_grade": "context",
+    "scope_note": "协议覆盖机场运营、管理与开发，未逐项列设备包；结合现有 BHS 运维合同 2028 年到期，可据此跟踪特许经营期内的 BHS 运维/改造重新发包窗口。",
+    "amount": "未披露",
+    "note": "阿曼通讯社（ONA）2026-10-05 通稿，同场另签马斯喀特维修机库 20 年特许。此条补的是运维与投资主体框架，不等于已出现 BHS 招标；与既有 oman-mct-sll-bhs-lifecycle-2028 线索互补，不重复。",
+    "evidence_urls": [
+     "https://omannews.gov.om/topics/en/80/show/131161/ona"
+    ]
+   }
+  },
+  {
+   "kind": "lead_opportunity",
+   "item_key": "sa-ruh-ksia-bhs-early-packages-2026",
+   "country": "沙特阿拉伯",
+   "track": "bhs",
+   "subtype": "新建超级枢纽 · BHS 包早期采购（待原公告）",
+   "title": "利雅得萨勒曼国王国际机场（KSIA）：行业报告称专用行李处理包列入最早采购批次",
+   "status": "monitor",
+   "source_url": "https://www.researchandmarkets.com/report/africa-baggage-handling-market",
+   "published_at": "2026-12-07",
+   "observed_at": "2026-12-10",
+   "details": {
+    "airport": "萨勒曼国王国际机场（KSIA，利雅得，原哈立德国王机场场址）",
+    "owner": "萨勒曼国王国际机场开发公司（KSIADC），Bechtel 任三座航站楼交付伙伴",
+    "stage": "2026 年进入大批次发包；T6 启用/下部结构已授标（CCECC 联合体），BHS 专用包未见公开招标文件",
+    "scope_grade": "monitor",
+    "scope_note": "行业报告口径称 dedicated baggage-handling packages 属 KSIA 最早采购批次之一，容量目标对应 1.5–2 万件/小时分拣；尚无采购人原公告可核对包号、范围与截止日，按 monitor 处理，不作为已确认招标。",
+    "amount": "未披露（项目总投资口径数百亿美元级，勿引用为包件金额）",
+    "note": "2026-12-07 行业报告与 2026-09-02 项目跟踪文章两处提到 KSIA 的 BHS 早期包，但均非采购人发布的招标公告。后续须回查 KSIADC / Etimad 原公告再升级等级。",
+    "evidence_urls": [
+     "https://www.researchandmarkets.com/report/africa-baggage-handling-market",
+     "https://saudimobilityconsulting.com/insights/articles/inside-king-salman-airports-race-to-massive-scale-2026-king-salman-international-airport-terminal-packages"
+    ]
+   }
+  },
+  {
+   "kind": "lead_opportunity",
+   "item_key": "ae-dubai-dh16bn-bhs-upgrade-2026",
+   "country": "阿联酋",
+   "track": "bhs",
+   "subtype": "机场群设施升级 · 含行李系统",
+   "title": "迪拜机场 160 亿迪拉姆改造计划：明确含行李处理系统扩容与现代化，已授 75 亿",
+   "status": "monitor",
+   "source_url": "https://en.aletihad.ae/news/business/4708908/uae-aviation-sector-advances-with-major-investments--network",
+   "published_at": "2026-11-28",
+   "observed_at": "2026-12-10",
+   "details": {
+    "airport": "迪拜国际机场（DXB）+ 马克图姆国际机场（DWC）",
+    "owner": "Dubai Airports / 迪拜航空工程项目局（DAEP）",
+    "stage": "2026-11-28 报道：改造计划预算 160 亿迪拉姆，已授合同逾 75 亿迪拉姆；工程含 T3 通道桥、T1/T3 进出场道路、机坪灵活性改造、远机位与行李处理系统扩容与现代化",
+    "scope_grade": "explicit",
+    "scope_note": "原文逐字写明 the projects also include expanding and modernising remote boarding facilities and baggage handling systems；未给出 BHS 包件编号、金额拆分与投标窗口。",
+    "amount": "预算 160 亿迪拉姆；已授逾 75 亿迪拉姆（均为项目群口径，非 BHS 单项）",
+    "note": "WAM 稿经 Aletihad 转载，日期 2026-11-28。同一段落另述 DWC 已授 565 亿迪拉姆合同、累计约 800 亿。BHS 属计划内改造内容，但未见单独招标公告，按 monitor 跟踪，不作开放标。",
+    "evidence_urls": [
+     "https://en.aletihad.ae/news/business/4708908/uae-aviation-sector-advances-with-major-investments--network"
+    ]
+   }
+  },
+  {
+   "kind": "historical_project",
+   "item_key": "sa-neom-bay-bhs-beltcon",
+   "country": "沙特阿拉伯",
+   "track": "bhs",
+   "subtype": "新建机场 · 整包行李系统",
+   "title": "NEOM Bay 机场行李系统由 BELTCON 交付（厂商标称 30 天内完成整包）",
+   "status": "delivered",
+   "source_url": "https://aci-na.german-pavilion.com/en/sites/exhibitors/143165",
+   "published_at": "2026-12-10",
+   "observed_at": "2026-12-10",
+   "details": {
+    "airport": "NEOM Bay Airport（沙特西北部）",
+    "owner": "NEOM（业主具体采购主体未在该页披露）",
+    "supplier": "BELTCON GmbH（供应与集成）",
+    "components": "值机输送、直线/转弯皮带、横向分流器、立式分拣、行李转盘、控制柜（厂商标称整包系统）",
+    "year_note": "厂商页面为 2026 年 ACI-NA 展商页，未标注项目交付年份；仅称 complete system at NEOM Bay Airport in under 30 days",
+    "amount": "未披露",
+    "amount_scope": "合同额与包件范围未公开",
+    "spares_supplier": "BELTCON（页面称保留关键备件库存）",
+    "note": "单一来源为厂商自述，未见业主公告或验收报道佐证；交付年份、系统规模与分包关系均待核实。作装机证据收录，不作线索。",
+    "evidence_urls": [
+     "https://aci-na.german-pavilion.com/en/sites/exhibitors/143165"
+    ]
+   }
+  }
+ ]
 }

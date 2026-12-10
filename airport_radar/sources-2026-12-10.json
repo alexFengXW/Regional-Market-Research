@@ -1,0 +1,74 @@
+{
+  "new_resources": [
+    {
+      "country": "跨区域",
+      "category": "行业",
+      "title": "Passenger Terminal Today 机场建设新闻",
+      "url": "https://www.passengerterminaltoday.com/",
+      "purpose": "按 Baggage / Security / Construction 频道筛中东机场航站楼与行李、安检动态",
+      "access": "公开网页",
+      "frequency": "每日",
+      "priority": "B",
+      "summary": "2026-12-10 打开 HTTP 200，正文 7,386 字符。首页可见栏目含 Baggage、Security、Check in、Construction & Architecture；当日可见最新标题为 Assa Abloy 完成 Gunnebo Entrance Control 收购、Metropolitan Nashville 机场人事任命、Doncaster Sheffield 机场选定 AtkinsRéalis 编制总体规划，未见中东 12 国 BHS 专项条目。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.passengerterminaltoday.com/",
+      "source_published_at": "2026-12-10"
+    },
+    {
+      "country": "跨区域",
+      "category": "行业",
+      "title": "Airports International 机场行业杂志",
+      "url": "https://www.airportsinternational.com/",
+      "purpose": "跟踪机场建设与设备采购报道，含行李与安检系统",
+      "access": "公开网页",
+      "frequency": "每日",
+      "priority": "B",
+      "summary": "2026-12-10 打开 HTTP 200，正文 5,120 字符。可见最新条目 TAV Technologies 收购 Curiosity 51% 股权（页面标注 2026-12-09）、Port Polska 36 项配套设施设计合同（PLN 1.17 亿，2026-10-21）。本页未见中东 12 国 BHS 条目，作行业入口保留。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.airportsinternational.com/",
+      "source_published_at": "2026-12-09"
+    },
+    {
+      "country": "跨区域",
+      "category": "行业",
+      "title": "Airport Technology 新闻频道",
+      "url": "https://www.airport-technology.com/news/",
+      "purpose": "按 Airports / Security / Ground Handling 主题筛中东机场系统动态",
+      "access": "公开网页",
+      "frequency": "每日",
+      "priority": "B",
+      "summary": "2026-12-10 打开 HTTP 200，正文 12,023 字符。首页可见最新条目包括 Analogic 与 Leidos 完成安检业务合并、Entry Point North 空管培训网络研讨会、Frequentis 无人机 UTM 服务等；未见中东 12 国 BHS 专项条目。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.airport-technology.com/news/",
+      "source_published_at": "2026-12-10"
+    },
+    {
+      "country": "跨区域",
+      "category": "行业",
+      "title": "ACI World 新闻室",
+      "url": "https://aci.aero/news/",
+      "purpose": "机场理事会全球新闻与行业数据，用作区域背景与政策口径",
+      "access": "公开网页",
+      "frequency": "每日",
+      "priority": "B",
+      "summary": "2026-12-10 打开 HTTP 200，正文 33,346 字符。为 ACI World 新闻室索引页，含新闻、认证项目与活动条目（可见日期多为 2027 年活动场次）；本次未解析到中东 12 国 BHS 专项条目。",
+      "summary_status": "verified",
+      "evidence_url": "https://aci.aero/news/",
+      "source_published_at": "2026-12-10"
+    },
+    {
+      "country": "跨区域",
+      "category": "行业",
+      "title": "Airport Suppliers 机场采购门户",
+      "url": "https://www.airport-suppliers.com/",
+      "purpose": "按产品类目查行李、安检、GSE 供应商与案例，用于核实投标方资质",
+      "access": "公开网页",
+      "frequency": "每周",
+      "priority": "C",
+      "summary": "2026-12-10 打开 HTTP 200，正文 15,181 字符。为机场行业采购门户，按航站楼运行、IT 系统、GSE 等类目组织供应商与产品条目（可见条目如 FinBin 垃圾桶、Oasis 饮水机、LKE 行李手推车）；无 12 国招标列表，作供应商资质核实入口。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.airport-suppliers.com/",
+      "source_published_at": "2026-12-10"
+    }
+  ]
+}
