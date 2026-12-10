@@ -99,10 +99,12 @@ def build_url(provider, key, target, render, premium=False, ultra=False):
         elif premium:
             q += '&premium=true'
         return PROVIDERS[provider]['endpoint'] + q
-    # zenrows
-    q = f'?apikey={key}&url={enc}&premium_proxy=true&proxy_country=us'
+    # zenrows：实测 js_render 单独就够过 Cloudflare；premium_proxy 按需再开（贵 5 倍）
+    q = f'?apikey={key}&url={enc}'
     if render:
         q += '&js_render=true&wait=3000'
+    if ultra:
+        q += '&premium_proxy=true&proxy_country=us'
     return PROVIDERS[provider]['endpoint'] + q
 
 
@@ -138,6 +140,8 @@ def main():
     ap.add_argument('--premium', action='store_true', help='ScraperAPI 住宅代理（10 额度/次）')
     ap.add_argument('--ultra', action='store_true', help='ScraperAPI 高级住宅代理（更贵，兜底用）')
     ap.add_argument('--all', action='store_true', help='抓全部 12 国列表页')
+    ap.add_argument('--sectors', help='按行业抓取，逗号分隔（airport-tenders,material-handling-equipment-tenders,security-equipment-tenders,aviation-tenders）')
+    ap.add_argument('--countries', help='限定国家 slug，逗号分隔；默认 12 国')
     ap.add_argument('--outdir', default='.')
     args = ap.parse_args()
 
@@ -156,6 +160,25 @@ def main():
     if not key:
         print(f'缺少密钥：把 Key 存到 {os.path.join(SECRETS, PROVIDERS[args.provider]["key_file"])}')
         return 2
+
+    if args.sectors:
+        os.makedirs(args.outdir, exist_ok=True)
+        clist = [c.strip() for c in (args.countries or ','.join(COUNTRIES)).split(',') if c.strip()]
+        okl = 0
+        for slug in clist:
+            for sec in [x.strip() for x in args.sectors.split(',') if x.strip()]:
+                target = f'https://www.tendersontime.com/{slug}-tenders/{sec}/'
+                code, body, secs, err = do_fetch(target)
+                if err or is_challenge(body):
+                    print(f'{slug:14s} {sec[:26]:26s} 失败 {err or "挑战"}', flush=True)
+                    continue
+                path = os.path.join(args.outdir, f'{slug[:3]}-{sec.split("-")[0]}.html')
+                open(path, 'w', encoding='utf-8').write(body)
+                okl += 1
+                print(f'{slug:14s} {sec[:26]:26s} OK {len(body)}B {secs}s', flush=True)
+                time.sleep(1.2)
+        print(f'\n成功 {okl} 页')
+        return 0 if okl else 1
 
     if args.all:
         os.makedirs(args.outdir, exist_ok=True)

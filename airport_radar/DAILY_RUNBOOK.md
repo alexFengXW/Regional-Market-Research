@@ -264,3 +264,19 @@ python video_scan.py --stats                           # 今天收了几条
 - 数量不设上限，但筛选必须严格：非本类的、过期的、范围不符的一律不进。
 - 经济页每国一个专页（`country-<iso>.html`），数据存 `country_profiles`，字段缺就写「待核实」。
 - 每日执行时运行 `python news_scan.py` 采集各国要闻；国别档案有变化再用 `python app.py country-import <json>` 更新（字段完整、来源可点）。
+
+## 2.9 Cloudflare 招标站的付费代抓通道（2026-12-10 起）
+
+本机及常见机房/移动出口都会被 TendersOnTime 判为高风险（`cf_chl_rc_ni` 挑战限流），免费中转实测全废，因此接入付费代抓作为常备通道：`airport_radar/paid_fetch.py`。
+
+| 项 | 说明 |
+|---|---|
+| 供应商 | ZenRows（免费试用 1000 credits）；ScraperAPI 免费档**不含住宅代理**，会 403，别用 |
+| 密钥位置 | `~/.wpscomate/agent/secrets/zenrows_key.txt`（也支持 `.txt` 后缀，永不入库） |
+| 额度实测 | `js_render=true` 单独即可过 Cloudflare（约 5 credits/页）；**不要**默认挂 `premium_proxy`（贵 5 倍，且非必要） |
+| 每日命令 | `python airport_radar/paid_fetch.py --provider zenrows --render --all --outdir .scratch/to-<date>` |
+| 按行业抓 | 追加 `--sectors airport-tenders,material-handling-equipment-tenders,security-equipment-tenders,aviation-tenders --countries saudi-arabia,uae,...` |
+| 每日额度预算 | 12 国列表 60 credits；12 国 × 3 行业 180 credits。1000 credits 约够 5～16 天，长期需升级套餐或收敛到 6 个 GCC 市场 |
+| 解析口径 | 列表只有标题 + 截止日 + TOT 参考号（每页 10 条、无静态分页）；命中 `baggage/BHS/screening/x-ray/scanner` 等关键词才回源核细节 |
+
+**判读纪律不变**：列表页只作发现入口，中标/在招一律回采购人原公告；列表未出现 BHS 不等于没项目，只能写「本通道当日未见」。
