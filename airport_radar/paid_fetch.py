@@ -56,13 +56,14 @@ PROVIDERS = {
 
 def load_key(provider, key_file=None):
     if key_file and os.path.exists(key_file):
-        return open(key_file, encoding='utf-8').read().strip()
+        return open(key_file, encoding='utf-8-sig').read().strip().strip('"\'')
     env = PROVIDERS[provider]['env']
     if os.environ.get(env):
         return os.environ[env].strip()
-    p = os.path.join(SECRETS, PROVIDERS[provider]['key_file'])
-    if os.path.exists(p):
-        return open(p, encoding='utf-8').read().strip()
+    base = os.path.join(SECRETS, PROVIDERS[provider]['key_file'])
+    for p in (base, base + '.txt'):
+        if os.path.exists(p):
+            return open(p, encoding='utf-8-sig').read().strip().strip('"\'')
     return None
 
 
@@ -87,12 +88,16 @@ def brightdata_request(key, zone, target, timeout=180):
         return None, '', round(time.time() - t0, 1), f'{type(e).__name__}: {e}'
 
 
-def build_url(provider, key, target, render):
+def build_url(provider, key, target, render, premium=False, ultra=False):
     enc = urllib.parse.quote(target, safe='')
     if provider == 'scraperapi':
         q = f'?api_key={key}&url={enc}&country_code=us'
         if render:
             q += '&render=true'
+        if ultra:
+            q += '&ultra_premium=true'
+        elif premium:
+            q += '&premium=true'
         return PROVIDERS[provider]['endpoint'] + q
     # zenrows
     q = f'?apikey={key}&url={enc}&premium_proxy=true&proxy_country=us'
@@ -130,6 +135,8 @@ def main():
     ap.add_argument('--out')
     ap.add_argument('--render', action='store_true', help='让服务端执行 JS（更贵，但能过 Turnstile）')
     ap.add_argument('--zone', help='Bright Data 的 zone 名称（unlocker）')
+    ap.add_argument('--premium', action='store_true', help='ScraperAPI 住宅代理（10 额度/次）')
+    ap.add_argument('--ultra', action='store_true', help='ScraperAPI 高级住宅代理（更贵，兜底用）')
     ap.add_argument('--all', action='store_true', help='抓全部 12 国列表页')
     ap.add_argument('--outdir', default='.')
     args = ap.parse_args()
@@ -145,7 +152,7 @@ def main():
                 print('Bright Data 需要 --zone（Unlocker 区域名）')
                 return None, '', 0, 'missing zone'
             return brightdata_request(key, args.zone, target)
-        return fetch(build_url(args.provider, key, target, args.render))
+        return fetch(build_url(args.provider, key, target, args.render, args.premium, args.ultra))
     if not key:
         print(f'缺少密钥：把 Key 存到 {os.path.join(SECRETS, PROVIDERS[args.provider]["key_file"])}')
         return 2
