@@ -125,6 +125,21 @@ def fetch(url, timeout=180):
         return None, '', round(time.time() - t0, 1), f'{type(e).__name__}: {e}'
 
 
+def credit_cost(provider, render, premium, ultra):
+    """单次请求估算额度（实测标定：ZenRows js_render=5，premium+js=25；ScraperAPI 普通=1，premium=10，ultra=25）"""
+    if provider == 'zenrows':
+        if ultra or premium:
+            return 25
+        return 5 if render else 1
+    if provider == 'scraperapi':
+        if ultra:
+            return 25
+        if premium:
+            return 10
+        return 5 if render else 1
+    return 1
+
+
 def is_challenge(body):
     return ('Just a moment' in body) or ('cf_chl' in body) or ('Verifying you are human' in body)
 
@@ -177,7 +192,9 @@ def main():
                 okl += 1
                 print(f'{slug:14s} {sec[:26]:26s} OK {len(body)}B {secs}s', flush=True)
                 time.sleep(1.2)
-        print(f'\n成功 {okl} 页')
+        total_req = len(clist) * len([x for x in args.sectors.split(',') if x.strip()])
+        unit = credit_cost(args.provider, args.render, args.premium, args.ultra)
+        print(f'\n成功 {okl} 页，共发 {total_req} 次请求，预计消耗 {total_req * unit} credits（单价 {unit}）')
         return 0 if okl else 1
 
     if args.all:
@@ -197,7 +214,9 @@ def main():
             ok += 1
             print(f'[{i:2d}/12] {slug:14s} OK {len(body)}B {secs}s -> {path}')
             time.sleep(1.5)
-        print(f'\n成功 {ok}/12，输出目录 {args.outdir}')
+        unit = credit_cost(args.provider, args.render, args.premium, args.ultra)
+        print(f'\n成功 {ok}/12，共发 12 次请求，预计消耗 {12 * unit} credits（单价 {unit}）')
+        print(f'输出目录 {args.outdir}')
         return 0 if ok else 1
 
     if not args.url:
