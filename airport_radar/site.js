@@ -63,7 +63,7 @@ function renderSpotlight(){
  // 招标页今日区只放在招 / 新开公告；已截止与历史标在下方「具体公告」清单里按状态查看
  const feed=page==='tenders'?rawFeed.filter(x=>x.status!=='closed'):rawFeed;
  const SUB={home:'跨线索、招标与国别要闻',leads:'最新扩建、改造与翻新线索',tenders:'新开启的招标公告与 BHS 采购入口',economy:'区域内各国重要新闻',history:'近期装机与合同动态'};
- $('spotlight').hidden=false;
+ $('spotlight').hidden=(page==='history');if(page==='history')return;
  $('spot-subtitle').textContent=feed.length?`${SUB[page]||'今日更新'} · 共 ${feed.length} 条 · 左右滑动查看更多`:'';
  const EMPTY={leads:'今日无新增扩建 / 翻新线索',tenders:'今日无新开启的招标',economy:'今日无重要新闻',history:'今日无新装机证据'};
  const emptyText=EMPTY[page]||'今日无行业讯息';
@@ -72,7 +72,7 @@ function renderSpotlight(){
 function renderFeed(){
  const events=data.events_today.filter(e=>isToday(e.observed_at)&&e.kind==='material');
  const relevant=page==='home'?events:events.filter(e=>e.section===({leads:'lead',tenders:'tender',economy:'economy'}[page]));
- $('today').hidden=false;
+ $('today').hidden=(page==='history');if(page==='history')return;
  $('feed-subtitle').textContent=relevant.length?`${relevant.length} 条数据库实质变化（新增来源不计入）`:'新增来源、入口补充不视为实质进展';
  if(!relevant.length){$('feed').innerHTML='<div class="empty-feed">今日无实质进展：没有项目的招标状态、BHS 范围或原站证据发生变化。</div>';return}
  $('feed').innerHTML=relevant.slice(0,6).map(e=>`<article class="feed-item"><small>${esc(e.country)} · ${e.kind==='material'?'实质变化':'新来源'}</small><b>${esc(e.headline)}</b><p>${esc(e.resource_title)}</p>${link(e.evidence_url,'查看证据')}</article>`).join('');
@@ -313,7 +313,7 @@ function renderBody(){renderTracks();renderTabs();renderSubtypes();renderFilters
 function setup(){
  document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===page)a.classList.add('current')});
  $('asof').textContent=`快照 ${date(data.generated_at)} · 北京时间`;
- $('home-block').hidden=page!=='home';$('workbench').hidden=page==='home';
+ $('workbench').hidden=page==='home';
  if(page!=='home'){
   options($('country'),[['','全部国家'],...COUNTRIES.map(c=>[c,c]),['跨区域','跨区域']]);
   ['search','country','stage-filter','source-filter','date-filter','sort'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',()=>{if(id==='country')renderCountries();renderCards()}));
