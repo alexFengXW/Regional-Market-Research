@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-10",
+ "generated_by": "zenrows paid probe",
+ "items": [
+  {
+   "kind": "tender_notice",
+   "item_key": "bh-gulfair-gates19-20-screening-2026",
+   "country": "巴林",
+   "track": "passenger",
+   "subtype": "手提行李 X 光 / CT",
+   "title": "海湾航空 19/20 号登机口改专用候检区安检设备（含行李扫描）",
+   "status": "closed",
+   "source_url": "https://www.tendersontime.com/tenders-details/security-screening-equipment-conversion-gates-19-and-20-dedicated-holding-area-8e0293c/",
+   "published_at": "2026-09-10",
+   "observed_at": "2026-12-10",
+   "details": {
+    "buyer": "GULF AIR GROUP（巴林）",
+    "deadline": "2026-10-14",
+    "scope_grade": "explicit",
+    "ref": "402/2026/BTB（26/BAC/102026257/BTB）；TOT Ref 148908348",
+    "components": [
+     "Security screening equipment",
+     "Baggage-scanning equipment (CPV 38581000)",
+     "Installation of gates (CPV 45421148)"
+    ],
+    "airport": "巴林国际机场（Gulf Air 基地）",
+    "evidence_urls": [
+     "https://www.tendersontime.com/tenders-details/security-screening-equipment-conversion-gates-19-and-20-dedicated-holding-area-8e0293c/"
+    ],
+    "note": "经 ZenRows 付费通道读取聚合站详情页，CPV 明确含 38581000 行李扫描设备；投标截止 2026-10-14 已过，按截止日归档不入开放标。采购人为海湾航空集团，非民航局。",
+    "access": "聚合站预览；采购人联系方式打码，原始公告需订户权限"
+   }
+  },
+  {
+   "kind": "tender_notice",
+   "item_key": "lb-iom-body-scanner-2026",
+   "country": "黎巴嫩",
+   "track": "passenger",
+   "subtype": "安检门 / 人身检查",
+   "title": "IOM 机场安检人体扫描仪采购（含税豁免）",
+   "status": "closed",
+   "source_url": "https://www.tendersontime.com/tenders-details/security-body-scanner-airport-security-ibgtax-exempted-8b16d47/",
+   "published_at": "2026-07-24",
+   "observed_at": "2026-12-10",
+   "details": {
+    "buyer": "International Organization for Migration（IOM）",
+    "deadline": "2026-08-03",
+    "scope_grade": "explicit",
+    "ref": "30000029746；TOT Ref 145845575",
+    "components": [
+     "Security body scanner"
+    ],
+    "airport": "黎巴嫩（机场安检用途，具体机场未在预览披露）",
+    "evidence_urls": [
+     "https://www.tendersontime.com/tenders-details/security-body-scanner-airport-security-ibgtax-exempted-8b16d47/"
+    ],
+    "note": "采购人为 IOM 而非机场运营方或民航局，用途标注 Airport Security；截止 2026-08-03 已过，归档参考。",
+    "access": "聚合站预览；采购人联系方式打码"
+   }
+  }
+ ]
+}
