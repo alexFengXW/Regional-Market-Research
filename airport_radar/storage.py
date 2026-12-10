@@ -579,7 +579,7 @@ def add_report(url, target='', reason='dead', note=''):
     if reason not in REPORT_REASONS:
         raise ValueError('问题类型无效')
     with db() as con:
-        recent = con.execute("SELECT id FROM link_reports WHERE url=? AND status='open' AND reported_at>?",
+        recent = con.execute("SELECT id FROM link_reports WHERE url=? AND status IN ('open','retry','needs_manual') AND reported_at>?",
                              (url, (now()[:13]))).fetchone()
         if recent:
             return {'id': recent['id'], 'duplicate': True}
@@ -593,7 +593,7 @@ def report_summary(con=None):
         init(); con = sqlite3.connect(str(DB)); con.row_factory = sqlite3.Row
     try:
         rows = con.execute("SELECT url,COUNT(*) n FROM link_reports WHERE status!='resolved' GROUP BY url").fetchall()
-        total = con.execute("SELECT COUNT(*) FROM link_reports WHERE status='open'").fetchone()[0]
+        total = con.execute("SELECT COUNT(*) FROM link_reports WHERE status IN ('open','retry','needs_manual')").fetchone()[0]
         fixed = con.execute("SELECT COUNT(*) FROM link_reports WHERE status='resolved'").fetchone()[0]
         return {'open_urls': {r['url']: r['n'] for r in rows}, 'open': total, 'resolved': fixed}
     finally:
@@ -602,7 +602,7 @@ def report_summary(con=None):
 def open_reports():
     init()
     with db() as con:
-        return records(con, "SELECT * FROM link_reports WHERE status='open' ORDER BY url,id")
+        return records(con, "SELECT * FROM link_reports WHERE status IN ('open','retry','needs_manual') ORDER BY url,id")
 
 def close_report(report_id, status, error='', resolution=''):
     with db() as con:
