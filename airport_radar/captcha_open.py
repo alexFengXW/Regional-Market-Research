@@ -90,6 +90,7 @@ def main():
     ap.add_argument('--keep-open', action='store_true', help='结束后不关闭浏览器')
     ap.add_argument('--no-dump', action='store_true', help='只标记通过，不落盘页面正文')
     ap.add_argument('--no-reload', action='store_true', help='不自动重载挑战页（排障用）')
+    ap.add_argument('--dom-poll', action='store_true', help='非 Cloudflare 站点（图形验证码/登录后跳转）：通过读正文判断是否放行，而不是等 cf_clearance')
     args = ap.parse_args()
 
     items = load_queue(args)
@@ -190,11 +191,23 @@ def main():
                     break
                 if 'cf_clearance' in names:
                     state, detail = 'cookie', 'cf_clearance 已下发'
+                elif args.dom_poll:
+                    # 图形验证码 / 登录后跳转这类站点没有 cf_clearance，只能看正文：
+                    # 一旦题干和验证框消失、正文够长，就当人已经点过去了。
+                    probe, info = page_state(page)
+                    if probe == 'ok':
+                        state, detail = 'ok', info
+                    elif probe == 'blocked':
+                        state, detail = 'blocked', info
+                    else:
+                        state, detail = 'challenge', '等待人工验证（%s）' % info
                 else:
                     state, detail = 'challenge', '等待人工验证'
                 if state != last_state:
                     print(f"    · {int(time.time()-started)}s {state} {detail}", flush=True)
                     last_state = state
+                if state == 'ok':
+                    break
                 if state == 'cookie':
                     break
             if state == 'cookie':
