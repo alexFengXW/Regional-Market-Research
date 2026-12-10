@@ -65,6 +65,7 @@ def probe(url, timeout=15):
 def main():
     ap = argparse.ArgumentParser(description='招标站出口通道自检')
     ap.add_argument('--verbose', action='store_true')
+    ap.add_argument('--all', action='store_true', help='探全部 12 国（默认只探 1 页，避免触发挑战限流）')
     ap.add_argument('--timeout', type=int, default=15)
     args = ap.parse_args()
 
@@ -76,9 +77,10 @@ def main():
         if code == 200 and not chal:
             ctrl_ok += 1
 
-    print('\n招标站（TendersOnTime 12 国）：')
+    targets = list(COUNTRIES.items()) if args.all else [('sa', COUNTRIES['sa'])]
+    print(f"\n招标站（TendersOnTime{' 12 国' if args.all else ' 抽样 1 页'}）：")
     blocked, ok = [], []
-    for iso, slug in COUNTRIES.items():
+    for iso, slug in targets:
         u = f'https://www.tendersontime.com/{slug}-tenders/'
         code, size, chal, extra = probe(u, args.timeout)
         if code == 200 and not chal:
@@ -92,10 +94,10 @@ def main():
             mark = f'{code} {extra[:40]}'
         if args.verbose:
             print(f'  {iso} {u:58s} {mark}')
-        time.sleep(0.3)
+        time.sleep(5 if args.all else 0.3)
 
-    print(f'  可读 {len(ok)} 国：{",".join(ok) or "无"}')
-    print(f'  受阻 {len(blocked)} 国：{",".join(blocked) or "无"}')
+    print(f'  可读 {len(ok)}：{",".join(ok) or "无"}')
+    print(f'  受阻 {len(blocked)}：{",".join(blocked) or "无"}')
 
     print('\n结论：')
     if ok and not blocked:
@@ -103,7 +105,9 @@ def main():
         return 0
     if blocked and ctrl_ok:
         print('  出口 IP 被 Cloudflare 判高风险：对照组正常、招标站全被挑战。')
-        print('  处理：在代理客户端换一个住宅/家宽节点，或改用手机热点，再跑一次本命令确认。')
+        print('  处理：1) 先停 30 分钟别再访问该站（连续挑战会触发 cf_chl_rc_ni 限流）；')
+        print('        2) 换住宅/家宽网络或手机热点、对该域名走直连；')
+        print('        3) 只开一页人工确认，别再用脚本连刷 12 国。')
         return 2
     if blocked and not ctrl_ok:
         print('  整体网络异常：对照组也不通，先检查代理/断网。')
