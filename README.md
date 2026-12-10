@@ -71,3 +71,5 @@ python app.py serve --port 8765
 2026-12-10 日更：①国别要闻 44 条全部使用来源页配图（og:image / JSON-LD / 正文大图，640×360 裁切），无一条退回国旗牌；②线索补「阿曼两场 BHS 运维覆盖至 2028」到期窗口，并把马克图姆一期授标补上「幕墙/屋面/行李处理包件尚未发包」的证据；③修一个状态机 bug：`close_expired()` 会把已判 `outside_scope` 的条目按截止日改写成 `closed`，导致被剔条目重回招标统计；现跳过 `outside_scope`，并把 14 条误改条目还原。招标口径未放宽：近两月可核实的机场 BHS/旅检标仍极少，宁可少写。
 
 2026-12-10 验证排障：TendersOnTime 出现「点完 Cloudflare 验证又弹」的循环，原因是同域多标签并发挑战触发速率控制（`cf_chl_rc_ni`），且 `cf_clearance` 按 IP+UA 绑定、拿到后没用同一上下文立即请求。`captcha_open.py` 改为单标签串行：一次只挑战一个域名，通过即抓正文存 `captcha-dump-<date>.json`，挑战页停留 25 秒后带 clearance 重载一次；同时把「IP 级硬拦截」（Sorry, you have been blocked / Error 1020）与「可人工通过的挑战」分开，硬拦截站点不再弹窗。
+
+2026-12-10 出口排查结论：TendersOnTime 12 国页面全部 403 挑战，而同机 nowsecure.nl / discord.com 均 200，域名解析到 198.18.0.84（本机代理 fake-IP），系统代理 127.0.0.1:7892、进程 ashcloudCore 出口 23.128.188.30——判定为**代理出口 IP 被 Cloudflare 判高风险**，不是站点改版、不是脚本坏了。新增 `airport_radar/egress_check.py`：用招标站 12 国 + 对照组两条线区分「出口被判」与「整体断网」，换节点后跑一次即可确认。
