@@ -1,0 +1,83 @@
+{
+ "resolved": [
+  {
+   "resource_id": 63,
+   "country": "阿联酋",
+   "title": "迪拜航空工程项目开放合同",
+   "url": "https://www.daep.gov.ae/en/open-contracts",
+   "http": 200,
+   "note": "浏览器渲染",
+   "final_url": "https://www.daep.gov.ae/en/open-contracts"
+  },
+  {
+   "resource_id": 65,
+   "country": "阿联酋",
+   "title": "阿布扎比机场采购",
+   "url": "https://www.adairports.ae/en/Partners/Procurement",
+   "http": 200,
+   "note": "浏览器渲染",
+   "final_url": "https://www.adairports.ae/en/Partners/Procurement"
+  },
+  {
+   "resource_id": 180,
+   "country": "阿联酋",
+   "title": "马克图姆机场BHS官方分期方案（DAEP）",
+   "url": "https://www.daep.gov.ae/en/our-airports/al-maktoum-international-amia/amia-the-ultimate-airport/baggage-handling-system/",
+   "http": 403,
+   "note": "浏览器渲染",
+   "final_url": "https://www.daep.gov.ae/en/our-airports/al-maktoum-international-amia/amia-the-ultimate-airport/baggage-handling-system/"
+  }
+ ],
+ "failed": [
+  {
+   "resource_id": 29,
+   "country": "约旦",
+   "title": "AIG机场运营方招标栏",
+   "url": "https://www.aig.aero/en/tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截",
+   "reason": "超时仍未通过验证"
+  },
+  {
+   "resource_id": 30,
+   "country": "约旦",
+   "title": "AIG招标登记",
+   "url": "https://www.aig.aero/en/tenders-form/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截",
+   "reason": "超时仍未通过验证"
+  },
+  {
+   "resource_id": 39,
+   "country": "科威特",
+   "title": "政府在线CAPT公告",
+   "url": "https://e.gov.kw/sites/kgoenglish/Pages/eServices/CTC/OrgAdvertisements.aspx",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截",
+   "reason": "超时仍未通过验证"
+  },
+  {
+   "resource_id": 114,
+   "country": "叙利亚",
+   "title": "TendersOnTime叙利亚机场招标",
+   "url": "https://www.tendersontime.com/syria-tenders/airport-tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截",
+   "reason": "超时仍未通过验证"
+  },
+  {
+   "resource_id": 139,
+   "country": "沙特阿拉伯",
+   "title": "TendersOnTime沙特国别",
+   "url": "https://www.tendersontime.com/saudi-arabia-tenders/",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截",
+   "reason": "超时仍未通过验证"
+  }
+ ],
+ "resolved_ids": [
+  63,
+  65,
+  180
+ ]
+}

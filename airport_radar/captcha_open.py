@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parent
 CHALLENGE_TITLE = ('just a moment', 'attention required', '请稍候', '正在进行安全验证',
                    'checking your browser', 'verify you are human', '安全验证')
 CHALLENGE_BODY = ('checking your browser', 'verify you are human', 'verify you are a human',
+                   'you have been blocked', 'ray id', 'access denied', 'sorry, you have been blocked',
                   'enable javascript and cookies', 'cf-challenge', 'challenge-platform',
                   '请完成安全验证', '人机验证', 'unusual traffic')
 
@@ -94,6 +95,10 @@ def main():
         for it in items:
             try:
                 pg = ctx.new_page()
+                try:
+                    pg.bring_to_front()
+                except Exception:  # noqa: BLE001
+                    pass
                 pg.goto(it['url'], wait_until='domcontentloaded', timeout=45000)
                 pages[it['url']] = (it, pg, time.time())
                 print(f"  打开 [{it.get('resource_id')}] {it['url'][:80]}", flush=True)
