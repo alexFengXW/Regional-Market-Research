@@ -53,9 +53,10 @@ function spotCard(f){
  const tender=f.accent==='tender'||f.kind==='tender_notice';
  const ph=esc(String(f.country||'·').slice(0,2));
  const img=f.thumb?`<img loading="lazy" src="${esc(f.thumb)}" alt="${esc(f.country)} 来源配图" onerror="this.style.display='none'">`:`<span class="ph">${ph}</span>`;
- const media=tender?'':`<div class="spot-img">${img}${f.thumb_tile?'':`<span class="country-chip">${esc(f.country)}</span>`}</div>`;
- const cn=tender?`<span class="spot-cn">${esc(f.country)}</span>`:'';
- return `<article class="spot ${esc(f.accent||'news')}${tender?' no-img':''}">${media}<div class="spot-body"><div class="spot-tags">${cn}<span class="eyetag">${esc(f.label)}</span></div><h3>${esc(f.title)}</h3><p>${esc(f.note)}</p><div class="spot-foot">${link(f.url,f.cta)}${reportBtn(f.key,f.url)}</div></div></article>`;
+ const plain=tender||page==='history';
+ const media=plain?'':`<div class="spot-img">${img}${f.thumb_tile?'':`<span class="country-chip">${esc(f.country)}</span>`}</div>`;
+ const cn=plain?`<span class="spot-cn">${esc(f.country)}</span>`:'';
+ return `<article class="spot ${esc(f.accent||'news')}${plain?' no-img':''}">${media}<div class="spot-body"><div class="spot-tags">${cn}<span class="eyetag">${esc(f.label)}</span></div><h3>${esc(f.title)}</h3><p>${esc(f.note)}</p><div class="spot-foot">${link(f.url,f.cta)}${reportBtn(f.key,f.url)}</div></div></article>`;
 }
 const TODAY_KEYS=new Set((data.today_feed||[]).map(f=>f.key));
 function renderSpotlight(){
@@ -63,19 +64,11 @@ function renderSpotlight(){
  // 招标页今日区只放在招 / 新开公告；已截止与历史标在下方「具体公告」清单里按状态查看
  const feed=page==='tenders'?rawFeed.filter(x=>x.status!=='closed'):rawFeed;
  const SUB={home:'跨线索、招标与国别要闻',leads:'最新扩建、改造与翻新线索',tenders:'新开启的招标公告与 BHS 采购入口',economy:'区域内各国重要新闻',history:'近期装机与合同动态'};
- $('spotlight').hidden=(page==='history');if(page==='history')return;
+ $('spotlight').hidden=false;
  $('spot-subtitle').textContent=feed.length?`${SUB[page]||'今日更新'} · 共 ${feed.length} 条 · 左右滑动查看更多`:'';
  const EMPTY={leads:'今日无新增扩建 / 翻新线索',tenders:'今日无新开启的招标',economy:'今日无重要新闻',history:'今日无新装机证据'};
  const emptyText=EMPTY[page]||'今日无行业讯息';
  $('spot-cards').innerHTML=feed.length?feed.map(spotCard).join(''):`<article class="spot-empty">${emptyText}</article>`;
-}
-function renderFeed(){
- const events=data.events_today.filter(e=>isToday(e.observed_at)&&e.kind==='material');
- const relevant=page==='home'?events:events.filter(e=>e.section===({leads:'lead',tenders:'tender',economy:'economy'}[page]));
- $('today').hidden=(page==='history');if(page==='history')return;
- $('feed-subtitle').textContent=relevant.length?`${relevant.length} 条数据库实质变化（新增来源不计入）`:'新增来源、入口补充不视为实质进展';
- if(!relevant.length){$('feed').innerHTML='<div class="empty-feed">今日无实质进展：没有项目的招标状态、BHS 范围或原站证据发生变化。</div>';return}
- $('feed').innerHTML=relevant.slice(0,6).map(e=>`<article class="feed-item"><small>${esc(e.country)} · ${e.kind==='material'?'实质变化':'新来源'}</small><b>${esc(e.headline)}</b><p>${esc(e.resource_title)}</p>${link(e.evidence_url,'查看证据')}</article>`).join('');
 }
 function renderVideo(){
  const show=page==='home'||((page==='leads'||page==='history')&&track==='passenger');
@@ -153,7 +146,7 @@ function card(r){
  const contact=page==='leads'?contacts(r.id):[];const update=page==='tenders'?portalUpdate(r.id):null;const access=page==='tenders'?tenderAccess(r.id):null;
  let brief=page==='tenders'&&update?`<div class="portal-spot ${update.status==='outside_scope'?'outside':''}"><b>${esc(update.details.latest_title)}</b><span>${esc(update.details.note)}</span><br><small>原站 ${esc(date(update.published_at))} · 截止 ${esc(date(update.details.deadline))} · 观察 ${esc(date(update.observed_at))}</small> ${link(update.source_url,'该站条目')}</div>`:`<p class="summary">${esc(r.summary)}</p>`;
  if(access)brief=(update?brief:'')+`<p class="access-note">${esc(access.note)}</p>`;
- return `<article class="card ${isChanged?'updated':isNew?'new':''}"><div class="tag-row"><span class="tag">${esc(r.country)}</span><span class="tag stage ${esc(r.stage)}">${esc(tag||'入口')}</span>${page==='tenders'?`<span class="tag">${thirdParty(r)?'第三方':international(r)?'国际机构':'官方 / 业主'}</span>${access?`<span class="tag access-${esc(access.status)}">${esc(ACCESS_LABEL[access.status])}</span>`:''}`:''}${isChanged?'<span class="tag change">今日实质进展</span>':''}</div><h3>${link(r.url,r.title)}</h3>${brief}${contact.length?`<div class="contact-line">可触达：${contact.map(c=>link(c.details.contact_url,c.details.organisation)).join(' · ')}</div>`:''}<div class="card-foot"><span>${page==='tenders'&&access?'入口审计 '+esc(date(access.observed_at)):'发布 '+esc(date(r.source_published_at))}</span><span>${page==='tenders'?'原站成功核查':'核查'} ${esc(date(r.checked_at))}</span><button data-detail="r:${r.id}">查看证据</button>${reportBtn('r:'+r.id,r.url)}</div></article>`;
+ return `<article class="card ${isChanged?'updated':isNew?'new':''}"><div class="tag-row"><span class="tag">${esc(r.country)}</span><span class="tag stage ${esc(r.stage)}">${esc(tag||'入口')}</span>${page==='tenders'?`<span class="tag">${thirdParty(r)?'第三方':international(r)?'国际机构':'官方 / 业主'}</span>${access?`<span class="tag access-${esc(access.status)}">${esc(ACCESS_LABEL[access.status])}</span>`:''}`:''}${isChanged?'<span class="tag change">今日更新</span>':''}</div><h3>${link(r.url,r.title)}</h3>${brief}${contact.length?`<div class="contact-line">可触达：${contact.map(c=>link(c.details.contact_url,c.details.organisation)).join(' · ')}</div>`:''}<div class="card-foot"><span>${page==='tenders'&&access?'入口审计 '+esc(date(access.observed_at)):'发布 '+esc(date(r.source_published_at))}</span><span>${page==='tenders'?'原站成功核查':'核查'} ${esc(date(r.checked_at))}</span><button data-detail="r:${r.id}">查看证据</button>${reportBtn('r:'+r.id,r.url)}</div></article>`;
 }
 function curatedCard(x){
  const d=x.details;const contactsFor=(d.contact_keys||[]).map(k=>items('project_contact').find(v=>v.item_key===k)).filter(Boolean);
@@ -319,7 +312,7 @@ function setup(){
   ['search','country','stage-filter','source-filter','date-filter','sort'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',()=>{if(id==='country')renderCountries();renderCards()}));
  }
  $('close-detail').onclick=()=>$('detail').close();$('detail').onclick=e=>{if(e.target===$('detail'))$('detail').close()};
- renderMetrics();renderNotice();renderEconBand();renderSpotlight();renderCountryProfiles();renderFeed();if(page==='home')renderVideo();
+ renderMetrics();renderNotice();renderEconBand();renderSpotlight();renderCountryProfiles();if(page==='home')renderVideo();
  renderArchive();if(page!=='home')renderBody();
 }
 setup();
