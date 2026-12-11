@@ -137,7 +137,7 @@ def _map(p):
 def _terminals(terms, idx, codes, name):
     """机场行下方的整行展开块（checkbox + :has 选择器，无需 JS）。"""
     if not terms:
-        inner = ('<p class="cp-term-none">未披露：该机场暂无公开的航站楼明细（2026-12-11 核查）。</p>')
+        inner = ('<p class="cp-term-none">该机场暂无公开的航站楼明细，未披露（2026-12-11 核查）。</p>')
     else:
         rows = []
         for t in terms:
@@ -203,7 +203,7 @@ def _airports(p):
                   f'<input type="checkbox" class="cp-term-chk" id="cp-t{idx}" aria-label="展开航站楼明细">')
         body.append(
             f'<tr><td><b>{name}</b>{badge}<br>'
-            f'<span class="cp-air-code">{_e(codes or "待核实")}</span>'
+            f'<span class="cp-air-code">{_e(codes or "代码未披露")}</span>'
             + (f'<br><span class="cp-air-en">{_e(en)}</span>' if en else '')
             + f'</td><td class="cp-air-y">{_e(a.get("opened"))}</td>'
             f'<td>{_e(owner)}'
@@ -242,7 +242,7 @@ def _leads(p, curated):
 def _sources(p):
     srcs = p.get('sources') or []
     if not srcs:
-        return '<li>未披露：尚未登记来源。</li>'
+        return '<li>尚未登记来源，未披露。</li>'
     out = []
     for s in srcs:
         if isinstance(s, dict):
