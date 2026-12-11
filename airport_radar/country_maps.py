@@ -88,7 +88,7 @@ def build(iso, code, feats):
             # 只比中心距会重叠，宁可少标几个，名字在下方图例里都有
             tw = sum(9.6 if ord(ch) > 127 else 5.6 for ch in text) + 6
             th = 13.0
-            clash = any(abs(lx - px) < (tw + pw) / 2 + 2 and abs(ly - py) < th for px, py, pw in placed)
+            clash = any(abs(lx - px) < (tw + pw) / 2 + 6 and abs(ly - py) < th + 2 for px, py, pw in placed)
             if text and text not in used and not clash:
                 used.add(text)
                 placed.append((lx, ly, tw))
