@@ -115,6 +115,11 @@ def build_static():
         country_pages.build(state['curated'],state.get('countries') or [])
     except Exception as exc:  # noqa: BLE001
         print('国别页生成跳过:',exc)
+    try:
+        import landing
+        landing.build(state)
+    except Exception as exc:  # noqa: BLE001
+        print('总览入口生成跳过:',exc)
 
 class Handler(BaseHTTPRequestHandler):
     server_version='AirportRadar/1.0'
@@ -269,7 +274,7 @@ def main():
         result=storage.import_tender_access(json.loads(args.json_file.read_text(encoding='utf-8')))
         build_static();print(json.dumps(result,ensure_ascii=False));return
     build_static()
-    if args.command in ('init','rebuild'): print('首页、四个子页及数据库已就绪');return
+    if args.command in ('init','rebuild'): print('总览入口、首页、四个子页及数据库已就绪');return
     admin_token=token()
     port=args.port if args.command=='serve' else 8765
     print(f'前台 http://127.0.0.1:{port}/')

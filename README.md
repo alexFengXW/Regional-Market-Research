@@ -6,6 +6,10 @@
 
 本文说明平台构成、日更指标、工作方式与运行环境；逐日执行记录见 [CHANGELOG.md](CHANGELOG.md)。
 
+## 下载后先打开
+
+**根目录的 `index.html` 是总览入口。** 下载仓库后双击该文件，即可浏览总览、五个主页面和 12 个国别页，不需要安装 Python，也不需要启动服务器。GitHub 在线文件页只显示 HTML 源码；下载到本地后双击才会按页面渲染。需要更新数据或使用后台时，再执行本地启动命令。
+
 ## 平台构成
 
 - **数据层**：`airport_radar/radar.sqlite3` 是唯一现状基准。`resources` 存监测来源，`curated_items` 存线索/招标/视频/要闻/过往项目，`country_profiles` 存 12 国档案，`tracked_items` 存人工归档，`link_reports` 存链接反馈，`tender_access` 存招标入口探测结果。
@@ -163,6 +167,7 @@ python -m unittest discover -s . -p 'test_*.py' -v
 
 ## 相关文档
 
+- [总览入口](index.html)：下载后双击打开，集中进入五个主页面和 12 国页
 - [更新日志](CHANGELOG.md)：按日期倒序的日更、改版与排障记录
 - [项目说明](airport_radar/README.md)：数据库字段、导入格式与判定细节
 - [每日运行手册](airport_radar/DAILY_RUNBOOK.md)：命令级操作步骤
