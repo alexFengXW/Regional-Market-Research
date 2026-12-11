@@ -2,16 +2,22 @@
  "date": "2026-12-11",
  "generated_at": "2026-12-11",
  "queries": [
-  "airport new security checkpoint opens",
-  "airport EDS system installation",
-  "airport baggage sorter installation",
-  "airport terminal security upgrade opened",
-  "مطار أجهزة فحص الأمتعة",
-  "airport CT scanner terminal 2026",
-  "airport baggage handling upgrade project",
-  "airport security screening expansion project"
+  "阿曼 airport security screening CT scanner 2026",
+  "阿曼 airport passenger screening upgrade video",
+  "阿曼 مطار فحص المسافرين",
+  "伊拉克 airport security screening CT scanner 2026",
+  "伊拉克 airport passenger screening upgrade video",
+  "伊拉克 مطار فحص المسافرين",
+  "约旦 airport security screening CT scanner 2026",
+  "约旦 airport passenger screening upgrade video",
+  "约旦 مطار فحص المسافرين",
+  "site:linkedin.com 阿曼 airport security screening project",
+  "site:youtube.com Rapiscan Systems airport security screening",
+  "site:youtube.com Leidos airport security screening",
+  "Oman airport automated tray return system",
+  "Irak aéroport système de retour automatique des bacs"
  ],
- "fetched": 17,
+ "fetched": 5,
  "new": 28,
  "items": [
   {
