@@ -116,21 +116,21 @@ def _security(p):
 def _map(p):
     iso = (p.get('iso') or '').lower()
     svg = MAP_DIR / f'{iso}.svg'
-    names = []
-    idx = MAP_DIR / 'names.json'
-    if idx.exists():
-        try:
-            names = json.loads(idx.read_text(encoding='utf-8')).get(iso) or []
-        except ValueError:
-            names = []
     if not svg.exists():
         return ('<div class="cp-map-empty">待接入：该国防行政区划底图尚未生成</div>')
-    legend = ''.join(f'<span class="cp-leg"><i style="background:{FILLS[i % len(FILLS)]}"></i>'
-                     f'{_e(n)}</span>' for i, n in enumerate(names))
-    return (f'<div class="cp-map">{svg.read_text(encoding="utf-8")}'
+    text = svg.read_text(encoding='utf-8')
+    # 图例直接取 SVG 里的实际填色，保证与地图颜色一一对应（不再依赖外部顺序表）
+    pairs, seen = [], set()
+    for fill, name in re.findall(r'fill="([^"]+)"[^>]*>\s*<title>([^<]*)</title>', text):
+        name = (name or '').strip()
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        pairs.append((name, fill))
+    legend = ''.join(f'<span class="cp-leg"><i style="background:{f}"></i>{_e(n)}</span>'
+                     for n, f in pairs)
+    return (f'<div class="cp-map">{text}'
             f'<div class="cp-map-side"><div class="cp-leg-wrap">{legend}</div></div></div>')
-
-
 
 def _terminals(terms, idx, codes, name):
     """机场行下方的整行展开块（checkbox + :has 选择器，无需 JS）。"""

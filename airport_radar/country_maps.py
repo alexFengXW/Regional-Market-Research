@@ -17,7 +17,10 @@ OUT = ROOT / 'assets' / 'maps'
 GEO = Path('C:/Users/Alexf/.wpscomate/agent/workspace/.scratch/2268a673-5f29-44f8-b981-60b17e31d7b9/geo/admin1_10m.geojson')
 CODES = {'sy': 'SYR', 'lb': 'LBN', 'cy': 'CYP', 'iq': 'IRQ', 'jo': 'JOR', 'kw': 'KWT',
          'sa': 'SAU', 'bh': 'BHR', 'qa': 'QAT', 'ae': 'ARE', 'om': 'OMN', 'ye': 'YEM'}
-FILLS = ['#0d5f70', '#12798c', '#1d93a6', '#3aa8a4', '#63b79f', '#93c496', '#c2d38c']
+FILLS = ['#1f4e79', '#e07b39', '#2e86ab', '#c0392b', '#4f9d69', '#d4a72c',
+         '#7b4b8a', '#b5485d', '#3d8b8b', '#a86b2d', '#5b7fa6', '#8fae3f',
+         '#c96b8f', '#2f6f4f', '#9e5b2e', '#5566a8', '#c98a2b', '#4a8f6e',
+         '#a53f5c', '#6f7b2e']
 W, H = 560, 420
 PAD = 12
 
@@ -60,6 +63,7 @@ def build(iso, code, feats):
     off_x = (W - span_x * scale) / 2
     off_y = (H - span_y * scale) / 2
     used = set()
+    placed = []
     paths, labels = [], []
     for i, (g, props) in enumerate(sorted(geoms, key=lambda t: -t[0].area)):
         color = FILLS[i % len(FILLS)]
@@ -73,15 +77,17 @@ def build(iso, code, feats):
             if len(pts) < 3:
                 continue
             paths.append(f'<path d="M{"L".join(pts)}Z" fill="{color}" stroke="#ffffff" '
-                         f'stroke-width="1" stroke-linejoin="round"><title>{name}</title></path>')
+                         f'stroke-width="1.2" stroke-linejoin="round"><title>{name}</title></path>')
         # label only when the province is big enough on screen to hold text
         if g.area / max((maxx - minx) * (maxy - miny), 1e-9) > 0.006:
             rp = g.representative_point()
             lx = off_x + (rp.x - minx) * kx * scale
             ly = off_y + (maxy - rp.y) * scale
             text = name.replace('省', '').replace('Governorate', '').replace('محافظة', '')
-            if text and text not in used:
+            clash = any((lx - px) ** 2 + (ly - py) ** 2 < 22 ** 2 for px, py in placed)
+            if text and text not in used and not clash:
                 used.add(text)
+                placed.append((lx, ly))
                 labels.append(f'<text x="{lx:.1f}" y="{ly:.1f}" font-size="9.5" fill="#ffffff" '
                               f'fill-opacity=".92" text-anchor="middle" '
                               f'style="paint-order:stroke;stroke:#0a4550;stroke-width:2.4px;'
