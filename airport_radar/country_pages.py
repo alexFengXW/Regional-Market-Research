@@ -131,6 +131,36 @@ def _map(p):
             f'<div class="cp-map-side"><div class="cp-leg-wrap">{legend}</div></div></div>')
 
 
+
+def _terminals(terms):
+    """机场行内的「航站楼详情」展开块（纯 HTML，无 JS）。"""
+    if not terms:
+        return ('<details class="cp-term"><summary>航站楼详情</summary>'
+                '<p class="cp-term-none">待核实：该机场暂无可核的航站楼资料。</p></details>')
+    rows = []
+    for t in terms:
+        if not isinstance(t, dict):
+            continue
+        pax = t.get('pax') or MISSING
+        open_y = t.get('opened') or MISSING
+        routes = t.get('routes') or MISSING
+        ops = t.get('ops') or ''
+        src = t.get('source') or ''
+        link = (f'<a href="{html.escape(src)}" target="_blank" rel="noopener noreferrer">来源</a>'
+                if src else '<span class="cp-term-na">来源待补</span>')
+        rows.append(
+            f'<tr><td><b>{_e(t.get("name"))}</b></td><td>{_e(open_y)}</td>'
+            f'<td>{_e(routes)}</td><td>{_e(pax)}</td>'
+            f'<td>{_e(ops) if ops else "—"}<br><span class="cp-term-src">{link}</span></td></tr>')
+    if not rows:
+        return ('<details class="cp-term"><summary>航站楼详情</summary>'
+                '<p class="cp-term-none">待核实：该机场暂无可核的航站楼资料。</p></details>')
+    return ('<details class="cp-term"><summary>航站楼详情 · '
+            f'{len(rows)} 座</summary><div class="cp-term-wrap"><table class="cp-term-tb">'
+            '<thead><tr><th>航站楼</th><th>启用</th><th>主要航司与航线</th><th>客流</th><th>运营说明</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div></details>')
+
+
 def _airports(p):
     rows = p.get('major_airports') or []
     if not rows:
@@ -161,6 +191,8 @@ def _airports(p):
                                       short) if x)
         full = html.escape('；'.join(x for x in (f'客流 {pax}' if pax and pax != MISSING else '',
                                                  note) if x))[:900]
+        terms = a.get('terminals') or []
+        term_html = _terminals(terms)
         body.append(
             f'<tr><td><b>{name}</b>{badge}<br>'
             f'<span class="cp-air-code">{_e(codes or "待核实")}</span>'
@@ -168,7 +200,7 @@ def _airports(p):
             + f'</td><td class="cp-air-y">{_e(a.get("opened"))}</td>'
             f'<td>{_e(owner)}'
             + (f'<br><span class="cp-air-op">运营：{_e(op)}</span>' if op and op != owner else '')
-            + f'</td><td class="cp-air-note" title="{full}">{_e(extra) if extra else "—"}</td></tr>')
+            + f'</td><td class="cp-air-note" title="{full}">{_e(extra) if extra else "—"}{term_html}</td></tr>')
     head = (f'<p class="cp-air-sum">共 <b>{len(rows)}</b> 座机场，其中 <b>{len(civil)}</b> 座民用 / 商业；'
             f'代码、建成年份与业主逐条列示，缺失字段标「待核实」。</p>')
     return (head + '<div class="cp-air-wrap"><table class="cp-air"><thead><tr>'

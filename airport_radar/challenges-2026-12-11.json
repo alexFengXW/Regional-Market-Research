@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T09:18:25+08:00",
+ "generated_at": "2026-12-11T10:14:19+08:00",
  "count": 27,
  "note": "人机验证队列：这些站点本轮被挑战页拦住，不是死链、不是无更新。跑 captcha_open.py 弹窗人工过验证后再用 --ids 重扫。",
  "items": [
@@ -57,8 +57,8 @@
    "country": "卡塔尔",
    "title": "Hamad机场扩建政府公报",
    "url": "https://www.gco.gov.qa/en/media-centre/top-news/hamad-international-airport-completes-expansion-project/",
-   "http": 403,
-   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+   "http": 200,
+   "note": "浏览器渲染"
   },
   {
    "resource_id": 63,
@@ -73,16 +73,16 @@
    "country": "阿联酋",
    "title": "阿布扎比机场采购",
    "url": "https://www.adairports.ae/en/Partners/Procurement",
-   "http": 403,
-   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+   "http": 200,
+   "note": "浏览器渲染"
   },
   {
    "resource_id": 97,
    "country": "跨区域",
    "title": "AP中东新闻",
    "url": "https://apnews.com/hub/middle-east",
-   "http": 403,
-   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+   "http": 200,
+   "note": "浏览器渲染"
   },
   {
    "resource_id": 103,
