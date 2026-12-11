@@ -109,7 +109,12 @@ def _security(p):
     out = []
     for r in rows:
         if isinstance(r, dict):
-            out.append(f'<li><b>{_e(r.get("name"))}</b> {_e(r.get("note") or "")}</li>')
+            label = r.get('label') or r.get('name')
+            note = _e(r.get('note') or '')
+            if label and str(label) != MISSING:
+                out.append(f'<li><b>{_e(label)}</b> {note}</li>')
+            else:
+                out.append(f'<li>{note}</li>')
         elif r:
             out.append(f'<li>{_e(r)}</li>')
     return f'<ul class="cp-brief">{"".join(out)}</ul>' if out else ''
