@@ -6,7 +6,7 @@
 .cp-hero h1{margin:6px 0 6px;font-size:clamp(30px,4vw,46px);line-height:1.1}
 .cp-hero .en{color:#bfe3e6;font-size:14px;letter-spacing:.06em}
 .cp-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.cp-chips span{background:#ffffff1a;border:1px solid #ffffff2e;border-radius:99px;padding:5px 12px;font-size:12px}
+.cp-chips span{background:#ffffff1a;border:1px solid #ffffff2e;border-radius:99px;padding:5px 12px;font-size:12px;max-width:100%}
 .cp-kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 6px;align-items:stretch}
 .cp-kpi div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;min-width:0}
 .cp-kpi small{display:block;color:var(--muted);font-size:11px}
@@ -84,7 +84,7 @@
 <body data-page="country">
 <header class="topbar"><div class="shell"><a class="brand" href="index.html"><img src="__LOGO_DATA__" alt="CIMC Pteris 德利"><span>德利BHS资源雷达</span></a>
 <nav class="topnav"><a data-nav="home" href="index.html">首页</a><a data-nav="leads" href="leads.html">线索</a><a data-nav="tenders" href="tenders.html">招标</a><a data-nav="economy" class="current" href="economy.html">经济</a><a data-nav="history" href="history.html">过往项目</a></nav></div></header>
-<section class="cp-hero"><div class="shell"><div><span class="eyebrow">COUNTRY PROFILE</span><h1>__NAME_ZH__</h1><div class="en">__NAME_EN__ · 首都 __CAPITAL__</div><div class="cp-chips">__CHIPS__</div></div><div><a class="cp-back" href="economy.html">← 返回经济总览</a></div></div></section>
+<section class="cp-hero"><div class="shell"><div><span class="eyebrow">COUNTRY PROFILE</span><h1>__NAME_ZH__</h1><div class="en">__NAME_EN__</div><div class="cp-chips">__CHIPS__</div></div><div><a class="cp-back" href="economy.html">← 返回经济总览</a></div></div></section>
 <main class="shell">
 <div class="cp-kpi">__KPI__</div>
 <div class="cp-pair"><div class="cp-sec"><h2>行政区划</h2><p class="cp-admin-note">__ADMIN_NOTE__</p><div class="cp-map-wrap">__ADMIN__</div></div><div class="cp-sec"><h2>机场统计</h2><div class="cp-air-body">__AIRPORTS__</div></div></div>

@@ -68,11 +68,13 @@ def _kpi(p):
 
 
 def _chips(p):
-    out = [f'<span>{_e(p.get("name_en"))}</span>']
-    for key, label in (('capital', ''), ('security_level', '局势：'), ('confidence', '核实度：')):
-        v = p.get(key)
-        if v:
-            out.append(f'<span>{label}{_e(v)}</span>')
+    out = []
+    cap = p.get('capital')
+    if cap:
+        out.append(f'<span>首都：{_e(cap)}</span>')
+    lvl = p.get('security_level')
+    if lvl:
+        out.append(f'<span>局势：{_e(lvl)}</span>')
     langs = p.get('languages')
     if langs:
         out.append(f'<span>语言：{_e(langs)}</span>')
