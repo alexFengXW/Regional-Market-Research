@@ -28,12 +28,16 @@ import re
 import sqlite3
 import time
 from pathlib import Path
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent
 DB = ROOT / 'radar.sqlite3'
 
 # 能从「人点一下」里获益的类型
 HUMAN_KINDS = ('cloudflare', 'captcha', 'network')
+
+# 已被付费通道（ZenRows）日常覆盖的域名：不让它们进弹窗清单，人点也过不去（cf_chl_rc_ni 限流）
+PAID_COVERED = ('tendersontime.com',)
 
 KIND_RULES = (
     ('dead', ('404', '死链', '页面不存在', '已下线')),
@@ -53,6 +57,7 @@ KIND_LABEL = {
     'ip_block': 'IP 级硬拦截（点也没用）',
     'dead': '死链 / 站点改版',
     'js_dynamic': '页面能开但内容是动态渲染的',
+    'paid_covered': '已由付费通道覆盖（不用人工点）',
     'unknown': '未分类',
 }
 
@@ -63,6 +68,7 @@ WHAT_TO_DO = {
     'ip_block': '不弹窗。只能换网络出口，或改走官方公开说明页/电话渠道。',
     'dead': '不用弹窗。找新的公告路径替换，找不到就停用并记进 removed_logs。',
     'js_dynamic': '不用弹窗。找它背后的接口或子页；确要渲染就走付费通道 --render 抓一次看值不值。',
+    'paid_covered': '不弹窗。该域名由 paid_fetch.py（ZenRows）每日代抓，本机出口被 CF 限流，人工点也停在「请稍候」。',
     'unknown': '有头打开看一眼分类：是验证码就弹窗，是登录墙就先找账号。',
 }
 
@@ -97,6 +103,10 @@ def collect(section='tender', include_partial=True):
         if (row['access_status'] == 'list') and ('可读到公告列表' in (row['access_note'] or '')):
             continue  # 已经能读全表，别混进受限清单
         kind = classify(note)
+        host = urlparse(row['url']).netloc.lower()
+        if any(host == h or host.endswith('.' + h) for h in PAID_COVERED):
+            kind = 'paid_covered'
+            note = '由 paid_fetch.py 付费通道日常代抓；本机直连停在 CF 挑战，人工点无收益'
         items.append({
             'resource_id': row['id'], 'country': row['country'], 'title': row['title'],
             'url': row['url'], 'section': row['section'], 'kind': kind,
@@ -126,12 +136,12 @@ def write_outputs(items, out_dir):
     lines = [f'# 人工认证清单 {day}', '',
              f'共 {len(items)} 个受限站点，其中**人点得过去**的 {len(human)} 个，其余 {len(items) - len(human)} 个不用弹窗。', '',
              '| 类型 | 数量 | 处理方式 |', '|---|---|---|']
-    for kind in ('cloudflare', 'captcha', 'network', 'login', 'ip_block', 'dead', 'unknown'):
+    for kind in ('cloudflare', 'captcha', 'network', 'login', 'ip_block', 'js_dynamic', 'paid_covered', 'dead', 'unknown'):
         if kind in groups:
             lines.append(f"| {KIND_LABEL[kind]} | {len(groups[kind])} | {WHAT_TO_DO[kind]} |")
     lines.append('')
 
-    for kind in ('cloudflare', 'captcha', 'network', 'login', 'ip_block', 'dead', 'unknown'):
+    for kind in ('cloudflare', 'captcha', 'network', 'login', 'ip_block', 'js_dynamic', 'paid_covered', 'dead', 'unknown'):
         if kind not in groups:
             continue
         lines += [f'## {KIND_LABEL[kind]}（{len(groups[kind])}）', '',
