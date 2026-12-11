@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T11:57:10+08:00",
- "count": 27,
+ "generated_at": "2026-12-11T12:46:34+08:00",
+ "count": 28,
  "note": "人机验证队列：这些站点本轮被挑战页拦住，不是死链、不是无更新。跑 captcha_open.py 弹窗人工过验证后再用 --ids 重扫。",
  "items": [
   {
@@ -65,16 +65,16 @@
    "country": "阿联酋",
    "title": "迪拜航空工程项目开放合同",
    "url": "https://www.daep.gov.ae/en/open-contracts",
-   "http": 403,
-   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+   "http": 200,
+   "note": "浏览器渲染"
   },
   {
    "resource_id": 65,
    "country": "阿联酋",
    "title": "阿布扎比机场采购",
    "url": "https://www.adairports.ae/en/Partners/Procurement",
-   "http": 200,
-   "note": "浏览器渲染"
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
   },
   {
    "resource_id": 97,
@@ -202,7 +202,7 @@
    "title": "马克图姆机场BHS官方分期方案（DAEP）",
    "url": "https://www.daep.gov.ae/en/our-airports/al-maktoum-international-amia/amia-the-ultimate-airport/baggage-handling-system/",
    "http": 403,
-   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+   "note": "浏览器渲染"
   },
   {
    "resource_id": 185,
@@ -219,6 +219,14 @@
    "url": "https://www.tendersontime.com/saudi-arabia-tenders/aviation-tenders/",
    "http": 403,
    "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
+   "resource_id": 197,
+   "country": "沙特阿拉伯",
+   "title": "Arab News · 旅游与交通频道",
+   "url": "https://www.arabnews.com/tourism-transport",
+   "http": 200,
+   "note": "浏览器渲染"
   }
  ]
 }
