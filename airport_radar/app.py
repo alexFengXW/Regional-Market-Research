@@ -131,6 +131,15 @@ class Handler(BaseHTTPRequestHandler):
         if headers:
             for key,value in headers.items(): self.send_header(key,value)
         self.end_headers(); self.wfile.write(body)
+    def rebuild_async(self):
+        import threading
+        def run():
+            try:
+                build_static()
+            except Exception as exc:  # noqa: BLE001
+                print('后台重建失败:', exc)
+        threading.Thread(target=run, daemon=True).start()
+
     def authorized(self):
         sent=self.headers.get('X-Admin-Token','')
         if not sent or not hmac.compare_digest(sent,token()):
@@ -182,6 +191,20 @@ class Handler(BaseHTTPRequestHandler):
                 result = storage.add_report(payload.get('url'), payload.get('target'),
                                             payload.get('reason', 'dead'), payload.get('note'))
                 return self.respond(201, result)
+            except (ValueError, json.JSONDecodeError) as exc:
+                return self.respond(400, {'error': str(exc)})
+        if self.path in ('/api/track', '/api/untrack'):
+            try:
+                payload = self.json_body()
+                key = payload.get('item_key')
+                if not key:
+                    raise ValueError('缺少 item_key')
+                if self.path == '/api/track':
+                    result = storage.track_item(key)
+                else:
+                    result = storage.untrack_item(key)
+                self.rebuild_async()
+                return self.respond(200, result)
             except (ValueError, json.JSONDecodeError) as exc:
                 return self.respond(400, {'error': str(exc)})
         if not self.authorized(): return

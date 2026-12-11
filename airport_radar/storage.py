@@ -63,6 +63,12 @@ def init():
           blocked_count INTEGER NOT NULL, discovered_count INTEGER NOT NULL,
           note TEXT NOT NULL DEFAULT ''
         );
+        CREATE TABLE IF NOT EXISTS tracked_items (
+          item_key TEXT PRIMARY KEY, kind TEXT NOT NULL, title TEXT NOT NULL,
+          country TEXT NOT NULL, track TEXT NOT NULL, status TEXT NOT NULL,
+          source_url TEXT, published_at TEXT, details_json TEXT NOT NULL DEFAULT '',
+          tracked_at TEXT NOT NULL, note TEXT
+        );
         CREATE TABLE IF NOT EXISTS curated_items (
           id INTEGER PRIMARY KEY, kind TEXT NOT NULL, item_key TEXT NOT NULL UNIQUE,
           linked_resource_id INTEGER REFERENCES resources(id), country TEXT NOT NULL,
@@ -446,6 +452,13 @@ def state(include_archived=False):
         curated = records(con,'SELECT * FROM curated_items ORDER BY kind,published_at DESC,id DESC')
         for item in curated:
             item['details']=json.loads(item.pop('details_json'))
+        tracked = records(con,'SELECT * FROM tracked_items ORDER BY tracked_at DESC')
+        for item in tracked:
+            try:
+                item['details']=json.loads(item.pop('details_json') or '')
+            except ValueError:
+                item['details']={}
+            item['item_key']=item['item_key']
             item['effective_status'],item['status_note']=effective_status(item)
             item['evidence_age_days'],item['stale']=evidence_age(item)
             item['thumb']=cached_thumb(item['item_key'])
@@ -460,6 +473,7 @@ def state(include_archived=False):
             'challenges':{'pending':len(challenges),'items':challenges},
             'server_date':today(),'generated_at':now(),'today_changes':all_events,'reports':reports,
             'countries':country_profiles(),
+            'tracked':tracked,
             'timezone':'Asia/Shanghai'}
 
 def close_expired():
@@ -1000,3 +1014,41 @@ def import_batch(payload):
                         (today(),timestamp,counts['changed'],counts['unchanged'],counts['blocked'],counts['discovered'],str(payload.get('note',''))[:1000]))
         sync_source_links(con)
     return counts
+
+
+def tracked_list():
+    init()
+    with db() as con:
+        rows = records(con, 'SELECT * FROM tracked_items ORDER BY tracked_at DESC')
+    for item in rows:
+        try:
+            item['details'] = json.loads(item.pop('details_json') or '')
+        except ValueError:
+            item['details'] = {}
+    return rows
+
+
+def track_item(item_key):
+    """把一条今日更新（或任意整理条目）归档进「招投标跟踪」。幂等。"""
+    init()
+    with db() as con:
+        row = con.execute('SELECT * FROM curated_items WHERE item_key=?', (item_key,)).fetchone()
+        if not row:
+            raise ValueError('找不到该条目：' + str(item_key))
+        detail = json.loads(row['details_json'] or '')
+        con.execute('INSERT OR REPLACE INTO tracked_items '
+                    '(item_key,kind,title,country,track,status,source_url,published_at,details_json,tracked_at) '
+                    'VALUES (?,?,?,?,?,?,?,?,?,?)',
+                    (row['item_key'], row['kind'], row['title'], row['country'], row['track'],
+                     row['status'], row['source_url'], row['published_at'],
+                     row['details_json'] or '', now()))
+    detail['tracked'] = True
+    return {'item_key': row['item_key'], 'title': row['title'], 'country': row['country'],
+            'track': row['track'], 'status': row['status'], 'details': detail}
+
+
+def untrack_item(item_key):
+    init()
+    with db() as con:
+        cur = con.execute('DELETE FROM tracked_items WHERE item_key=?', (item_key,))
+    return {'removed': cur.rowcount}
