@@ -1,0 +1,74 @@
+{
+  "new_resources": [
+    {
+      "country": "跨区域",
+      "category": "行业",
+      "title": "Aviation Business News",
+      "url": "https://www.aviationbusinessnews.com/",
+      "purpose": "跟踪中东航司与机场 MRO、地面服务与行李处理报道",
+      "access": "公开网页",
+      "frequency": "每日",
+      "priority": "B",
+      "summary": "2026-12-11 打开 HTTP 200，正文 7079 字符。可见标题：Interviews / Comments / Articles; Passenger-to-Freighter Conversions; Predictive Aircraft Maintenance Conference (PAM)。本页未见中东 12 国 BHS 专项条目，作行业/经济入口保留。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.aviationbusinessnews.com/",
+      "source_published_at": "2026-12-11"
+    },
+    {
+      "country": "跨区域",
+      "category": "行业",
+      "title": "Air Cargo News",
+      "url": "https://www.aircargonews.net/",
+      "purpose": "货运与地面处理设备动态，含行李/货物处理系统与安检",
+      "access": "公开网页",
+      "frequency": "每日",
+      "priority": "B",
+      "summary": "2026-12-11 打开 HTTP 200，正文 15559 字符。可见标题：Top airfreight forwarders, airlines, airports; Sign up for our free newsletters; IATA: Air cargo volume and rate growth to ease next year。本页未见中东 12 国 BHS 专项条目，作行业/经济入口保留。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.aircargonews.net/",
+      "source_published_at": "2026-12-11"
+    },
+    {
+      "country": "跨区域",
+      "category": "行业",
+      "title": "AeroTime",
+      "url": "https://www.aerotime.aero/",
+      "purpose": "航空业新闻聚合，覆盖机场建设与设备采购",
+      "access": "公开网页",
+      "frequency": "每日",
+      "priority": "B",
+      "summary": "2026-12-11 打开 HTTP 200，正文 8885 字符。可见标题：India suspends trading in SpiceJet shares as airline’s financial crisis deepens; Ryanair boss on consolidation, ETS abolition and plans to return to Ukraine; Bombardier Global 8000: Brazil, India and UK approve world’s fastest private jet。本页未见中东 12 国 BHS 专项条目，作行业/经济入口保留。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.aerotime.aero/",
+      "source_published_at": "2026-12-11"
+    },
+    {
+      "country": "跨区域",
+      "category": "行业",
+      "title": "ch-aviation",
+      "url": "https://www.ch-aviation.com/",
+      "purpose": "航司机队与航线扩张，用于判断机场容量与行李系统扩容需求",
+      "access": "公开网页",
+      "frequency": "每日",
+      "priority": "B",
+      "summary": "2026-12-11 打开 HTTP 200，正文 17606 字符。可见标题：Aircraft Accidents and Incidents Data; Airframe MRO Providers and Customers Data; Preferred and\n                supported data formats。本页未见中东 12 国 BHS 专项条目，作行业/经济入口保留。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.ch-aviation.com/",
+      "source_published_at": "2026-12-11"
+    },
+    {
+      "country": "跨区域",
+      "category": "经济",
+      "title": "ZAWYA 商业与项目",
+      "url": "https://www.zawya.com/en",
+      "purpose": "中东项目融资与授标新闻，补充机场扩建资金侧证据",
+      "access": "公开网页",
+      "frequency": "每日",
+      "priority": "B",
+      "summary": "2026-12-11 打开 HTTP 200，正文 3379 字符。可见标题：Evolving Shariah requirements did not disrupt sukuk issuance in 2026: Fitch; UAE construction faces cost pressures ahead of 2028 project peak: JLL; Edmond de Rothschild expands Dubai presence with new DIFC office。本页未见中东 12 国 BHS 专项条目，作行业/经济入口保留。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.zawya.com/en",
+      "source_published_at": "2026-12-11"
+    }
+  ]
+}
