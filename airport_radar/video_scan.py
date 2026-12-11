@@ -452,6 +452,8 @@ def video_key(url):
 # 标题里的「项目信号」不是关键词堆砌，而是「哪个机场/航站楼」+「什么安检设备」两件事
 # 至少各出现一个；纯讲解、ASMR、游戏与 Vlog 一律不算线索，避免为凑下限放水。
 NOISE = ('asmr', 'roleplay', 'relaxing', 'sleep', 'lofi', 'prank', 'gameplay',
+         'how it works', 'see through', 'stop doing', 'tips', 'what happens',
+         'can they see', 'do they see', 'you need to know', 'things you',
          'minecraft', 'fortnite', 'vlog', 'reaction')
 EXPLAINER = ('how does', 'how do ', 'what is', 'explained', 'explainer', 'animation',
              'top 10', 'top 5', 'documentary', 'history of')

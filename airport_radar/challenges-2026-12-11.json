@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T08:37:41+08:00",
- "count": 31,
+ "generated_at": "2026-12-11T09:18:25+08:00",
+ "count": 27,
  "note": "人机验证队列：这些站点本轮被挑战页拦住，不是死链、不是无更新。跑 captcha_open.py 弹窗人工过验证后再用 --ids 重扫。",
  "items": [
   {
@@ -9,22 +9,6 @@
    "country": "黎巴嫩",
    "title": "黎巴嫩央行出版物",
    "url": "https://bdl.gov.lb/publications.php",
-   "http": 403,
-   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
-  },
-  {
-   "resource_id": 16,
-   "country": "塞浦路斯",
-   "title": "Hermes商业机会",
-   "url": "https://www.hermesairports.com/corporate/doing-business-with-us/business-opportunities",
-   "http": 403,
-   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
-  },
-  {
-   "resource_id": 17,
-   "country": "塞浦路斯",
-   "title": "Hermes二期扩建公告",
-   "url": "https://www.hermesairports.com/corporate/press-office/media-releases/hermes-airports-completes-financing-agreements-and-proceeds-with-commencement-of-phase-2-works-for-l",
    "http": 403,
    "note": "HTTP 403 且正文过短，疑为人机验证拦截"
   },
@@ -45,22 +29,6 @@
    "note": "HTTP 403 且正文过短，疑为人机验证拦截"
   },
   {
-   "resource_id": 29,
-   "country": "约旦",
-   "title": "AIG机场运营方招标栏",
-   "url": "https://www.aig.aero/en/tenders/",
-   "http": 403,
-   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
-  },
-  {
-   "resource_id": 30,
-   "country": "约旦",
-   "title": "AIG招标登记",
-   "url": "https://www.aig.aero/en/tenders-form/",
-   "http": 403,
-   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
-  },
-  {
    "resource_id": 38,
    "country": "科威特",
    "title": "中央公共招标署CAPT",
@@ -77,36 +45,44 @@
    "note": "HTTP 403 且正文过短，疑为人机验证拦截"
   },
   {
+   "resource_id": 41,
+   "country": "科威特",
+   "title": "Kuwait Vision 2035",
+   "url": "https://www.mofa.gov.kw/en/pages/kuwait-vision-2035",
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
+  },
+  {
    "resource_id": 62,
    "country": "卡塔尔",
    "title": "Hamad机场扩建政府公报",
    "url": "https://www.gco.gov.qa/en/media-centre/top-news/hamad-international-airport-completes-expansion-project/",
-   "http": 200,
-   "note": "浏览器渲染"
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
   },
   {
    "resource_id": 63,
    "country": "阿联酋",
    "title": "迪拜航空工程项目开放合同",
    "url": "https://www.daep.gov.ae/en/open-contracts",
-   "http": 200,
-   "note": "浏览器渲染"
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
   },
   {
    "resource_id": 65,
    "country": "阿联酋",
    "title": "阿布扎比机场采购",
    "url": "https://www.adairports.ae/en/Partners/Procurement",
-   "http": 200,
-   "note": "浏览器渲染"
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
   },
   {
    "resource_id": 97,
    "country": "跨区域",
    "title": "AP中东新闻",
    "url": "https://apnews.com/hub/middle-east",
-   "http": 200,
-   "note": "浏览器渲染"
+   "http": 403,
+   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
   },
   {
    "resource_id": 103,
@@ -129,14 +105,6 @@
    "country": "叙利亚",
    "title": "TendersOnTime叙利亚机场招标",
    "url": "https://www.tendersontime.com/syria-tenders/airport-tenders/",
-   "http": 403,
-   "note": "HTTP 403 且正文过短，疑为人机验证拦截"
-  },
-  {
-   "resource_id": 116,
-   "country": "约旦",
-   "title": "AIG原始招标链接",
-   "url": "https://www.aig.aero/English/Our-Business/Pages/Tenders.aspx",
    "http": 403,
    "note": "HTTP 403 且正文过短，疑为人机验证拦截"
   },
@@ -233,7 +201,7 @@
    "country": "阿联酋",
    "title": "马克图姆机场BHS官方分期方案（DAEP）",
    "url": "https://www.daep.gov.ae/en/our-airports/al-maktoum-international-amia/amia-the-ultimate-airport/baggage-handling-system/",
-   "http": 403,
+   "http": 200,
    "note": "浏览器渲染"
   },
   {

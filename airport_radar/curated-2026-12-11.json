@@ -1,0 +1,74 @@
+{
+ "items": [
+  {
+   "kind": "lead_opportunity",
+   "item_key": "lb-kleyat-airport-commercial-opening-2026-12",
+   "country": "黎巴嫩",
+   "track": "bhs",
+   "subtype": "机场开航 / BHS 范围待确认",
+   "title": "黎巴嫩克莱亚特（Rene Mouawad）机场 12 月 14 日开商业航班：Sky Lounge 四年 BOT，行李系统范围未披露",
+   "status": "monitor",
+   "source_url": "https://www.thenationalnews.com/news/mena/2026/11/16/lebanons-second-airport-prepares-for-commercial-take-off-in-december/",
+   "published_at": "2026-11-16",
+   "details": {
+    "note": "The National 2026-11-16：黎巴嫩第二座民用机场克莱亚特（Rene Mouawad，Akkar 省）定于 2026-12-14 开始商业航班，11-22 先试飞。政府 5 月把四年 BOT 授予 Sky Lounge Services（MG Holding），投资额 1,000 万–1,500 万美元；首年目标 11.3 万人次，第四年 60 万人次；二期规划货运与货运村。报道未披露行李处理、值机托运或旅检设备由谁供货、是否改造。",
+    "buyer": "黎巴嫩公共工程与交通部 / Sky Lounge Services（BOT 运营方）",
+    "owner": "黎巴嫩民航局（DGCA）",
+    "scope_grade": "monitor：机场复航但 BHS 与旅检范围未披露",
+    "access_note": "公开报道可读；机场设备包件需向 Sky Lounge 或 DGCA 求证",
+    "follow_up_action": "向 Sky Lounge Services 与黎巴嫩 DGCA 询问行李系统与安检设备来源；关注开航后是否发布设备补充采购",
+    "evidence_urls": [
+      "https://www.thenationalnews.com/news/mena/2026/11/16/lebanons-second-airport-prepares-for-commercial-take-off-in-december/"
+    ],
+    "cross_border": false
+   }
+  },
+  {
+   "kind": "lead_opportunity",
+   "item_key": "iq-baghdad-airport-ppp-cancelled-2026-06",
+   "country": "伊拉克",
+   "track": "bhs",
+   "subtype": "机场扩建 / BHS 范围待确认",
+   "title": "巴格达国际机场 7.64 亿美元改扩建合同被总理取消：PPP 模式或重招，BHS 范围待重定",
+   "status": "monitor",
+   "source_url": "https://www.thenationalnews.com/news/mena/2026/06/14/iraqi-pm-cancels-746m-baghdad-airport-redevelopment-over-corruption-concerns/",
+   "published_at": "2026-06-14",
+   "details": {
+    "note": "The National 2026-06-14：伊拉克总理 Ali Al Zaidi 以腐败质疑为由，取消 2025 年 10 月授予 Corporacion America Airports 牵头联合体（含 Amwaj International）的 7.64 亿美元巴格达机场改扩建合同；项目原定扩容并升级航站楼，由 IFC 协助设计 PPP 结构。政府表示 PPP 模式可能沿用到其他机场。原合同范围是否含行李系统未在报道中说明，取消后需等新一轮招标口径。",
+    "buyer": "伊拉克交通部 / 巴格达机场（PPP 重新招标待定）",
+    "owner": "伊拉克总理府（最高主权委员会监督重大合同）",
+    "scope_grade": "monitor：合同取消，BHS 包件将随重招重新界定",
+    "access_note": "公开报道可读；新招标文件尚未发布，截止日待核实",
+    "follow_up_action": "盯伊拉克交通部与 IFC 的重招公告；如重新发布 PPP 或 EPC，优先核 BHS/旅检包件",
+    "evidence_urls": [
+      "https://www.thenationalnews.com/news/mena/2026/06/14/iraqi-pm-cancels-746m-baghdad-airport-redevelopment-over-corruption-concerns/"
+    ],
+    "cross_border": false
+   }
+  },
+  {
+   "kind": "lead_opportunity",
+   "item_key": "kw-t2-completion-q4-2026-monitor",
+   "country": "科威特",
+   "track": "bhs",
+   "subtype": "机场扩建 / BHS 范围待确认",
+   "title": "科威特国际机场 T2 目标 2026 年四季度完工：BEUMER 托盘式 BHS 与 HBS 已纳入（完工时间待核实）",
+   "status": "monitor",
+   "source_url": "https://www.ibtimes.com.au/kuwait-airport-reopens-phased-plan-1869185",
+   "published_at": "2026-05-20",
+   "details": {
+    "note": "IBTimes AU 2026-05-20：科威特机场 2 月 28 日因地区冲突停运，4 月 23 日恢复空域、4 月 26 日 T4/T5 复航，T1 因受损继续关闭维修；报道称新 T2 施工目标 2026 年四季度完工。BEUMER 2019 年公告显示 T2 采用 CrisBag 托盘式 BHS，含 in-tote HBS 与 1,800 位早期行李存储。完工时间仅见该媒体一处，业主（DGCA）未发布对应公告，标记待核实。",
+    "buyer": "科威特民航总局（DGCA）",
+    "owner": "科威特公共工程部",
+    "scope_grade": "monitor：BHS 已由 BEUMER 供货，关注调试、验收与后续维保招标",
+    "access_note": "媒体二手来源；DGCA 与公共工程部公告页受限（403/验证码）",
+    "follow_up_action": "核实 T2 实际完工与移交时间；跟进 T1 修复是否触发行李与安检设备补充采购",
+    "evidence_urls": [
+      "https://www.ibtimes.com.au/kuwait-airport-reopens-phased-plan-1869185",
+      "https://www.beumergroup.com/press/beumer-groups-tote-based-baggage-handling-solution-the-preferred-choice-for-kuwait-citys-iconic-terminal-2-international-airport-project/"
+    ],
+    "cross_border": false
+   }
+  }
+ ]
+}

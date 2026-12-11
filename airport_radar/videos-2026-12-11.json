@@ -16,7 +16,24 @@
   "site:linkedin.com 阿曼 airport security screening project",
   "site:youtube.com Leidos airport security screening"
  ],
- "fetched": 0,
- "new": 0,
- "items": []
+ "fetched": 7,
+ "new": 11,
+ "items": [
+  {
+   "video_url": "https://www.youtube.com/watch?v=M6lGrck4Z5s",
+   "title": "Airport systems shake-up as security screening becomes more uniform | The Morning Show",
+   "publisher": "The Morning Show",
+   "published_at": "2025-12-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/M6lGrck4Z5s/hqdefault.jpg",
+   "note": "YouTube 搜索「约旦 airport passenger screening upgrade video」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=M6lGrck4Z5s"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  }
+ ]
 }
