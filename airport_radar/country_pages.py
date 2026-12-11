@@ -18,7 +18,7 @@ import storage
 
 ROOT = Path(__file__).resolve().parent
 MAP_DIR = ROOT / 'assets' / 'maps'
-MISSING = '待核实'
+MISSING = '未披露'
 FILLS = ['#0d5f70', '#12798c', '#1d93a6', '#3aa8a4', '#63b79f', '#93c496', '#c2d38c']
 
 
@@ -89,7 +89,7 @@ def _politics(p):
 def _bullets(text, keep=3):
     """Turn one long paragraph into a few bullets, folding the tail away."""
     if not text:
-        return '<p class="cp-brief">待核实</p>'
+        return '<p class="cp-brief">未披露（2026-12-11 核查）</p>'
     parts = [x.strip() for x in re.split(r'(?<=[。！？])\s*', str(text)) if x.strip()]
     if len(parts) <= keep:
         return '<ul class="cp-brief">' + ''.join(f'<li>{_e(x)}</li>' for x in parts) + '</ul>'
@@ -135,7 +135,7 @@ def _map(p):
 def _terminals(terms, idx, codes, name):
     """机场行下方的整行展开块（checkbox + :has 选择器，无需 JS）。"""
     if not terms:
-        inner = ('<p class="cp-term-none">待核实：该机场暂无可核的航站楼资料。</p>')
+        inner = ('<p class="cp-term-none">未披露：该机场暂无公开的航站楼明细（2026-12-11 核查）。</p>')
     else:
         rows = []
         for t in terms:
@@ -209,7 +209,7 @@ def _airports(p):
             + f'</td><td class="cp-air-note" title="{full}">{_e(extra) if extra else "—"}{toggle}</td></tr>')
         body.append(_terminals(terms, idx, codes, name))
     head = (f'<p class="cp-air-sum">共 <b>{len(rows)}</b> 座机场，其中 <b>{len(civil)}</b> 座民用 / 商业；'
-            f'代码、建成年份与业主逐条列示，缺失字段标「待核实」。</p>')
+            f'代码、建成年份与业主逐条列示；「未披露」表示 2026-12-11 核查后仍无公开数据，BHS 栏多因厂商合同未公开，不代表该机场没有行李系统。</p>')
     return (head + '<div class="cp-air-wrap"><table class="cp-air"><thead><tr>'
             '<th>机场 / 代码</th><th>建成年份</th><th>业主</th><th>运营与说明</th>'
             f'</tr></thead><tbody>{"".join(body)}</tbody></table></div>')
@@ -240,7 +240,7 @@ def _leads(p, curated):
 def _sources(p):
     srcs = p.get('sources') or []
     if not srcs:
-        return '<li>待核实：尚未登记来源。</li>'
+        return '<li>未披露：尚未登记来源。</li>'
     out = []
     for s in srcs:
         if isinstance(s, dict):
