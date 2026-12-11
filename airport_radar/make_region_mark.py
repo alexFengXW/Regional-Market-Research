@@ -129,14 +129,13 @@ def mark(paths):
 
 
 def hero_art(paths):
-    inner = composition(paths, line_art=True)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="780" height="370" viewBox="0 0 780 370"><defs>
-<linearGradient id="wave" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#DCC79E" stop-opacity=".55"/><stop offset="1" stop-color="{CLAY}" stop-opacity=".22"/></linearGradient>
+<linearGradient id="wave" x1="0" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#DCC79E" stop-opacity=".55"/><stop offset=".45" stop-color="#C1703A" stop-opacity=".26"/><stop offset=".72" stop-color="#C1703A" stop-opacity="0"/><stop offset="1" stop-color="#C1703A" stop-opacity="0"/></linearGradient>
+<linearGradient id="wave2" x1="0" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="{LIME}" stop-opacity=".45"/><stop offset=".45" stop-color="{LIME}" stop-opacity=".2"/><stop offset=".72" stop-color="{LIME}" stop-opacity="0"/><stop offset="1" stop-color="{LIME}" stop-opacity="0"/></linearGradient>
 </defs>
-<path d="M-20 300 C170 130 300 410 508 206 S725 84 830 72" fill="none" stroke="url(#wave)" stroke-width="40" stroke-linecap="round"/>
-<path d="M-20 326 C160 162 310 436 522 242 S745 112 830 102" fill="none" stroke="{LIME}" stroke-opacity=".42" stroke-width="8" stroke-linecap="round"/>
+<path d="M-20 292 C140 150 260 380 520 226" fill="none" stroke="url(#wave)" stroke-width="42" stroke-linecap="round"/>
+<path d="M-20 322 C130 190 270 410 520 264" fill="none" stroke="url(#wave2)" stroke-width="8" stroke-linecap="round"/>
 </svg>'''
-
 
 def render_png(size=1024):
     """把徽标 SVG 渲染成透明底 PNG（需要 playwright + 本机 Chrome）。"""

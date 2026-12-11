@@ -82,6 +82,14 @@ function renderVideo(){
  $('video-cards').innerHTML=items('video').filter(x=>x.track==='passenger').sort((a,b)=>(b.first_seen||'').localeCompare(a.first_seen||'')||(b.published_at||'').localeCompare(a.published_at||'')).map(x=>{const d=x.details;const preview=d.thumbnail_url?`<img loading="lazy" src="${esc(d.thumbnail_url)}" alt="${esc(x.title)} 视频缩略图" onerror="this.style.display='none'">`:`<span class="poster">${esc(d.relevance_type||'公开视频')}<br>${esc(x.country)}</span>`;const evidence=d.project_url||d.evidence_urls?.[0]||x.source_url;return `<article class="video-card"><a class="frame" href="${esc(d.video_url||x.source_url)}" target="_blank" rel="noopener noreferrer">${preview}<span class="play" aria-hidden="true">▶</span></a><div class="info"><span class="eyetag">${esc(d.relevance_type||STAGE[x.status]||x.status)} · ${esc(x.country)}</span><h3>${esc(x.title)}</h3><p>${esc(d.publisher||'公开视频')} · 原站 ${esc(date(x.published_at))}</p><p>${esc(d.note)}</p><div class="video-links">${link(evidence,'项目/原始出处')} ${link(x.source_url,'视频页面')}</div></div></article>`}).join('');
 }
 
+// 同一个设备在多语种里写法不同：中文检索要能命中英文/阿语/法语等原文
+const SEARCH_ALIASES=[
+ {keys:['自动回框','回框','回筐','托盘回收','ars'],terms:['tray return','return system','tray handling','صواني','tepsi','δίσκ','retour des bacs','سینی']},
+ {keys:['回框系统'],terms:['automated return system']}
+];
+function hitTerm(text,word){const t=(text||'').toLowerCase(),w=(word||'').toLowerCase();
+ if(!w)return true;if(t.includes(w))return true;
+ return SEARCH_ALIASES.some(g=>g.keys.some(k=>w.includes(k))&&g.terms.some(x=>t.includes(x.toLowerCase())))}
 const PART_ALIASES={'值机托运/自助托运':['值机','自助托运','check-in','bag drop','柜台','值机岛'],'行李输送':['输送','conveyor','diverter','辊道','皮带','输送线'],'分拣/转运':['分拣','转运','sort','ICS','CrisBag','tilt-tray','cross-belt','make-up','早到','EBS'],'到达提取':['到达','提取','reclaim','claim','carousel','转盘'],'安检/HBS/EDS':['HBS','EDS','CBIS','托运安检','hold baggage'],'BRS/追踪':['BRS','追踪','Bag Manager'],'控制/集成':['控制','软件','SCADA','HLC'],'维保/升级':['维保','运维','维护','升级','O&M','maintenance'],'随身行李 CT':['手提行李','CTiX','随身行李'],'安检机采购':['手提行李X光','安检机','CBS']};
 function trackStatus(x){return (x.details&&x.details.status)||x.status||''}
 function archiveItem(key,btn){
@@ -221,7 +229,7 @@ function matches(item,keys){const term=$('search').value.trim().toLowerCase(),co
  const aliases={'值机托运/自助托运':['值机','自助托运','check-in'],'行李输送':['输送','conveyor'],'分拣/转运':['分拣','转运','sort','ICS','CrisBag'],'到达提取':['到达','提取','reclaim','carousel'],'安检/HBS/EDS':['HBS','EDS','托运安检'],'BRS/追踪':['BRS','追踪','Bag Manager'],'控制/集成':['控制','软件','SCADA','HLC'],'维保/升级':['维保','运维','维护','升级','O&M'],'随身行李 CT':['手提行李','CTiX','随身行李'],'安检机采购':['手提行李X光','安检机','CBS']};
  const parts=[item.subtype||'',...(item.parts||[])].join(' ').replace(/\s+/g,'').toLowerCase();
  if(subtype&&![subtype,...(aliases[subtype]||[])].some(p=>parts.includes(p.replace(/\s+/g,'').toLowerCase())))return false;
- return !term||term.split(/\s+/).every(word=>keys.filter(Boolean).join(' ').toLowerCase().includes(word));
+ return !term||term.split(/\s+/).every(word=>hitTerm(keys.filter(Boolean).join(' '),word));
 }
 function countryIso(name){const c=(data.countries||[]).find(v=>v.name_zh===name);return c?c.iso:''}
 function flagThumb(name){const iso=countryIso(name);if(!iso)return '';return `<div class="card-thumb flagfull"><img loading="lazy" src="thumbs/flags/${esc(iso)}.png" alt="${esc(name)}国旗"></div>`}

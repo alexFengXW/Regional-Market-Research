@@ -42,11 +42,30 @@ def plan(day=None):
     for v in vendors[:2]:
         queries.append(SOURCES['query_templates'][4].replace('{country}', countries[0]))
         queries.append(SOURCES['query_templates'][5].replace('{vendor}', v['name']))
+    # 自动回框（ARS）每条视频都单独检索一次：英文固定 + 其他语种按日轮换，
+    # 避免阿拉伯语/法语/土耳其语/希腊语/库尔德语内容被英语词压掉。
+    ars = SOURCES.get('ars_query_templates') or []
+    en = SOURCES.get('countries_en') or {}
+    i18n = SOURCES.get('countries_i18n') or {}
+    if ars:
+        # 检索词里用该国语言国名（回退英文），中文国名在 YouTube 上几乎召回不到原文视频
+        t = 1 + n % (len(ars) - 1)
+        lang = ('ar', 'fr', 'tr', 'el', 'ku')[t - 1] if t - 1 < 5 else 'en'
+        pick = i18n.get(lang, {})
+        queries.append(ars[0].replace('{country}', en.get(countries[0], countries[0])))
+        queries.append(ars[t].replace('{country}',
+                                      pick.get(countries[1], en.get(countries[1], countries[1]))))
+    seen, uniq = set(), []
+    for q in queries:
+        if q not in seen:
+            seen.add(q)
+            uniq.append(q)
+    queries = uniq
     out = {'date': day.isoformat(), 'daily_min': DAILY_MIN,
            'vendors': [{'name': v['name'], 'site': v['site'], 'youtube': v['youtube'], 'focus': v['focus']}
                        for v in vendors],
            'countries': countries,
-           'queries': queries[:14],
+           'queries': queries[:16],
            'accept_domains': SOURCES['accept_domains'],
            'rule': SOURCES['relevance_rule']}
     return out
@@ -55,7 +74,11 @@ def plan(day=None):
 SCREEN_HIT = ('security screening', 'passenger screening', 'screening', 'ct scanner',
               'x-ray', 'xray', 'hold baggage', 'checkpoint', 'body scanner',
               'walk-through', 'walk through metal', 'trace detector', '安检', '旅检',
-              'الماسح', 'screening lane', 'security lane', 'ctix', 'hi-scan')
+              'الماسح', 'screening lane', 'security lane', 'ctix', 'hi-scan',
+              # 自动回框 / 托盘回收（ARS）：旅检通道内的空托盘回流
+              'tray return', 'return system', 'tray handling', 'automatic tray',
+              '自动回框', '回框', '回筐', '托盘回收', 'صواني', 'tepsi', 'δίσκ',
+              'retour des bacs', 'سینی')
 EXPLAINER = ('why ', 'how to ', 'how it works', 'how does', 'how airport', 'how security',
              'what is ', 'explained', 'top 10', 'top 5', 'review of ', ' vs ', 'tutorial',
              'course ', 'webinar', 'podcast', 'reaction to', 'in plain english', 'the truth about',
@@ -460,12 +483,27 @@ EXPLAINER = ('how does', 'how do ', 'what is', 'explained', 'explainer', 'animat
 NEWS = ('open', 'opens', 'opened', 'install', 'installs', 'installed', 'launch', 'launches',
         'award', 'awarded', 'deploy', 'deploys', 'deliver', 'delivers', 'commission',
         'commissioned', 'upgrade', 'upgrades', 'expand', 'expansion', 'unveil', 'handover',
-        'contract', 'signs', 'signed', 'test', 'tests', 'trial', 'trials', 'begin', 'begins')
+        'contract', 'signs', 'signed', 'test', 'tests', 'trial', 'trials', 'begin', 'begins',
+        'new ', 'افتتاح', 'تشغيل', 'تركيب', 'توسعة', 'تطوير', 'جديد',
+        'mise en service', 'installation', 'nouveau', 'kuruldu', 'devreye', 'açıldı', 'yeni',
+        'εγκατάσταση', 'νέο', 'کردنەوە', 'دامەزراندن')
 PLACE = ('airport', 'terminal', 'airside', 'landside', 'concourse', 'check-in hall',
-         'baggage hall', ' departure', 'arrival')
+         'baggage hall', ' departure', 'arrival',
+         # 多语种：阿拉伯语 / 法语 / 土耳其语 / 希腊语 / 库尔德语
+         'مطار', 'صالة', 'aéroport', 'havaliman', 'terminal', 'αεροδρόμιο', 'فڕۆکەخانە')
 EQUIP = ('baggage', 'bag ', 'bags', 'screening', 'scanner', 'scan lane', 'x-ray', 'xray',
          'ct ', 'ct)', 'computed tomography', 'security lane', 'checkpoint', 'conveyor',
-         'bhs', 'hold baggage', 'explosive', 'eds', 'edds', 'tray', 'reject', 'sortation')
+         'bhs', 'hold baggage', 'explosive', 'eds', 'edds', 'tray', 'reject', 'sortation',
+         # 回框/旅检设备的多语种写法
+         'صواني', 'ماسح', 'أشعة', 'فحص', 'bac', 'bacs', 'tapis', 'tepsi', 'tarayıcı',
+         'δίσκ', 'έλεγχος', 'ακτίνες', 'سینی', 'پشکنین')
+
+# 自动回框（ARS）单独判定：只要画面说的是机场里的托盘回流设备，即使标题没有
+# 「安装/启用」这类动作词也算线索，否则阿语/土语标题会被英文规则误杀。
+ARS_HIT = ('tray return', 'return system', 'tray handling', 'automatic tray',
+           '自动回框', '回框', '回筐', '托盘回收',
+           'إعادة الصواني', 'إرجاع الصواني', 'tepsi iade', 'tepsi geri',
+           'retour des bacs', 'επιστροφή δίσκων', 'گەڕاندنەوەی سینی')
 
 
 def has_project_signal(title):
@@ -478,6 +516,8 @@ def has_project_signal(title):
     place = any(w in text for w in PLACE)
     equip = any(w in text for w in EQUIP)
     news = any(w in text for w in NEWS)
+    if place and any(w in text for w in ARS_HIT):
+        return True
     if any(w in text for w in EXPLAINER) and not news:
         return False
     return equip or (place and news)

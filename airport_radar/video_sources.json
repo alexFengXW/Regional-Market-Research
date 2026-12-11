@@ -1,31 +1,220 @@
 {
-  "note": "旅检（旅客安检）视频线索的来源池。每日轮换取用，避免每天搜同一批关键词。",
-  "vendors": [
-    {"name": "Smiths Detection", "site": "https://www.smithsdetection.com/", "youtube": "https://www.youtube.com/@SmithsDetection", "focus": "CT X-ray / HI-SCAN / 安检通道"},
-    {"name": "Rapiscan Systems", "site": "https://www.rapiscansystems.com/", "youtube": "https://www.youtube.com/@RapiscanSystems", "focus": "CTiX / 随身行李 CT / 安检门"},
-    {"name": "Leidos", "site": "https://www.leidos.com/", "youtube": "https://www.youtube.com/@LeidosInc", "focus": "CT 安检 / 机场安检集成"},
-    {"name": "Analogic (Altus)", "site": "https://www.analogic.com/", "youtube": "https://www.youtube.com/@AnalogicCorporation", "focus": "ConneCT / 随身行李 CT"},
-    {"name": "Nuctech 同方威视", "site": "https://www.nuctech.com/", "youtube": "https://www.youtube.com/@NuctechCompany", "focus": "安检机 / CT / 旅检通道"},
-    {"name": "CEIA", "site": "https://www.ceia.net/", "youtube": "https://www.youtube.com/@CEIASpA", "focus": "安检门 / 手持金属探测"},
-    {"name": "ADANI Systems", "site": "https://adani.com/", "youtube": "https://www.youtube.com/@adanisystems", "focus": "人体扫描 / 行李扫描"},
-    {"name": "LINEV Systems", "site": "https://linevsystems.com/", "youtube": "https://www.youtube.com/@linevsystems", "focus": "CT / 货物与行李安检"},
-    {"name": "VOTI Detection", "site": "https://www.votidetection.com/", "youtube": "https://www.youtube.com/@VOTIDetection", "focus": "3D 透视 X 光"},
-    {"name": "Gilardoni", "site": "https://www.gilardoni.it/", "youtube": "https://www.youtube.com/@gilardoni", "focus": "X 光安检系统"}
+ "note": "旅检（旅客安检）视频线索的来源池。每日轮换取用，避免每天搜同一批关键词。",
+ "vendors": [
+  {
+   "name": "Smiths Detection",
+   "site": "https://www.smithsdetection.com/",
+   "youtube": "https://www.youtube.com/@SmithsDetection",
+   "focus": "CT X-ray / HI-SCAN / 安检通道"
+  },
+  {
+   "name": "Rapiscan Systems",
+   "site": "https://www.rapiscansystems.com/",
+   "youtube": "https://www.youtube.com/@RapiscanSystems",
+   "focus": "CTiX / 随身行李 CT / 安检门"
+  },
+  {
+   "name": "Leidos",
+   "site": "https://www.leidos.com/",
+   "youtube": "https://www.youtube.com/@LeidosInc",
+   "focus": "CT 安检 / 机场安检集成"
+  },
+  {
+   "name": "Analogic (Altus)",
+   "site": "https://www.analogic.com/",
+   "youtube": "https://www.youtube.com/@AnalogicCorporation",
+   "focus": "ConneCT / 随身行李 CT"
+  },
+  {
+   "name": "Nuctech 同方威视",
+   "site": "https://www.nuctech.com/",
+   "youtube": "https://www.youtube.com/@NuctechCompany",
+   "focus": "安检机 / CT / 旅检通道"
+  },
+  {
+   "name": "CEIA",
+   "site": "https://www.ceia.net/",
+   "youtube": "https://www.youtube.com/@CEIASpA",
+   "focus": "安检门 / 手持金属探测"
+  },
+  {
+   "name": "ADANI Systems",
+   "site": "https://adani.com/",
+   "youtube": "https://www.youtube.com/@adanisystems",
+   "focus": "人体扫描 / 行李扫描"
+  },
+  {
+   "name": "LINEV Systems",
+   "site": "https://linevsystems.com/",
+   "youtube": "https://www.youtube.com/@linevsystems",
+   "focus": "CT / 货物与行李安检"
+  },
+  {
+   "name": "VOTI Detection",
+   "site": "https://www.votidetection.com/",
+   "youtube": "https://www.youtube.com/@VOTIDetection",
+   "focus": "3D 透视 X 光"
+  },
+  {
+   "name": "Gilardoni",
+   "site": "https://www.gilardoni.it/",
+   "youtube": "https://www.youtube.com/@gilardoni",
+   "focus": "X 光安检系统"
+  }
+ ],
+ "operators": [
+  {
+   "name": "迪拜机场 DXB",
+   "youtube": "https://www.youtube.com/@DubaiAirports",
+   "focus": "航站楼安检流程与设备展示"
+  },
+  {
+   "name": "卡塔尔航空/哈马德机场",
+   "youtube": "https://www.youtube.com/@hamadintlairport",
+   "focus": "安检区改造与新设备"
+  },
+  {
+   "name": "沙特 GACA / 利雅得机场",
+   "youtube": "https://www.youtube.com/@riyadhairports",
+   "focus": "新航站楼安检"
+  }
+ ],
+ "query_templates": [
+  "{country} airport security screening CT scanner 2026",
+  "{country} airport passenger screening upgrade video",
+  "{country} مطار فحص المسافرين",
+  "airport carry-on CT security lane installation 2026",
+  "site:linkedin.com {country} airport security screening project",
+  "site:youtube.com {vendor} airport security screening"
+ ],
+ "countries": [
+  "沙特阿拉伯",
+  "阿联酋",
+  "卡塔尔",
+  "科威特",
+  "巴林",
+  "阿曼",
+  "伊拉克",
+  "约旦",
+  "黎巴嫩",
+  "叙利亚",
+  "也门",
+  "塞浦路斯"
+ ],
+ "accept_domains": [
+  "youtube.com",
+  "youtu.be",
+  "linkedin.com",
+  "vimeo.com"
+ ],
+ "relevance_rule": "视频必须能看出是机场旅检场景（安检通道、随身行李 CT/X 光、安检门、人体扫描、安检区改造）；纯公司宣传片、纯产品渲染动画、与机场无关的安防视频不收；自动回框/托盘回收（Automated Return System, ARS）属旅检通道设备，画面能看出是安检通道内的空托盘回流即可收。",
+ "ars_query_templates": [
+  "{country} airport automated tray return system",
+  "{country} مطار نظام إعادة الصواني الآلي",
+  "{country} aéroport système de retour automatique des bacs",
+  "{country} havalimanı otomatik tepsi iade sistemi",
+  "{country} αεροδρόμιο αυτόματο σύστημα επιστροφής δίσκων",
+  "{country} فڕۆکەخانە سیستەمی گەڕاندنەوەی سینی"
+ ],
+ "ars_terms": {
+  "en": [
+   "automated return system",
+   "tray return system",
+   "automated tray return",
+   "empty tray return",
+   "tray handling system"
   ],
-  "operators": [
-    {"name": "迪拜机场 DXB", "youtube": "https://www.youtube.com/@DubaiAirports", "focus": "航站楼安检流程与设备展示"},
-    {"name": "卡塔尔航空/哈马德机场", "youtube": "https://www.youtube.com/@hamadintlairport", "focus": "安检区改造与新设备"},
-    {"name": "沙特 GACA / 利雅得机场", "youtube": "https://www.youtube.com/@riyadhairports", "focus": "新航站楼安检"}
+  "ar": [
+   "نظام إعادة الصواني الآلي",
+   "إعادة الصواني",
+   "نظام إرجاع الصواني"
   ],
-  "query_templates": [
-    "{country} airport security screening CT scanner 2026",
-    "{country} airport passenger screening upgrade video",
-    "{country} مطار فحص المسافرين",
-    "airport carry-on CT security lane installation 2026",
-    "site:linkedin.com {country} airport security screening project",
-    "site:youtube.com {vendor} airport security screening"
+  "fr": [
+   "système de retour automatique des bacs",
+   "retour des bacs"
   ],
-  "countries": ["沙特阿拉伯", "阿联酋", "卡塔尔", "科威特", "巴林", "阿曼", "伊拉克", "约旦", "黎巴嫩", "叙利亚", "也门", "塞浦路斯"],
-  "accept_domains": ["youtube.com", "youtu.be", "linkedin.com", "vimeo.com"],
-  "relevance_rule": "视频必须能看出是机场旅检场景（安检通道、随身行李 CT/X 光、安检门、人体扫描、安检区改造）；纯公司宣传片、纯产品渲染动画、与机场无关的安防视频不收。"
+  "tr": [
+   "otomatik tepsi iade sistemi",
+   "tepsi geri dönüş sistemi"
+  ],
+  "el": [
+   "αυτόματο σύστημα επιστροφής δίσκων",
+   "επιστροφή δίσκων"
+  ],
+  "ku": [
+   "سیستەمی گەڕاندنەوەی سینی"
+  ]
+ },
+ "countries_en": {
+  "沙特阿拉伯": "Saudi Arabia",
+  "阿联酋": "UAE",
+  "卡塔尔": "Qatar",
+  "科威特": "Kuwait",
+  "巴林": "Bahrain",
+  "阿曼": "Oman",
+  "伊拉克": "Iraq",
+  "约旦": "Jordan",
+  "黎巴嫩": "Lebanon",
+  "叙利亚": "Syria",
+  "也门": "Yemen",
+  "塞浦路斯": "Cyprus"
+ },
+ "countries_i18n": {
+  "ar": {
+   "沙特阿拉伯": "السعودية",
+   "阿联酋": "الإمارات",
+   "卡塔尔": "قطر",
+   "科威特": "الكويت",
+   "巴林": "البحرين",
+   "阿曼": "عُمان",
+   "伊拉克": "العراق",
+   "约旦": "الأردن",
+   "黎巴嫩": "لبنان",
+   "叙利亚": "سوريا",
+   "也门": "اليمن",
+   "塞浦路斯": "قبرص"
+  },
+  "fr": {
+   "沙特阿拉伯": "Arabie saoudite",
+   "阿联酋": "Émirats arabes unis",
+   "卡塔尔": "Qatar",
+   "科威特": "Koweït",
+   "巴林": "Bahreïn",
+   "阿曼": "Oman",
+   "伊拉克": "Irak",
+   "约旦": "Jordanie",
+   "黎巴嫩": "Liban",
+   "叙利亚": "Syrie",
+   "也门": "Yémen",
+   "塞浦路斯": "Chypre"
+  },
+  "tr": {
+   "沙特阿拉伯": "Suudi Arabistan",
+   "阿联酋": "BAE",
+   "卡塔尔": "Katar",
+   "科威特": "Kuveyt",
+   "巴林": "Bahreyn",
+   "阿曼": "Umman",
+   "伊拉克": "Irak",
+   "约旦": "Ürdün",
+   "黎巴嫩": "Lübnan",
+   "叙利亚": "Suriye",
+   "也门": "Yemen",
+   "塞浦路斯": "Kıbrıs"
+  },
+  "el": {
+   "沙特阿拉伯": "Σαουδική Αραβία",
+   "阿联酋": "ΗΑΕ",
+   "卡塔尔": "Κατάρ",
+   "科威特": "Κουβέιτ",
+   "巴林": "Μπαχρέιν",
+   "阿曼": "Ομάν",
+   "伊拉克": "Ιράκ",
+   "约旦": "Ιορδανία",
+   "黎巴嫩": "Λίβανος",
+   "叙利亚": "Συρία",
+   "也门": "Υεμένη",
+   "塞浦路斯": "Κύπρος"
+  }
+ }
 }

@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="370" viewBox="0 0 780 370"><defs>
-<linearGradient id="wave" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#DCC79E" stop-opacity=".55"/><stop offset="1" stop-color="#C1703A" stop-opacity=".22"/></linearGradient>
+<linearGradient id="wave" x1="0" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#DCC79E" stop-opacity=".55"/><stop offset=".45" stop-color="#C1703A" stop-opacity=".26"/><stop offset=".72" stop-color="#C1703A" stop-opacity="0"/><stop offset="1" stop-color="#C1703A" stop-opacity="0"/></linearGradient>
+<linearGradient id="wave2" x1="0" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#DCE01F" stop-opacity=".45"/><stop offset=".45" stop-color="#DCE01F" stop-opacity=".2"/><stop offset=".72" stop-color="#DCE01F" stop-opacity="0"/><stop offset="1" stop-color="#DCE01F" stop-opacity="0"/></linearGradient>
 </defs>
-<path d="M-20 300 C170 130 300 410 508 206 S725 84 830 72" fill="none" stroke="url(#wave)" stroke-width="40" stroke-linecap="round"/>
-<path d="M-20 326 C160 162 310 436 522 242 S745 112 830 102" fill="none" stroke="#DCE01F" stroke-opacity=".42" stroke-width="8" stroke-linecap="round"/>
+<path d="M-20 292 C140 150 260 380 520 226" fill="none" stroke="url(#wave)" stroke-width="42" stroke-linecap="round"/>
+<path d="M-20 322 C130 190 270 410 520 264" fill="none" stroke="url(#wave2)" stroke-width="8" stroke-linecap="round"/>
 </svg>
