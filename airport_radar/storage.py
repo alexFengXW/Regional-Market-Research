@@ -342,16 +342,18 @@ def today_feed(con, scope='home', limit=None, on_day=None):
                 continue
             add(_feed_item(x, 'news', '装机证据 · ' + pub(x), '查看装机与合同'))
 
+    # 旅检视频不进「今日更新」：视频统一在下方的「旅检 · 视频线索」区展示，
+    # 否则每天 10 条视频会把真正的线索/招标挤下首屏。
     if scope == 'leads':
-        add_leads(); add_videos()
+        add_leads()
     elif scope == 'tenders':
         add_tenders(); add_portals()
     elif scope == 'economy':
         add_news()
     elif scope == 'history':
-        add_history(); add_videos()
+        add_history()
     else:
-        add_tenders(); add_leads(); add_news(); add_portals(); add_videos()
+        add_tenders(); add_leads(); add_news(); add_portals()
     return feed[:limit] if limit else feed
 
 
