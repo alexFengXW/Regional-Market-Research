@@ -27,8 +27,9 @@ COUNTRIES = {
     'syria': 'sy', 'cyprus': 'cy',
 }
 
-KEYWORDS = ['baggage', 'luggage', 'bhs', 'conveyor', 'sorter', 'sortation', 'screening',
-            'x-ray', 'xray', 'scanner', 'carousel', 'check-in', 'check in', 'hold bag']
+from bhs_keywords import match as bhs_match
+
+KEYWORDS = None  # 词表统一在 bhs_keywords.py，见 match()
 
 
 def fetch(url, timeout=45):
@@ -68,7 +69,7 @@ def main():
             r['iso'] = COUNTRIES.get(slug, '--')
             r['slug'] = slug
             low = str(r.get('short_desc') or '').lower()
-            r['hit'] = [k for k in KEYWORDS if k in low]
+            r['hit'] = bhs_match(r.get('short_desc') or '', r.get('country') or '')
         allrows += rows
         hits = sum(1 for r in rows if r['hit'])
         summary.append((slug, total, len(rows), hits))

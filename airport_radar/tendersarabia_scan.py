@@ -30,9 +30,9 @@ COUNTRIES = {
     'syria': 'sy', 'cyprus': 'cy',
 }
 
-KEYWORDS = ['baggage', 'luggage', 'bhs', 'conveyor', 'sorter', 'sorting system',
-            'hold baggage', 'screening', 'x-ray', 'xray', 'scanner', 'carousel',
-            'check-in', 'check in', 'bag drop', 'transfer bag']
+from bhs_keywords import match as bhs_match
+
+KEYWORDS = None  # 词表统一在 bhs_keywords.py
 
 
 def fetch(url, timeout=35):
@@ -106,7 +106,7 @@ def main():
         rows = scan(slug, args.pages)
         for r in rows:
             low = r['title'].lower()
-            r['hit'] = [k for k in KEYWORDS if k in low]
+            r['hit'] = bhs_match(r.get('title') or '', r.get('ref') or '')
             r['iso'] = COUNTRIES.get(slug, '--')
         allrows += rows
         hitn = sum(1 for r in rows if r['hit'])

@@ -12,6 +12,8 @@
 
 2026-12-11 版面调整：**「今日更新」不再混入旅检视频**。此前每天 10 条视频会占满首屏，把真正的新线索、新招标挤到后面；现在 `today_feed()` 在全部分页（首页 / 线索 / 招标 / 经济 / 历史）都不再追加 `kind=video`，视频统一由页面下方的「旅检 · 视频线索」区展示，并按首次发现日倒序排列。今日更新条数随之由 76 降到 **66 条**（去掉了 10 条视频），统计口径里的视频数量不受影响。
 
+2026-12-11 招标检索口径扩到整条输送链，并把卡塔尔门户接进日更：词表统一收进 `airport_radar/bhs_keywords.py`，四个采集脚本（TendersInfo / TendersArabia / Monaqasat / macro）都从这里取，新增说法只改一处。覆盖范围按实际交付能力写：**值机台（check-in counter/desk/island）→ 值机后输送轨道 → 行李运输轨道（belt / roller / transport conveyor、diverter）→ 分拣（tilt-tray、tray sorter、cross-belt、make-up carousel）→ 早到区（early baggage storage / EBS）→ 到达提取转盘（reclaim / arrival carousel）**，外加全线控制与维保；泛词（conveyor / carousel / belt）必须同时出现机场语境才算命中，避免矿山输送带、汽车转盘这类误报。站点筛选下拉的细分别名同步补齐（值机岛、辊道、交叉带、早到、转盘等）。新脚本 `paid_tender_scan.py` 把卡塔尔 Monaqasat 与约旦 CARC 纳入日更：住宅代理 10 额度/页，Monaqasat 全量 12 页约 120/天，命中项再取详情 +10/条；本轮实跑 **206 条在售标、命中 0 条**，CARC 当前招标 0 条，估算额度 130。日更技能 §2 与专家配置（升 2.1.0）已把「本国住宅代理站」写成第四类必扫源。
+
 # Regional Market Research · 德利 BHS 资源雷达
 
 中东 12 国机场行李处理系统（BHS）与旅客安检（旅检）项目台账，覆盖叙利亚、黎巴嫩、塞浦路斯、伊拉克、约旦、科威特、沙特阿拉伯、巴林、卡塔尔、阿联酋、阿曼和也门。首页进入**线索、招标、过往项目、经济**四页；页眉采用 CIMC|pteris 标识。

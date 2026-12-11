@@ -28,18 +28,14 @@ UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36')
 KEY_FILE = os.path.expanduser('~/.wpscomate/agent/secrets/zenrows_key.txt')
 
-EN = ['baggage', 'luggage', 'bhs', 'conveyor', 'sorter', 'sortation', 'screening',
-      'x-ray', 'xray', 'scanner', 'carousel', 'check-in', 'hold bag', 'security equipment',
-      'metal detector', 'explosive', 'ct scan', 'airport', 'terminal building', 'apron',
-      'aviation', 'airline', 'civil aviation', 'airport security']
-AR = ['أمتعة', 'حقائب', 'حقيبة', 'سيور', 'ناقل', 'فرز', 'أشعة', 'سكانر', 'ماسح',
-      'مطار', 'صالة', 'أمن', 'تفتيش', 'متفجرات', 'كشف', 'الطيران', 'طيران']
+from bhs_keywords import match as bhs_match
 
 
-def fetch(url, timeout=120):
+def fetch(url, timeout=120, country='qa'):
+    """住宅代理代抓：出口必须落在目标国，普通代理/js_render 均 422。"""
     key = open(KEY_FILE).read().strip()
-    q = ('https://api.zenrows.com/v1/?apikey=%s&url=%s&premium_proxy=true&proxy_country=qa'
-         % (key, urllib.parse.quote(url, safe='')))
+    q = ('https://api.zenrows.com/v1/?apikey=%s&url=%s&premium_proxy=true&proxy_country=%s'
+         % (key, urllib.parse.quote(url, safe=''), country or 'us'))
     req = urllib.request.Request(q, headers={'User-Agent': UA})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read(4000000).decode('utf-8', 'replace')
@@ -75,8 +71,7 @@ def parse(html, page):
             if txt:
                 fields.setdefault('Close date', txt[-1])
         title = clean(a.get_text())
-        low = (title + ' ' + fields.get('Ministry', '')).lower()
-        hits = [k for k in EN if k in low] + [k for k in AR if k in (title + fields.get('Ministry', ''))]
+        hits = bhs_match(title, fields.get('Ministry', ''))
         out.append(dict(page=page, ref=clean(ref_el.get_text()) if ref_el else '', title=title,
                         ministry=fields.get('Ministry', ''),
                         sector=fields.get('Requested Sector Type', ''),

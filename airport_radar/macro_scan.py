@@ -39,8 +39,12 @@ COUNTRIES = {
 
 BHS_TERMS = ['baggage handling', 'baggage system', 'bhs', 'hbs', 'cbis', 'eds',
              'hold baggage', 'in-line baggage', 'baggage screening', 'baggage conveyor',
-             'baggage sortation', 'baggage reclaim', 'carousel', 'security scanner',
-             'security screening equipment', 'x-ray', 'ct scanner', 'explosive detection']
+             'baggage sortation', 'baggage reclaim', 'baggage carousel', 'carousel',
+             'reclaim carousel', 'make-up carousel', 'early baggage', 'ebs',
+             'tilt-tray', 'tray sorter', 'cross-belt', 'belt conveyor', 'roller conveyor',
+             'check-in counter', 'check-in conveyor', 'bag drop',
+             'security scanner', 'security screening equipment', 'x-ray', 'ct scanner',
+             'explosive detection', 'conveyor']
 PROCURE = ['tender', 'bid', 'rfp', 'rfq', 'eoi', 'prequalification', 'contract', 'award',
            'procurement', 'epc', 'expansion', 'upgrade', 'renovation', 'refurbish',
            'new terminal', 'terminal 2', 'master plan', 'consultancy']

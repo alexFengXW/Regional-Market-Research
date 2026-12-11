@@ -34,14 +34,14 @@ KNOWN_STAGES = {17:'tracking',36:'planning',53:'awarded',84:'closed',
 # These tokens expand on-screen search; presence in a generic portal alone is not
 # evidence of a BHS project. Arabic and Greek are useful for the target markets.
 SEARCH_TERMS = {
-    '值机托运/自助托运': ['值机托运','自助托运','自助行李托运','自助值机','self bag drop','self-bag drop','sbd','bag drop','check-in conveyor','check-in baggage','تسليم الأمتعة الذاتي','تسجيل الأمتعة','αυτοεξυπηρέτηση αποσκευών'],
-    '行李输送': ['行李输送','行李传送带','行李传输','baggage handling','bhs','baggage conveyor','conveyor belt','conveyor system','individual carrier system','ics','34961000','34961100','مناولة الأمتعة','سيور الأمتعة','نظام نقل الأمتعة','σύστημα διαχείρισης αποσκευών'],
-    '分拣/转运': ['行李分拣','转运行李','分拣机','行李分类','baggage sortation','sorter','transfer baggage','early baggage storage','ebs','فرز الأمتعة','فرز الحقائب','نظام الفرز الآلي','نقل الأمتعة','διαλογή αποσκευών'],
-    '到达提取': ['行李提取','行李转盘','到达行李','baggage reclaim','baggage claim','carousel','claim belt','سير استلام الأمتعة','حزام استلام الأمتعة','دوّار الأمتعة','استلام الأمتعة','παραλαβή αποσκευών'],
+    '值机托运/自助托运': ['值机托运','自助托运','自助行李托运','自助值机','值机柜台','值机岛','值机台','值机输送','self bag drop','self-bag drop','sbd','bag drop','bag drop desk','check-in conveyor','check-in baggage','check-in counter','check-in desk','check-in island','check-in kiosk','تسليم الأمتعة الذاتي','تسجيل الأمتعة','كاونتر تسجيل الوصول','أرضية تسجيل الوصول','αυτοεξυπηρέτηση αποσκευών'],
+    '行李输送': ['行李输送','行李传送带','行李传输','行李输送线','输送轨道','皮带输送机','辊道输送机','baggage handling','bhs','baggage conveyor','belt conveyor','roller conveyor','transport conveyor','transfer conveyor','inclined conveyor','diverter','conveyor belt','conveyor system','individual carrier system','ics','34961000','34961100','مناولة الأمتعة','سيور الأمتعة','نظام نقل الأمتعة','قشاط ناقل','سيور ناقلة','ناقل الأسطوانات','σύστημα διαχείρισης αποσκευών'],
+    '分拣/转运': ['行李分拣','转运行李','分拣机','行李分类','分拣转盘','托盘分拣机','交叉带分拣机','早到行李存储','早到区','出发转盘','baggage sortation','sorter','tilt-tray','tray sorter','cross-belt sorter','make-up carousel','makeup carousel','transfer baggage','early baggage storage','early baggage store','ebs','فرز الأمتعة','فرز الحقائب','نظام الفرز الآلي','نقل الأمتعة','مخزن الأمتعة المبكر','دوّار التحميل','διαλογή αποσκευών'],
+    '到达提取': ['行李提取','行李转盘','到达行李','到达转盘','提取转盘','baggage reclaim','baggage claim','reclaim carousel','arrival carousel','baggage carousel','carousel','claim belt','baggage belt','سير استلام الأمتعة','حزام استلام الأمتعة','دوّار الأمتعة','حزام الأمتعة','استلام الأمتعة','παραλαβή αποσκευών'],
     '安检/HBS/EDS': ['托运行李安检','行李安检','安检集成','hbs','hold baggage screening','eds','explosive detection system','etd','cbis','checked baggage inspection system','in-line baggage screening','baggage screening','ct screening','38581000','فحص الأمتعة','تفتيش الحقائب','فحص الأمتعة المحتجزة','فحص الأمتعة المسجلة','نظام فحص الأمتعة','έλεγχος αποσκευών'],
     'BRS/追踪': ['行李追踪','行李核对','旅客行李匹配','brs','baggage reconciliation','baggage tracking','rfid baggage','مطابقة الأمتعة','تتبع الأمتعة','ιχνηλάτηση αποσκευών'],
     '控制/集成': ['控制系统','plc','scada','行李系统集成','bhs controls','baggage system integration','system control','تكامل نظام الأمتعة','نظام التحكم بالأمتعة'],
-    '维保/升级': ['行李系统维保','行李系统升级','bhs maintenance','baggage handling maintenance','bhs upgrade','o&m baggage','retrofit baggage','صيانة نظام الأمتعة','تحديث نظام الأمتعة'],
+    '维保/升级': ['行李系统维保','行李系统升级','传送带维保','输送线维保','bhs maintenance','baggage handling maintenance','conveyor maintenance','belt maintenance','bhs upgrade','o&m baggage','retrofit baggage','صيانة نظام الأمتعة','صيانة السيور','تحديث نظام الأمتعة'],
 }
 GENERAL_BHS = ['bhs','baggage handling system','行李处理系统','行李系统','نظام مناولة الأمتعة','σύστημα διαχείρισης αποσκευών']
 EXCLUDE_TERMS = ['runway only','roadworks','highway','airfield rehabilitation','跑道修复','公路建设','纯停车场','纯商业租赁']
