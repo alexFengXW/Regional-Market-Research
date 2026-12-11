@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-11",
+ "items": [
+  {
+   "resource_id": 28,
+   "url": "https://www.joneps.gov.jo/",
+   "title": "JONEPS国家电子采购",
+   "country": "约旦",
+   "kind": "network"
+  },
+  {
+   "resource_id": 31,
+   "url": "https://carc.gov.jo/en/tenders",
+   "title": "民航监管局招标",
+   "country": "约旦",
+   "kind": "network"
+  },
+  {
+   "resource_id": 57,
+   "url": "https://monaqasat.mof.gov.qa/TendersOnlineServices/AvailableMinistriesTenders/1",
+   "title": "Monaqasat开放招标",
+   "country": "卡塔尔",
+   "kind": "network"
+  },
+  {
+   "resource_id": 117,
+   "url": "https://www.gaca.gov.sa/web/en-gb/page/tenders",
+   "title": "GACA原始招标链接",
+   "country": "沙特阿拉伯",
+   "kind": "network"
+  }
+ ]
+}

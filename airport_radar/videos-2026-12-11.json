@@ -2,22 +2,17 @@
  "date": "2026-12-11",
  "generated_at": "2026-12-11",
  "queries": [
-  "阿曼 airport security screening CT scanner 2026",
-  "阿曼 airport passenger screening upgrade video",
-  "阿曼 مطار فحص المسافرين",
-  "伊拉克 airport security screening CT scanner 2026",
-  "伊拉克 airport passenger screening upgrade video",
-  "伊拉克 مطار فحص المسافرين",
-  "约旦 airport security screening CT scanner 2026",
-  "约旦 airport passenger screening upgrade video",
-  "约旦 مطار فحص المسافرين",
-  "site:linkedin.com 阿曼 airport security screening project",
-  "site:youtube.com Rapiscan Systems airport security screening",
-  "site:linkedin.com 阿曼 airport security screening project",
-  "site:youtube.com Leidos airport security screening"
+  "airport new security checkpoint opens",
+  "airport EDS system installation",
+  "airport baggage sorter installation",
+  "airport terminal security upgrade opened",
+  "مطار أجهزة فحص الأمتعة",
+  "airport CT scanner terminal 2026",
+  "airport baggage handling upgrade project",
+  "airport security screening expansion project"
  ],
- "fetched": 7,
- "new": 11,
+ "fetched": 17,
+ "new": 28,
  "items": [
   {
    "video_url": "https://www.youtube.com/watch?v=M6lGrck4Z5s",
@@ -30,6 +25,438 @@
    "note": "YouTube 搜索「约旦 airport passenger screening upgrade video」命中；页面显示发布时间 1y ago",
    "evidence_urls": [
     "https://www.youtube.com/watch?v=M6lGrck4Z5s"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=G1UM9wJFb3Y",
+   "title": "Airport Security 2026: TSA PreCheck vs Global Entry vs CLEAR",
+   "publisher": "Leo's Travel Hacks",
+   "published_at": "2026-11-20",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/G1UM9wJFb3Y/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security screening upgrade terminal 2026」命中；页面显示发布时间 3w ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=G1UM9wJFb3Y"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=VaySccbD3TU",
+   "title": "Tri-Cities Airport to expand security checkpoint",
+   "publisher": "WJHL",
+   "published_at": "2026-11-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/VaySccbD3TU/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security checkpoint expansion 2026」命中；页面显示发布时间 1mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=VaySccbD3TU"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=Lg-qspaYI1c",
+   "title": "McGhee Tyson Airport receives $10 million grant to expand security checkpoint",
+   "publisher": "WVLT News",
+   "published_at": "2026-06-14",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/Lg-qspaYI1c/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security checkpoint expansion 2026」命中；页面显示发布时间 6mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=Lg-qspaYI1c"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=Xq2HlxNKfkk",
+   "title": "Long Lines Form at TSA Screening in Terminal C at LaGuardia Airport",
+   "publisher": "FREEDOMNEWS TV - NYC - ON EVERY SCENE",
+   "published_at": "2026-04-15",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/Xq2HlxNKfkk/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security screening upgrade terminal 2026」命中；页面显示发布时间 8mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=Xq2HlxNKfkk"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=YiFwTZKhIU0",
+   "title": "Heathrow Deploys AI-Powered 3D CT Scanners Across All Terminals | Major Airport Tech Upgrade",
+   "publisher": "Billionaire Room",
+   "published_at": "2026-02-14",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/YiFwTZKhIU0/hqdefault.jpg",
+   "note": "YouTube 搜索「airport CT scanner installation 2026」命中；页面显示发布时间 10mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=YiFwTZKhIU0"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=aMh9AE8XCoA",
+   "title": "TSA \"Upgrades\" Are Making Airport Security WORSE",
+   "publisher": "Portable Professional (Travel Tips with Megan)",
+   "published_at": "2026-02-14",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/aMh9AE8XCoA/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security screening upgrade terminal 2026」命中；页面显示发布时间 10mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=aMh9AE8XCoA"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=M6X-IhyrVQs",
+   "title": "Austin Airport finishes expansion project early, unveils new TSA checkpoint",
+   "publisher": "KXAN",
+   "published_at": "2026-02-14",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/M6X-IhyrVQs/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security checkpoint expansion 2026」命中；页面显示发布时间 10mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=M6X-IhyrVQs"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=VDhIw05T3F8",
+   "title": "7 Airport Rule Changes in 2026 That Nobody's Talking About",
+   "publisher": "Airport insider Tips",
+   "published_at": "2025-12-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/VDhIw05T3F8/hqdefault.jpg",
+   "note": "YouTube 搜索「airport CT scanner installation 2026」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=VDhIw05T3F8"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=YDjfpYLzbKo",
+   "title": "How Airport CT Scanners See Inside Your Bag in 3D",
+   "publisher": "Cutaway Logic",
+   "published_at": "2026-11-30",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/YDjfpYLzbKo/hqdefault.jpg",
+   "note": "YouTube 搜索「伊拉克 airport security screening CT scanner 2026」命中；页面显示发布时间 11d ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=YDjfpYLzbKo"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=YTalwPOCQpc",
+   "title": "How Airport Security Screening Actually Works",
+   "publisher": "Behind the System",
+   "published_at": "2026-03-16",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/YTalwPOCQpc/hqdefault.jpg",
+   "note": "YouTube 搜索「阿曼 airport passenger screening upgrade video」命中；页面显示发布时间 9mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=YTalwPOCQpc"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=OerVLWSTUxc",
+   "title": "The Future of Airport Security TSA’s 3D CT Scanners by 2025",
+   "publisher": "Henry Gamarra",
+   "published_at": "2025-12-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/OerVLWSTUxc/hqdefault.jpg",
+   "note": "YouTube 搜索「约旦 airport security screening CT scanner 2026」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=OerVLWSTUxc"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=5T6ge-g2AD0",
+   "title": "How Airport Baggage Handling Routes Bags to the Right Flight",
+   "publisher": "How Everyday Systems Work",
+   "published_at": "2026-10-12",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/5T6ge-g2AD0/hqdefault.jpg",
+   "note": "YouTube 搜索「airport baggage handling system installed 2026」命中；页面显示发布时间 2mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=5T6ge-g2AD0"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=OyqbN9X8gX8",
+   "title": "Charleston International Airport Receives New EDS System",
+   "publisher": "Charleston International Airport",
+   "published_at": "2026-06-14",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/OyqbN9X8gX8/hqdefault.jpg",
+   "note": "YouTube 搜索「airport hold baggage screening upgrade」命中；页面显示发布时间 6mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=OyqbN9X8gX8"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=z6SUop4X5b0",
+   "title": "Airport baggage screening: To be upgraded with high-capacity scanners & automation",
+   "publisher": "BERNAMA TV",
+   "published_at": "2025-12-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/z6SUop4X5b0/hqdefault.jpg",
+   "note": "YouTube 搜索「airport hold baggage screening upgrade」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=z6SUop4X5b0"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=WosG2AfWc6g",
+   "title": "Hobart Airport Upgrade - Upgrading security screening",
+   "publisher": "Hobart Airport",
+   "published_at": "2025-12-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/WosG2AfWc6g/hqdefault.jpg",
+   "note": "YouTube 搜索「airport hold baggage screening upgrade」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=WosG2AfWc6g"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=C9OhINvZcPY",
+   "title": "Why I refuse TSA full body scanners",
+   "publisher": "Nyedis",
+   "published_at": "2024-12-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/C9OhINvZcPY/hqdefault.jpg",
+   "note": "YouTube 搜索「Leidos CT checkpoint airport」命中；页面显示发布时间 2y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=C9OhINvZcPY"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=nyG8XAmtYeQ",
+   "title": "Why Airport Security Suddenly Got Better",
+   "publisher": "Real Engineering",
+   "published_at": "2024-12-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/nyG8XAmtYeQ/hqdefault.jpg",
+   "note": "YouTube 搜索「Leidos CT checkpoint airport」命中；页面显示发布时间 2y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=nyG8XAmtYeQ"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=oRlReCTzDV8",
+   "title": "Travel With Film: Are Airport Security X-Ray and CT Scanners Safe? The ULTIMATE Test!",
+   "publisher": "Lina Bessonova",
+   "published_at": "2024-12-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/oRlReCTzDV8/hqdefault.jpg",
+   "note": "YouTube 搜索「Leidos CT checkpoint airport」命中；页面显示发布时间 2y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=oRlReCTzDV8"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=I42QXuoH9LY",
+   "title": "Louisville’s airport opens new $45M TSA checkpoint with more security lanes on the way",
+   "publisher": "WDRB+WAVE",
+   "published_at": "2026-12-09",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/I42QXuoH9LY/hqdefault.jpg",
+   "note": "YouTube 搜索「airport new security checkpoint opens」命中；页面显示发布时间 2d ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=I42QXuoH9LY"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=qWmZwFi1U58",
+   "title": "Airport Security Screening Simulation Presentation",
+   "publisher": "Nadine Bou Talih",
+   "published_at": "2026-11-30",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/qWmZwFi1U58/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security screening expansion project」命中；页面显示发布时间 11d ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=qWmZwFi1U58"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=YI8WreGk1-Q",
+   "title": "Changes coming to Logan Airport as TSA works to make screenings faster",
+   "publisher": "CBS Boston",
+   "published_at": "2026-09-12",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/YI8WreGk1-Q/hqdefault.jpg",
+   "note": "YouTube 搜索「airport terminal security upgrade opened」命中；页面显示发布时间 3mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=YI8WreGk1-Q"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=tCy_k-N-wnY",
+   "title": "New TSA checkpoint to debut at Austin's airport ahead of official opening",
+   "publisher": "KVUE",
+   "published_at": "2026-02-14",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/tCy_k-N-wnY/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security screening expansion project」命中；页面显示发布时间 10mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=tCy_k-N-wnY"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=CT9ldfsyHCw",
+   "title": "New security checkpoint opens at Denver International Airport",
+   "publisher": "CC",
+   "published_at": "2025-12-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/CT9ldfsyHCw/hqdefault.jpg",
+   "note": "YouTube 搜索「airport new security checkpoint opens」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=CT9ldfsyHCw"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=YYnlV_Rp-j0",
+   "title": "Denver International Airport's East Security Checkpoint opens ahead of schedule, under budget",
+   "publisher": "Denver7",
+   "published_at": "2025-12-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/YYnlV_Rp-j0/hqdefault.jpg",
+   "note": "YouTube 搜索「airport new security checkpoint opens」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=YYnlV_Rp-j0"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=D4YQ6aJGUi0",
+   "title": "New security checkpoint set to open this week for travelers at Denver International Airport",
+   "publisher": "CBS Colorado",
+   "published_at": "2024-12-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/D4YQ6aJGUi0/hqdefault.jpg",
+   "note": "YouTube 搜索「airport new security checkpoint opens」命中；页面显示发布时间 2y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=D4YQ6aJGUi0"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=nRLK6XOG0t4",
+   "title": "TSA rolls out automated airport security checkpoint",
+   "publisher": "NBC News",
+   "published_at": "2024-12-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/nRLK6XOG0t4/hqdefault.jpg",
+   "note": "YouTube 搜索「airport new security checkpoint opens」命中；页面显示发布时间 2y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=nRLK6XOG0t4"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=81V7pR38gGU",
+   "title": "Austin-Bergstrom International Airport works to expand TSA checkpoint 3",
+   "publisher": "KVUE",
+   "published_at": "2024-12-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/81V7pR38gGU/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security screening expansion project」命中；页面显示发布时间 2y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=81V7pR38gGU"
    ],
    "components": [],
    "relevance_type": "旅检视频",

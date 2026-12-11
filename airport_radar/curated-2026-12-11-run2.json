@@ -1,0 +1,48 @@
+{
+ "items": [
+  {
+   "kind": "lead_opportunity",
+   "track": "bhs",
+   "country": "阿联酋",
+   "item_key": "ae-dwc-bhs-testing-2032-monitor",
+   "subtype": "机场扩建 / BHS 调试与测试",
+   "title": "马克图姆机场投运前至少一年系统测试，明确包含行李处理系统；BHS 与 APM 关键合同仍在谈",
+   "status": "monitor",
+   "source_url": "https://www.thenationalnews.com/business/aviation/2026/11/17/al-maktoum-airport-to-undergo-a-year-of-testing-before-first-passengers-arrive/",
+   "published_at": "2026-11-17",
+   "details": {
+    "owner": "Dubai Airports（运营方）／Dubai Aviation Engineering Projects（建设方）",
+    "buyer": "Dubai Airports",
+    "note": "The National 2026-11-17 引述 Dubai Airports CEO Paul Griffiths：一期 2032 年投运前将进行至少一年系统测试，测试范围明确包含 baggage handling、值机、Wi-Fi 等；DWC 的行李处理系统与自动旅客捷运（APM）关键合同「仍在讨论中」。同一报道称现场逾 10 万工人、项目预算约 350 亿美元。",
+    "evidence_urls": [
+     "https://www.thenationalnews.com/business/aviation/2026/11/17/al-maktoum-airport-to-undergo-a-year-of-testing-before-first-passengers-arrive/"
+    ],
+    "scope_grade": "monitor：BHS 合同处于谈判/授标阶段，测试与调试窗口是集成与维保切入点",
+    "follow_up_action": "盯 DAEP 授标公告与 DWC 测试时间表；记录 BHS 包件承包商标段",
+    "cross_border": false
+   }
+  },
+  {
+   "kind": "lead_opportunity",
+   "track": "bhs",
+   "country": "叙利亚",
+   "item_key": "sy-damascus-aegean-flyerbil-2026-12",
+   "subtype": "机场复航 / 系统恢复",
+   "title": "大马士革机场 12 月 2 日首开雅典与埃尔比勒直航；卡米什利拟 12 月底开放、拉塔基亚待明年",
+   "status": "monitor",
+   "source_url": "https://sana.sy/en/syria/2363731/",
+   "published_at": "2026-12-02",
+   "details": {
+    "owner": "叙利亚民航与航空运输总局（GACA Syria）",
+    "buyer": "叙利亚民航与航空运输总局",
+    "note": "SANA 2026-12-02：爱琴海航空（雅典–大马士革，每周 4 班）与 Fly Erbil（埃尔比勒–大马士革）首航落地；民航总局局长 Omar Hosari 称大马士革、阿勒颇、代尔祖尔机场持续改造，卡米什利机场预计 12 月底开放、拉塔基亚待明年公布。原文未披露行李或安检系统采购范围，故列 monitor。",
+    "evidence_urls": [
+     "https://sana.sy/en/syria/2363731/"
+    ],
+    "scope_grade": "monitor：复航带来航站楼流程与行李/安检处理量恢复，设备范围未披露",
+    "follow_up_action": "跟踪卡米什利开放时是否配套行李系统与安检设备采购；核对 UCC 牵头联合体的大马士革 T1/T2 完工节点",
+    "cross_border": false
+   }
+  }
+ ]
+}

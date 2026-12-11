@@ -1,0 +1,142 @@
+[
+ {
+  "item_key": "sa-dmm-kfia-wsp-design-bhs-2026",
+  "country": "沙特阿拉伯",
+  "title": "达曼法赫德国王国际机场扩建：WSP 获设计合同，范围明确含行李处理系统",
+  "ok": true,
+  "info": "HTTP 200 4129字"
+ },
+ {
+  "item_key": "sa-ruh-ksia-bhs-early-packages-2026",
+  "country": "沙特阿拉伯",
+  "title": "利雅得萨勒曼国王国际机场（KSIA）：行业报告称专用行李处理包列入最早采购批次",
+  "ok": true,
+  "info": "HTTP 200 67118字"
+ },
+ {
+  "item_key": "oman-mct-sll-bhs-lifecycle-2028",
+  "country": "阿曼",
+  "title": "阿曼两场 BHS 运维延长至 2028：到期前是重新招标与改造窗口",
+  "ok": true,
+  "info": "HTTP 200 12198字"
+ },
+ {
+  "item_key": "om-airports-35y-concession-2026",
+  "country": "阿曼",
+  "title": "阿曼民航局与阿曼机场公司签署 35 年特许经营：马斯喀特、萨拉拉、苏哈尔三场运维",
+  "ok": false,
+  "info": "URLError"
+ },
+ {
+  "item_key": "ae-dubai-dh16bn-bhs-upgrade-2026",
+  "country": "阿联酋",
+  "title": "迪拜机场 160 亿迪拉姆改造计划：明确含行李处理系统扩容与现代化，已授 75 ",
+  "ok": true,
+  "info": "HTTP 200 8786字"
+ },
+ {
+  "item_key": "iq-new-baghdad-airport-2026",
+  "country": "伊拉克",
+  "title": "新巴格达国际机场进入选址与土地核查阶段（规划 2000 万人次）",
+  "ok": true,
+  "info": "HTTP 200 2700字"
+ },
+ {
+  "item_key": "damascus-airport-bhs-beltcon-2026",
+  "country": "叙利亚",
+  "title": "BELTCON 展商页列大马士革机场为最新行李系统项目（范围与时间待核）",
+  "ok": true,
+  "info": "HTTP 200 11384字"
+ },
+ {
+  "item_key": "dwc-phase1-awards-2026-11",
+  "country": "阿联酋",
+  "title": "马克图姆机场一期 565 亿迪拉姆新合同授出，西航站楼包含行李主干网络",
+  "ok": true,
+  "info": "HTTP 200 8740字"
+ },
+ {
+  "item_key": "baghdad-new-airport-site-monitor-2026",
+  "country": "伊拉克",
+  "title": "新巴格达国际机场进入场址筛选收尾阶段（BHS 范围未披露）",
+  "ok": false,
+  "info": "HTTP 403 0字"
+ },
+ {
+  "item_key": "karbala-bhs-commissioning-2026",
+  "country": "伊拉克",
+  "title": "卡尔巴拉国际机场推进试运行：跟进 BHS 调试、维保与备件渠道",
+  "ok": true,
+  "info": "HTTP 200 1636字"
+ },
+ {
+  "item_key": "aleppo-airport-expansion-bhs-monitor-2026",
+  "country": "叙利亚",
+  "title": "阿勒颇机场扩建已开工：持续追踪后续航站楼系统包件",
+  "ok": true,
+  "info": "HTTP 200 5342字"
+ },
+ {
+  "item_key": "syria-qamishli-latakia-reopening-2026",
+  "country": "叙利亚",
+  "title": "叙利亚卡米什利 12 月复航、拉塔基亚 2027 复航：机场修复阶段跟踪",
+  "ok": true,
+  "info": "HTTP 200 4622字"
+ },
+ {
+  "item_key": "bia-bhs-maintenance-renewal-2026",
+  "country": "巴林",
+  "title": "巴林机场公司与 Vanderlande 续签 BHS 维护合作",
+  "ok": true,
+  "info": "HTTP 200 7162字"
+ },
+ {
+  "item_key": "hail-baggage-upgrade-scope-monitor-2026",
+  "country": "沙特阿拉伯",
+  "title": "Hail 机场扩建提到 enhanced baggage-handling fa",
+  "ok": true,
+  "info": "HTTP 200 16416字"
+ },
+ {
+  "item_key": "kfia-bhs-design-2026",
+  "country": "沙特阿拉伯",
+  "title": "达曼法赫德国王机场扩建设计纳入 BHS 与数字旅客系统",
+  "ok": true,
+  "info": "HTTP 200 10979字"
+ },
+ {
+  "item_key": "madinah-t2-bhs-awarded-2026",
+  "country": "沙特阿拉伯",
+  "title": "麦地那机场 T2 自动行李处理系统包已授予 Leonardo / MAFA / ",
+  "ok": true,
+  "info": "HTTP 200 4947字"
+ },
+ {
+  "item_key": "saudi-airports-egates-2025",
+  "country": "沙特阿拉伯",
+  "title": "沙特四座机场部署 152 台电子护照闸机",
+  "ok": false,
+  "info": "HTTP 200 0字"
+ },
+ {
+  "item_key": "qaia-baggage-claim-four-belts-2026",
+  "country": "约旦",
+  "title": "QAIA 扩建下一阶段：行李提取区新增四条转盘",
+  "ok": true,
+  "info": "HTTP 200 2379字"
+ },
+ {
+  "item_key": "auh-satellite-bhs-2026",
+  "country": "阿联酋",
+  "title": "扎耶德机场东侧卫星航站楼方案含 BHS 隧道接口",
+  "ok": true,
+  "info": "HTTP 200 17036字"
+ },
+ {
+  "item_key": "auh-smart-corridor-2026",
+  "country": "阿联酋",
+  "title": "扎耶德机场 UAE Smart Corridor 已启用：无闸口生物识别通行",
+  "ok": true,
+  "info": "HTTP 200 9281字"
+ }
+]
