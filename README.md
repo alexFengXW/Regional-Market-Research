@@ -8,6 +8,8 @@
 
 2026-12-11 日更（第二轮，11:58 起本机全量重扫，未抽样、未设时上限）：190 条 checks = 190 启用（本轮开始时口径），135 可读 / 55 受限、未尝试 0；浏览器兜底 66 条恢复 11 条，链接跟随 13 页、BHS/旅检命中 0。候选 46 条逐条比对均为库内已知源，实质指纹变化 0。人工清单重出：受限 35 站点中，付费通道覆盖 14、动态渲染 9、IP 硬拦截 5、连接失败 4、登录墙 2、死链 1，**需你手点 4 个**（JONEPS、约旦民航局 CARC、卡塔尔 Monaqasat、沙特 GACA，均为连接失败类）。线索新增 2 条并复核：马克图姆机场投运前至少一年系统测试明确含行李处理系统、BHS 与 APM 关键合同仍在谈（The National 2026-11-17）；大马士革机场 12-02 首开雅典与埃尔比勒直航、卡米什利拟 12 月底开放（SANA 2026-12-02）。今日线索合计 5 条，距 20 条缺口 15 条——检索窗口（近 30 天）内中东 12 国没有更多可回原文核实的新增机场项目事件，未用旧闻、聚合站条目或无关土建补位。旅检视频今日 10 条达标（新增 9 条：Tri-Cities、McGhee Tyson、Austin、Charleston EDS、BERNAMA、Hobart、Louisville、Logan、Denver East），讲解/吐槽类按红线剔除。国别要闻 63 条；新增来源 5 条（Arab News 旅游交通、Gulf News 航空商业、Gulf Times、Oman Observer、Aviation Report），资源库 196→201、启用 190→195；整理条目 319；开放 BHS / 旅检标 0；死链反馈 0、删除 0。
 
+2026-12-11 四个「打不开」的官方招标站定位清楚：**它们在浏览器里根本不是验证码，而是网络层直接被拦**——有头 Chrome 打开 JONEPS、约旦民航局 CARC、卡塔尔 Monaqasat、沙特 GACA 全部 `Error`，弹窗让人点没有意义。换代抓通道后结论分层：ZenRows 的普通代理与 `js_render` 都返回 422（站点封境外机房 IP），**只有 `premium_proxy` 且 `proxy_country` 落在本国才 200**。据此：①Monaqasat 用 `proxy_country=qa` 全量取到 12 页 206 条在售招标、覆盖 41 个采购单位，按行李/安检/机场关键词筛查命中 0 条；②CARC 用 `--country jo` 取到 `/en/tenders/13`，当前列表为空（即当前无在售招标），归档在 `/en/tenders/12`；③GACA 旧招标页已重定向首页，官网只剩供应商注册门户，招标统一走 Etimad，而 Etimad 有 F5 反爬、住宅代理仍 400/422；④JONEPS 即使 js_render+住宅代理也 422，属站点 WAF 拒服务，暂无可绕路径。工具侧：`paid_fetch.py` 新增 `--premium --country <cc>`（ZenRows 住宅代理落本国，10 额度/页）；新增 `monaqasat_scan.py` 专门采卡塔尔门户；`manual_auth.py` 新增 `paid_proxy` 与 `waf_blocked` 两类，这两类不再进人工按钮队列——人工队列从 4 个降到 **0 个**，不再让你点明知打不开的窗口。
+
 # Regional Market Research · 德利 BHS 资源雷达
 
 中东 12 国机场行李处理系统（BHS）与旅客安检（旅检）项目台账，覆盖叙利亚、黎巴嫩、塞浦路斯、伊拉克、约旦、科威特、沙特阿拉伯、巴林、卡塔尔、阿联酋、阿曼和也门。首页进入**线索、招标、过往项目、经济**四页；页眉采用 CIMC|pteris 标识。

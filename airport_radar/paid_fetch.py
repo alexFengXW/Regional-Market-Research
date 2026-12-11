@@ -88,7 +88,7 @@ def brightdata_request(key, zone, target, timeout=180):
         return None, '', round(time.time() - t0, 1), f'{type(e).__name__}: {e}'
 
 
-def build_url(provider, key, target, render, premium=False, ultra=False):
+def build_url(provider, key, target, render, premium=False, ultra=False, country=None):
     enc = urllib.parse.quote(target, safe='')
     if provider == 'scraperapi':
         q = f'?api_key={key}&url={enc}&country_code=us'
@@ -103,8 +103,10 @@ def build_url(provider, key, target, render, premium=False, ultra=False):
     q = f'?apikey={key}&url={enc}'
     if render:
         q += '&js_render=true&wait=3000'
-    if ultra:
-        q += '&premium_proxy=true&proxy_country=us'
+    if ultra or premium:
+        # 实测：约旦/沙特/卡塔尔政府站封境外机房 IP，普通/JS 渲染都 422，
+        # 必须开住宅代理并把出口落到本国（proxy_country=jo/sa/qa）才有内容。
+        q += '&premium_proxy=true&proxy_country=%s' % (country or 'us')
     return PROVIDERS[provider]['endpoint'] + q
 
 
@@ -125,11 +127,11 @@ def fetch(url, timeout=180):
         return None, '', round(time.time() - t0, 1), f'{type(e).__name__}: {e}'
 
 
-def credit_cost(provider, render, premium, ultra):
-    """单次请求估算额度（实测标定：ZenRows js_render=5，premium+js=25；ScraperAPI 普通=1，premium=10，ultra=25）"""
+def credit_cost(provider, render, premium, ultra, country=None):
+    """单次请求估算额度（实测标定：ZenRows js_render=5，premium=10，premium+js=25；ScraperAPI 普通=1，premium=10，ultra=25）"""
     if provider == 'zenrows':
         if ultra or premium:
-            return 25
+            return 25 if render else 10
         return 5 if render else 1
     if provider == 'scraperapi':
         if ultra:
@@ -154,6 +156,7 @@ def main():
     ap.add_argument('--zone', help='Bright Data 的 zone 名称（unlocker）')
     ap.add_argument('--premium', action='store_true', help='ScraperAPI 住宅代理（10 额度/次）')
     ap.add_argument('--ultra', action='store_true', help='ScraperAPI 高级住宅代理（更贵，兜底用）')
+    ap.add_argument('--country', help='住宅代理出口国（两位代码，如 jo/sa/qa；ZenRows 的 --premium 使用）')
     ap.add_argument('--all', action='store_true', help='抓全部 12 国列表页')
     ap.add_argument('--sectors', help='按行业抓取，逗号分隔（airport-tenders,material-handling-equipment-tenders,security-equipment-tenders,aviation-tenders）')
     ap.add_argument('--countries', help='限定国家 slug，逗号分隔；默认 12 国')
@@ -171,7 +174,7 @@ def main():
                 print('Bright Data 需要 --zone（Unlocker 区域名）')
                 return None, '', 0, 'missing zone'
             return brightdata_request(key, args.zone, target)
-        return fetch(build_url(args.provider, key, target, args.render, args.premium, args.ultra))
+        return fetch(build_url(args.provider, key, target, args.render, args.premium, args.ultra, args.country))
     if not key:
         print(f'缺少密钥：把 Key 存到 {os.path.join(SECRETS, PROVIDERS[args.provider]["key_file"])}')
         return 2
@@ -193,7 +196,7 @@ def main():
                 print(f'{slug:14s} {sec[:26]:26s} OK {len(body)}B {secs}s', flush=True)
                 time.sleep(1.2)
         total_req = len(clist) * len([x for x in args.sectors.split(',') if x.strip()])
-        unit = credit_cost(args.provider, args.render, args.premium, args.ultra)
+        unit = credit_cost(args.provider, args.render, args.premium, args.ultra, args.country)
         print(f'\n成功 {okl} 页，共发 {total_req} 次请求，预计消耗 {total_req * unit} credits（单价 {unit}）')
         return 0 if okl else 1
 
@@ -214,7 +217,7 @@ def main():
             ok += 1
             print(f'[{i:2d}/12] {slug:14s} OK {len(body)}B {secs}s -> {path}')
             time.sleep(1.5)
-        unit = credit_cost(args.provider, args.render, args.premium, args.ultra)
+        unit = credit_cost(args.provider, args.render, args.premium, args.ultra, args.country)
         print(f'\n成功 {ok}/12，共发 12 次请求，预计消耗 {12 * unit} credits（单价 {unit}）')
         print(f'输出目录 {args.outdir}')
         return 0 if ok else 1

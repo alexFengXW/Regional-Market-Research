@@ -39,6 +39,13 @@ HUMAN_KINDS = ('cloudflare', 'captcha', 'network')
 # 已被付费通道（ZenRows）日常覆盖的域名：不让它们进弹窗清单，人点也过不去（cf_chl_rc_ni 限流）
 PAID_COVERED = ('tendersontime.com',)
 
+# 只能靠「住宅代理落本国」才读得到的招标站：普通代抓（含 js_render）会被 422，人工弹窗也打不开，
+# 因此不进人工队列，改由 paid_fetch.py --premium --country <cc> 取。
+PAID_PROXY = {'monaqasat.mof.gov.qa': 'qa', 'carc.gov.jo': 'jo', 'gaca.gov.sa': 'sa'}
+
+# 住宅代理也被 WAF 直接拒（422）的站：人工点击无收益，标出来即可
+WAF_BLOCKED = ('joneps.gov.jo',)
+
 KIND_RULES = (
     ('dead', ('404', '死链', '页面不存在', '已下线')),
     ('login', ('401',)),
@@ -58,6 +65,8 @@ KIND_LABEL = {
     'dead': '死链 / 站点改版',
     'js_dynamic': '页面能开但内容是动态渲染的',
     'paid_covered': '已由付费通道覆盖（不用人工点）',
+    'paid_proxy': '需本国住宅代理才能读（付费代抓）',
+    'waf_blocked': '站点 WAF 拒服务（人工点无收益）',
     'unknown': '未分类',
 }
 
@@ -69,6 +78,8 @@ WHAT_TO_DO = {
     'dead': '不用弹窗。找新的公告路径替换，找不到就停用并记进 removed_logs。',
     'js_dynamic': '不用弹窗。找它背后的接口或子页；确要渲染就走付费通道 --render 抓一次看值不值。',
     'paid_covered': '不弹窗。该域名由 paid_fetch.py（ZenRows）每日代抓，本机出口被 CF 限流，人工点也停在「请稍候」。',
+    'paid_proxy': '不弹窗。用 paid_fetch.py --provider zenrows --premium --country <cc> 代抓；出口必须落在本国，否则 422。',
+    'waf_blocked': '不弹窗。本机浏览器打不开、住宅代理也 422，只能等站点改版，或改走聚合站发现 + 官方电话/邮件。',
     'unknown': '有头打开看一眼分类：是验证码就弹窗，是登录墙就先找账号。',
 }
 
@@ -107,6 +118,13 @@ def collect(section='tender', include_partial=True):
         if any(host == h or host.endswith('.' + h) for h in PAID_COVERED):
             kind = 'paid_covered'
             note = '由 paid_fetch.py 付费通道日常代抓；本机直连停在 CF 挑战，人工点无收益'
+        for h, cc in PAID_PROXY.items():
+            if host == h or host.endswith('.' + h):
+                kind = 'paid_proxy'
+                note = f'需 paid_fetch.py --provider zenrows --premium --country {cc} 代抓（出口须落在本国，否则 422）'
+        if any(host == h or host.endswith('.' + h) for h in WAF_BLOCKED):
+            kind = 'waf_blocked'
+            note = '站点 WAF 拒绝：本机浏览器打不开，住宅代理亦 422，人工点击无收益'
         items.append({
             'resource_id': row['id'], 'country': row['country'], 'title': row['title'],
             'url': row['url'], 'section': row['section'], 'kind': kind,
@@ -136,12 +154,12 @@ def write_outputs(items, out_dir):
     lines = [f'# 人工认证清单 {day}', '',
              f'共 {len(items)} 个受限站点，其中**人点得过去**的 {len(human)} 个，其余 {len(items) - len(human)} 个不用弹窗。', '',
              '| 类型 | 数量 | 处理方式 |', '|---|---|---|']
-    for kind in ('cloudflare', 'captcha', 'network', 'login', 'ip_block', 'js_dynamic', 'paid_covered', 'dead', 'unknown'):
+    for kind in ('cloudflare', 'captcha', 'network', 'login', 'ip_block', 'js_dynamic', 'paid_covered', 'paid_proxy', 'waf_blocked', 'dead', 'unknown'):
         if kind in groups:
             lines.append(f"| {KIND_LABEL[kind]} | {len(groups[kind])} | {WHAT_TO_DO[kind]} |")
     lines.append('')
 
-    for kind in ('cloudflare', 'captcha', 'network', 'login', 'ip_block', 'js_dynamic', 'paid_covered', 'dead', 'unknown'):
+    for kind in ('cloudflare', 'captcha', 'network', 'login', 'ip_block', 'js_dynamic', 'paid_covered', 'paid_proxy', 'waf_blocked', 'dead', 'unknown'):
         if kind not in groups:
             continue
         lines += [f'## {KIND_LABEL[kind]}（{len(groups[kind])}）', '',
