@@ -56,17 +56,17 @@ function spotCard(f){
  const plain=tender||page==='history';
  const media=plain?'':`<div class="spot-img">${img}${f.thumb_tile?'':`<span class="country-chip">${esc(f.country)}</span>`}</div>`;
  const cn=plain?`<span class="spot-cn">${esc(f.country)}</span>`:'';
+ const tkey=String(f.key||'').slice(2);
+ const isTracked=page==='tenders'&&((data.tracked)||[]).some(x=>x.item_key===tkey);
  const trackBtn=(page==='tenders'&&String(f.key||'').startsWith('c:'))
-  ?`<button class="track-btn" data-track-key="${esc(String(f.key).slice(2))}">归档到跟踪</button>`:'';
+  ?`<button class="track-btn${isTracked?' done':''}" data-track-key="${esc(tkey)}"${isTracked?' disabled':''}>${isTracked?'已归档':'归档到跟踪'}</button>`:'';
  return `<article class="spot ${esc(f.accent||'news')}${plain?' no-img':''}">${media}<div class="spot-body"><div class="spot-tags">${cn}<span class="eyetag">${esc(f.label)}</span></div><h3>${esc(f.title)}</h3><p>${esc(f.note)}</p><div class="spot-foot">${link(f.url,f.cta)}${trackBtn}${reportBtn(f.key,f.url)}</div></div></article>`;
 }
 const TODAY_KEYS=new Set((data.today_feed||[]).map(f=>f.key));
 function renderSpotlight(){
  const rawFeed=(data.feeds&&data.feeds[page])||data.today_feed||[];
  // 招标页今日区只放在招 / 新开公告；已截止与历史标在下方「具体公告」清单里按状态查看
- const trackedKeys=new Set(((data.tracked)||[]).map(x=>x.item_key));
- const feed=(page==='tenders'?rawFeed.filter(x=>x.status!=='closed'):rawFeed)
-  .filter(x=>!String(x.key||'').startsWith('c:')||!trackedKeys.has(String(x.key).slice(2)));
+ const feed=page==='tenders'?rawFeed.filter(x=>x.status!=='closed'):rawFeed;
  const SUB={home:'跨线索、招标与国别要闻',leads:'最新扩建、改造与翻新线索',tenders:'新开启的招标公告与 BHS 采购入口',economy:'区域内各国重要新闻',history:'近期装机与合同动态'};
  $('spotlight').hidden=false;
  $('spot-subtitle').textContent=feed.length?`${SUB[page]||'今日更新'} · 共 ${feed.length} 条 · 左右滑动查看更多`:'';
@@ -91,9 +91,9 @@ function archiveItem(key,btn){
   .then(rec=>{
     data.tracked=data.tracked||[];
     if(!data.tracked.some(x=>x.item_key===key))data.tracked.unshift(rec);
-    btn.textContent='已归档';btn.classList.add('done');
+    btn.textContent='已归档';btn.classList.add('done');btn.disabled=true;
     renderSpotlight();
-    $('toast').textContent='已加入「招投标跟踪」';
+    $('toast').textContent='已加入「招投标跟踪」（今日更新里保留到明天，之后只留在跟踪区）';
     setTimeout(()=>{$('toast').textContent=''},2200);
     renderTracking();
   })
