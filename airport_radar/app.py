@@ -61,8 +61,6 @@ def region_bar_html():
         cls = 'region-chip active' if chip['active'] else 'region-chip soon'
         title = '' if chip['active'] else ' title="占位：该区域尚未接入来源"'
         out.append(f'<span class="{cls}"{title}>{chip["name"]} <b>{chip["count"]}</b></span>')
-    out.insert(0, '<img class="region-emblem" src="assets/region-me.svg" alt="中东区域标志" '
-                  'title="中东 12 国 · 区域配色：海湾暮色">')
     out.append('<span class="region-note">当前只收录中东 12 国资源；其他区域为占位，'
                '按 resources.region 字段填充后自动计入</span>')
     return ''.join(out)
