@@ -84,10 +84,14 @@ def build(iso, code, feats):
             lx = off_x + (rp.x - minx) * kx * scale
             ly = off_y + (maxy - rp.y) * scale
             text = name.replace('省', '').replace('Governorate', '').replace('محافظة', '')
-            clash = any((lx - px) ** 2 + (ly - py) ** 2 < 22 ** 2 for px, py in placed)
+            # 按文本实际宽高做矩形避让：小省密集处（如阿联酋北部七酋长国）
+            # 只比中心距会重叠，宁可少标几个，名字在下方图例里都有
+            tw = sum(9.6 if ord(ch) > 127 else 5.6 for ch in text) + 6
+            th = 13.0
+            clash = any(abs(lx - px) < (tw + pw) / 2 + 2 and abs(ly - py) < th for px, py, pw in placed)
             if text and text not in used and not clash:
                 used.add(text)
-                placed.append((lx, ly))
+                placed.append((lx, ly, tw))
                 labels.append(f'<text x="{lx:.1f}" y="{ly:.1f}" font-size="9.5" fill="#ffffff" '
                               f'fill-opacity=".92" text-anchor="middle" '
                               f'style="paint-order:stroke;stroke:#0a4550;stroke-width:2.4px;'

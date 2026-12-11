@@ -185,8 +185,8 @@ def _airports(p):
         pax = a.get('pax')
         parts = [x.strip() for x in note.split('；') if x.strip()]
         short = '；'.join(parts[:2])
-        if len(short) > 96:
-            short = short[:94] + '…'
+        if len(short) > 70:
+            short = short[:68] + '…'
         extra = '；'.join(x for x in (f'客流 {pax}' if pax and pax != MISSING else '',
                                       short) if x)
         full = html.escape('；'.join(x for x in (f'客流 {pax}' if pax and pax != MISSING else '',
