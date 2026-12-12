@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "kind": "portal_update",
+      "item_key": "tot-daily-email-scope-20261212",
+      "country": "跨区域",
+      "track": "bhs",
+      "subtype": "招标渠道观察",
+      "title": "TendersOnTime 每日邮件 13 条线索均不在 12 国范围，公开站无法按编号回查",
+      "status": "noted",
+      "source_url": "https://www.tendersontime.com/",
+      "observed_at": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "details": {
+        "email_count": 13,
+        "matched_public_pages": 0,
+        "public_pages_checked": 6,
+        "note": "邮件含 13 条线索：乌干达、贝宁、肯尼亚、南非、孟加拉、法国、芬兰、英国、美国、加拿大、瑞典、北马其顿。全部不在中东 12 国范围；邮件本身注明详细信息仅订阅会员可见。用 ZenRows 打开乌干达、肯尼亚、南非、孟加拉、法国、芬兰六国 TOT 机场招标公开页，每页仅 10 条最新公告，13 个 TOT 编号命中 0。",
+        "outside_scope_examples": "英国多佛邮轮登船桥、美国登机桥、加拿大自动仓储、瑞典货运 X 光、北马其顿煤输送带均非机场 BHS/旅检。",
+        "conclusion": "不是漏搜，是渠道与区域口径不匹配：本平台只覆盖中东 12 国，且不接入 TOT 会员邮件。"
+      }
+    }
+  ]
+}
