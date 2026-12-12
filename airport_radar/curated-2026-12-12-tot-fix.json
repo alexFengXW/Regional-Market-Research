@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "kind": "portal_update",
+      "item_key": "tot-daily-email-scope-20261212",
+      "country": "跨区域",
+      "track": "bhs",
+      "subtype": "招标渠道观察",
+      "title": "TendersOnTime 邮件 13 条线索登录后可检索：11 条编号一致，2 条邮件编号有误",
+      "status": "noted",
+      "source_url": "https://www.tendersontime.com/",
+      "observed_at": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "details": {
+        "email_count": 13,
+        "retrieved": 13,
+        "exact_id_matches": 11,
+        "id_mismatches": 2,
+        "account": "Alex（已登录）",
+        "access": "详情页可读摘要、发布日期、截止日期、CPV；采购人联系方式与招标文件仍提示订阅后可见。",
+        "method": "站内搜索接口 /Ai/getfilterTender 按标题检索；直接按编号拼 /tenders-details/<id>/ 返回 404，不能作为检索入口。",
+        "id_notes": "贝宁邮件 32548352，实际 132548352；孟加拉邮件 153265909，实际 153269509。标题、国家、截止日期一致。",
+        "scope": "全部不在中东 12 国；7 条 BHS/EDS，1 条机场旅客流程，5 条非 BHS。",
+        "conclusion": "此前公开页 0 命中是检索方法问题，不是线索不存在；本平台仍未将这 13 条纳入 12 国台账。"
+      }
+    }
+  ]
+}
