@@ -1,0 +1,74 @@
+{
+ "new_resources": [
+  {
+   "country": "沙特阿拉伯",
+   "category": "项目",
+   "title": "萨勒曼国王国际机场（KSIA）官网媒体中心",
+   "url": "https://ksia.sa/en/media-center/",
+   "purpose": "跟踪 KSIA 分期、航站楼与配套招标节点",
+   "access": "公开网页",
+   "frequency": "每日",
+   "priority": "A",
+   "summary": "官网媒体中心可读：最新条目为 2026-02-10 KSIA 签署混合用途房地产开发 MoU，此前 2025-12-30 宣布第三跑道开工；首页数字口径为 2030 年 1 亿人次、57 平方公里、6 条跑道 6 座航站楼。页面未单列行李系统包件。",
+   "summary_status": "verified",
+   "evidence_url": "https://ksia.sa/en/media-center/",
+   "source_published_at": "2026-02-10"
+  },
+  {
+   "country": "阿联酋",
+   "category": "项目",
+   "title": "Dubai Press · 商业频道（含马克图姆机场合同解析）",
+   "url": "https://dubaipress.ae/business/",
+   "purpose": "跟踪马克图姆机场与迪拜基建包件的中文/英文二手解析，回查官方通稿",
+   "access": "公开网页",
+   "frequency": "每日",
+   "priority": "B",
+   "summary": "页面可读，2026-11-26 发布《Al Maktoum Airport Contracts》长文，逐条拆解 565 亿迪拉姆四个包件，并明确“早期合同含行李处理系统与 APM 合同”；同页另有 2026 年 12 月燃油、执照等本地商业条目。",
+   "summary_status": "verified",
+   "evidence_url": "https://dubaipress.ae/business/",
+   "source_published_at": "2026-11-26"
+  },
+  {
+   "country": "阿联酋",
+   "category": "招标",
+   "title": "沙迦机场管理局 · 商务与采购入口",
+   "url": "https://www.sharjahairport.ae/en/business/",
+   "purpose": "查沙迦机场扩建相关的供应商登记与采购公告",
+   "access": "公开网页（偶发 TLS 握手失败，重试可读）",
+   "frequency": "每日",
+   "priority": "B",
+   "summary": "页面可读，列出商务合作、供应商注册与广告/特许经营入口；2026-11 官方口径为 24 亿迪拉姆扩建、2027 年底容量超 2500 万人次。页面未直接列出在建包件清单。",
+   "summary_status": "verified",
+   "evidence_url": "https://www.sharjahairport.ae/en/business/",
+   "source_published_at": "2026-11-02"
+  },
+  {
+   "country": "跨区域",
+   "category": "行业",
+   "title": "Airport Technology · 新闻频道",
+   "url": "https://www.airport-technology.com/news/",
+   "purpose": "机场系统与设备项目新闻的发现入口",
+   "access": "公开网页",
+   "frequency": "每日",
+   "priority": "B",
+   "summary": "新闻列表可读，近期条目含巴拿马空管升级、先进空中交通国家战略、机场技术卓越奖等；机场行李与安检类项目需按关键词筛后再回查业主或厂商原文。",
+   "summary_status": "verified",
+   "evidence_url": "https://www.airport-technology.com/news/",
+   "source_published_at": "2026-12-11"
+  },
+  {
+   "country": "阿曼",
+   "category": "项目",
+   "title": "阿曼机场公司官网（新闻与故事）",
+   "url": "https://www.omanairports.co.om/en/",
+   "purpose": "跟踪马斯喀特、萨拉拉、苏哈尔三场运维与开发动态",
+   "access": "公开网页",
+   "frequency": "每日",
+   "priority": "B",
+   "summary": "官网可读，设有 News and Stories 栏目与航班信息；2026-10 民航局与阿曼机场公司签署三场 35 年特许经营，后续开发与设备更新信息以该站与 ONA 通稿为准。",
+   "summary_status": "verified",
+   "evidence_url": "https://www.omanairports.co.om/en/",
+   "source_published_at": "2026-10-05"
+  }
+ ]
+}

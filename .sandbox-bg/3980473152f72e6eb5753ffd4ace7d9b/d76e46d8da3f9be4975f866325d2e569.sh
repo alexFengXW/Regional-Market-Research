@@ -1,0 +1,1 @@
+cd "$HOME/.wpscomate/agent/projects/bhs-radar" && printf '\n# 本地浏览器 profile 与缓存（不属仓库内容）\n.scratch/tot-chrome-profile/\n.scratch/*chrome-profile*/\n.browsers/\n' >> .gitignore && git add -A 2>&1 | grep -v "LF will be replaced" | head -5; git status --short | wc -l

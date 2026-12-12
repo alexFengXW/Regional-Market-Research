@@ -270,7 +270,7 @@ def fetch_channel_uploads(handles, today=None, max_age_days=400, browser=None):
                     continue
                 if not any(k in low for k in SCREEN_HIT):
                     continue
-                if not has_project_signal(title + ' ' + (r.get('desc') or '')):
+                if not has_project_signal(title + ' ' + blob):
                     continue
                 if any(k in low for k in EXPLAINER):
                     continue

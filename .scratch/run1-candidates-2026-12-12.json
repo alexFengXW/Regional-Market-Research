@@ -1,0 +1,1276 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T18:58:55+08:00",
+ "scanned": 205,
+ "readable": 150,
+ "blocked": 55,
+ "candidates": [
+  {
+   "resource_id": 179,
+   "country": "叙利亚",
+   "section": "lead",
+   "title": "BELTCON提及大马士革机场近期行李系统项目（范围待核）",
+   "url": "https://aci-na.german-pavilion.com/en/sites/exhibitors/143165",
+   "http": 200,
+   "status": "readable",
+   "chars": 11384,
+   "page_title": "BELTCON GmbH &#x2F; ACI-NA 2026",
+   "fingerprint": "ae83113a26d96719f27fcc4d8aaed7ed",
+   "hits": {
+    "check-in conveyor": {
+     "n": 2,
+     "component": "值机托运/自助托运"
+    },
+    "baggage handling": {
+     "n": 10,
+     "component": "行李输送"
+    },
+    "belt conveyor": {
+     "n": 2,
+     "component": "行李输送"
+    },
+    "diverter": {
+     "n": 3,
+     "component": "行李输送"
+    },
+    "conveyor belt": {
+     "n": 1,
+     "component": "行李输送"
+    },
+    "baggage reclaim": {
+     "n": 6,
+     "component": "到达提取"
+    },
+    "reclaim carousel": {
+     "n": 5,
+     "component": "到达提取"
+    },
+    "baggage carousel": {
+     "n": 2,
+     "component": "到达提取"
+    },
+    "carousel": {
+     "n": 7,
+     "component": "到达提取"
+    },
+    "plc": {
+     "n": 1,
+     "component": "控制/集成"
+    },
+    "retrofit baggage": {
+     "n": 1,
+     "component": "维保/升级"
+    }
+   },
+   "snippets": [
+    {
+     "term": "baggage handling",
+     "text": "ystems—making us a trusted partner for airport operators, system integrators, and planners. We have delivered baggage handling projects worldwide, from a complete system at NEOM Bay Airport in under 30 days to custom solutions at Red Sea Airport, São Paulo, Hamburg, Düsseldorf, a"
+    },
+    {
+     "term": "carousel",
+     "text": "astructure. BELTCON Horizontal Arm Diverter BELTCON Check-in Conveyor BELTCON Check-in System BELTCON Baggage Carousel BELTCON Baggage Carousel Installation BELTCON Control Panels BELTCON Straight Belt Conveyor BELTCON Curve Conveyor Address BELTCON GmbH Hemsener Weg 87a 29640 Sc"
+    },
+    {
+     "term": "baggage reclaim",
+     "text": " on us not only for high-performance systems, but also for smooth operations throughout the entire lifecycle. Baggage Reclaim Carousel BELTCON baggage reclaim carousels are designed for continuous 24/7 operation in airport arrival halls. They combine robust construction, modular "
+    },
+    {
+     "term": "reclaim carousel",
+     "text": "ot only for high-performance systems, but also for smooth operations throughout the entire lifecycle. Baggage Reclaim Carousel BELTCON baggage reclaim carousels are designed for continuous 24/7 operation in airport arrival halls. They combine robust construction, modular design, "
+    }
+   ],
+   "note": "",
+   "final_url": "https://aci-na.german-pavilion.com/en/sites/exhibitors/143165",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 40 处"
+   ]
+  },
+  {
+   "resource_id": 207,
+   "country": "跨区域",
+   "section": "hidden",
+   "title": "维度网 · 海外项目快讯",
+   "url": "https://www.wedoany.com/",
+   "http": 200,
+   "status": "readable",
+   "chars": 468091,
+   "page_title": "维度网 - 全球工业工程合作平台 - “一带一路”工业工程合作平台",
+   "fingerprint": "23edf5c14823b8c59b1b4d5e3401d4d8",
+   "hits": {
+    "carousel": {
+     "n": 1,
+     "component": "到达提取"
+    },
+    "控制系统": {
+     "n": 23,
+     "component": "控制/集成"
+    },
+    "plc": {
+     "n": 5,
+     "component": "控制/集成"
+    }
+   },
+   "snippets": [
+    {
+     "term": "控制系统",
+     "text": "，并在2020年进行了更新注册，目前坐落于广东中山的正卓工厂，占地3000多平方米，主要生产具有自主知识产权的正卓品牌各类电源系列的产品，年产数百台。目前正卓系列产品有IGBT制氢电源、工业集成式锂电池系统、动态电压稳定控制系统VCS、不间断电源UPS、直流电源、静态转换开关系统STS、智能电池巡检仪及相关配电产品。2018年正卓自主研发，并生产出以解决电压暂降问题的正卓电压稳定控制系统VCS，已经在中科炼化一体化使用多台1兆瓦以上容量设备，并受到用户良好反馈，后根据用户和市场需求，与时俱进，在2019年正式推出工业型锂电池系统解决方案，至今已连续应用在"
+    },
+    {
+     "term": "plc",
+     "text": "送；线体有72个动力输出源，提供22个工位，每个工位都可实现独立启停，工人可自行操作所在工位的状态。输送动力采用变频电机，托盘为双层结构。整个线体完全实现了集成控制，所有数据都将通过各工位的信息采集装置传送至中控柜，进行PLC控制。\\u003C\\u002Fp\\u003E\\n\\u003Cp\\u003E中小型机组装配滑橇线：20KW-250KW发电设备装配区，其滑橇线总长91.2米，计划年产量16700台，节拍 11min\\u002F台可调； 滑橇输送系统为上下两层立体式结构； 上层为积放式工作模式，由22个輥床组成，配有25个滑橇体，可为发电机组装配提供1"
+    },
+    {
+     "term": "carousel",
+     "text": "e:a,linkurl:a,imgurl:\"https:\\u002F\\u002Fstatics.wedoany.com\\u002F2025\\u002F0614\\u002F20250614123850595.jpg\"}],carousel:[{title:a,linkurl:bj,imgurl:\"https:\\u002F\\u002Fimg.wedoany.com\\u002F2026\\u002F0507\\u002F20260507031935680.jpg\"},{title:bj,linkurl:a,imgurl:\"https:\\u002F\\u002Fimg"
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.wedoany.com/",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 29 处"
+   ]
+  },
+  {
+   "resource_id": 110,
+   "country": "跨区域",
+   "section": "lead",
+   "title": "BEUMER官方新闻",
+   "url": "https://www.beumergroup.com/press/",
+   "http": 200,
+   "status": "readable",
+   "chars": 13625,
+   "page_title": "Press - BEUMER Group",
+   "fingerprint": "004a7854ca8e954ec25e124e2a5f6f5d",
+   "hits": {
+    "self bag drop": {
+     "n": 1,
+     "component": "值机托运/自助托运"
+    },
+    "bag drop": {
+     "n": 1,
+     "component": "值机托运/自助托运"
+    },
+    "check-in conveyor": {
+     "n": 1,
+     "component": "值机托运/自助托运"
+    },
+    "baggage handling": {
+     "n": 6,
+     "component": "行李输送"
+    },
+    "belt conveyor": {
+     "n": 2,
+     "component": "行李输送"
+    },
+    "conveyor system": {
+     "n": 1,
+     "component": "行李输送"
+    },
+    "sorter": {
+     "n": 3,
+     "component": "分拣/转运"
+    },
+    "tilt-tray": {
+     "n": 2,
+     "component": "分拣/转运"
+    },
+    "baggage reclaim": {
+     "n": 1,
+     "component": "到达提取"
+    },
+    "hold baggage screening": {
+     "n": 1,
+     "component": "安检/HBS/EDS"
+    },
+    "baggage screening": {
+     "n": 1,
+     "component": "安检/HBS/EDS"
+    },
+    "baggage handling system": {
+     "n": 3,
+     "component": "通用"
+    },
+    "security screening": {
+     "n": 1,
+     "component": "旅检"
+    }
+   },
+   "snippets": [
+    {
+     "term": "baggage handling",
+     "text": "tions Close Industry Solutions Go Back Industry Solutions Airport Airport Airport Industry Project Management Baggage Handling System Software and Controls Check-In Hold Baggage Screening Baggage Transport and Sortation Systems Baggage Storage and Batch Building Systems Make-Up a"
+    },
+    {
+     "term": "sorter",
+     "text": " Training – Create Skilled and Confident Personnel Automatic Parcel Singulator BEUMER Tipping Station BG Line Sorter BG Parcel Belt Conveyor BG Sorter® CB Cross-Belt BG Pouch System BG Sorter® ET Tilt-Tray BEUMER robotpick Conveying Technology Conveying Technology Air-supported b"
+    },
+    {
+     "term": "baggage handling system",
+     "text": "tions Close Industry Solutions Go Back Industry Solutions Airport Airport Airport Industry Project Management Baggage Handling System Software and Controls Check-In Hold Baggage Screening Baggage Transport and Sortation Systems Baggage Storage and Batch Building Systems Make-Up a"
+    },
+    {
+     "term": "belt conveyor",
+     "text": "e Skilled and Confident Personnel Automatic Parcel Singulator BEUMER Tipping Station BG Line Sorter BG Parcel Belt Conveyor BG Sorter® CB Cross-Belt BG Pouch System BG Sorter® ET Tilt-Tray BEUMER robotpick Conveying Technology Conveying Technology Air-supported belt conveyor Apro"
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.beumergroup.com/press/",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 24 处"
+   ]
+  },
+  {
+   "resource_id": 178,
+   "country": "沙特阿拉伯",
+   "section": "lead",
+   "title": "麦地那机场T2行李处理系统自动化包已授标",
+   "url": "https://www.newswiretoday.com/news/186854/",
+   "http": 200,
+   "status": "readable",
+   "chars": 12661,
+   "page_title": "Leonardo, MAFA and BELTCON to Deliver Advanced Baggage Handling System for Prince Mohammed Bin Abdulaziz... - Heavy Machinery / Handling Solutions - Leonardo S.",
+   "fingerprint": "1e7801480f05510ddbc0e514beb4a7bc",
+   "hits": {
+    "baggage handling": {
+     "n": 9,
+     "component": "行李输送"
+    },
+    "sorter": {
+     "n": 5,
+     "component": "分拣/转运"
+    },
+    "cross-belt sorter": {
+     "n": 5,
+     "component": "分拣/转运"
+    },
+    "baggage handling system": {
+     "n": 4,
+     "component": "通用"
+    }
+   },
+   "snippets": [
+    {
+     "term": "baggage handling",
+     "text": "nstead - and make it 3rd party Ads-Free! within the next hour! Leonardo, MAFA and BELTCON to Deliver Advanced Baggage Handling System for Prince Mohammed Bin Abdulaziz International Airport NewswireTODAY - /newswire/ - Jeddah, Saudi Arabia, 2026/09/15 - Leonardo, MAFA and BELTCON"
+    },
+    {
+     "term": "sorter",
+     "text": "iliate Programs at ANYTIME! Your banner here within the next hour. Learn How! --> Leonardo's MBHS® Cross-belt Sorter technology enters the KSA’s market for the first time through a strategic partnership with MAFA and BELTCON, supporting the expansion of one of the Kingdom's most "
+    },
+    {
+     "term": "cross-belt sorter",
+     "text": "e these Affiliate Programs at ANYTIME! Your banner here within the next hour. Learn How! --> Leonardo's MBHS® Cross-belt Sorter technology enters the KSA’s market for the first time through a strategic partnership with MAFA and BELTCON, supporting the expansion of one of the King"
+    },
+    {
+     "term": "baggage handling system",
+     "text": "nstead - and make it 3rd party Ads-Free! within the next hour! Leonardo, MAFA and BELTCON to Deliver Advanced Baggage Handling System for Prince Mohammed Bin Abdulaziz International Airport NewswireTODAY - /newswire/ - Jeddah, Saudi Arabia, 2026/09/15 - Leonardo, MAFA and BELTCON"
+    }
+   ],
+   "note": "浏览器渲染",
+   "via": "browser",
+   "final_url": "https://www.newswiretoday.com/news/186854/",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 23 处"
+   ]
+  },
+  {
+   "resource_id": 156,
+   "country": "沙特阿拉伯",
+   "section": "lead",
+   "title": "红海国际机场 BHS 与十年运维合同（2023授标）",
+   "url": "https://www.vanderlande.com/news-insights/meet-the-vanderlande-team-in-riyadh/",
+   "http": 200,
+   "status": "readable",
+   "chars": 13427,
+   "page_title": "Meet the Vanderlande team in Riyadh! - Vanderlande",
+   "fingerprint": "4adb2801c02b0b35929cb6ef02a78151",
+   "hits": {
+    "check-in baggage": {
+     "n": 2,
+     "component": "值机托运/自助托运"
+    },
+    "baggage handling": {
+     "n": 10,
+     "component": "行李输送"
+    },
+    "bhs": {
+     "n": 2,
+     "component": "行李输送"
+    },
+    "sorter": {
+     "n": 1,
+     "component": "分拣/转运"
+    },
+    "baggage handling system": {
+     "n": 3,
+     "component": "通用"
+    }
+   },
+   "snippets": [
+    {
+     "term": "baggage handling",
+     "text": "ory Facts &#038; Figures Sustainability Innovation Legal & Compliance SupplierHub Segments Passenger handling Baggage handling Cargo handling Systems Check-in Passenger Checkpoint Transportation Bag storage Bag sortation Make-up Unload/Transfer break Reclaim Software Airport mana"
+    },
+    {
+     "term": "baggage handling system",
+     "text": "e efficiency of baggage operations through the smarter use of data. They will also explain how to transform a baggage handling system, so that it can become truly sustainable – for the planet, people and business. In addition, the company will share its vision for the future of r"
+    },
+    {
+     "term": "check-in baggage",
+     "text": " for California Residents Fast and easy spare parts ordering for Amazon Concrete problems, creative solutions Check-in Baggage handling operations Company profile Active support services Unloading Comprehensive Operation & Maintenance Vision Encoding Modernization Spare Parts Log"
+    },
+    {
+     "term": "bhs",
+     "text": " Airport baggage handling system In July 2023, Vanderlande secured the order for the baggage handling system (BHS) at Saudi Arabia’s new Red Sea International Airport, as well as a ten-year operation and maintenance (O&M) service contract. The project forms part of Saudi Arabia’s"
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.vanderlande.com/news-insights/meet-the-vanderlande-team-in-riyadh/",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 18 处"
+   ]
+  },
+  {
+   "resource_id": 111,
+   "country": "跨区域",
+   "section": "lead",
+   "title": "Vanderlande机场新闻",
+   "url": "https://www.vanderlande.com/airports/",
+   "http": 200,
+   "status": "readable",
+   "chars": 14903,
+   "page_title": "Airport &amp; baggage handling solutions | Vanderlande",
+   "fingerprint": "5c088ce1ad4aebac7ec9f26bc64c4f5e",
+   "hits": {
+    "bag drop": {
+     "n": 1,
+     "component": "值机托运/自助托运"
+    },
+    "check-in baggage": {
+     "n": 2,
+     "component": "值机托运/自助托运"
+    },
+    "baggage handling": {
+     "n": 10,
+     "component": "行李输送"
+    },
+    "bhs": {
+     "n": 2,
+     "component": "行李输送"
+    }
+   },
+   "snippets": [
+    {
+     "term": "baggage handling",
+     "text": "ory Facts &#038; Figures Sustainability Innovation Legal & Compliance SupplierHub Segments Passenger handling Baggage handling Cargo handling Systems Check-in Passenger Checkpoint Transportation Bag storage Bag sortation Make-up Unload/Transfer break Reclaim Software Airport mana"
+    },
+    {
+     "term": "check-in baggage",
+     "text": " for California Residents Fast and easy spare parts ordering for Amazon Concrete problems, creative solutions Check-in Baggage handling operations Company profile Active support services Unloading Comprehensive Operation & Maintenance Vision Encoding Modernization Spare Parts Log"
+    },
+    {
+     "term": "bhs",
+     "text": "o. Read more &ldquo;To minimise the risk involved, we made a strategic decision to select Vanderlande for the BHS operation&rdquo; İlker Çelepçikay, BHS Manager | IGA Istanbul Airport Read the full story &ldquo;The schedule was tight, but Vanderlande has proven itself to be a tru"
+    },
+    {
+     "term": "bag drop",
+     "text": "s the world. ​ ​Our integrated, end-to-end solutions will keep your airport running smoothly. So whether it’s bag drop, storage, sortation, flight make-up or reclaim – we’ve got it covered. From check-in to boarding, you can be sure of a safe and efficient flow of passengers and "
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.vanderlande.com/airports/",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 15 处"
+   ]
+  },
+  {
+   "resource_id": 155,
+   "country": "阿曼",
+   "section": "lead",
+   "title": "马斯喀特与萨拉拉 BHS 运维合同延至 2028",
+   "url": "https://www.vanderlande.com/references/oman-airports-life-cycle-services/",
+   "http": 200,
+   "status": "readable",
+   "chars": 12198,
+   "page_title": "Oman Airports | Life-cycle services - Vanderlande",
+   "fingerprint": "9f60c0b726833cd626b82ab1b32c5f67",
+   "hits": {
+    "check-in baggage": {
+     "n": 2,
+     "component": "值机托运/自助托运"
+    },
+    "baggage handling": {
+     "n": 8,
+     "component": "行李输送"
+    },
+    "bhs": {
+     "n": 3,
+     "component": "行李输送"
+    }
+   },
+   "snippets": [
+    {
+     "term": "baggage handling",
+     "text": "ory Facts &#038; Figures Sustainability Innovation Legal & Compliance SupplierHub Segments Passenger handling Baggage handling Cargo handling Systems Check-in Passenger Checkpoint Transportation Bag storage Bag sortation Make-up Unload/Transfer break Reclaim Software Airport mana"
+    },
+    {
+     "term": "bhs",
+     "text": "n Airports Providing state-of-the art O&M services in Oman Vanderlande has provided baggage handling systems (BHS) for two new passenger terminals at Muscat and Salalah international airports in Oman. These systems are integral to wider upgrades of both sites, and moves them away"
+    },
+    {
+     "term": "check-in baggage",
+     "text": " for California Residents Fast and easy spare parts ordering for Amazon Concrete problems, creative solutions Check-in Baggage handling operations Company profile Active support services Unloading Comprehensive Operation & Maintenance Vision Encoding Modernization Spare Parts Log"
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.vanderlande.com/references/oman-airports-life-cycle-services/",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 13 处"
+   ]
+  },
+  {
+   "resource_id": 113,
+   "country": "跨区域",
+   "section": "lead",
+   "title": "Smiths Detection新闻稿",
+   "url": "https://www.smithsdetection.com/press-releases/",
+   "http": 200,
+   "status": "readable",
+   "chars": 5759,
+   "page_title": "Press Releases | Smiths Detection",
+   "fingerprint": "c3cb619391cb16ecaf7854fb785229ae",
+   "hits": {
+    "eds": {
+     "n": 1,
+     "component": "安检/HBS/EDS"
+    },
+    "baggage screening": {
+     "n": 3,
+     "component": "安检/HBS/EDS"
+    },
+    "x-ray": {
+     "n": 3,
+     "component": "旅检"
+    },
+    "ctix": {
+     "n": 3,
+     "component": "旅检"
+    }
+   },
+   "snippets": [
+    {
+     "term": "baggage screening",
+     "text": "otics Back Products & Solutions Products Integrated Solutions Back Products Products Bag and Parcel Screening Baggage Screening Cargo Screening Environmental Screening Freight and Cargo Screening Letter and Parcel Screening Mailroom Screening Operator Assistance Parcel Screening "
+    },
+    {
+     "term": "x-ray",
+     "text": "ecurity infrastructure. Back Digital iCMORE AI-Powered Detection Open Architecture Remote Screening Augmented X-Ray Cybersecurity Training Media & Insights Media & Insights Stay informed with our Media and Insights section. Access our latest news, articles, industry reports, and "
+    },
+    {
+     "term": "ctix",
+     "text": "nt screening 27 Aug 2026 Press Release Smiths Detection Receives ENAC Certification for APIDS on HI-SCAN 6040 CTiX 15 Jul 2026 Press Release Smiths Detection completes transition to CVC Capital Partners 30 Jun 2026 Press Release UK Department for Transport approves Smiths Detecti"
+    },
+    {
+     "term": "eds",
+     "text": "rgo Screening Technology List 02 Jun 2026 Press Release Smiths Detection&#x2019;s SDX 10080 SCT achieves ECAC EDS Standard 3.1 27 Apr 2026 Press Release Smiths Detection continues its long-standing partnership with Frankfurt Airport with HI-SCAN 6040 CTiX units installed at newly"
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.smithsdetection.com/press-releases/",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 10 处"
+   ]
+  },
+  {
+   "resource_id": 198,
+   "country": "阿联酋",
+   "section": "hidden",
+   "title": "Gulf News · 航空商业频道",
+   "url": "https://www.gulfnews.com/business/aviation",
+   "http": 200,
+   "status": "readable",
+   "chars": 340161,
+   "page_title": "Aviation News - Airline Updates and Industry Trends | Gulf News",
+   "fingerprint": "e8331b163af65eb2bb750488913d01a2",
+   "hits": {
+    "eds": {
+     "n": 10,
+     "component": "安检/HBS/EDS"
+    }
+   },
+   "snippets": [
+    {
+     "term": "eds",
+     "text": "up-slug\":\"opinion\",\"item-id\":85268,\"rank\":65323,\"title\":\"COLUMNISTS\",\"item-type\":\"section\",\"section-slug\":\"op-eds\",\"tag-slug\":null,\"id\":65323,\"parent-id\":null,\"url\":\"https:\\u002F\\u002Fgulfnews.com\\u002Fopinion\\u002Fop-eds\",\"entity-name\":null,\"created-at\":1732910568562,\"section-na"
+    }
+   ],
+   "note": "",
+   "final_url": "https://gulfnews.com/business/aviation",
+   "fingerprint_moved": true,
+   "first_seen": false,
+   "reasons": [
+    "正文指纹变化",
+    "BHS/旅检关键词命中 10 处"
+   ]
+  },
+  {
+   "resource_id": 182,
+   "country": "巴林",
+   "section": "lead",
+   "title": "巴林国际机场BHS维保续约（BAC/Vanderlande，2026）",
+   "url": "https://www.aci-asiapac.aero/media-centre/news/during-gateway-gulf-2026-bahrain-airport-company-renews-partnership-with-vanderlande-to-maintain-baggage-handling-system-at-bahrain-international-airport",
+   "http": 200,
+   "status": "readable",
+   "chars": 7162,
+   "page_title": "During Gateway Gulf 2026 Bahrain Airport Company renews partnership with Vanderlande to maintain baggage handling system at Bahrain International Airport",
+   "fingerprint": "6ff8ceab04b34960f55c6d3c7ac68132",
+   "hits": {
+    "baggage handling": {
+     "n": 5,
+     "component": "行李输送"
+    },
+    "baggage handling system": {
+     "n": 4,
+     "component": "通用"
+    }
+   },
+   "snippets": [
+    {
+     "term": "baggage handling",
+     "text": " Centre News During Gateway Gulf 2026 Bahrain Airport Company renews partnership with Vanderlande to maintain baggage handling system at Bahrain International Airport 2026-11-02 Bahrain Airport Company (BAC), the operating and managing body of Bahrain International Airport (BIA),"
+    },
+    {
+     "term": "baggage handling system",
+     "text": " Centre News During Gateway Gulf 2026 Bahrain Airport Company renews partnership with Vanderlande to maintain baggage handling system at Bahrain International Airport 2026-11-02 Bahrain Airport Company (BAC), the operating and managing body of Bahrain International Airport (BIA),"
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.aci-asiapac.aero/media-centre/news/during-gateway-gulf-2026-bahrain-airport-company-renews-partnership-with-vanderlande-to-maintain-baggage-handling-system-at-bahrain-international-airport",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 9 处"
+   ]
+  },
+  {
+   "resource_id": 53,
+   "country": "巴林",
+   "section": "lead",
+   "title": "巴林机场公司新闻",
+   "url": "https://www.bahrainairport.bh/corporate-portal/news/",
+   "http": 200,
+   "status": "readable",
+   "chars": 22416,
+   "page_title": "News",
+   "fingerprint": "ff92a3fa9c9f718c1f488059504924c4",
+   "hits": {
+    "check-in island": {
+     "n": 1,
+     "component": "值机托运/自助托运"
+    },
+    "baggage handling": {
+     "n": 1,
+     "component": "行李输送"
+    },
+    "baggage claim": {
+     "n": 2,
+     "component": "到达提取"
+    },
+    "baggage handling system": {
+     "n": 1,
+     "component": "通用"
+    },
+    "x-ray": {
+     "n": 2,
+     "component": "旅检"
+    }
+   },
+   "snippets": [
+    {
+     "term": "baggage claim",
+     "text": "shown in Arabia Standard Time (GMT&#x2B;3). Last Update - Refresh Arrival Departure Transfer 01 Immigration & Baggage Claim Upon arrival, clear signage will guide you to immigration. Please have your passport and any required visa documents (including e-visas, where applicable) r"
+    },
+    {
+     "term": "x-ray",
+     "text": "going through security. To save time, wear shoes that are easily removed. Pushchairs and walking aids will be X-ray screened. Wheelchairs will be thoroughly searched. If you are taking prescription medications or syringes with you, each item should be in its original container an"
+    },
+    {
+     "term": "check-in island",
+     "text": "ioned on your ticket, you may need to pay excess baggage fees. Visit one of our baggage offices, located near check-in island B. If you are checking-in oversized baggage, you will be directed to special check-in counters B01 or E19. If you are travelling with animals, please reco"
+    },
+    {
+     "term": "baggage handling",
+     "text": " Nov 2026 During Gateway Gulf 2026... Bahrain Airport Company Renews Partnership with Vanderlande to Maintain Baggage Handling System at Bahrain International Airport 15 Sep 2026 Bahrain International Airport Wins Three Awards at the 2026 Skytrax World Airport Awards 15 Sep 2026 "
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.bahrainairport.bh/corporate-portal/news/",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 7 处"
+   ]
+  },
+  {
+   "resource_id": 52,
+   "country": "巴林",
+   "section": "tender",
+   "title": "机场公司供应商入口",
+   "url": "https://bacadmin.bahrainairport.bh/corporate/suppliers",
+   "http": 200,
+   "status": "readable",
+   "chars": 11775,
+   "page_title": "Business Opportunities",
+   "fingerprint": "0298f0d68e8481ae4668e5aaa0b09a6e",
+   "hits": {
+    "check-in island": {
+     "n": 1,
+     "component": "值机托运/自助托运"
+    },
+    "baggage claim": {
+     "n": 2,
+     "component": "到达提取"
+    },
+    "x-ray": {
+     "n": 2,
+     "component": "旅检"
+    }
+   },
+   "snippets": [
+    {
+     "term": "baggage claim",
+     "text": "shown in Arabia Standard Time (GMT&#x2B;3). Last Update - Refresh Arrival Departure Transfer 01 Immigration & Baggage Claim Upon arrival, clear signage will guide you to immigration. Please have your passport and any required visa documents (including e-visas, where applicable) r"
+    },
+    {
+     "term": "x-ray",
+     "text": "going through security. To save time, wear shoes that are easily removed. Pushchairs and walking aids will be X-ray screened. Wheelchairs will be thoroughly searched. If you are taking prescription medications or syringes with you, each item should be in its original container an"
+    },
+    {
+     "term": "check-in island",
+     "text": "ioned on your ticket, you may need to pay excess baggage fees. Visit one of our baggage offices, located near check-in island B. If you are checking-in oversized baggage, you will be directed to special check-in counters B01 or E19. If you are travelling with animals, please reco"
+    }
+   ],
+   "note": "",
+   "final_url": "https://bacadmin.bahrainairport.bh/corporate/suppliers",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 5 处"
+   ]
+  },
+  {
+   "resource_id": 191,
+   "country": "跨区域",
+   "section": "economy",
+   "title": "Airport Suppliers 机场采购门户",
+   "url": "https://www.airport-suppliers.com/",
+   "http": 200,
+   "status": "readable",
+   "chars": 15135,
+   "page_title": "Airport Suppliers",
+   "fingerprint": "05cd09f694b694e8467ecba08cfc6710",
+   "hits": {
+    "x-ray": {
+     "n": 2,
+     "component": "旅检"
+    },
+    "explosive detection": {
+     "n": 1,
+     "component": "旅检"
+    },
+    "security checkpoint": {
+     "n": 1,
+     "component": "旅检"
+    }
+   },
+   "snippets": [
+    {
+     "term": "x-ray",
+     "text": "orld's Premier Procurement Portal for Airport Operations AODB Trending Search Ground Handling Trending Search X-ray screening Trending Search Training Trending Search Security Trending Search Passenger Trending Search GSE Trending Search Cargo Equipment Trending Search Featured C"
+    },
+    {
+     "term": "explosive detection",
+     "text": "g Machines A.Ş. Airside Road Marking Machines Read More Agilent Technologies Alarm Resolution Systems/ Liquid Explosive Detection Through Metal & Non-Metal Containers Read More AEME GSE eGPUs, ground power units, solid state power units, cable reels Read More Smets Technology Gmb"
+    },
+    {
+     "term": "security checkpoint",
+     "text": "ce a Fast Track service for eligible Visa Premium cardholders, providing quicker access through the airport's security checkpoint. Launched ahead of the festive travel season, the service … Read More View All Company News View All Industry News Company Focus FinBin Litter Bins an"
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.airport-suppliers.com/",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 4 处"
+   ]
+  },
+  {
+   "resource_id": 189,
+   "country": "跨区域",
+   "section": "economy",
+   "title": "Airport Technology 新闻频道",
+   "url": "https://www.airport-technology.com/news/",
+   "http": 200,
+   "status": "readable",
+   "chars": 11905,
+   "page_title": "Airport Industry News – Latest Tech, Security &amp; Updates",
+   "fingerprint": "cf9c93c8fd5d2677424c87c778e14e7c",
+   "hits": {
+    "baggage screening": {
+     "n": 1,
+     "component": "安检/HBS/EDS"
+    },
+    "plc": {
+     "n": 1,
+     "component": "控制/集成"
+    }
+   },
+   "snippets": [
+    {
+     "term": "baggage screening",
+     "text": "ilotless EH216-S eVTOL flight in Bangkok RanjithKumar Dharma News Leidos, Quadridox collaborate on integrated baggage screening tech for airports RanjithKumar Dharma News Abu Dhabi Airports partners with SITA on real-time operational data initiative RanjithKumar Dharma News Vienn"
+    },
+    {
+     "term": "plc",
+     "text": " Newsletters Our marketing solutions Privacy policy Terms and conditions Sitemap Powered by &copy; GlobalData Plc 2026 --> Lost Password Back &#x27F6; Login Register Get new password Lost Password? Login Registration is disabled."
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.airport-technology.com/news/",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 2 处"
+   ]
+  },
+  {
+   "resource_id": 10,
+   "country": "黎巴嫩",
+   "section": "tender",
+   "title": "公共采购局民航采购主体",
+   "url": "https://www.ppa.gov.lb/en/procuring-entity-details/94",
+   "http": 200,
+   "status": "readable",
+   "chars": 66325,
+   "page_title": "Public Procurement Authority",
+   "fingerprint": "c6ab3038abe404577e6579fbb8b38763",
+   "hits": {
+    "x-ray": {
+     "n": 1,
+     "component": "旅检"
+    }
+   },
+   "snippets": [
+    {
+     "term": "x-ray",
+     "text": " Drinking Water Distribution Netw... Equipment - Office and Furniture Vehicles - Supply of Trucks Equipment - X-ray detection Equipment - Detecting bags and people Equipment - containers for explosive insulation Equipment - CCTV system Clothing Water - Building Irrigation Network"
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.ppa.gov.lb/en/procuring-entity-details/94",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 1 处"
+   ]
+  },
+  {
+   "resource_id": 17,
+   "country": "塞浦路斯",
+   "section": "lead",
+   "title": "Hermes二期扩建公告",
+   "url": "https://www.hermesairports.com/corporate/press-office/media-releases/hermes-airports-completes-financing-agreements-and-proceeds-with-commencement-of-phase-2-works-for-l",
+   "http": 200,
+   "status": "readable",
+   "chars": 10646,
+   "page_title": "Hermes Airports completes financing agreements and proceeds with commencement of Phase 2 Works for L | Media Releases | Hermes Airports",
+   "fingerprint": "0c84a02200eb498be5c3b9cab9ddf4e1",
+   "hits": {
+    "baggage claim": {
+     "n": 1,
+     "component": "到达提取"
+    }
+   },
+   "snippets": [
+    {
+     "term": "baggage claim",
+     "text": "nnex with departure and arrival gates, which will be connected to the main terminal building, the addition of baggage claim belts, a new passport control and security clearance area, the expansion of the commercial areas, as well as an increase in aircraft parking spaces. As far "
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.hermesairports.com/corporate/press-office/media-releases/hermes-airports-completes-financing-agreements-and-proceeds-with-commencement-of-phase-2-works-for-l",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 1 处"
+   ]
+  },
+  {
+   "resource_id": 37,
+   "country": "科威特",
+   "section": "tender",
+   "title": "民航总局招标栏",
+   "url": "https://www.dgca.gov.kw/Tenders",
+   "http": 200,
+   "status": "readable",
+   "chars": 29526,
+   "page_title": "Index",
+   "fingerprint": "a17b95de731d272c6109d91de905e77d",
+   "hits": {
+    "etd": {
+     "n": 1,
+     "component": "安检/HBS/EDS"
+    }
+   },
+   "snippets": [
+    {
+     "term": "etd",
+     "text": "الهواتف الذكية لمطار الكويت الدولي 12 ظهرا -- 23/12/2025 Practise View More 18 30/11/2025 أجهزة كشف المتفجرات ETD Explosive Trace Detection 11 صباحا -- 22/12/2025 Practise View More 1 24/11/2025 تصميم وبناء وصيانة وتجديد مبنى الطيران العام والمرافق اللازمة لتوفير خدمات المشغل وخد"
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.dgca.gov.kw/Tenders",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 1 处"
+   ]
+  },
+  {
+   "resource_id": 145,
+   "country": "跨区域",
+   "section": "tender",
+   "title": "GlobalTenders中东航空",
+   "url": "https://www.globaltenders.com/middle-east/me-aviation-tenders",
+   "http": 200,
+   "status": "readable",
+   "chars": 8470,
+   "page_title": "Middle East aviation tenders get latest Middle East aviation tenders and bids",
+   "fingerprint": "d8a6367429697d7cd88566e55f921547",
+   "hits": {
+    "scada": {
+     "n": 1,
+     "component": "控制/集成"
+    }
+   },
+   "snippets": [
+    {
+     "term": "scada",
+     "text": "sonnel Shuttle Transportation Service Procurement Turkey 08 Dec 2026 07 Jan 2027 View Detail --> Disaster And Scada Communication Satellite Service Will Be Provided Turkey 08 Dec 2026 05 Jan 2027 View Detail --> Purchase Spare Parts For The Avionics System Israel 07 Dec 2026 28 D"
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.globaltenders.com/middle-east/me-aviation-tenders",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 1 处"
+   ]
+  },
+  {
+   "resource_id": 154,
+   "country": "阿曼",
+   "section": "lead",
+   "title": "马斯喀特机场 MC8 行李处理系统合同（历史授标）",
+   "url": "https://www.omanairports.co.om/en/content/development",
+   "http": 200,
+   "status": "readable",
+   "chars": 6829,
+   "page_title": "Development | Oman Airports | Official Site",
+   "fingerprint": "5ebe65db6eec294135d903298bba5e46",
+   "hits": {
+    "baggage handling": {
+     "n": 1,
+     "component": "行李输送"
+    }
+   },
+   "snippets": [
+    {
+     "term": "baggage handling",
+     "text": " MC6 IT & Security Systems Thales Oman MC7 Operational Readiness & Airport Transfer (ORAT) Munich Airport MC8 Baggage Handling Systems Vanderlande Industries SNC9 Air Traffic Management Systems Indra SNC10 Navigational Aids Systems Thales SNC11 Passenger Boarding Bridges JBT Corp"
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.omanairports.co.om/en/content/development",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 1 处"
+   ]
+  },
+  {
+   "resource_id": 176,
+   "country": "沙特阿拉伯",
+   "section": "lead",
+   "title": "达曼法赫德国王机场扩建设计包含行李处理系统",
+   "url": "https://www.sbjbc.org/wsp-awarded-design-contract-for-king-fahd-international-airport-expansion/",
+   "http": 200,
+   "status": "readable",
+   "chars": 4120,
+   "page_title": "WSP Awarded Design Contract for King Fahd International Airport Expansion | Facilitating UK-Saudi Business Relations",
+   "fingerprint": "a0bf3010a24da67c066f4d32bf3a47ca",
+   "hits": {
+    "baggage handling": {
+     "n": 1,
+     "component": "行李输送"
+    }
+   },
+   "snippets": [
+    {
+     "term": "baggage handling",
+     "text": "acilities, and improvements to airport entrances and access roads. The project also covers the development of baggage handling systems, digital passenger services, and terminal wayfinding systems aimed at streamlining airport procedures and improving the overall passenger experie"
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.sbjbc.org/wsp-awarded-design-contract-for-king-fahd-international-airport-expansion/",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 1 处"
+   ]
+  },
+  {
+   "resource_id": 187,
+   "country": "跨区域",
+   "section": "economy",
+   "title": "Passenger Terminal Today 机场建设新闻",
+   "url": "https://www.passengerterminaltoday.com/",
+   "http": 200,
+   "status": "readable",
+   "chars": 7380,
+   "page_title": "Passenger Terminal Today | Airport Development News | UKi Media &amp; Events",
+   "fingerprint": "87f7088ee326480f3de7be7b9b7e12bd",
+   "hits": {
+    "ct screening": {
+     "n": 1,
+     "component": "安检/HBS/EDS"
+    }
+   },
+   "snippets": [
+    {
+     "term": "ct screening",
+     "text": "efines biometric border process and introduces AI chatbots December 1, 2026 TSA expects to procure additional CT screening systems in FY 2027 November 30, 2026 Online Magazines January 2027 issue is now available online! Passenger Terminal World Showcase 2027 Receive breaking sto"
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.passengerterminaltoday.com/",
+   "fingerprint_moved": true,
+   "first_seen": false,
+   "reasons": [
+    "正文指纹变化",
+    "BHS/旅检关键词命中 1 处"
+   ]
+  },
+  {
+   "resource_id": 193,
+   "country": "跨区域",
+   "section": "economy",
+   "title": "Air Cargo News",
+   "url": "https://www.aircargonews.net/",
+   "http": 200,
+   "status": "readable",
+   "chars": 15875,
+   "page_title": "Air Cargo News - airfreight industry news and analysis",
+   "fingerprint": "55b80f2ae2bfe85dc04735fab97b3533",
+   "hits": {
+    "etd": {
+     "n": 1,
+     "component": "安检/HBS/EDS"
+    }
+   },
+   "snippets": [
+    {
+     "term": "etd",
+     "text": "ation from the US Transportation Security Administration (TSA) for its TRACER 1000 explosives trace detector (ETD) to be used for air cargo screening operations. 8 December 2026 Airlines Lufthansa Cargo expands Rome Airport warehouse capacity Lufthansa Cargo has expanded its capa"
+    }
+   ],
+   "note": "",
+   "final_url": "https://www.aircargonews.net/",
+   "fingerprint_moved": false,
+   "first_seen": false,
+   "reasons": [
+    "BHS/旅检关键词命中 1 处"
+   ]
+  },
+  {
+   "resource_id": 43,
+   "country": "科威特",
+   "section": "economy",
+   "title": "央行月度货币统计",
+   "url": "https://www.cbk.gov.kw/en/statistics-and-publication/bulletins-and-periodicals/monthly-monetary-statistical-bulletin",
+   "http": 200,
+   "status": "readable",
+   "chars": 5849,
+   "page_title": "Central Bank of Kuwait: Monthly Monetary Statistical Bulletin",
+   "fingerprint": "b38272bd6b59c411581e1390df8edfa9",
+   "hits": {},
+   "snippets": [],
+   "note": "",
+   "final_url": "https://www.cbk.gov.kw/en/statistics-and-publication/bulletins-and-periodicals/monthly-monetary-statistical-bulletin",
+   "fingerprint_moved": true,
+   "first_seen": false,
+   "reasons": [
+    "正文指纹变化"
+   ]
+  },
+  {
+   "resource_id": 57,
+   "country": "卡塔尔",
+   "section": "tender",
+   "title": "Monaqasat开放招标",
+   "url": "https://monaqasat.mof.gov.qa/TendersOnlineServices/AvailableMinistriesTenders/1",
+   "http": 200,
+   "status": "readable",
+   "chars": 10875,
+   "page_title": "Available Tenders of Ministries - Monaqasat | The Unified Website of State Procurement",
+   "fingerprint": "8f85278c2579108b006ba207c0eec2f3",
+   "hits": {},
+   "snippets": [],
+   "note": "浏览器渲染",
+   "via": "browser",
+   "final_url": "https://monaqasat.mof.gov.qa/TendersOnlineServices/AvailableMinistriesTenders/1",
+   "fingerprint_moved": true,
+   "first_seen": false,
+   "reasons": [
+    "正文指纹变化"
+   ]
+  },
+  {
+   "resource_id": 72,
+   "country": "阿联酋",
+   "section": "economy",
+   "title": "联邦竞争力和统计中心",
+   "url": "https://fcsc.gov.ae/",
+   "http": 403,
+   "status": "readable",
+   "chars": 730,
+   "page_title": "Attention Required! | Cloudflare",
+   "fingerprint": "8e4010f92da989afcb4a60af0fcc76ea",
+   "hits": {},
+   "snippets": [],
+   "note": "",
+   "final_url": "https://fcsc.gov.ae/",
+   "fingerprint_moved": true,
+   "first_seen": false,
+   "reasons": [
+    "正文指纹变化"
+   ]
+  },
+  {
+   "resource_id": 87,
+   "country": "也门",
+   "section": "lead",
+   "title": "萨那民航机构新闻",
+   "url": "https://cama.gov.ye/en",
+   "http": 200,
+   "status": "readable",
+   "chars": 36648,
+   "page_title": "الهيئة العامة للطيران المدني والأرصاد",
+   "fingerprint": "4e21993f3906095c1b6877bd714e4194",
+   "hits": {},
+   "snippets": [],
+   "note": "",
+   "final_url": "https://cama.gov.ye/en",
+   "fingerprint_moved": true,
+   "first_seen": false,
+   "reasons": [
+    "正文指纹变化"
+   ]
+  },
+  {
+   "resource_id": 97,
+   "country": "跨区域",
+   "section": "economy",
+   "title": "AP中东新闻",
+   "url": "https://apnews.com/hub/middle-east",
+   "http": 200,
+   "status": "readable",
+   "chars": 51653,
+   "page_title": "Middle East News | Latest News From The Middle East Today | AP News",
+   "fingerprint": "99f75addd2ad72cba5d240961889407e",
+   "hits": {},
+   "snippets": [],
+   "note": "浏览器渲染",
+   "final_url": "https://apnews.com/hub/middle-east",
+   "challenge": true,
+   "via": "browser",
+   "fingerprint_moved": true,
+   "first_seen": false,
+   "reasons": [
+    "正文指纹变化"
+   ]
+  },
+  {
+   "resource_id": 98,
+   "country": "跨区域",
+   "section": "economy",
+   "title": "Al Jazeera中东版",
+   "url": "https://www.aljazeera.com/middle-east",
+   "http": 200,
+   "status": "readable",
+   "chars": 5038,
+   "page_title": "Middle East News | Today&#x27;s latest from Al Jazeera",
+   "fingerprint": "4c3759c93422d36efc43204115e925e5",
+   "hits": {},
+   "snippets": [],
+   "note": "",
+   "final_url": "https://www.aljazeera.com/middle-east",
+   "fingerprint_moved": true,
+   "first_seen": false,
+   "reasons": [
+    "正文指纹变化"
+   ]
+  },
+  {
+   "resource_id": 104,
+   "country": "跨区域",
+   "section": "economy",
+   "title": "IMF中东与中亚数据集",
+   "url": "https://data.imf.org/en/datasets/IMF.MCD%3AMCDREO",
+   "http": 200,
+   "status": "readable",
+   "chars": 3550,
+   "page_title": "MCDREO",
+   "fingerprint": "d668d1b1abf4555d3d47bfb2089fdca6",
+   "hits": {},
+   "snippets": [],
+   "note": "浏览器渲染",
+   "final_url": "https://data.imf.org/en/datasets/IMF.MCD%3AMCDREO",
+   "challenge": true,
+   "via": "browser",
+   "fingerprint_moved": true,
+   "first_seen": false,
+   "reasons": [
+    "正文指纹变化"
+   ]
+  },
+  {
+   "resource_id": 109,
+   "country": "跨区域",
+   "section": "lead",
+   "title": "ZAWYA项目新闻",
+   "url": "https://www.zawya.com/en/projects",
+   "http": 200,
+   "status": "readable",
+   "chars": 18549,
+   "page_title": "Infrastructure Projects News - ZAWYA",
+   "fingerprint": "08b235c6cc11308d4059bc95f0661235",
+   "hits": {},
+   "snippets": [],
+   "note": "浏览器渲染",
+   "via": "browser",
+   "final_url": "https://www.zawya.com/en/projects",
+   "fingerprint_moved": true,
+   "first_seen": false,
+   "reasons": [
+    "正文指纹变化"
+   ]
+  },
+  {
+   "resource_id": 112,
+   "country": "跨区域",
+   "section": "lead",
+   "title": "Alstef BHS新闻",
+   "url": "https://alstefgroup.com/category/bhs/",
+   "http": 520,
+   "status": "readable",
+   "chars": 984,
+   "page_title": "alstefgroup.com | 520: Web server is returning an unknown error",
+   "fingerprint": "dac5812e22281c33d0aa5bb56debe354",
+   "hits": {},
+   "snippets": [],
+   "note": "",
+   "final_url": "https://alstefgroup.com/category/bhs/",
+   "fingerprint_moved": true,
+   "first_seen": false,
+   "reasons": [
+    "正文指纹变化"
+   ]
+  },
+  {
+   "resource_id": 180,
+   "country": "阿联酋",
+   "section": "lead",
+   "title": "马克图姆机场BHS官方分期方案（DAEP）",
+   "url": "https://www.daep.gov.ae/en/our-airports/al-maktoum-international-amia/amia-the-ultimate-airport/baggage-handling-system/",
+   "http": 403,
+   "status": "readable",
+   "chars": 720,
+   "page_title": "Attention Required! | Cloudflare",
+   "fingerprint": "dfd04223aa1f1d56d00764427982bbf1",
+   "hits": {},
+   "snippets": [],
+   "note": "浏览器渲染",
+   "final_url": "https://www.daep.gov.ae/en/our-airports/al-maktoum-international-amia/amia-the-ultimate-airport/baggage-handling-system/",
+   "challenge": true,
+   "via": "browser",
+   "fingerprint_moved": true,
+   "first_seen": false,
+   "reasons": [
+    "正文指纹变化"
+   ]
+  },
+  {
+   "resource_id": 196,
+   "country": "跨区域",
+   "section": "economy",
+   "title": "ZAWYA 商业与项目",
+   "url": "https://www.zawya.com/en",
+   "http": 200,
+   "status": "readable",
+   "chars": 3340,
+   "page_title": "ZAWYA - The Trusted Source for Business and Finance News",
+   "fingerprint": "61c48315c8c6a93fd671332612ce896e",
+   "hits": {},
+   "snippets": [],
+   "note": "",
+   "final_url": "https://www.zawya.com/en",
+   "fingerprint_moved": true,
+   "first_seen": false,
+   "reasons": [
+    "正文指纹变化"
+   ]
+  },
+  {
+   "resource_id": 197,
+   "country": "沙特阿拉伯",
+   "section": "hidden",
+   "title": "Arab News · 旅游与交通频道",
+   "url": "https://www.arabnews.com/tourism-transport",
+   "http": 200,
+   "status": "readable",
+   "chars": 3937,
+   "page_title": "Arab News | Tourism &amp; Transport",
+   "fingerprint": "9b78cfc1b7db15b8d4b4aff1cf016e20",
+   "hits": {},
+   "snippets": [],
+   "note": "浏览器渲染",
+   "final_url": "https://www.arabnews.com/tourism-transport",
+   "challenge": true,
+   "via": "browser",
+   "fingerprint_moved": true,
+   "first_seen": false,
+   "reasons": [
+    "正文指纹变化"
+   ]
+  }
+ ]
+}

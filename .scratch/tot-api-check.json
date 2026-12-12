@@ -1,0 +1,765 @@
+[
+  {
+    "email": {
+      "tot_id": "151290528",
+      "country": "Uganda",
+      "title": "Provision of Baggage Handling, System Maintenance, Escalators, and Arrival Carousel System Maintenance",
+      "deadline": "2027-03-31"
+    },
+    "query": "Provision of Baggage Handling, System Maintenance, Escalators, and Arrival Carousel System Maintenance",
+    "status": 200,
+    "api_total": null,
+    "hit": {
+      "Purchaser_Country_Id": "UG",
+      "id": "151290528",
+      "Tender_Summery": "Provision of Baggage Handling, System Maintenance, Esclators, and Arrival Carrousel System Maintenance",
+      "Country_Name_Known": "Uganda",
+      "Posting_Date": "2026-10-22T12:35:38",
+      "Tender_Value": "Refer Document",
+      "Bid_Deadline_1": "2027-03-31",
+      "Tender_url": "https://www.tendersontime.com/tenders-details/provision-baggage-handling-system-maintenance-esclators-and-arrival-carrousel-system-maintenance-90482a0/",
+      "lpm1": 0,
+      "total_found": 5364,
+      "per_page": null,
+      "orderby": null,
+      "score": 1,
+      "log_id": 175385
+    },
+    "top": [
+      {
+        "Purchaser_Country_Id": "UG",
+        "id": "151290528",
+        "Tender_Summery": "Provision of Baggage Handling, System Maintenance, Esclators, and Arrival Carrousel System Maintenance",
+        "Country_Name_Known": "Uganda",
+        "Posting_Date": "2026-10-22T12:35:38",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2027-03-31",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/provision-baggage-handling-system-maintenance-esclators-and-arrival-carrousel-system-maintenance-90482a0/",
+        "lpm1": 0,
+        "total_found": 5364,
+        "per_page": null,
+        "orderby": null,
+        "score": 1,
+        "log_id": 175385
+      },
+      {
+        "Purchaser_Country_Id": "RS",
+        "id": "138179931",
+        "Tender_Summery": "Service and Maintenance of Escalators, Elevators and Cargo Platforms",
+        "Country_Name_Known": "Serbia",
+        "Posting_Date": "2026-03-20T15:56:40",
+        "Tender_Value": "RSD 1200000.00",
+        "Bid_Deadline_1": "2027-03-20",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/service-and-maintenance-escalators-elevators-and-cargo-platforms-83c755b/",
+        "lpm1": 0,
+        "total_found": 5364,
+        "per_page": null,
+        "orderby": null,
+        "score": 0.8133,
+        "log_id": 175385
+      }
+    ]
+  },
+  {
+    "email": {
+      "tot_id": "32548352",
+      "country": "Benin",
+      "title": "Design, Production and Supply of Complementary \"Arrival\" Baggage Processing Systems for the Passenger Terminal",
+      "deadline": "2026-12-18"
+    },
+    "query": "Design, Production and Supply of Complementary Arrival Baggage Processing Systems for the",
+    "status": 200,
+    "api_total": null,
+    "hit": null,
+    "top": [
+      {
+        "Purchaser_Country_Id": "BJ",
+        "id": "132548352",
+        "Tender_Summery": "Design, Production and Supply of Complementary “Arrival” Baggage Processing Systems for the Passenger Terminal Amount",
+        "Country_Name_Known": "Benin",
+        "Posting_Date": "2025-12-23T11:06:31",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2026-12-18",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/design-production-and-supply-complementary-arrival-baggage-processing-systems-passenger-termi-7e68700/",
+        "lpm1": 0,
+        "total_found": 6479,
+        "per_page": null,
+        "orderby": null,
+        "score": 1,
+        "log_id": 175387
+      },
+      {
+        "Purchaser_Country_Id": "BJ",
+        "id": "135044088",
+        "Tender_Summery": "Additional Services for the Design, Production and Supply of Additional Systems for Processing Baggage Upon Arrival at the Passenger Terminal (Continuation) Amount",
+        "Country_Name_Known": "Benin",
+        "Posting_Date": "2026-02-04T17:14:22",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2027-01-12",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/additional-services-design-production-and-supply-additional-systems-processing-baggage-upon-arrival-80c9bf8/",
+        "lpm1": 0,
+        "total_found": 6479,
+        "per_page": null,
+        "orderby": null,
+        "score": 0.4627,
+        "log_id": 175387
+      }
+    ]
+  },
+  {
+    "email": {
+      "tot_id": "153811406",
+      "country": "Kenya",
+      "title": "REPAIR AND MAINTENANCE OF ARRIVALS TERMINAL 1 BAGGAGE CLAIM CAROUSEL AT MIA",
+      "deadline": "2027-01-07"
+    },
+    "query": "REPAIR AND MAINTENANCE OF ARRIVALS TERMINAL 1 BAGGAGE CLAIM CAROUSEL AT MIA",
+    "status": 200,
+    "api_total": null,
+    "hit": {
+      "Purchaser_Country_Id": "KE",
+      "id": "153811406",
+      "Tender_Summery": "REPAIR AND MAINTENANCE OF ARRIVALS TERMINAL 1 BAGGAGE CLAIM CAROUSEL AT MIA",
+      "Country_Name_Known": "Kenya",
+      "Posting_Date": "2026-12-11T15:55:58",
+      "Tender_Value": "Refer Document",
+      "Bid_Deadline_1": "2027-01-07",
+      "Tender_url": "https://www.tendersontime.com/tenders-details/repair-and-maintenance-of-arrivals-terminal-1-baggage-claim-carousel-at-mia-92af9ce/",
+      "lpm1": 0,
+      "total_found": 500,
+      "per_page": null,
+      "orderby": null,
+      "score": 1,
+      "log_id": 175388
+    },
+    "top": [
+      {
+        "Purchaser_Country_Id": "KE",
+        "id": "153811406",
+        "Tender_Summery": "REPAIR AND MAINTENANCE OF ARRIVALS TERMINAL 1 BAGGAGE CLAIM CAROUSEL AT MIA",
+        "Country_Name_Known": "Kenya",
+        "Posting_Date": "2026-12-11T15:55:58",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2027-01-07",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/repair-and-maintenance-of-arrivals-terminal-1-baggage-claim-carousel-at-mia-92af9ce/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 1,
+        "log_id": 175388
+      },
+      {
+        "Purchaser_Country_Id": "KE",
+        "id": "153656884",
+        "Tender_Summery": "REPLACEMENT OF SHUTTER DOORS FOR BAGGAGE CLAIM ARRIVAL TERMINAL 1 AND 2 AT MOI INTERNATIONAL AIRPORT",
+        "Country_Name_Known": "Kenya",
+        "Posting_Date": "2026-12-09T13:34:03",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2026-12-17",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/replacement-of-shutter-doors-for-baggage-claim-arrival-terminal-1-and-2-at-moi-international-airport-9289e34/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 0.4627,
+        "log_id": 175388
+      }
+    ]
+  },
+  {
+    "email": {
+      "tot_id": "153056607",
+      "country": "South Africa",
+      "title": "Supplier to Provide Service and Repairs of Electrical Control Systems for ACSA's Baggage Handling System (BHS) for Period of 5 Years at Cape Town International Airport",
+      "deadline": "2027-01-15"
+    },
+    "query": "Supplier to Provide Service and Repairs of Electrical Control Systems for ACSA's Baggage Handling System (BHS) for Period of 5 Years at Cape Town International Airport",
+    "status": 200,
+    "api_total": null,
+    "hit": {
+      "Purchaser_Country_Id": "ZA",
+      "id": "153056607",
+      "Tender_Summery": "Supplier To Provide Service And Repairs Of Electrical Control Systems For Acsa-s Baggage Handling System (bhs) For Period Of 5 Years At Cape Town International Airport",
+      "Country_Name_Known": "South Africa",
+      "Posting_Date": "2026-11-26T12:32:55",
+      "Tender_Value": "Refer Document",
+      "Bid_Deadline_1": "2027-01-15",
+      "Tender_url": "https://www.tendersontime.com/tenders-details/supplier-to-provide-service-and-repairs-of-electrical-control-systems-for-acsa-s-baggage-handling-sy-91f755f/",
+      "lpm1": 0,
+      "total_found": 500,
+      "per_page": null,
+      "orderby": null,
+      "score": 1,
+      "log_id": 175389
+    },
+    "top": [
+      {
+        "Purchaser_Country_Id": "ZA",
+        "id": "153056607",
+        "Tender_Summery": "Supplier To Provide Service And Repairs Of Electrical Control Systems For Acsa-s Baggage Handling System (bhs) For Period Of 5 Years At Cape Town International Airport",
+        "Country_Name_Known": "South Africa",
+        "Posting_Date": "2026-11-26T12:32:55",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2027-01-15",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/supplier-to-provide-service-and-repairs-of-electrical-control-systems-for-acsa-s-baggage-handling-sy-91f755f/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 1,
+        "log_id": 175389
+      },
+      {
+        "Purchaser_Country_Id": "IT",
+        "id": "152328486",
+        "Tender_Summery": "Assignment for Two Years of the Maintenance Service of the Electrical Systems at the Falcone Borsellino Airport of Palermo Punta Raisi",
+        "Country_Name_Known": "Italy",
+        "Posting_Date": "2026-11-11T13:57:03",
+        "Tender_Value": "EUR 1281631.02",
+        "Bid_Deadline_1": "2026-12-14",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/assignment-two-years-maintenance-service-electrical-systems-falcone-borsellino-airport-palermo-punta-9145926/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 0.982,
+        "log_id": 175389
+      }
+    ]
+  },
+  {
+    "email": {
+      "tot_id": "153265909",
+      "country": "Bangladesh",
+      "title": "Procurement of Display Unit (Passenger & Operation) with Micro Power Box and Drive Motor with Gear Box for Departure Baggage Handling System Row-D & E at HSIA",
+      "deadline": "2026-12-15"
+    },
+    "query": "Procurement of Display Unit (Passenger & Operation) with Micro Power Box and",
+    "status": 200,
+    "api_total": null,
+    "hit": null,
+    "top": [
+      {
+        "Purchaser_Country_Id": "BD",
+        "id": "153269509",
+        "Tender_Summery": "CAAB/HSIA/EM-1/2026-2027/100 Procurement of Display unit (Passenger & Operation) with Micro power box and Drive Motor With Gear Box for Departure Baggage Handling System Row-D & E at HSIA.",
+        "Country_Name_Known": "Bangladesh",
+        "Posting_Date": "2026-12-01T09:55:10",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2026-12-15",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/caabhsiaem-12026-2027100-procurement-display-unit-passenger-operation-micro-power-box-and-dr-922b505/",
+        "lpm1": 0,
+        "total_found": 501,
+        "per_page": null,
+        "orderby": null,
+        "score": 1,
+        "log_id": 175391
+      },
+      {
+        "Purchaser_Country_Id": "JP",
+        "id": "153130590",
+        "Tender_Summery": "Passenger Information Departure Display Systems, 5 Units",
+        "Country_Name_Known": "Japan",
+        "Posting_Date": "2026-11-27T13:26:37",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2026-12-17",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/passenger-information-departure-display-systems-5-units-920965e/",
+        "lpm1": 0,
+        "total_found": 501,
+        "per_page": null,
+        "orderby": null,
+        "score": 1,
+        "log_id": 175391
+      }
+    ]
+  },
+  {
+    "email": {
+      "tot_id": "153330102",
+      "country": "France",
+      "title": "Framework Agreement for the Supply of Equipment for the Reception and Management of Passenger Flows for Bordeaux Merignac Airport",
+      "deadline": "2027-01-13"
+    },
+    "query": "Framework Agreement for the Supply of Equipment for the Reception and Management of Passenger Flows for Bordeaux Merignac Airport",
+    "status": 200,
+    "api_total": null,
+    "hit": {
+      "Purchaser_Country_Id": "FR",
+      "id": "153330102",
+      "Tender_Summery": "Framework Agreement for the Supply of Equipment for the Reception and Management of Passenger Flows for Bordeaux Merignac Airport",
+      "Country_Name_Known": "France",
+      "Posting_Date": "2026-12-02T11:45:21",
+      "Tender_Value": "Refer Document",
+      "Bid_Deadline_1": "2027-01-13",
+      "Tender_url": "https://www.tendersontime.com/tenders-details/framework-agreement-supply-equipment-reception-and-management-passenger-flows-bordeaux-merignac-airp-923a1b6/",
+      "lpm1": 0,
+      "total_found": 500,
+      "per_page": null,
+      "orderby": null,
+      "score": 1,
+      "log_id": 175392
+    },
+    "top": [
+      {
+        "Purchaser_Country_Id": "FR",
+        "id": "153330102",
+        "Tender_Summery": "Framework Agreement for the Supply of Equipment for the Reception and Management of Passenger Flows for Bordeaux Merignac Airport",
+        "Country_Name_Known": "France",
+        "Posting_Date": "2026-12-02T11:45:21",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2027-01-13",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/framework-agreement-supply-equipment-reception-and-management-passenger-flows-bordeaux-merignac-airp-923a1b6/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 1,
+        "log_id": 175392
+      },
+      {
+        "Purchaser_Country_Id": "BJ",
+        "id": "148807528",
+        "Tender_Summery": "Framework Agreement over Three (03) Years for the Recruitment of a Facility Management Service Provider for Tourou Airport. Amount",
+        "Country_Name_Known": "Benin",
+        "Posting_Date": "2026-09-09T13:05:52",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2027-09-10",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/framework-agreement-over-three-03-years-recruitment-facility-management-service-provider-tourou-ai-8de9f68/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 0.4627,
+        "log_id": 175392
+      }
+    ]
+  },
+  {
+    "email": {
+      "tot_id": "140623560",
+      "country": "France",
+      "title": "Maintenance of TBE (Tri Bagages Est) Baggage Handling Facilities and Associated Works at Paris-Charles De Gaulle Airport",
+      "deadline": "2027-05-21"
+    },
+    "query": "Maintenance of TBE (Tri Bagages Est) Baggage Handling Facilities and Associated Works at Paris-Charles De Gaulle Airport",
+    "status": 200,
+    "api_total": null,
+    "hit": {
+      "Purchaser_Country_Id": "FR",
+      "id": "140623560",
+      "Tender_Summery": "Maintenance of Tbe (Tri Bagages Est) Baggage Handling Facilities and Associated Works at Paris-Charles De Gaulle Airport",
+      "Country_Name_Known": "France",
+      "Posting_Date": "2026-05-04T16:56:43",
+      "Tender_Value": "EUR 190000000",
+      "Bid_Deadline_1": "2027-05-21",
+      "Tender_url": "https://www.tendersontime.com/tenders-details/maintenance-tbe-tri-bagages-est-baggage-handling-facilities-and-associated-works-paris-charles-de-861bec8/",
+      "lpm1": 0,
+      "total_found": 500,
+      "per_page": null,
+      "orderby": null,
+      "score": 1,
+      "log_id": 175393
+    },
+    "top": [
+      {
+        "Purchaser_Country_Id": "FR",
+        "id": "140623560",
+        "Tender_Summery": "Maintenance of Tbe (Tri Bagages Est) Baggage Handling Facilities and Associated Works at Paris-Charles De Gaulle Airport",
+        "Country_Name_Known": "France",
+        "Posting_Date": "2026-05-04T16:56:43",
+        "Tender_Value": "EUR 190000000",
+        "Bid_Deadline_1": "2027-05-21",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/maintenance-tbe-tri-bagages-est-baggage-handling-facilities-and-associated-works-paris-charles-de-861bec8/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 1,
+        "log_id": 175393
+      },
+      {
+        "Purchaser_Country_Id": "FR",
+        "id": "140681755",
+        "Tender_Summery": "Maintenance and Associated Works of the Tbm - Tbs - Qse Baggage Handling Facilities at Paris-Charles De Gaulle Airport",
+        "Country_Name_Known": "France",
+        "Posting_Date": "2026-05-05T14:20:28",
+        "Tender_Value": "EUR 43000000",
+        "Bid_Deadline_1": "2027-05-22",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/maintenance-and-associated-works-tbm-tbs-qse-baggage-handling-facilities-paris-charles-de-gaulle-862a21b/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 0.4627,
+        "log_id": 175393
+      }
+    ]
+  },
+  {
+    "email": {
+      "tot_id": "152279609",
+      "country": "Finland",
+      "title": "Finavia Oyj's Tender for the Checked Baggage EDS System Framework Agreement 2027-31 (2032-35)",
+      "deadline": "2026-12-15"
+    },
+    "query": "Finavia Oyj's Tender for the Checked Baggage EDS System Framework Agreement 2027-31 (2032-35)",
+    "status": 200,
+    "api_total": null,
+    "hit": {
+      "Purchaser_Country_Id": "FI",
+      "id": "152279609",
+      "Tender_Summery": "Finavia Oyj's Tender for the Checked Baggage Eds System Framework Agreement 2027 - 31 (2032 - 35)",
+      "Country_Name_Known": "Finland",
+      "Posting_Date": "2026-11-10T16:14:16",
+      "Tender_Value": "Refer Document",
+      "Bid_Deadline_1": "2026-12-15",
+      "Tender_url": "https://www.tendersontime.com/tenders-details/finavia-oyjs-tender-checked-baggage-eds-system-framework-agreement-2027-31-2032-35-9139a39/",
+      "lpm1": 0,
+      "total_found": 500,
+      "per_page": null,
+      "orderby": null,
+      "score": 0.9504,
+      "log_id": 175394
+    },
+    "top": [
+      {
+        "Purchaser_Country_Id": "FI",
+        "id": "152328982",
+        "Tender_Summery": "Finavia Oyj's Tender for the Checked Baggage Eds System Framework Agreement 2027 - 31 (2032 - 35)",
+        "Country_Name_Known": "Finland",
+        "Posting_Date": "2026-11-11T13:58:56",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2026-12-15",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/finavia-oyjs-tender-checked-baggage-eds-system-framework-agreement-2027-31-2032-35-9145b16/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 1,
+        "log_id": 175394
+      },
+      {
+        "Purchaser_Country_Id": "FI",
+        "id": "152395301",
+        "Tender_Summery": "Finavia Oyj's Tender for the Checked Baggage Eds System Framework Agreement 2027 - 31 (2032 - 35)",
+        "Country_Name_Known": "Finland",
+        "Posting_Date": "2026-11-12T16:38:06",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2026-12-15",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/finavia-oyjs-tender-checked-baggage-eds-system-framework-agreement-2027-31-2032-35-9155e25/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 0.9829,
+        "log_id": 175394
+      }
+    ]
+  },
+  {
+    "email": {
+      "tot_id": "146961776",
+      "country": "United Kingdom",
+      "title": "Port of Dover – Cruise Terminal Mobile Seaport Passenger Boarding Bridge",
+      "deadline": "2027-02-26"
+    },
+    "query": "Port of Dover – Cruise Terminal Mobile Seaport Passenger Boarding Bridge",
+    "status": 200,
+    "api_total": null,
+    "hit": {
+      "Purchaser_Country_Id": "GB",
+      "id": "146961776",
+      "Tender_Summery": "Port of Dover - Cruise Terminal Mobile Seaport Passenger Boarding Bridge",
+      "Country_Name_Known": "United Kingdom",
+      "Posting_Date": "2026-08-11T13:04:07",
+      "Tender_Value": "Refer Document",
+      "Bid_Deadline_1": "2027-02-26",
+      "Tender_url": "https://www.tendersontime.com/tenders-details/port-dover-cruise-terminal-mobile-seaport-passenger-boarding-bridge-8c27570/",
+      "lpm1": 0,
+      "total_found": 500,
+      "per_page": null,
+      "orderby": null,
+      "score": 1,
+      "log_id": 175395
+    },
+    "top": [
+      {
+        "Purchaser_Country_Id": "GB",
+        "id": "146961776",
+        "Tender_Summery": "Port of Dover - Cruise Terminal Mobile Seaport Passenger Boarding Bridge",
+        "Country_Name_Known": "United Kingdom",
+        "Posting_Date": "2026-08-11T13:04:07",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2027-02-26",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/port-dover-cruise-terminal-mobile-seaport-passenger-boarding-bridge-8c27570/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 1,
+        "log_id": 175395
+      },
+      {
+        "Purchaser_Country_Id": "ES",
+        "id": "153060658",
+        "Tender_Summery": "Maintenance Service for Mobile Passenger Boarding Bridges",
+        "Country_Name_Known": "Spain",
+        "Posting_Date": "2026-11-26T13:38:50",
+        "Tender_Value": "EUR 1385796.29",
+        "Bid_Deadline_1": "2027-01-04",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/maintenance-service-mobile-passenger-boarding-bridges-91f8532/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 0.4627,
+        "log_id": 175395
+      }
+    ]
+  },
+  {
+    "email": {
+      "tot_id": "153537685",
+      "country": "United States",
+      "title": "Passenger Boarding Bridge Improvements Gates 1 & 3",
+      "deadline": "2027-01-14"
+    },
+    "query": "Passenger Boarding Bridge Improvements Gates 1 & 3",
+    "status": 200,
+    "api_total": null,
+    "hit": {
+      "Purchaser_Country_Id": "US",
+      "id": "153537685",
+      "Tender_Summery": "Passenger Boarding Bridge Improvements Gates 1 & 3",
+      "Country_Name_Known": "USA",
+      "Posting_Date": "2026-12-07T10:19:15",
+      "Tender_Value": "Refer Document",
+      "Bid_Deadline_1": "2027-01-14",
+      "Tender_url": "https://www.tendersontime.com/tenders-details/passenger-boarding-bridge-improvements-gates-1-3-926cc95/",
+      "lpm1": 0,
+      "total_found": 500,
+      "per_page": null,
+      "orderby": null,
+      "score": 1,
+      "log_id": 175396
+    },
+    "top": [
+      {
+        "Purchaser_Country_Id": "US",
+        "id": "153537685",
+        "Tender_Summery": "Passenger Boarding Bridge Improvements Gates 1 & 3",
+        "Country_Name_Known": "USA",
+        "Posting_Date": "2026-12-07T10:19:15",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2027-01-14",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/passenger-boarding-bridge-improvements-gates-1-3-926cc95/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 1,
+        "log_id": 175396
+      },
+      {
+        "Purchaser_Country_Id": "KE",
+        "id": "153811420",
+        "Tender_Summery": "REPLACEMENT OF PASSENGER BOARDING BRIDGE ROLLERS BEARINGS AND FASTENERS FOR BAY NO 3 NO 4 AND NO. 5 AT MOI INTERNATIONAL AIRPORT",
+        "Country_Name_Known": "Kenya",
+        "Posting_Date": "2026-12-11T15:55:58",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2027-01-07",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/replacement-of-passenger-boarding-bridge-rollers-bearings-and-fasteners-for-bay-no-3-no-4-and-no-5-92af9dc/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 0.4627,
+        "log_id": 175396
+      }
+    ]
+  },
+  {
+    "email": {
+      "tot_id": "153440669",
+      "country": "Canada",
+      "title": "Automated Warehousing System (Horizontal Carousels)",
+      "deadline": "2027-01-12"
+    },
+    "query": "Automated Warehousing System (Horizontal Carousels)",
+    "status": 200,
+    "api_total": null,
+    "hit": {
+      "Purchaser_Country_Id": "CA",
+      "id": "153440669",
+      "Tender_Summery": "Automated Warehousing System (Horizontal Carousels)",
+      "Country_Name_Known": "Canada",
+      "Posting_Date": "2026-12-04T09:57:33",
+      "Tender_Value": "Refer Document",
+      "Bid_Deadline_1": "2027-01-12",
+      "Tender_url": "https://www.tendersontime.com/tenders-details/automated-warehousing-system-horizontal-carousels-925519d/",
+      "lpm1": 0,
+      "total_found": 500,
+      "per_page": null,
+      "orderby": null,
+      "score": 1,
+      "log_id": 175397
+    },
+    "top": [
+      {
+        "Purchaser_Country_Id": "CA",
+        "id": "153440669",
+        "Tender_Summery": "Automated Warehousing System (Horizontal Carousels)",
+        "Country_Name_Known": "Canada",
+        "Posting_Date": "2026-12-04T09:57:33",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2027-01-12",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/automated-warehousing-system-horizontal-carousels-925519d/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 1,
+        "log_id": 175397
+      },
+      {
+        "Purchaser_Country_Id": "IN",
+        "id": "153596556",
+        "Tender_Summery": "High End Vertical Carousel Storage System_ 2104699829_ 10_ C91565001245, Qty: 2",
+        "Country_Name_Known": "India",
+        "Posting_Date": "2026-12-08T14:38:43",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2026-12-17",
+        "Tender_url": "https://www.tendersontime.com/india/details/high-end-vertical-carousel-storage-system-2104699829-10-c91565001245-qty-2-927b28c/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 0.982,
+        "log_id": 175397
+      }
+    ]
+  },
+  {
+    "email": {
+      "tot_id": "152608335",
+      "country": "Sweden",
+      "title": "Cargo Space X-Ray",
+      "deadline": "2026-12-18"
+    },
+    "query": "Cargo Space X-Ray",
+    "status": 200,
+    "api_total": null,
+    "hit": {
+      "Purchaser_Country_Id": "SE",
+      "id": "152608335",
+      "Tender_Summery": "Cargo Space X-Ray",
+      "Country_Name_Known": "Sweden",
+      "Posting_Date": "2026-11-17T17:47:21",
+      "Tender_Value": "Refer Document",
+      "Bid_Deadline_1": "2026-12-18",
+      "Tender_url": "https://www.tendersontime.com/tenders-details/cargo-space-x-ray-9189e4f/",
+      "lpm1": 0,
+      "total_found": 503,
+      "per_page": null,
+      "orderby": null,
+      "score": 1,
+      "log_id": 175398
+    },
+    "top": [
+      {
+        "Purchaser_Country_Id": "SE",
+        "id": "152608335",
+        "Tender_Summery": "Cargo Space X-Ray",
+        "Country_Name_Known": "Sweden",
+        "Posting_Date": "2026-11-17T17:47:21",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2026-12-18",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/cargo-space-x-ray-9189e4f/",
+        "lpm1": 0,
+        "total_found": 503,
+        "per_page": null,
+        "orderby": null,
+        "score": 1,
+        "log_id": 175398
+      },
+      {
+        "Purchaser_Country_Id": "DE",
+        "id": "153587920",
+        "Tender_Summery": "Procurement Procedure for the Provision of Scanning Equipment (Including Walk-Through Scanning), Yearly Maintenance, Repairs on Demand, Spare Parts and Training.",
+        "Country_Name_Known": "Germany",
+        "Posting_Date": "2026-12-08T11:59:50",
+        "Tender_Value": "EUR 215400",
+        "Bid_Deadline_1": "2027-01-12",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/procurement-procedure-provision-scanning-equipment-including-walk-through-scanning-yearly-mainten-92790d0/",
+        "lpm1": 0,
+        "total_found": 503,
+        "per_page": null,
+        "orderby": null,
+        "score": 0.4627,
+        "log_id": 175398
+      }
+    ]
+  },
+  {
+    "email": {
+      "tot_id": "153566469",
+      "country": "Macedonia",
+      "title": "Conveyor Belts (Rek Olsomej)",
+      "deadline": "2027-01-20"
+    },
+    "query": "Conveyor Belts (Rek Olsomej)",
+    "status": 200,
+    "api_total": null,
+    "hit": {
+      "Purchaser_Country_Id": "MK",
+      "id": "153566469",
+      "Tender_Summery": "Conveyor Belts (Rek Oslomej)",
+      "Country_Name_Known": "Macedonia",
+      "Posting_Date": "2026-12-08T01:06:21",
+      "Tender_Value": "Refer Document",
+      "Bid_Deadline_1": "2027-01-20",
+      "Tender_url": "https://www.tendersontime.com/tenders-details/conveyor-belts-rek-oslomej-9273d05/",
+      "lpm1": 0,
+      "total_found": 500,
+      "per_page": null,
+      "orderby": null,
+      "score": 1,
+      "log_id": 175399
+    },
+    "top": [
+      {
+        "Purchaser_Country_Id": "MK",
+        "id": "153566469",
+        "Tender_Summery": "Conveyor Belts (Rek Oslomej)",
+        "Country_Name_Known": "Macedonia",
+        "Posting_Date": "2026-12-08T01:06:21",
+        "Tender_Value": "Refer Document",
+        "Bid_Deadline_1": "2027-01-20",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/conveyor-belts-rek-oslomej-9273d05/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 1,
+        "log_id": 175399
+      },
+      {
+        "Purchaser_Country_Id": "BY",
+        "id": "153407546",
+        "Tender_Summery": "Purchase of Conveyor Belts for Ojsc Krasnoselskstroymaterialy",
+        "Country_Name_Known": "Belarus",
+        "Posting_Date": "2026-12-03T17:01:51",
+        "Tender_Value": "BYN 965041.44",
+        "Bid_Deadline_1": "2026-12-18",
+        "Tender_url": "https://www.tendersontime.com/tenders-details/purchase-conveyor-belts-ojsc-krasnoselskstroymaterialy-924d03a/",
+        "lpm1": 0,
+        "total_found": 500,
+        "per_page": null,
+        "orderby": null,
+        "score": 0.4627,
+        "log_id": 175399
+      }
+    ]
+  }
+]

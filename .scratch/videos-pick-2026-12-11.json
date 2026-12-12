@@ -1,0 +1,152 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11",
+ "queries": [
+  "阿曼 airport security screening CT scanner 2026",
+  "阿曼 airport passenger screening upgrade video",
+  "阿曼 مطار فحص المسافرين",
+  "伊拉克 airport security screening CT scanner 2026",
+  "伊拉克 airport passenger screening upgrade video",
+  "伊拉克 مطار فحص المسافرين",
+  "约旦 airport security screening CT scanner 2026",
+  "约旦 airport passenger screening upgrade video",
+  "约旦 مطار فحص المسافرين",
+  "site:linkedin.com 阿曼 airport security screening project",
+  "site:youtube.com Rapiscan Systems airport security screening",
+  "site:youtube.com Leidos airport security screening",
+  "Oman airport automated tray return system",
+  "Irak aéroport système de retour automatique des bacs"
+ ],
+ "fetched": 5,
+ "new": 28,
+ "items": [
+  {
+   "video_url": "https://www.youtube.com/watch?v=VaySccbD3TU",
+   "title": "Tri-Cities Airport to expand security checkpoint",
+   "publisher": "WJHL",
+   "published_at": "2026-11-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/VaySccbD3TU/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security checkpoint expansion 2026」命中；页面显示发布时间 1mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=VaySccbD3TU"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=YiFwTZKhIU0",
+   "title": "Heathrow Deploys AI-Powered 3D CT Scanners Across All Terminals | Major Airport Tech Upgrade",
+   "publisher": "Billionaire Room",
+   "published_at": "2026-02-14",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/YiFwTZKhIU0/hqdefault.jpg",
+   "note": "YouTube 搜索「airport CT scanner installation 2026」命中；页面显示发布时间 10mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=YiFwTZKhIU0"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=M6X-IhyrVQs",
+   "title": "Austin Airport finishes expansion project early, unveils new TSA checkpoint",
+   "publisher": "KXAN",
+   "published_at": "2026-02-14",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/M6X-IhyrVQs/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security checkpoint expansion 2026」命中；页面显示发布时间 10mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=M6X-IhyrVQs"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=OyqbN9X8gX8",
+   "title": "Charleston International Airport Receives New EDS System",
+   "publisher": "Charleston International Airport",
+   "published_at": "2026-06-14",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/OyqbN9X8gX8/hqdefault.jpg",
+   "note": "YouTube 搜索「airport hold baggage screening upgrade」命中；页面显示发布时间 6mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=OyqbN9X8gX8"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=z6SUop4X5b0",
+   "title": "Airport baggage screening: To be upgraded with high-capacity scanners & automation",
+   "publisher": "BERNAMA TV",
+   "published_at": "2025-12-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/z6SUop4X5b0/hqdefault.jpg",
+   "note": "YouTube 搜索「airport hold baggage screening upgrade」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=z6SUop4X5b0"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=WosG2AfWc6g",
+   "title": "Hobart Airport Upgrade - Upgrading security screening",
+   "publisher": "Hobart Airport",
+   "published_at": "2025-12-11",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/WosG2AfWc6g/hqdefault.jpg",
+   "note": "YouTube 搜索「airport hold baggage screening upgrade」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=WosG2AfWc6g"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=I42QXuoH9LY",
+   "title": "Louisville’s airport opens new $45M TSA checkpoint with more security lanes on the way",
+   "publisher": "WDRB+WAVE",
+   "published_at": "2026-12-09",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/I42QXuoH9LY/hqdefault.jpg",
+   "note": "YouTube 搜索「airport new security checkpoint opens」命中；页面显示发布时间 2d ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=I42QXuoH9LY"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=tCy_k-N-wnY",
+   "title": "New TSA checkpoint to debut at Austin's airport ahead of official opening",
+   "publisher": "KVUE",
+   "published_at": "2026-02-14",
+   "observed_at": "2026-12-11",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/tCy_k-N-wnY/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security screening expansion project」命中；页面显示发布时间 10mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=tCy_k-N-wnY"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  }
+ ]
+}

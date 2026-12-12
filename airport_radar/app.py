@@ -270,6 +270,8 @@ def main():
                 except ValueError: bad+=1; continue
                 added+=0 if r['duplicate'] else 1; dup+=1 if r['duplicate'] else 0
         print(json.dumps({'files':len(files),'added':added,'duplicate':dup,'invalid':bad},ensure_ascii=False));return
+    if args.command=='close-expired':
+        print(json.dumps(storage.close_expired(),ensure_ascii=False));return
     if args.command=='audit-tenders':
         result=storage.import_tender_access(json.loads(args.json_file.read_text(encoding='utf-8')))
         build_static();print(json.dumps(result,ensure_ascii=False));return

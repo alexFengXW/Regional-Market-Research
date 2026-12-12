@@ -1,0 +1,1031 @@
+{
+ "note": "2026-12-12 每日覆盖扫描：启用来源 205 条，全部尝试访问",
+ "checks": [
+  {
+   "resource_id": 1,
+   "outcome": "unchanged",
+   "summary": "叙利亚民航局机场目录列出大马士革、阿勒颇等机场和运营状态，页面称阿勒颇与代尔祖尔机场已恢复民用航班。其电子航行情报另把代尔祖尔列为Limited，实际开航与设施状态应再以当期NOTAM和航司时刻核对。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 2,
+   "outcome": "unchanged",
+   "summary": "叙利亚民航局官方公告页本轮显示当前没有公告条目；该结论只适用于这一公告页的可见内容。本次（2026-12-07）复核未见新的可证实进展；eAIP NOTAM另列出12月5日航路通告，需在对应来源中单独跟踪。"
+  },
+  {
+   "resource_id": 3,
+   "outcome": "unchanged",
+   "summary": "叙利亚民航局新闻稿页本轮显示暂无已发布新闻稿。本次（2026-12-07）复核未见新的可证实进展；该栏目未显示新内容，不代表其他官方通告或NOTAM无更新。"
+  },
+  {
+   "resource_id": 4,
+   "outcome": "unchanged",
+   "summary": "叙利亚民航战略列出大马士革、阿勒颇等五个主要机场的扩容方向：现有大马士革机场拟由约150万人次提升至200万—500万人次，另规划约3000万人次的新机场。阿勒颇机场也规划由约50万人次提升至100万—200万人次；这些是战略目标，须等待项目采购或融资文件确认实施。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 5,
+   "outcome": "unchanged",
+   "summary": "叙利亚国家通讯社于2026-09-11报道阿勒颇国际机场升级计划，称工程拟于2027年初启动，接待能力目标超过每年200万人次。报道未列出BHS设备范围或采购窗口，本条仅作机场规划背景，不作为BHS机会。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 6,
+   "outcome": "unchanged",
+   "summary": "世界银行叙利亚国别页提示官方数据缺口与可靠性限制；其2026年10月宏观贫困展望将2026年增长预测列为8%—10%。这是预测值且受地区冲突和融资约束影响，不能当已实现增长。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 7,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：可读正文过短(135字)，疑为动态渲染或空壳页。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 8,
+   "outcome": "unchanged",
+   "summary": "本次黎巴嫩公共采购局公告页可读取，最新可见公告行截至2026-12-05，抽查内容包括警务、医疗和公共资产采购。该页可见内容未显示明确机场或BHS范围；此结论仅限当前可见公告。"
+  },
+  {
+   "resource_id": 9,
+   "outcome": "unchanged",
+   "summary": "黎巴嫩公共采购局年度计划可按采购人和年份查拟采购事项；当前2026年列表展示约2080条计划记录。该总数跨全政府，不是机场项目数；筛民航采购人后还需追踪正式招标与文件时间。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 10,
+   "outcome": "unchanged",
+   "summary": "黎巴嫩公共采购局的民航总局主体页显示招标数为0、发票数为0，且当前招标表为空。该结果仅代表本页面列出的民航采购主体记录，不代表其他机场业主或采购入口没有项目。"
+  },
+  {
+   "resource_id": 11,
+   "outcome": "unchanged",
+   "summary": "黎巴嫩CDR公开采购页目前可见的近期项目包括11月27日医院建设、11月25日市政装载机和11月20日贝鲁特粮仓重建咨询，均不含机场行李系统范围。本次（2026-12-07）复核未见新的可证实进展；已查看的可见公告未发现BHS机会；后续机场类项目仍须核对采购说明书。"
+  },
+  {
+   "resource_id": 12,
+   "outcome": "unchanged",
+   "summary": "页面最新年度参考期为2024年：名义GDP约305亿美元，实际经济增长率为-5.2%，国民可支配收入约365亿美元。该统计于2026-04-13发布，季度估算在页面注明需申请；比较增速时要区分实际增长与美元名义规模。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 13,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 2676 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 14,
+   "outcome": "unchanged",
+   "summary": "世界银行2026年夏季黎巴嫩经济监测估计2025年实际GDP增长4.2%，并预测2026年因冲突转为收缩6.4%。2026年的-6.4%是报告预测而非已公布的全年实际值，需与CAS国民账户区分。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 15,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 3742 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 16,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 10469 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 17,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 10646 字；本次未确认新的 BHS/旅检公告。关键词命中 1 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 18,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：可读正文过短(0字)，疑为动态渲染或空壳页。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 19,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 20,
+   "outcome": "unchanged",
+   "summary": "塞浦路斯 CYSTAT 的2010020E表可按月份、到达/离开及拉纳卡/帕福斯机场提取旅客量与百分比，表内标示最近更新2026-05-04。这里尚未执行变量查询，因此不填写未经核实的分机场增速。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 21,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 22,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：可读正文过短(0字)，疑为动态渲染或空壳页。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 23,
+   "outcome": "unchanged",
+   "summary": "伊拉克规划部2025-12-22说明，政府承包商应从规划部/ITP官方渠道核实招标，不依赖非官方网页转发。该页面是招标渠道真实性说明而非具体项目，本次将其作为聚合线索回查规则记录。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 24,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 25,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 26,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：可读正文过短(158字)，疑为动态渲染或空壳页。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 27,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 2551 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 28,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：URLError: <urlopen error _ssl.c:993: The handshake operation timed out>。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 29,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 2252 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 30,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 4406 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 31,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：URLError: <urlopen error _ssl.c:993: The handshake operation timed out>。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 32,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：URLError: <urlopen error _ssl.c:993: The handshake operation timed out>。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 33,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：URLError: <urlopen error _ssl.c:993: The handshake operation timed out>。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 34,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 22126 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 35,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 9692 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 36,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 2379 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 37,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 29526 字；本次未确认新的 BHS/旅检公告。关键词命中 1 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 38,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 39,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 40,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：URLError: <urlopen error _ssl.c:993: The handshake operation timed out>。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 41,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 42,
+   "outcome": "unchanged",
+   "summary": "科威特中央统计局交通统计页当前可见2024年度交通统计公报PDF和Excel，以及2023等历史期。尚未核实表内机场客流与同比，不应把2024公报年份误写成2026实时数据。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 43,
+   "outcome": "unchanged",
+   "summary": "科威特央行公布的最新《月度货币统计公报》为2026年9月期，包含货币与银行指标、政府债务工具、银行资产负债表、外汇储备和汇率等系列；央行页面标注该期于2026-10-26发布。本次（2026-12-07）复核未见新的可证实进展；引用具体数值时须注明9月统计期与单位，这不是机场BHS采购信息。"
+  },
+  {
+   "resource_id": 44,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 8396 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 45,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：URLError: <urlopen error _ssl.c:993: The handshake operation timed out>。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 46,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：URLError: <urlopen error _ssl.c:993: The handshake operation timed out>。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 47,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 3941 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 48,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：URLError: <urlopen error _ssl.c:993: The handshake operation timed out>。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 49,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 2300 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 50,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 6455 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 51,
+   "outcome": "unchanged",
+   "summary": "巴林Tender Board公开看板本轮可见衣物供应、钢材、BOT及其他通用采购摘要，未显示明确机场BHS范围。本次（2026-12-07）复核未见新的可证实进展；该页汇总发布、待开标和已取消状态，具体采购范围仍须进入原公告核对。"
+  },
+  {
+   "resource_id": 52,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 11775 字；本次未确认新的 BHS/旅检公告。关键词命中 5 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 53,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 22416 字；本次未确认新的 BHS/旅检公告。关键词命中 7 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 54,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 5670 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 55,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）该链接本次重定向至 Bahrain EDB 通用首页，未返回“经济愿景2030/国家发展战略”正文，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 56,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 1409 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 57,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 10875 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 58,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 59,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：TimeoutError: The read operation timed out。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 60,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 7906 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 61,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 2239 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 62,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 14614 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 63,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 2489 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 64,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）迪拜机场供应商入口仅提供注册/供应商信息，实际竞标信息需进入受限供应商流程，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 65,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 8566 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 66,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 13471 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 67,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 68,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：可读正文过短(5字)，疑为动态渲染或空壳页。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 69,
+   "outcome": "unchanged",
+   "summary": "Dubai Airports媒体中心目前可见最新消息日期为2026-11-20，内容为机场创新活动和社区消息；11月17日另发布DXB年初至9月旅客量数据。本次（2026-12-07）复核未见新的可证实进展；当前可见新闻流未披露新的BHS采购或改造包，马克图姆机场系统范围继续以DAEP与已授标公告核查。"
+  },
+  {
+   "resource_id": 70,
+   "outcome": "unchanged",
+   "summary": "迪拜机场官方DWC项目页称二期规划五条跑道，未来十年容量目标1.5亿人次，远期2.6亿人次和1200万吨货运。规模暗示系统工程机会，但页面是规划介绍，需从DAEP等采购入口确认工程包与时间。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 71,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 4474 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 72,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 730 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 73,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 28537 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 74,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：RemoteDisconnected: Remote end closed connection without response。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 75,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 76,
+   "outcome": "unchanged",
+   "summary": "Oman Airports新闻页当前显示的最新消息为2026-10-28机场应急训练合作，下一条为6月15日Salalah机场Skytrax评级。本次（2026-12-07）复核未见新的可证实进展；此次可见新闻列表未出现新的机场扩建或BHS采购进展。"
+  },
+  {
+   "resource_id": 77,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：可读正文过短(0字)，疑为动态渲染或空壳页。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 78,
+   "outcome": "unchanged",
+   "summary": "该来源用于国家长期规划及项目治理。把规划目标当作长期方向，再核对预算、实施机构与具体项目节点。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 79,
+   "outcome": "unchanged",
+   "summary": "该来源用于机场项目与投资机会。从项目公告追踪设计、融资、资格预审与设备分包；新闻或历史案例不能当作当前开放招标。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 80,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 945 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 81,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 4567 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 83,
+   "outcome": "unchanged",
+   "summary": "亚丁民航局新闻页当前最新可见条目为2026-11-26董事会审议下一阶段工作安排，较早条目为11月24日航空机构会议。本次（2026-12-07）复核未见新的可证实进展；该页本轮未出现机场BHS采购范围或开放投标窗口。"
+  },
+  {
+   "resource_id": 84,
+   "outcome": "unchanged",
+   "summary": "也门民航气象局2024年11月6日公告第9/2024号招标，采购并安装亚丁国际机场旅客行李输送系统，以及出发大厅值机柜台和称重设备。投标和开标截止2025年1月6日，窗口已经结束；后续可跟踪该局同类设备的新公告。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 86,
+   "outcome": "unchanged",
+   "summary": "该来源用于国际资金项目、实施方与文档。从项目公告追踪设计、融资、资格预审与设备分包；新闻或历史案例不能当作当前开放招标。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 87,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 36648 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 88,
+   "outcome": "unchanged",
+   "summary": "该来源用于价格、外贸及统计年鉴；地区覆盖有局限。使用时记录统计期、实际值或预测值、单位和同比口径，再比较机场投资需求。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 89,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 90,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 21173 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 91,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 92,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 93,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）AIIB采购机会列表只返回筛选控件和空结果占位，未加载项目行，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 94,
+   "outcome": "unchanged",
+   "summary": "欧盟TED搜索API公开已发布公告，可按塞浦路斯、CPV及采购人查询并批量取得XML，无需搜索API密钥。可用于减少动态网页浏览依赖，但仍须用公告编号核对补遗、截止及合同授予。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 95,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 18225 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 96,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：可读正文过短(43字)，疑为动态渲染或空壳页。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 97,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 51653 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 98,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 5038 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 99,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 8231 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 100,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）ReliefWeb报告API文档可读，但报告数据端点本轮未返回可核验结果，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 101,
+   "outcome": "unchanged",
+   "summary": "ACLED中东冲突监测提供事件地点与趋势视图，适合分析机场周边风险变化。事件数据库存在采集和核实滞后，不能单凭地图推断机场当天能否运行。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 102,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 45521 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 103,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 104,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 3550 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 105,
+   "outcome": "unchanged",
+   "summary": "该来源用于GDP、人口、交通与投资跨国口径。使用时记录统计期、实际值或预测值、单位和同比口径，再比较机场投资需求。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 106,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 4071 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 107,
+   "outcome": "unchanged",
+   "summary": "该来源用于区域统计整合，核对原始机构和年份。使用时记录统计期、实际值或预测值、单位和同比口径，再比较机场投资需求。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 108,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 109,
+   "outcome": "unchanged",
+   "summary": "ZAWYA项目页当前可见条目主要涉及海湾金融、AI基础设施及其他跨行业项目，未看到机场行李系统的明确采购公告。本次（2026-12-07）复核未见新的可证实进展；该聚合入口用于发现地区项目，机场类线索仍须回到业主或官方采购方核实。"
+  },
+  {
+   "resource_id": 110,
+   "outcome": "unchanged",
+   "summary": "该来源用于BHS合同、维保与升级安装基数。厂商/行业内容用于寻找安装基数与竞争格局，需回到业主或官方公告核对合同状态。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 111,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 14903 字；本次未确认新的 BHS/旅检公告。关键词命中 15 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 112,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 984 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 113,
+   "outcome": "unchanged",
+   "summary": "该来源用于行李安检设备换代和机场项目。厂商/行业内容用于寻找安装基数与竞争格局，需回到业主或官方公告核对合同状态。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 114,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 117,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：URLError: <urlopen error _ssl.c:993: The handshake operation timed out>。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 118,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get l。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 119,
+   "outcome": "unchanged",
+   "summary": "巴林 Tender Board 官方已将公开招标页迁至 /Tenders/PublicTenders/。本轮新路径显示搜索控件，但公告行没有在当前提取方式下加载；可结合电子招标公开看板逐条回查。"
+  },
+  {
+   "resource_id": 120,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 2923 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 121,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：可读正文过短(68字)，疑为动态渲染或空壳页。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 122,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 123,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 124,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 125,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 126,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 127,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 128,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 129,
+   "outcome": "unchanged",
+   "summary": "沙特国别公开列表在 2026-12-09 可读，首条 ID 541069992 标示 12 月 8 日发布、12 月 9 日截止，属于 Asir 多部门备件，未证明机场 BHS/旅检。仍可按国家找候选，具体范围和开放状态须回查采购人。"
+  },
+  {
+   "resource_id": 130,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 131,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 132,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 133,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 134,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 135,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 136,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 137,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 138,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 139,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 140,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 141,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 142,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 143,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 144,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）UNGM默认搜索返回动态空结果并保留加载占位，未能完成12国定向查询，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 145,
+   "outcome": "unchanged",
+   "summary": "GlobalTenders中东航空目录显示69条聚合公告，页面列出的约旦皇家约旦航空国内行李配送服务截止日为2026-12-06，属于行李配送服务而非机场BHS设备/系统，截止日现已过去。该目录覆盖多个中东国家且可作发现入口，但公告状态与项目范围须回查采购人原文。"
+  },
+  {
+   "resource_id": 146,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 147,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 149,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 150,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 151,
+   "outcome": "unchanged",
+   "summary": "叙利亚eAIP于2026-12-07显示A0352/26与A0353/26两条12月5日发布的航路通告，分别限制部分过境航路，并允许经大马士革管制协调的本地及到离场交通；有效期至2027-03-04。本次（2026-12-07）复核未见新的可证实进展；该信息针对大马士革FIR航路管理，不等于DAM机场关闭，需按通告生效时段和后续撤销信息核验。"
+  },
+  {
+   "resource_id": 153,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：可读正文过短(0字)，疑为动态渲染或空壳页。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 154,
+   "outcome": "unchanged",
+   "summary": "Oman Airports 的发展项目页列出马斯喀特国际机场 MC8 合同为 Baggage Handling Systems，授予 Vanderlande Industries，另列到达行李转盘和行李处理能力。该页描述历史建设与授标，并非当下可投标的机会。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 155,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 12198 字；本次未确认新的 BHS/旅检公告。关键词命中 13 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 156,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 13427 字；本次未确认新的 BHS/旅检公告。关键词命中 18 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 157,
+   "outcome": "unchanged",
+   "summary": "英国政府2026年6月的叙利亚国别资料梳理人道、经济与社会环境，并注明引用的联合国及其他资料日期。适合作为局势与恢复背景入口；不是机场项目或BHS采购公告。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 158,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：TimeoutError: The read operation timed out。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 159,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：TimeoutError: The read operation timed out。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 160,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：TimeoutError: The read operation timed out。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 161,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：TimeoutError: The read operation timed out。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 162,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：TimeoutError: The read operation timed out。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 163,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 164,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：TimeoutError: The read operation timed out。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 165,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：TimeoutError: The read operation timed out。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 166,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：TimeoutError: The read operation timed out。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 167,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：TimeoutError: The read operation timed out。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 168,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：TimeoutError: The read operation timed out。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 169,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 170,
+   "outcome": "unchanged",
+   "summary": "阿曼外交部历史页概述海上贸易与国家发展脉络，适合了解国家战略形成的历史背景。该页不包含当前BHS招标，近期政策需另查官方公告。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 171,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 2097 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 172,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 173,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 174,
+   "outcome": "unchanged",
+   "summary": "GlobalTenders中东机场目录显示31条聚合公告，当前可见项目包括机场餐饮、地面保障设备、机场设施维护等宽口径采购，未见明确BHS系统范围。机场关键词不等于BHS机会，聚合条目须回查官方采购页面并核实截止日期。"
+  },
+  {
+   "resource_id": 175,
+   "outcome": "unchanged",
+   "summary": "本次（2026-12-07）原站本轮未返回可核验的当前公告、项目或数据内容，记为blocked。保留上次成功核查时间；不能据此判断是否有新公告、项目或数据。"
+  },
+  {
+   "resource_id": 176,
+   "outcome": "unchanged",
+   "summary": "英沙商业委员会2026-10-15报道，达曼机场公司已将法赫德国王机场扩建设计合同授予会员WSP，设计范围明确包括行李处理系统。当前是设计阶段线索，尚未查到业主公布的独立BHS设备招标、包件编号或截止日；后续核对DACO/WSP原始公告及采购计划。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 177,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：URLError: <urlopen error _ssl.c:993: The handshake operation timed out>。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 178,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 12661 字；本次未确认新的 BHS/旅检公告。关键词命中 23 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 179,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 11384 字；本次未确认新的 BHS/旅检公告。关键词命中 40 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 180,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 720 字；本次未确认新的 BHS/旅检公告。关键词命中 0 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 181,
+   "outcome": "unchanged",
+   "summary": "世界银行2026年10月MENAAP经济更新预计区域增长从2025年的3.3%降至2026年的-2.1%，GCC经济体2026年预计收缩4.3%；这些是报告预测值，不是各国已实现统计值，且MENAAP范围不等同于本平台12国。报告指出冲突与霍尔木兹海峡中断影响能源、贸易、航空和物流，并讨论AI对区域生产率与就业的潜在影响。本次（2026-12-07）复核未见较现有台账可证实的实质更新。"
+  },
+  {
+   "resource_id": 182,
+   "outcome": "unchanged",
+   "summary": "可读取，正文 7162 字；本次未确认新的 BHS/旅检公告。关键词命中 9 处，仅作候选，未计为实质进展。"
+  },
+  {
+   "resource_id": 183,
+   "outcome": "unchanged",
+   "summary": "Middle East 目录可按目标国家筛选，公开首条 TA 153641071 为阿曼 Madinat Al Irfan 总规 CGI 制作，标示 12 月 29 日截止；原站未可靠显示发布日期。该项不是机场 BHS/旅检，平台仅作候选发现入口。"
+  },
+  {
+   "resource_id": 184,
+   "outcome": "unchanged",
+   "summary": "ProTenders 是以中东为主的建筑与基建招投标平台，公开首页可读（2026-12-08 核查）。/tenders 招标清单与 /projects 项目详情均需注册登录，未登录只返回登录页或模板占位。作为发现入口：登录后按国家（沙特、阿联酋、卡塔尔、阿曼等）与关键词 baggage / BHS / terminal 筛选，命中条目必须回查采购人原公告与截止日期后才可列入招标。"
+  },
+  {
+   "resource_id": 185,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 186,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：HTTP 403 且正文过短，疑为人机验证拦截。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 187,
+   "outcome": "unchanged",
+   "summary": "2026-12-10 打开 HTTP 200，正文 7,386 字符。首页可见栏目含 Baggage、Security、Check in、Construction & Architecture；当日可见最新标题为 Assa Abloy 完成 Gunnebo Entrance Control 收购、Metropolitan Nashville 机场人事任命、Doncaster Sheffield 机场选定 AtkinsRéalis 编制总体规划，未见中东 12 国 BHS 专项条目。"
+  },
+  {
+   "resource_id": 188,
+   "outcome": "unchanged",
+   "summary": "2026-12-10 打开 HTTP 200，正文 5,120 字符。可见最新条目 TAV Technologies 收购 Curiosity 51% 股权（页面标注 2026-12-09）、Port Polska 36 项配套设施设计合同（PLN 1.17 亿，2026-10-21）。本页未见中东 12 国 BHS 条目，作行业入口保留。"
+  },
+  {
+   "resource_id": 189,
+   "outcome": "unchanged",
+   "summary": "2026-12-10 打开 HTTP 200，正文 12,023 字符。首页可见最新条目包括 Analogic 与 Leidos 完成安检业务合并、Entry Point North 空管培训网络研讨会、Frequentis 无人机 UTM 服务等；未见中东 12 国 BHS 专项条目。"
+  },
+  {
+   "resource_id": 190,
+   "outcome": "unchanged",
+   "summary": "2026-12-10 打开 HTTP 200，正文 33,346 字符。为 ACI World 新闻室索引页，含新闻、认证项目与活动条目（可见日期多为 2027 年活动场次）；本次未解析到中东 12 国 BHS 专项条目。"
+  },
+  {
+   "resource_id": 191,
+   "outcome": "unchanged",
+   "summary": "2026-12-10 打开 HTTP 200，正文 15,181 字符。为机场行业采购门户，按航站楼运行、IT 系统、GSE 等类目组织供应商与产品条目（可见条目如 FinBin 垃圾桶、Oasis 饮水机、LKE 行李手推车）；无 12 国招标列表，作供应商资质核实入口。"
+  },
+  {
+   "resource_id": 192,
+   "outcome": "unchanged",
+   "summary": "2026-12-11 打开 HTTP 200，正文 7079 字符。可见标题：Interviews / Comments / Articles; Passenger-to-Freighter Conversions; Predictive Aircraft Maintenance Conference (PAM)。本页未见中东 12 国 BHS 专项条目，作行业/经济入口保留。"
+  },
+  {
+   "resource_id": 193,
+   "outcome": "unchanged",
+   "summary": "2026-12-11 打开 HTTP 200，正文 15559 字符。可见标题：Top airfreight forwarders, airlines, airports; Sign up for our free newsletters; IATA: Air cargo volume and rate growth to ease next year。本页未见中东 12 国 BHS 专项条目，作行业/经济入口保留。"
+  },
+  {
+   "resource_id": 194,
+   "outcome": "unchanged",
+   "summary": "2026-12-11 打开 HTTP 200，正文 8885 字符。可见标题：India suspends trading in SpiceJet shares as airline’s financial crisis deepens; Ryanair boss on consolidation, ETS abolition and plans to return to Ukraine; Bombardier Global 8000: Brazil, India and UK approve world’s fastest private jet。本页未见中东 12 国 BHS 专项条目，作行业/经济入口保留。"
+  },
+  {
+   "resource_id": 195,
+   "outcome": "unchanged",
+   "summary": "2026-12-11 打开 HTTP 200，正文 17606 字符。可见标题：Aircraft Accidents and Incidents Data; Airframe MRO Providers and Customers Data; Preferred and\n                supported data formats。本页未见中东 12 国 BHS 专项条目，作行业/经济入口保留。"
+  },
+  {
+   "resource_id": 196,
+   "outcome": "unchanged",
+   "summary": "2026-12-11 打开 HTTP 200，正文 3379 字符。可见标题：Evolving Shariah requirements did not disrupt sukuk issuance in 2026: Fitch; UAE construction faces cost pressures ahead of 2028 project peak: JLL; Edmond de Rothschild expands Dubai presence with new DIFC office。本页未见中东 12 国 BHS 专项条目，作行业/经济入口保留。"
+  },
+  {
+   "resource_id": 197,
+   "outcome": "unchanged",
+   "summary": "2026-12-11 打开可读，列表可见 21 条标题；当日置顶含「Agreements worth more than $133m signed for Saudi Arabia’s Hail tourism projects」与「Saudi Arabia signs 12 aviation deals at global conference in Montreal」，未见行李系统或旅检设备招标条目。"
+  },
+  {
+   "resource_id": 198,
+   "outcome": "unchanged",
+   "summary": "2026-12-11 打开可读，列表 23 条标题；可见「Dubai airport travel alert: December’s busiest day」与「Emirates Engineering developed eTechlog in-house」，未直接披露 BHS 招标。"
+  },
+  {
+   "resource_id": 199,
+   "outcome": "unchanged",
+   "summary": "2026-12-11 打开可读，首页 4 条主要标题，含「Qatar puts people first as economy eyes rebound」，未见机场系统采购条目。"
+  },
+  {
+   "resource_id": 200,
+   "outcome": "unchanged",
+   "summary": "2026-12-11 打开可读，正文 29,380 字，首页为滚动新闻流（标题未落在 h2/h3，需按链接抓取），暂未见 BHS 招标条目。"
+  },
+  {
+   "resource_id": 201,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：可读正文过短(21字)，疑为动态渲染或空壳页。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 202,
+   "outcome": "unchanged",
+   "summary": "2026-12-11 打开可读（HTTP 200，约 134KB），英文频道按时间滚动发布内阁、民航与项目稿；当日据此核对达曼法赫德国王机场 WSP 设计合同的范围与容量目标。"
+  },
+  {
+   "resource_id": 203,
+   "outcome": "blocked",
+   "summary": "本次访问受阻：可读正文过短(0字)，疑为动态渲染或空壳页。保留上次成功核查时间，不据此推断无更新。"
+  },
+  {
+   "resource_id": 204,
+   "outcome": "unchanged",
+   "summary": "2026-12-11 打开可读（HTTP 200，约 221KB），英文频道含机场与投资稿；当日据此核对阿勒颇机场 11 月 15 日开工与 Elaf 基金协议。"
+  },
+  {
+   "resource_id": 205,
+   "outcome": "unchanged",
+   "summary": "2026-12-11 打开可读（HTTP 200，约 240KB，自动跳转阿语首页）；英文稿在 /nepras/ 路径，当日据此核对亚喀巴机场升级与运营招商表态。"
+  },
+  {
+   "resource_id": 206,
+   "outcome": "unchanged",
+   "summary": "2026-12-11 打开可读（HTTP 200，约 50KB），条目多标注原始来源（MEED 等）；当日据此核对利雅得 KSIA T6 完成 ECI 与主施工待授标。仅作发现入口，须回原刊或业主公告。"
+  },
+  {
+   "resource_id": 207,
+   "outcome": "unchanged",
+   "summary": "2026-12-11 打开可读（HTTP 200，约 797KB），条目注明编译来源；当日据此发现阿曼苏哈尔新航站楼招标与新巴格达机场选址稿。须回原公告核对金额、日期与范围。"
+  },
+  {
+   "resource_id": 208,
+   "outcome": "unchanged",
+   "summary": "官网媒体中心可读：最新条目为 2026-02-10 KSIA 签署混合用途房地产开发 MoU，此前 2025-12-30 宣布第三跑道开工；首页数字口径为 2030 年 1 亿人次、57 平方公里、6 条跑道 6 座航站楼。页面未单列行李系统包件。"
+  },
+  {
+   "resource_id": 209,
+   "outcome": "unchanged",
+   "summary": "页面可读，2026-11-26 发布《Al Maktoum Airport Contracts》长文，逐条拆解 565 亿迪拉姆四个包件，并明确“早期合同含行李处理系统与 APM 合同”；同页另有 2026 年 12 月燃油、执照等本地商业条目。"
+  },
+  {
+   "resource_id": 210,
+   "outcome": "unchanged",
+   "summary": "页面可读，列出商务合作、供应商注册与广告/特许经营入口；2026-11 官方口径为 24 亿迪拉姆扩建、2027 年底容量超 2500 万人次。页面未直接列出在建包件清单。"
+  },
+  {
+   "resource_id": 211,
+   "outcome": "unchanged",
+   "summary": "官网可读，设有 News and Stories 栏目与航班信息；2026-10 民航局与阿曼机场公司签署三场 35 年特许经营，后续开发与设备更新信息以该站与 ONA 通稿为准。"
+  }
+ ],
+ "new_resources": []
+}

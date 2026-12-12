@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12",
+  "queries": [
+    "new airport terminal security check area opened video",
+    "Dubai airport security screening new lanes",
+    "Hamad airport security checkpoint",
+    "King Khalid airport security screening",
+    "Jeddah airport security checkpoint new",
+    "Doha airport passenger screening",
+    "Abu Dhabi airport security screening",
+    "airport baggage CT scanner installation terminal",
+    "airport hand baggage screening upgrade",
+    "Dammam airport security",
+    "Muscat airport security screening",
+    "Sphinx airport international terminal security"
+  ],
+  "fetched": 7,
+  "new": 16,
+  "items": [
+    {
+      "video_url": "https://www.youtube.com/watch?v=CT9ldfsyHCw",
+      "title": "New security checkpoint opens at Denver International Airport",
+      "publisher": "CC",
+      "published_at": "2025-12-12",
+      "observed_at": "2026-12-12",
+      "country": "跨区域",
+      "thumbnail_url": "https://i.ytimg.com/vi/CT9ldfsyHCw/hqdefault.jpg",
+      "note": "YouTube 搜索「airport security checkpoint expansion new terminal」命中；页面显示发布时间 1y ago",
+      "evidence_urls": [
+        "https://www.youtube.com/watch?v=CT9ldfsyHCw"
+      ],
+      "components": [],
+      "relevance_type": "旅检视频",
+      "subtype": "旅检视频"
+    },
+    {
+      "video_url": "https://www.youtube.com/watch?v=sAFsFqfDpFw",
+      "title": "Austin airport installing X-Ray scanners at TSA checkpoints",
+      "publisher": "KXAN",
+      "published_at": "2023-12-13",
+      "observed_at": "2026-12-12",
+      "country": "跨区域",
+      "thumbnail_url": "https://i.ytimg.com/vi/sAFsFqfDpFw/hqdefault.jpg",
+      "note": "YouTube 搜索「airport security lane upgrade installed」命中；页面显示发布时间 3y ago",
+      "evidence_urls": [
+        "https://www.youtube.com/watch?v=sAFsFqfDpFw"
+      ],
+      "components": [],
+      "relevance_type": "旅检视频",
+      "subtype": "旅检视频"
+    }
+  ]
+}

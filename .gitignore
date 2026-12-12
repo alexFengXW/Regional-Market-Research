@@ -239,3 +239,8 @@ reports-inbox/
 
 # 工作区元数据，不进仓库
 .wpscomate/
+
+# 本地浏览器 profile 与缓存（不属仓库内容）
+.scratch/tot-chrome-profile/
+.scratch/*chrome-profile*/
+.browsers/

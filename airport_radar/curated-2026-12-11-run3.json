@@ -1,0 +1,381 @@
+{
+  "items": [
+    {
+      "kind": "lead_opportunity",
+      "item_key": "sa-riyadh-ksia-t6-eci-2026-10",
+      "country": "沙特阿拉伯",
+      "track": "bhs",
+      "subtype": "机场扩建 / BHS 范围待确认",
+      "title": "利雅得萨勒曼国王国际机场 T6 完成 ECI：新增 4000 万人次，主施工招标待授标",
+      "status": "monitor",
+      "source_url": "https://news.goalfore.com/detail/99065/contractors-complete-riyadh-airport-terminal-6-work.html",
+      "published_at": "2026-10-27",
+      "details": {
+        "note": "MEED/GoalFore 2026-10-27：KSIA 的 T6 航站楼三组联合体已完成早期承包商参与（ECI），提交施工方法与详细技术设计，项目转入主施工招标与授标前阶段；T6 计划新增年旅客能力 4000 万人次，目标在 2030 年利雅得世博会前投运。KSIA 整体约 57 平方公里、六条平行跑道，目标 2030 年 1.2 亿人次。T6 的行李处理系统是否单独发包、包件划分与时间表均未披露。",
+        "buyer": "King Salman International Airport Development Company（KSIADC，PIF 旗下）",
+        "owner": "沙特公共投资基金（PIF）/ 沙特民航总局（GACA）",
+        "scope_grade": "monitor：T6 主施工待授标，BHS 包件未披露",
+        "access_note": "MEED 原文付费；GoalFore 转载可读，含三组联合体名单与节点",
+        "follow_up_action": "盯 KSIADC 主施工授标公告与 T6 系统包资格预审；向 Bechtel/Mace 交付团队核 BHS 分包口径",
+        "evidence_urls": [
+          "https://news.goalfore.com/detail/99065/contractors-complete-riyadh-airport-terminal-6-work.html",
+          "https://www.meed.com/contractors-complete-riyadh-airport-terminal-6-work"
+        ],
+        "cross_border": false
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "sa-abha-airport-privatization-2026",
+      "country": "沙特阿拉伯",
+      "track": "bhs",
+      "subtype": "机场扩建 / BHS 范围待确认",
+      "title": "沙特艾卜哈机场私有化进入授标前：吞吐 150 万增至 1300 万，新航站楼 6.5 万平方米",
+      "status": "monitor",
+      "source_url": "https://sa.mofcom.gov.cn/jmxw/art/2025/art_6d18910e3d31437386dfdc908e2bb326.html",
+      "published_at": "2025-12-16",
+      "details": {
+        "note": "沙特公报/驻沙使馆经商处 2025-12-16：GACA 局长称艾卜哈、塔伊夫、卡西姆、哈伊勒四座机场向私营部门开放，艾卜哈先行，已收到 100 多份本地与国际公司申请；项目分三阶段，把年吞吐从 150 万提高到 1300 万人次，预计约 3 个月内宣布中标联合体。新艾卜哈机场航站楼 6.5 万平方米、20 个登机口、41 个值机柜台、7 台自助值机，一期目标 2028 年。行李处理系统范围、设备包件与招标时间未披露；上述“3 个月内授标”时点已过，需复核结果。",
+        "buyer": "沙特民航总局（GACA）/ 艾卜哈机场私有化项目公司（待定）",
+        "owner": "沙特民航总局（GACA）",
+        "scope_grade": "monitor：私有化与扩建并行，BHS 未披露",
+        "access_note": "驻沙使馆经商处编译可读；GACA 授标结果需另查",
+        "follow_up_action": "复核艾卜哈私有化中标联合体；向 GACA 与中标方询问新航站楼 BHS/旅检包件",
+        "evidence_urls": [
+          "https://sa.mofcom.gov.cn/jmxw/art/2025/art_6d18910e3d31437386dfdc908e2bb326.html",
+          "https://www.vision2030.gov.sa/en/explore/projects/new-abha-airport-project"
+        ],
+        "cross_border": false
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "qa-hia-bhs-modernization-2026-11",
+      "country": "卡塔尔",
+      "track": "bhs",
+      "subtype": "机场扩建 / BHS 改造",
+      "title": "哈马德机场设 BHS 发展高级经理：明确 BHS/HBSS 棕地改造与能力中心",
+      "status": "monitor",
+      "source_url": "https://qatar.tanqeeb.com/jobs-in-qatar/all/jobs/021388734.html",
+      "published_at": "2026-11-08",
+      "details": {
+        "note": "Qatar Airways 招聘（TanQeeb 转载）2026-11-08：Senior Manager BHS Development，负责哈马德国际机场行李处理系统（BHS）、托运行李安检（HBSS）、登机桥、预调空气与地面电源的现代化、容量提升与资产全生命周期管理；职责含棕地改造、系统升级、自动化与数字化项目，并建立 BHS 能力中心（Centre of Excellence）；申请截止 2026-11-22。该岗位是扩建/改造需求的组织信号，具体项目、预算、招标方式与时间均未披露。",
+        "buyer": "Qatar Airways / MATAR（哈马德国际机场运营方）",
+        "owner": "卡塔尔民航局（QCAA）",
+        "scope_grade": "monitor：招聘信号，BHS/HBSS 改造方向明确但无项目公告",
+        "access_note": "招聘页公开可读；项目信息需向 MATAR 基建部门求证",
+        "follow_up_action": "跟踪 MATAR 后续 BHS/HBSS 招标；以岗位职责中的棕地改造与能力中心为切入点联系",
+        "evidence_urls": [
+          "https://qatar.tanqeeb.com/jobs-in-qatar/all/jobs/021388734.html"
+        ],
+        "cross_border": false
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "om-sohar-new-terminal-2026-09",
+      "country": "阿曼",
+      "track": "bhs",
+      "subtype": "机场扩建 / BHS 范围待确认",
+      "title": "阿曼苏哈尔机场新航站楼启动招标：现楼仅 1200 平方米、年 7 万人次，BHS 范围未披露",
+      "status": "monitor",
+      "source_url": "https://www.wedoany.com/shortnews/477565.html",
+      "published_at": "2026-09-18",
+      "details": {
+        "note": "维度网 2026-09-18 引阿曼交通、通信和信息技术部长 9 月 16 日表态：政府推进苏哈尔机场新客运航站楼建设并扩展区域航线；阿曼民航局 2026 年 1 月已确认新航站楼建设工程招标启动，项目列入第十一个五年发展计划首年。2026 年国家预算安排 9 亿阿曼里亚尔发展项目，其中 4 亿里亚尔用于含民航基础设施的经济转型项目。现航站楼约 1200 平方米、年设计 7 万人次、4 座登机桥、7 个值机柜台；新楼建筑面积、投资额、中标承包商与开工时间均未披露。",
+        "buyer": "阿曼民航局（CAA）/ 阿曼机场公司（Oman Airports）",
+        "owner": "阿曼交通、通信和信息技术部（MTCIT）",
+        "scope_grade": "monitor：建设招标已启动，BHS 与旅检包件未披露",
+        "access_note": "中文编译可读；阿曼招标平台需另行检索原公告",
+        "follow_up_action": "在阿曼电子招标平台核对苏哈尔新航站楼标段；向 Oman Airports 询问 BHS 是否随航站楼总包",
+        "evidence_urls": [
+          "https://www.wedoany.com/shortnews/477565.html",
+          "https://omannews.gov.om/topics/en/80/show/131161/ona"
+        ],
+        "cross_border": false
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "iq-nasiriyah-airport-2025-12",
+      "country": "伊拉克",
+      "track": "bhs",
+      "subtype": "新建机场 / BHS 范围待确认",
+      "title": "伊拉克纳西里耶机场由中建施工：75 万人次航站楼，行李系统范围未披露",
+      "status": "monitor",
+      "source_url": "https://en.people.cn/n3/2025/1227/c90000-20407517.html",
+      "published_at": "2025-12-27",
+      "details": {
+        "note": "新华社/人民网 2025-12-27：中国建筑（CSCEC）承建纳西里耶国际机场，建筑单体约 5 万平方米、飞行区 70 万平方米，设计年旅客 75 万人次，建设内容包括新航站楼、塔台、货运设施与酒店，并把现跑道升级为 3400 米。项目位于济加尔省纳西里耶、靠近乌尔遗址。报道未披露行李处理系统、托运行李安检或登机桥是否包含在总包内、由谁供货。",
+        "buyer": "伊拉克交通部 / 伊拉克机场总公司（GCAAN）",
+        "owner": "伊拉克联邦政府（济加尔省）",
+        "scope_grade": "monitor：航站楼在建，BHS 供货边界未披露",
+        "access_note": "公开报道可读；需向 CSCEC 项目部或 GCAAN 核系统分包",
+        "follow_up_action": "确认纳西里耶航站楼机电与行李系统分包；跟踪投运前调试与维保招标",
+        "evidence_urls": [
+          "https://en.people.cn/n3/2025/1227/c90000-20407517.html"
+        ],
+        "cross_border": false
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "sy-damascus-airport-4bn-2026-08",
+      "country": "叙利亚",
+      "track": "bhs",
+      "subtype": "机场扩建 / BHS 范围待确认",
+      "title": "大马士革机场 40 亿美元改扩建：T1/T2 目标 2026 年底 600 万人次，T3 后达 1300 万",
+      "status": "monitor",
+      "source_url": "https://www.constructionawards.ie/news/turkish-consortium-undertakes-4b-damascus-airport-upgrade",
+      "published_at": "2026-08-22",
+      "details": {
+        "note": "ConstructionAwards.ie/TRT 2026-08-22：卡塔尔 UCC Holding、土耳其 Kalyon 与 Cengiz、美国 Assets Investments 与叙利亚财政部、叙民航总局签署约 40 亿美元四阶段改扩建协议，修复现有设施并新建航站楼；目标十年内年旅客超 3100 万人次，先由 T1/T2 在 2026 年底达到 600 万人次，T3 投用后提高到 1300 万；另含 2.5 亿美元飞机融资。Anadolu 2026-12-08 复核协议与阶段目标一致。行李处理系统包件、设备厂商与招标方式未披露。",
+        "buyer": "叙利亚民航总局（GACA Syria）/ UCC Holding 牵头联合体",
+        "owner": "叙利亚财政部 / 叙利亚民航总局",
+        "scope_grade": "monitor：总协议已签、分期建设，BHS 包件未披露",
+        "access_note": "行业媒体可读；叙官方公告与合同文本待查",
+        "follow_up_action": "跟踪 T1/T2 完工与 T3 设计；向 UCC/Kalyon/Cengiz 联合体核 BHS 采购路径",
+        "evidence_urls": [
+          "https://www.constructionawards.ie/news/turkish-consortium-undertakes-4b-damascus-airport-upgrade",
+          "https://www.aa.com.tr/en/middle-east/factbox-2-years-after-assads-ouster-syria-rebuilds-aviation-sector-and-reconnects-with-world/4151732"
+        ],
+        "cross_border": false
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "jo-aqaba-airport-upgrade-2025-12",
+      "country": "约旦",
+      "track": "bhs",
+      "subtype": "机场扩建 / BHS 范围待确认",
+      "title": "约旦亚喀巴机场半年内整体升级，随后面向全球招商运营：新建到发航站楼",
+      "status": "monitor",
+      "source_url": "https://www.petranews.gov.jo/nepras/2025/Dec/13/15000.htm",
+      "published_at": "2025-12-13",
+      "details": {
+        "note": "约旦通讯社 Petra 2025-12-13：亚喀巴经济特区管理局（ASEZA）主席表示，将在六个月内对亚喀巴机场做整体升级，准备把机场作为设施交给全球公司运营；新运营方案包括建设现代到港与离港大厅、开发周边产业与服务用地。报道未披露投资额、招商方式、时间表，也未披露行李处理与旅检设备范围。该表态距今近一年，是否已启动招标需复核。",
+        "buyer": "亚喀巴经济特区管理局（ASEZA）",
+        "owner": "约旦政府 / ASEZA",
+        "scope_grade": "monitor：运营权招商前的设施升级，BHS/旅检未披露",
+        "access_note": "Petra 英文稿可读；后续招标需查 ASEZA 与约旦招标平台",
+        "follow_up_action": "复核亚喀巴机场运营招商进度；向 ASEZA 询问新到发大厅的系统包件",
+        "evidence_urls": [
+          "https://www.petranews.gov.jo/nepras/2025/Dec/13/15000.htm"
+        ],
+        "cross_border": false
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "ye-aden-airport-phase3-2026-01",
+      "country": "也门",
+      "track": "bhs",
+      "subtype": "机场修复 / BHS 范围待确认",
+      "title": "亚丁机场第三期修复启动：主跑道与导航通信，前两期含航站楼与货运设施",
+      "status": "monitor",
+      "source_url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5235114-%D8%AF%D8%B9%D9%85-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D9%85%D8%B7%D8%A7%D8%B1-%D8%B9%D8%AF%D9%86",
+      "published_at": "2026-01-29",
+      "details": {
+        "note": "《中东报》2026-01-29：沙特发展与重建也门计划（SDRPY）启动亚丁国际机场修复第三期，内容包括修复主跑道、供应导航设备与通信系统，造价逾 1200 万美元；前两期已修复辅跑道、主航站楼、旅客停车场与登机口，建设航空货运设施并提升运行准备。报道未披露行李处理系统与旅检设备是否纳入任何一期，也未披露后续招标安排。",
+        "buyer": "沙特发展与重建也门计划（SDRPY）/ 也门民航与气象总局（CAMA）",
+        "owner": "也门交通部 / 沙特 SDRPY",
+        "scope_grade": "monitor：跑道与导航修复为主，BHS/旅检未披露",
+        "access_note": "阿语原文可读；设备包件需查 SDRPY 与 CAMA 公告",
+        "follow_up_action": "跟踪亚丁机场后续航站楼系统与货运设备招标；核前两期是否已含 BHS",
+        "evidence_urls": [
+          "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5235114-%D8%AF%D8%B9%D9%85-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D9%85%D8%B7%D8%A7%D8%B1-%D8%B9%D8%AF%D9%86",
+          "https://www.arabnews.com/saudi-arabia/saudi-program-advances-yemen-transport-network-3010323"
+        ],
+        "cross_border": false
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "iq-mosul-airport-intl-2026-01",
+      "country": "伊拉克",
+      "track": "bhs",
+      "subtype": "机场复航 / BHS 范围待确认",
+      "title": "摩苏尔机场复航后首开国际航班：重建航站楼年 63 万人次，行李系统未披露",
+      "status": "monitor",
+      "source_url": "https://shafaq.com/en/society/Mosul-Airport-launches-first-international-flight-since-reopening",
+      "published_at": "2026-01-26",
+      "details": {
+        "note": "Shafaq News 2026-01-26：摩苏尔国际机场 1 月 26 日执飞复航后首个国际航班，飞往麦地那，载 157 名朝觐旅客；机场 2025 年 7 月 16 日重新开放，年设计约 63 万人次、货运 3 万吨，2025 年 11 月开始国内商业航班。机场在 2014—2017 年战乱中主航站楼、塔台与消防站被毁，重建后恢复运行。报道未披露行李处理系统、托运行李安检与登机桥的供货商或维保安排。The National 2025-11-06 另称 12 家公司提交机场运营方案。",
+        "buyer": "伊拉克交通部 / 伊拉克机场总公司（GCAAN）",
+        "owner": "伊拉克联邦政府（尼尼微省）",
+        "scope_grade": "monitor：复航与运营招商并行，BHS 供货/维保未披露",
+        "access_note": "英文稿可读；运营权投标与设备清单需向 GCAAN 求证",
+        "follow_up_action": "跟踪摩苏尔机场运营权授标与后续系统维保；核重建航站楼 BHS 厂商",
+        "evidence_urls": [
+          "https://shafaq.com/en/society/Mosul-Airport-launches-first-international-flight-since-reopening",
+          "https://www.thenationalnews.com/news/mena/2025/11/06/mosul-airport-reopens-with-first-passenger-flight-since-isis-rule/"
+        ],
+        "cross_border": false
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "ae-rak-vvip-terminal-2025-11",
+      "country": "阿联酋",
+      "track": "bhs",
+      "subtype": "机场新建 / BHS 与旅检范围待确认",
+      "title": "哈伊马角机场新建 VVIP 航站楼与公务机库：1500 平方米航站楼，2027 年一季度开放",
+      "status": "monitor",
+      "source_url": "https://www.wam.ae/en/article/15vq5z1-rak-international-airport-announces-new-vvip",
+      "published_at": "2025-11-20",
+      "details": {
+        "note": "阿联酋通讯社 WAM 2025-11-20：哈伊马角国际机场与 Falcon Executive Aviation（Alex Group Investment 旗下）签约，开发并运营固定基地运营商（FBO）设施，含 1500 平方米 VVIP 航站楼、8000 平方米多功能机库、9000 平方米停机坪与停车区；含皇家休息室与 4 间 VVIP 休息室、直升机坪及垂直起降预留；建设期约 15 个月，计划 2027 年一季度开放。报道未披露行李处理、旅检或登机桥设备范围。",
+        "buyer": "哈伊马角国际机场 / Falcon Executive Aviation",
+        "owner": "哈伊马角民航局",
+        "scope_grade": "monitor：VVIP 航站楼新建，BHS/旅检未披露",
+        "access_note": "WAM 英文稿可读；设备包件需向机场或 Falcon 求证",
+        "follow_up_action": "跟踪 VVIP 航站楼机电与安检设备采购；确认是否独立于主航站楼 BHS",
+        "evidence_urls": [
+          "https://www.wam.ae/en/article/15vq5z1-rak-international-airport-announces-new-vvip"
+        ],
+        "cross_border": false
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "ye-sanaa-runway-repair-2026-07",
+      "country": "也门",
+      "track": "bhs",
+      "subtype": "机场修复 / 系统恢复",
+      "title": "萨那机场两条跑道修复完成、称可复航：航站楼与行李系统状态未披露",
+      "status": "monitor",
+      "source_url": "https://www.chinaview.cn/20260716/422ebeb0133c45ec9045ccf37869132c/c.html",
+      "published_at": "2026-07-16",
+      "details": {
+        "note": "新华社 2026-07-16：胡塞方面官员称萨那国际机场两条跑道在空袭受损后已完成修复，机场可重新接收航班；此前也门政府军 7 月 13 日打击跑道以阻止伊朗客机降落。报道只涉及跑道工程与复航表态，未披露航站楼、行李处理系统、托运行李安检或导航设备的现状与采购安排。复航仍受冲突与空域管制影响。",
+        "buyer": "萨那机场管理方（胡塞控制）",
+        "owner": "也门民航与气象总局（CAMA，国际承认政府）",
+        "scope_grade": "monitor：跑道修复，BHS/旅检状态未披露",
+        "access_note": "公开报道可读；机场运行与设备状态需多方核实",
+        "follow_up_action": "跟踪萨那复航后的航站楼系统恢复；注意冲突导致的运营不确定性",
+        "evidence_urls": [
+          "https://www.chinaview.cn/20260716/422ebeb0133c45ec9045ccf37869132c/c.html"
+        ],
+        "cross_border": false
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "ye-seiyun-resumption-2026-01",
+      "country": "也门",
+      "track": "bhs",
+      "subtype": "机场复航 / 系统恢复",
+      "title": "也门赛文机场 1 月 11 日恢复航班：部分设施技术性维修后重启，行李系统未披露",
+      "status": "monitor",
+      "source_url": "https://ysxw.cctv.cn/article.html?channelId=1119&item_id=7360074766771713610&toc_style_id=feeds_default",
+      "published_at": "2026-01-09",
+      "details": {
+        "note": "央视新闻 2026-01-09：也门民航和气象总局宣布自 2026 年 1 月 11 日上午起恢复赛文国际机场航班运行，称已完成机场部分设施的技术性维修与重新启用，以提升运行准备与航空安全水平；此前政府军收复哈德拉毛省赛文市及机场。报道未披露航站楼、行李处理系统、旅检设备是否维修或更换，也未披露后续采购。",
+        "buyer": "也门民航与气象总局（CAMA）",
+        "owner": "也门交通部",
+        "scope_grade": "monitor：复航，BHS/旅检未披露",
+        "access_note": "中文报道可读；机场设备状态需查 CAMA 公告",
+        "follow_up_action": "跟踪赛文机场复航后的设备补充采购；核技术性维修是否含行李系统",
+        "evidence_urls": [
+          "https://ysxw.cctv.cn/article.html?channelId=1119&item_id=7360074766771713610&toc_style_id=feeds_default"
+        ],
+        "cross_border": false
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "sy-deir-ezzor-reopening-2026-08",
+      "country": "叙利亚",
+      "track": "bhs",
+      "subtype": "机场复航 / BHS 范围待确认",
+      "title": "代尔祖尔机场停运近 14 年后复航：首月 54 班、2000 余人次，行李系统未披露",
+      "status": "monitor",
+      "source_url": "https://www.aa.com.tr/en/middle-east/factbox-2-years-after-assads-ouster-syria-rebuilds-aviation-sector-and-reconnects-with-world/4151732",
+      "published_at": "2026-12-08",
+      "details": {
+        "note": "Anadolu 2026-12-08 事实清单：代尔祖尔国际机场 2026 年 8 月 5 日复航，结束近 14 年停运；复航首月执行 54 班、运送 2000 多名旅客，德国 LEAV Aviation 9 月起开通科隆/波恩直航。叙民航总局称复航前对航站楼、停机坪、安检设施、跑道与空管系统做了修复。报道未披露行李处理系统是否恢复、设备来源或后续采购。",
+        "buyer": "叙利亚民航总局（GACA Syria）",
+        "owner": "叙利亚交通部",
+        "scope_grade": "monitor：复航与基础修复，BHS 未披露",
+        "access_note": "英文稿可读；机场设备清单需向叙民航总局求证",
+        "follow_up_action": "跟踪代尔祖尔航线扩展与航站楼设备补充；核安检与行李系统供货来源",
+        "evidence_urls": [
+          "https://www.aa.com.tr/en/middle-east/factbox-2-years-after-assads-ouster-syria-rebuilds-aviation-sector-and-reconnects-with-world/4151732"
+        ],
+        "cross_border": false
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "kw-t1-closure-rebuild-2026-07",
+      "country": "科威特",
+      "track": "bhs",
+      "subtype": "机场修复 / BHS 范围待确认",
+      "title": "科威特机场 T1 遭袭后无限期关闭：屋顶局部坍塌，重建与系统恢复范围未披露",
+      "status": "monitor",
+      "source_url": "https://www.ibtimes.com.au/kuwait-airport-current-operations-future-expansion-1872549",
+      "published_at": "2026-07-19",
+      "details": {
+        "note": "IBTimes AU 2026-07-19：科威特国际机场 T1 在 2026 年 6 月 3 日遭袭后发生屋顶局部坍塌，自 6 月起无限期关闭，官方未公布重开日期；T4/T5 承接原 T1 客流，T3 长期关闭，T2 在建且称袭击未影响完工时间表。T1 曾在 6 月 1 日短暂重开，随后再次关闭。报道未披露 T1 行李处理系统、旅检设备受损程度、修复或重建招标安排。",
+        "buyer": "科威特民航总局（DGCA）/ 科威特机场公司",
+        "owner": "科威特政府",
+        "scope_grade": "monitor：T1 关闭待修，BHS/旅检范围未披露",
+        "access_note": "英文稿可读；修复方案与招标需查 DGCA 公告",
+        "follow_up_action": "跟踪 T1 结构评估与修复/重建招标；核 BHS 与安检设备更换需求",
+        "evidence_urls": [
+          "https://www.ibtimes.com.au/kuwait-airport-current-operations-future-expansion-1872549",
+          "https://english.news.cn/20260601/f792d4bef147427eb46daf1138c1d870/c.html"
+        ],
+        "cross_border": false
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "sa-riyadh-private-aviation-terminal-2026-10",
+      "country": "沙特阿拉伯",
+      "track": "bhs",
+      "subtype": "机场新建 / BHS 与旅检范围待确认",
+      "title": "利雅得萨勒曼国王机场私人航空航站楼授标 8 亿里亚尔：含 MEP，行李系统未披露",
+      "status": "monitor",
+      "source_url": "https://www.argaam.com/en/article/articledetail/id/1941693",
+      "published_at": "2026-10-06",
+      "details": {
+        "note": "Argaam/MEED 2026-10-06：KSIADC 把萨勒曼国王国际机场私人航空航站楼施工合同授予 Al-Rashid Trading & Contracting（RTCC）与土耳其 IC Ictas 联合体，金额约 8 亿沙特里亚尔（约 2.14 亿美元）；范围含中央庭院、林荫大道、停车、道口安检、物流与地面支持设施、内部道路与景观，以及土建、结构、建筑、机电（MEP）、测试调试与移交。报道未披露该航站楼的行李处理系统、旅检设备或登机桥包件。",
+        "buyer": "King Salman International Airport Development Company（KSIADC）",
+        "owner": "沙特公共投资基金（PIF）",
+        "scope_grade": "monitor：私人航空航站楼土建授标，BHS/旅检未披露",
+        "access_note": "Argaam 摘要可读；MEED 原文付费",
+        "follow_up_action": "跟踪私人航空航站楼机电与安检分包；确认是否设独立行李系统",
+        "evidence_urls": [
+          "https://www.argaam.com/en/article/articledetail/id/1941693",
+          "https://www.meed.com/rtccictas-wins-214m-king-salman-airport-private-aviation-terminal"
+        ],
+        "cross_border": false
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "item_key": "cy-larnaca-paphos-phase2-baggage-2026-05",
+      "country": "塞浦路斯",
+      "track": "bhs",
+      "subtype": "机场扩建 / 行李提取扩容",
+      "title": "拉纳卡与帕福斯二期扩建推进：拉纳卡新增行李提取带，帕福斯增设三个行李转盘",
+      "status": "monitor",
+      "source_url": "https://aviationweek.com/air-transport/airports-networks/larnaka-international-airport-posts-double-digit-growth-expansion",
+      "published_at": "2026-05-12",
+      "details": {
+        "note": "Aviation Week 2026-05-12：拉纳卡机场二期扩建进行中，完成后年吞吐提高到 1250 万人次，2025 年旅客 980 万人次。驻塞使馆经商处 2024-12-23 引塞邮报：拉纳卡二期预算 9500 万欧元、工期 24 个月，含扩建行李提取区、东扩航站楼、扩容离境安检与护照区；帕福斯二期预算 7500 万欧元、工期 18 个月，东扩航站楼新增三个行李提取处并预留第四个，相关研究由 Bouygues Bâtiment International 与 Egis Aviation 承担。行李分拣/托运系统是否单独招标未披露。",
+        "buyer": "Hermes Airports（拉纳卡/帕福斯特许经营商）",
+        "owner": "塞浦路斯交通、通信和工程部",
+        "scope_grade": "monitor：行李提取区扩容在列，分拣/托运包件未披露",
+        "access_note": "Aviation Week 摘要可读；驻塞使馆编译含分项预算与范围",
+        "follow_up_action": "跟踪 Hermes 二期行李提取设备采购；核分拣系统是否随航站楼总包",
+        "evidence_urls": [
+          "https://aviationweek.com/air-transport/airports-networks/larnaka-international-airport-posts-double-digit-growth-expansion",
+          "https://cy.mofcom.gov.cn/jmxw/art/2024/art_1b398c1735f2482eb27df51c52512100.html"
+        ],
+        "cross_border": false
+      }
+    }
+  ]
+}
