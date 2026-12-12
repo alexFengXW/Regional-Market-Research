@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "kind": "portal_update",
+      "item_key": "tot-daily-email-scope-20261212",
+      "country": "跨区域",
+      "track": "bhs",
+      "subtype": "招标渠道观察",
+      "title": "TendersOnTime 邮件 13 条线索登录后可检索：11 条编号一致，2 条邮件编号有误",
+      "status": "noted",
+      "source_url": "https://www.tendersontime.com/",
+      "observed_at": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "details": {
+        "access": "详情页可读摘要、发布日期、截止日期、CPV；采购人联系方式与招标文件仍提示订阅后可见。",
+        "account": "Alex（已登录）",
+        "conclusion": "此前公开页 0 命中是检索方法问题，不是线索不存在；本平台仍未将这 13 条纳入 12 国台账。",
+        "email_count": 13,
+        "exact_id_matches": 11,
+        "id_mismatches": 2,
+        "id_notes": "贝宁邮件 32548352，实际 132548352；孟加拉邮件 153265909，实际 153269509。标题、国家、截止日期一致。",
+        "method": "站内搜索接口 /Ai/getfilterTender 按标题检索；直接按编号拼 /tenders-details/<id>/ 返回 404，不能作为检索入口。",
+        "retrieved": 13,
+        "scope": "全部不在中东 12 国；7 条 BHS/EDS，1 条机场旅客流程，5 条非 BHS。",
+        "login_test": "2026-12-12 登录态复测：13/13 邮件线索可按标题检索；12 国 active 高级检索中 baggage、BHS、carousel、conveyor、EDS、security screening 均为 0，仅阿联酋 Drug and Explosive Detection Devices（11-26 发布、12-22 截止）待核实是否机场使用；其余为牙科 X 光、医疗筛查、电力输送带等误匹配。",
+        "official_portals_recheck": "真实浏览器复测：Etimad 与 Monaqasat 返回 200；JONEPS、GACA 导航超时；DABID、Riyadh Airports 401；AD Airports、DAEP、CAPT 仍为 Cloudflare 挑战。TOT 登录不影响这些政府门户。"
+      }
+    }
+  ]
+}
