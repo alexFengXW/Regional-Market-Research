@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "kind": "portal_update",
+      "item_key": "aggregator-login-20261212",
+      "country": "跨区域",
+      "track": "general",
+      "subtype": "渠道观察",
+      "title": "聚合站登录复测：TOT/TendersArabia/GlobalTenders 均无 12 国 BHS 标，TendersInfo 遭国家封锁",
+      "status": "noted",
+      "source_url": "https://www.tendersarabia.com/",
+      "observed_at": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "details": {
+        "scope": "聚合站登录复测（2026-12-12）",
+        "tot": "已登录；13/13 邮件线索可按标题检索；12 国 active BHS/旅检 0；14 个 TOT 国别页在日更仍 403，需把 Cookie 接入扫描。",
+        "tendersarabia": "用户报告登录成功；受控浏览器会话未保持；公开检索 12 国 baggage、BHS、EDS、conveyor 均为 0，仅 x-ray、screening、conveyor 少量噪声。",
+        "globaltenders": "已登录；基础搜索可用，导出、分析、全量功能受订阅限制；12 国 baggage、BHS、EDS、conveyor 均为 0，x-ray 结果多为医疗、牙科、体检等误匹配。",
+        "tendersinfo": "注册被 GoDaddy 防火墙按国家拦截（GEO01），非表单问题；暂无账号。",
+        "protenders": "Book a demo 为预约销售演示，不是注册；免费注册可看项目，暂不作为招标源。",
+        "conclusion": "聚合站登录能改善详情读取，但当前 12 国无新增 BHS/旅检标；优先保留 TOT，TendersArabia、GlobalTenders 作补充观察。"
+      }
+    }
+  ]
+}

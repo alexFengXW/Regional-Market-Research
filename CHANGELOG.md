@@ -22,6 +22,8 @@ TOT 邮件核对（登录后更正）：会员推送 13 条线索均可检索，
 
 登录态复测：完整重跑 205 个启用来源，150 条可读、55 条受限，指纹变化 0，与上一轮一致。TOT 登录后 13 条邮件线索 13/13 可按标题检索；12 国 active 高级检索中 baggage、BHS、carousel、conveyor、EDS、security screening 均为 0，仅阿联酋 Drug and Explosive Detection Devices（11-26 发布、12-22 截止）待核实是否机场使用，其余为牙科 X 光、医疗筛查、电力输送带等误匹配。真实浏览器复测官方平台：Etimad、Monaqasat 返回 200；JONEPS、GACA 导航超时；DABID、Riyadh Airports 401；AD Airports、DAEP、CAPT 仍为 Cloudflare 挑战。TOT 登录不影响政府门户。
 
+聚合站登录复测：TOT 已登录，13/13 邮件线索可查，12 国 BHS/旅检 0；TendersArabia、GlobalTenders 登录后 12 国 baggage、BHS、EDS、conveyor 均 0；TendersInfo 注册被 GoDaddy GEO01 国家封锁；ProTenders 的 Book a demo 为销售演示，非注册。
+
 台账：新增国别要闻 61 条、旅检视频 2 条、渠道观察 1 条；开放 BHS 标 0 条。旅检视频未达 10 条（仅丹佛新安检区、奥斯汀机场 X 光安装两条符合项目画面），过往项目与新增来源今日未补足。`curated_items` 377 → 441。
 
 ## 2026-12-11
