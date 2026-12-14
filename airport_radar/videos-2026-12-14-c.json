@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14",
+ "queries": [
+  "manual yt-dlp supplement: new security checkpoint CT"
+ ],
+ "fetched": 4,
+ "new": 4,
+ "items": [
+  {
+   "video_url": "https://www.youtube.com/watch?v=okLDtLckW8U",
+   "title": "TSA unveils new security checkpoints at PDX airport",
+   "publisher": "KGW News",
+   "published_at": "2024-08-08",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/okLDtLckW8U/hqdefault.jpg",
+   "note": "波特兰国际机场新主航站楼启用两处新安检口。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=okLDtLckW8U"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=tLSErrQDH_g",
+   "title": "TSA implements new CT baggage scanners at the Bismarck Airport",
+   "publisher": "KFYR+",
+   "published_at": "2023-05-24",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/tLSErrQDH_g/hqdefault.jpg",
+   "note": "俾斯麦机场部署 TSA 新 CT 行李扫描仪。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=tLSErrQDH_g"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=AJ6DLUtSrU0",
+   "title": "Ribbon-cutting for upgraded Hopkins Airport Checkpoint; TSA aims for double the throughput",
+   "publisher": "19 News",
+   "published_at": "2026-05-20",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/AJ6DLUtSrU0/hqdefault.jpg",
+   "note": "克利夫兰霍普金斯机场安检口升级剪彩，TSA 目标吞吐量翻倍。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=AJ6DLUtSrU0"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=oJ_37gkpEJo",
+   "title": "Another TSA checkpoint reopens at Philadelphia International Airport after weeks of staffing woes",
+   "publisher": "CBS Philadelphia",
+   "published_at": "2026-04-03",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/oJ_37gkpEJo/hqdefault.jpg",
+   "note": "费城国际机场 A-West 航站楼 TSA 安检口在人员短缺后重开。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=oJ_37gkpEJo"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  }
+ ]
+}

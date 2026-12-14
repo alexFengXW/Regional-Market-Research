@@ -1,0 +1,346 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14",
+ "queries": [
+  "黎巴嫩 airport security screening CT scanner 2026",
+  "黎巴嫩 airport passenger screening upgrade video",
+  "黎巴嫩 مطار فحص المسافرين",
+  "叙利亚 airport security screening CT scanner 2026",
+  "叙利亚 airport passenger screening upgrade video",
+  "叙利亚 مطار فحص المسافرين",
+  "也门 airport security screening CT scanner 2026",
+  "也门 airport passenger screening upgrade video",
+  "也门 مطار فحص المسافرين",
+  "site:linkedin.com 黎巴嫩 airport security screening project",
+  "site:youtube.com Nuctech 同方威视 airport security screening",
+  "site:youtube.com CEIA airport security screening",
+  "Lebanon airport automated tray return system",
+  "Syria فڕۆکەخانە سیستەمی گەڕاندنەوەی سینی"
+ ],
+ "fetched": 9,
+ "new": 20,
+ "items": [
+  {
+   "video_url": "https://www.youtube.com/watch?v=qBOuAyWFeQY",
+   "title": "Sydney Airport T1 Security Screening Upgrade",
+   "publisher": "Sydney Airport",
+   "published_at": "2026-03-23",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/qBOuAyWFeQY/hqdefault.jpg",
+   "note": "悉尼机场 T1 完成 15 条 CT 安检通道升级，旅客可保留液体、电脑。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=qBOuAyWFeQY"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=h6iAGb6nuyk",
+   "title": "New security screening at Hobart Airport",
+   "publisher": "Hobart Airport",
+   "published_at": "2025-08-31",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/h6iAGb6nuyk/hqdefault.jpg",
+   "note": "霍巴特机场航站楼扩建新增 3 条安检通道，配人体扫描与 CT 行李 X 光。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=h6iAGb6nuyk"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=_C5RlWXJRzs",
+   "title": "New Terminal 1 Security Screening Experience",
+   "publisher": "Melbourne Airport",
+   "published_at": "2025-03-20",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/_C5RlWXJRzs/hqdefault.jpg",
+   "note": "墨尔本机场 T1 新安检流程，引入人体扫描等设备。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=_C5RlWXJRzs"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=ragFFFhB6do",
+   "title": "“Faster screening”: New CT X-ray machine comes to Edmonton International Airport",
+   "publisher": "CityNews",
+   "published_at": "2025-12-10",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/ragFFFhB6do/hqdefault.jpg",
+   "note": "埃德蒙顿国际机场启用新 CT X 光机，媒体报道称可加快安检。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=ragFFFhB6do"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=57jUOaLPet4",
+   "title": "Louisville airport upgrading TSA checkpoints with $45 million expansion",
+   "publisher": "WDRB+WAVE",
+   "published_at": "2026-03-28",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/57jUOaLPet4/hqdefault.jpg",
+   "note": "路易斯维尔机场 4500 万美元扩建，新增 TSA 安检通道。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=57jUOaLPet4"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=Sbdnfe6FMNg",
+   "title": "Bradley International Airport opens expanded security checkpoint with additional lanes",
+   "publisher": "MassLive",
+   "published_at": "2026-09-09",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/Sbdnfe6FMNg/hqdefault.jpg",
+   "note": "布拉德利国际机场扩建安检口启用，增加安检通道与排队空间。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=Sbdnfe6FMNg"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=tCy_k-N-wnY",
+   "title": "New TSA checkpoint to debut at Austin’s airport ahead of official opening",
+   "publisher": "KVUE",
+   "published_at": "2026-02-06",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/tCy_k-N-wnY/hqdefault.jpg",
+   "note": "奥斯汀机场新增四条 TSA 安检通道，正式开放前试运行。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=tCy_k-N-wnY"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=M6X-IhyrVQs",
+   "title": "Austin Airport finishes expansion project early, unveils new TSA checkpoint",
+   "publisher": "KXAN",
+   "published_at": "2026-02-08",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/M6X-IhyrVQs/hqdefault.jpg",
+   "note": "奥斯汀 Barbara Jordan 航站楼西侧填充项目提前完工，新 TSA 安检区剪彩。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=M6X-IhyrVQs"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=u3kzo9T7sFM",
+   "title": "SEA Airport unveils revamped checkpoint with improved layout, digital signage",
+   "publisher": "KOMO News",
+   "published_at": "2025-11-15",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/u3kzo9T7sFM/hqdefault.jpg",
+   "note": "西雅图-塔科马机场 6 号安检口翻新重开，改造布局与数字标识。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=u3kzo9T7sFM"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=l1m1OGtKesA",
+   "title": "Enhancing Bristol Airports checkpoint security with CT technology",
+   "publisher": "Smiths Detection",
+   "published_at": "2020-03-11",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/l1m1OGtKesA/hqdefault.jpg",
+   "note": "Smiths Detection 与布里斯托机场合作试点 HI-SCAN 6040 CTiX 安检通道。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=l1m1OGtKesA"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=jBVaB8-KW60",
+   "title": "Smiths Detection’s latest install at Melbourne airport",
+   "publisher": "Smiths Detection",
+   "published_at": "2022-06-08",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/jBVaB8-KW60/hqdefault.jpg",
+   "note": "Smiths Detection 发布的墨尔本机场最新设备安装短片。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=jBVaB8-KW60"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=7GV3pIil1o4",
+   "title": "Rapiscan® Systems Advanced Checkpoint Security at Avalon Airport",
+   "publisher": "Rapiscan Systems",
+   "published_at": "2019-06-04",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/7GV3pIil1o4/hqdefault.jpg",
+   "note": "Rapiscan 在阿瓦隆机场安装 920CT 与 TRS 安检设备。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=7GV3pIil1o4"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=Hs_72sHdWSo",
+   "title": "Every Type of Airport Security Scanner Explain",
+   "publisher": "TYPE Explainer",
+   "published_at": "2026-12-03",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/Hs_72sHdWSo/hqdefault.jpg",
+   "note": "YouTube 搜索「黎巴嫩 airport security screening CT scanner 2026」命中；页面显示发布时间 11d ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=Hs_72sHdWSo"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=aJFlFBe2hA0",
+   "title": "CEIA SMD600 Plus, Walkthru Metal Detector (Gold) Demonstration for High Security Detection",
+   "publisher": "Gudang Security System",
+   "published_at": "2024-12-14",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/aJFlFBe2hA0/hqdefault.jpg",
+   "note": "YouTube 搜索「site:youtube.com CEIA airport security screening」命中；页面显示发布时间 2y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=aJFlFBe2hA0"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=YTalwPOCQpc",
+   "title": "How Airport Security Screening Actually Works",
+   "publisher": "Behind the System",
+   "published_at": "2026-03-19",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/YTalwPOCQpc/hqdefault.jpg",
+   "note": "YouTube 搜索「也门 airport passenger screening upgrade video」命中；页面显示发布时间 9mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=YTalwPOCQpc"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=PSP-exsvfDA",
+   "title": "Airport CT Checkpoint Throughput Simulations",
+   "publisher": "@RapiscanSystems",
+   "published_at": "2023-10-10",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/PSP-exsvfDA/hqdefault.jpg",
+   "note": "YouTube 频道 @RapiscanSystems 最新上传（RSS），用于跟踪该厂商/机场的旅检设备动态",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=PSP-exsvfDA"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频",
+   "_score": 0,
+   "_age_days": 1161
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=YDjfpYLzbKo",
+   "title": "How Airport CT Scanners See Inside Your Bag in 3D",
+   "publisher": "Cutaway Logic",
+   "published_at": "2026-11-30",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/YDjfpYLzbKo/hqdefault.jpg",
+   "note": "YouTube 搜索「黎巴嫩 airport security screening CT scanner 2026」命中；页面显示发布时间 2w ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=YDjfpYLzbKo"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=OerVLWSTUxc",
+   "title": "The Future of Airport Security TSA’s 3D CT Scanners by 2025",
+   "publisher": "Henry Gamarra",
+   "published_at": "2025-12-14",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/OerVLWSTUxc/hqdefault.jpg",
+   "note": "YouTube 搜索「叙利亚 airport security screening CT scanner 2026」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=OerVLWSTUxc"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=oRlReCTzDV8",
+   "title": "Travel With Film: Are Airport Security X-Ray and CT Scanners Safe? The ULTIMATE Test!",
+   "publisher": "Lina Bessonova",
+   "published_at": "2024-12-14",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/oRlReCTzDV8/hqdefault.jpg",
+   "note": "YouTube 搜索「黎巴嫩 airport security screening CT scanner 2026」命中；页面显示发布时间 2y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=oRlReCTzDV8"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=ZqsL8_7FQNI",
+   "title": "How Airport Body Scanners Work?",
+   "publisher": "Crazalien",
+   "published_at": "2023-12-15",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/ZqsL8_7FQNI/hqdefault.jpg",
+   "note": "YouTube 搜索「也门 airport security screening CT scanner 2026」命中；页面显示发布时间 3y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=ZqsL8_7FQNI"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  }
+ ]
+}

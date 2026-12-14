@@ -1,0 +1,56 @@
+{
+ "note": "2026-12-14 每日覆盖扫描：启用来源 215 条，全部尝试访问",
+ "checks": [
+  {
+   "resource_id": 212,
+   "outcome": "unchanged",
+   "summary": "2026-12-14 打开 HTTP 200，正文约 1,600 字符；首页为航班动态与旅客服务入口，未见 BHS/招标专页，作为麦地那机场业主背景源保留。"
+  },
+  {
+   "resource_id": 213,
+   "outcome": "unchanged",
+   "summary": "2026-12-14 打开 HTTP 200，正文约 11,300 字符；页面为 NEOM 全球供应商注册入口，说明注册、资料完善与匹配流程，未直接列出机场 BHS 包件。"
+  },
+  {
+   "resource_id": 214,
+   "outcome": "unchanged",
+   "summary": "2026-12-14 打开 HTTP 200，正文约 3,400 字符；首页可见孟买机场城市实验室、利兹布拉德福德航线、格拉斯哥航站楼改造等条目，设有 Baggage Handling 与 Design & Build 栏目。"
+  },
+  {
+   "resource_id": 215,
+   "outcome": "unchanged",
+   "summary": "2026-12-14 打开 HTTP 200，正文约 5,500 字符；列出 DWC 350 亿美元扩建、阿布扎比中场航站楼、沙迦 3.27 亿美元航站楼扩建，并将行李处理与流程自动化、安检系统列为机会。"
+  },
+  {
+   "resource_id": 216,
+   "outcome": "unchanged",
+   "summary": "2026-12-14 打开 HTTP 200，正文约 254,000 字符（含导航与列表）；新闻室聚合机场行业政策、容量与投资稿件，作为区域外参照源。"
+  },
+  {
+   "resource_id": 217,
+   "outcome": "unchanged",
+   "summary": "首页可读（HTTP 200），提供 DXB/DWC 航班、旅客指南与企业频道入口；页面未单列行李系统包件，项目口径以 Dubai Airports 企业与 DAEP 通稿为准。"
+  },
+  {
+   "resource_id": 218,
+   "outcome": "unchanged",
+   "summary": "官网可读（HTTP 200），含航班、旅客服务与商务栏目；本次未见新的行李/安检设备招标公告，既有 BHS 维保口径以机场公司通稿为准。"
+  },
+  {
+   "resource_id": 219,
+   "outcome": "unchanged",
+   "summary": "官网可读（HTTP 200），两场航班与服务信息完整；未见新增行李系统招标条目，二期扩建进度以 Hermes 新闻稿与欧盟 TED 公告为准。"
+  },
+  {
+   "resource_id": 220,
+   "outcome": "unchanged",
+   "summary": "官网可读（HTTP 200），含实时航班、航空公司与设施服务；未见扩建包件清单。2026-09 达曼机场公司与 WSP 签署含行李系统范围的设计合同，进度以官网与 SPA 通稿为准。"
+  },
+  {
+   "resource_id": 221,
+   "outcome": "unchanged",
+   "summary": "官网可读（HTTP 200），含航班、航站楼与旅客服务；未见新的 BHS/HBSS 招标条目，相关需求以机场高级岗位招聘与 Monaqasat 公告为准。"
+  }
+ ],
+ "new_resources": []
+}

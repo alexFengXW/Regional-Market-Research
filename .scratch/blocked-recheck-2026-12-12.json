@@ -1,0 +1,52 @@
+{
+  "Etimad": {
+    "status": 200,
+    "title": "المنافسات",
+    "url": "https://tenders.etimad.sa/Tender/AllTendersForVisitor?PageNumber=1",
+    "body": "تسجيل الدخول | المنافسات |   | دعوات التأهيل |   | الإعلانات |   | اعلانات قوائم الموردين |   | مشاريع المنافسات المستقبلية | المنافسات | المنافسات | search بحث | sort | 6 | 12 | 18 | 24 |  | منافسات نشطة |  | 1567 |  | منافسات تم ترسيتها |  | 474698 |  | عرض مقدم |  | 2093014 |  | تاريخ النشر :2026-12-12 | منافسة عامة | صيانة الطرق ببلدية سلطانه |  | بلدية سلطانة - ادارة المنافسات ببلدية سلطانه | التفاصيل |  | النشاط الأساسي التشغيل والصيانة والنظافة للمنشآت - التشغيل وصيانة الطرق | 19 يوم 19 ساعة | الرقم المرجعي 261239002637 | آخر موعد لإستلام الإستفسارات  2026-12-22 | آخر موعد لتقديم العروض  2027-01-01  09:59 | تاريخ ووقت فتح العروض  2027-01-02  10:00 | قيمة وثائق المنافسة | 250"
+  },
+  "JONEPS": {
+    "error": "Page.goto: net::ERR_TIMED_OUT at https://www.joneps.gov.jo/\nCall log:\n  - navigating to \"https://www.joneps.gov.jo/\", waiting until \"domcontentloaded\"\n",
+    "url": "about:blank"
+  },
+  "GACA": {
+    "error": "Page.goto: net::ERR_TIMED_OUT at https://www.gaca.gov.sa/web/en-gb/page/tenders\nCall log:\n  - navigating to \"https://www.gaca.gov.sa/web/en-gb/page/tenders\", waiting until \"domcontentloaded\"\n",
+    "url": "about:blank"
+  },
+  "DABID": {
+    "status": 401,
+    "title": ">< Dubai Airports Commercial Tenders ><",
+    "url": "https://www.dabid.dubaiairports.ae/esop/toolkit/opportunity/current/list.si",
+    "body": "Your session is invalid or expired  | Main Page | انتهت صلاحية جلسة عملك."
+  },
+  "Riyadh Airports": {
+    "status": 401,
+    "title": ">< Riyadh Airports Company Sourcing Portal ><",
+    "url": "https://tendering.riyadhairports.com/esop/toolkit/opportunity/current/list.si",
+    "body": "Your session is invalid or expired  | Main Page | انتهت صلاحية جلسة عملك."
+  },
+  "Abu Dhabi Airports": {
+    "status": 403,
+    "title": "请稍候…",
+    "url": "https://www.adairports.ae/en/Partners/Procurement",
+    "body": "www.adairports.ae | 正在进行安全验证 |  | 本网站使用安全服务防护恶意自动程序。在验证您不是自动程序期间，将显示此页面。 |  | Ray ID: a68c5c58dd4d5f11 | 由 Cloudflare 提供的性能和安全服务 | 隐私"
+  },
+  "DAEP": {
+    "status": 403,
+    "title": "请稍候…",
+    "url": "https://www.daep.gov.ae/en/open-contracts",
+    "body": "www.daep.gov.ae | 正在进行安全验证 |  | 本网站使用安全服务防护恶意自动程序。在验证您不是自动程序期间，将显示此页面。 |  | Ray ID: a68c5c9518a988a8 | 由 Cloudflare 提供的性能和安全服务 | 隐私"
+  },
+  "CAPT": {
+    "status": 403,
+    "title": "请稍候…",
+    "url": "https://capt.gov.kw/en/tenders/opening-tenders/",
+    "body": "capt.gov.kw | 正在进行安全验证 |  | 本网站使用安全服务防护恶意自动程序。在验证您不是自动程序期间，将显示此页面。 |  | Ray ID: a68c5cb84fc23bef | 由 Cloudflare 提供的性能和安全服务 | 隐私"
+  },
+  "Monaqasat": {
+    "status": 200,
+    "title": "مناقصات الوزارات المطروحة - مناقصات | الموقع الإلكتروني الموحد لمشتريات الدولة",
+    "url": "https://monaqasat.mof.gov.qa/TendersOnlineServices/AvailableMinistriesTenders/1",
+    "body": "الموقع الإلكتروني الموحد لمشتريات الدولة | تسجيل الدخول | الأسئلة الشائعة | اتصل بنا | إنشاء تذكرة دعم | English  | الرئيسية | من نحن | رؤية قطر 2030 | الخدمات  | لوائح وقوانين |  | تنويه هام للشركـات نود إفادة الشركـات الراغبة في المشاركة في المناقصات الحكومية بأنه يشترط أن تكون الشركة مصنفة. كما نود التنويه بأنه تم تأجيل ربط السقوف المالية للمناقصات بالحدود المالية للشركة لقطاع الموردين ومقدمي الخدمات لإتاحة الفرصة لأكبر عدد من الشركات لاستيفاء متطلبات التصنيف المطور ، وسيتم الإعلان على الموقع حين تطبيقها - تعلن وزارة المالية تأجيل إلزامية تقديم شهادة القيمة المحلية كشرط للمشاركة في المناقصات الحكومية حتى بداية عام"
+  }
+}

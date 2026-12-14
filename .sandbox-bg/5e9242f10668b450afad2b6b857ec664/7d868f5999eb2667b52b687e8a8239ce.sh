@@ -1,0 +1,1 @@
+cd "C:/Users/Alexf/.wpscomate/agent/projects/bhs-radar/airport_radar" && python news_scan.py --days 3 --per-country 5 2>&1 | tail -15

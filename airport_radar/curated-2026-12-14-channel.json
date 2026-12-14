@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "kind": "portal_update",
+   "item_key": "tender-channel-20261214",
+   "country": "跨区域",
+   "track": "bhs",
+   "subtype": "招标渠道观察",
+   "title": "TOT 12 国机场招标 120 条：仅黎巴嫩 1 条机场人体扫描仪，已于 2026-08-03 截止",
+   "status": "noted",
+   "source_url": "https://www.tendersontime.com/",
+   "published_at": "2026-12-14",
+   "observed_at": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "details": {
+    "tot": "登录 profile 24/24 被 Cloudflare 拦截；改用 ZenRows 抓 12 国 airport-tenders 共 120 条标题，60 credits。仅黎巴嫩 Security Body Scanner for Airport Security（截止 2026-08-03）1 条相关，已过期；其余为玻璃隔断、银行服务、消防泵、登机平台车等。",
+    "tendersarabia": "12 国各 2 页共 240 条，关键词命中 3 条均为 “needs” 误匹配（塞浦路斯医疗设备/IT 服务），BHS/旅检 0。",
+    "monaqasat": "196 条在售，0 命中；第 2 页 RemoteDisconnected 失败，已记录。",
+    "carc": "0 条。",
+    "conclusion": "本轮开放 BHS/旅检标 0；TOT 唯一相关条目已截止，不纳入开放标。TendersInfo 仍为 GoDaddy GEO01 国家封锁，未重试。"
+   }
+  }
+ ]
+}

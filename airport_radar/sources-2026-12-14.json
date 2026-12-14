@@ -1,0 +1,70 @@
+{
+  "new_resources": [
+    {
+      "country": "阿联酋",
+      "category": "项目",
+      "title": "迪拜机场公司官网（DXB/DWC）",
+      "url": "https://www.dubaiairports.ae/",
+      "purpose": "追踪迪拜两场扩建、过渡与系统测试口径",
+      "access": "公开网页",
+      "frequency": "每日",
+      "priority": "A",
+      "summary": "首页可读（HTTP 200），提供 DXB/DWC 航班、旅客指南与企业频道入口；页面未单列行李系统包件，项目口径以 Dubai Airports 企业与 DAEP 通稿为准。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.dubaiairports.ae/"
+    },
+    {
+      "country": "巴林",
+      "category": "项目",
+      "title": "巴林国际机场官网",
+      "url": "https://www.bahrainairport.bh/",
+      "purpose": "追踪新旅客航站楼运营与设备采购公告",
+      "access": "公开网页",
+      "frequency": "每日",
+      "priority": "A",
+      "summary": "官网可读（HTTP 200），含航班、旅客服务与商务栏目；本次未见新的行李/安检设备招标公告，既有 BHS 维保口径以机场公司通稿为准。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.bahrainairport.bh/"
+    },
+    {
+      "country": "塞浦路斯",
+      "category": "项目",
+      "title": "Hermes Airports（拉纳卡/帕福斯）官网",
+      "url": "https://www.cyprusairports.com.cy/",
+      "purpose": "追踪两场二期扩建与航站楼系统更新",
+      "access": "公开网页",
+      "frequency": "每日",
+      "priority": "A",
+      "summary": "官网可读（HTTP 200），两场航班与服务信息完整；未见新增行李系统招标条目，二期扩建进度以 Hermes 新闻稿与欧盟 TED 公告为准。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.cyprusairports.com.cy/"
+    },
+    {
+      "country": "沙特阿拉伯",
+      "category": "项目",
+      "title": "达曼法赫德国王国际机场官网（KFIA）",
+      "url": "https://kfia.sa/",
+      "purpose": "追踪 KFIA 扩建与行李系统设计进展",
+      "access": "公开网页",
+      "frequency": "每日",
+      "priority": "A",
+      "summary": "官网可读（HTTP 200），含实时航班、航空公司与设施服务；未见扩建包件清单。2026-09 达曼机场公司与 WSP 签署含行李系统范围的设计合同，进度以官网与 SPA 通稿为准。",
+      "summary_status": "verified",
+      "evidence_url": "https://kfia.sa/",
+      "source_published_at": "2026-09-13"
+    },
+    {
+      "country": "卡塔尔",
+      "category": "项目",
+      "title": "哈马德国际机场官网",
+      "url": "https://dohahamadairport.com/",
+      "purpose": "追踪 HIA 扩容、BHS 与旅检项目口径",
+      "access": "公开网页",
+      "frequency": "每日",
+      "priority": "A",
+      "summary": "官网可读（HTTP 200），含航班、航站楼与旅客服务；未见新的 BHS/HBSS 招标条目，相关需求以机场高级岗位招聘与 Monaqasat 公告为准。",
+      "summary_status": "verified",
+      "evidence_url": "https://dohahamadairport.com/"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13",
+ "queries": [
+  "airport opens new security checkpoint 2026",
+  "airport new security lanes CT scanners opened",
+  "افتتاح صالة فحص أمني مطار",
+  "أجهزة أشعة سينية جديدة مطار",
+  "airport security screening upgrade terminal expansion 2026 news"
+ ],
+ "fetched": 8,
+ "new": 25,
+ "items": [
+  {
+   "video_url": "https://www.youtube.com/watch?v=e4zusDLw9UQ",
+   "title": "GAO Rejects SureScan Protest of TSA's 164-Unit Analogic Checkpoint Screener Option",
+   "publisher": "GovConFeed",
+   "published_at": "2026-11-22",
+   "observed_at": "2026-12-13",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/e4zusDLw9UQ/hqdefault.jpg",
+   "note": "YouTube 搜索「Analogic CT airport checkpoint deployment」命中；页面显示发布时间 3w ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=e4zusDLw9UQ"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=ahTbPPAlq_I",
+   "title": "End of the 100ml Liquids Rule: How CT Scanners Are Changing Airport Security",
+   "publisher": "ges_kiev_ua",
+   "published_at": "2026-02-16",
+   "observed_at": "2026-12-13",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/ahTbPPAlq_I/hqdefault.jpg",
+   "note": "YouTube 搜索「airport baggage CT scanner first in region 2026」命中；页面显示发布时间 10mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=ahTbPPAlq_I"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=nRLK6XOG0t4",
+   "title": "TSA rolls out automated airport security checkpoint",
+   "publisher": "NBC News",
+   "published_at": "2024-12-13",
+   "observed_at": "2026-12-13",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/nRLK6XOG0t4/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security checkpoint ribbon cutting new scanners」命中；页面显示发布时间 2y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=nRLK6XOG0t4"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=4s3kYypZWSA",
+   "title": "How airport passenger security screening is carried out?",
+   "publisher": "Ljubljana Airport",
+   "published_at": "2023-12-14",
+   "observed_at": "2026-12-13",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/4s3kYypZWSA/hqdefault.jpg",
+   "note": "YouTube 搜索「Beirut airport security screening equipment」命中；页面显示发布时间 3y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=4s3kYypZWSA"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=qNvdBSsvPgg",
+   "title": "[new 2026]AT6550D x-ray baggage scanner with AI, CCTV and Remote Station",
+   "publisher": "Safeway System",
+   "published_at": "2026-08-15",
+   "observed_at": "2026-12-13",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/qNvdBSsvPgg/hqdefault.jpg",
+   "note": "YouTube 搜索「airport baggage CT scanner first in region 2026」命中；页面显示发布时间 4mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=qNvdBSsvPgg"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=l8kYpZ6Nj-8",
+   "title": "Advanced body scanners at Birmingham-Shuttlesworth International Airport",
+   "publisher": "WBRC 6 News",
+   "published_at": "2025-12-13",
+   "observed_at": "2026-12-13",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/l8kYpZ6Nj-8/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security scanner commissioning ceremony」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=l8kYpZ6Nj-8"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=qhbCinuG--k",
+   "title": "New centralized security screening at YYC Calgary International Airport",
+   "publisher": "CityNews",
+   "published_at": "2025-12-13",
+   "observed_at": "2026-12-13",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/qhbCinuG--k/hqdefault.jpg",
+   "note": "YouTube 搜索「new passenger security screening area airport opens 2026」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=qhbCinuG--k"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=rFHSF9-hPP4",
+   "title": "Palm Springs International Airport introduces new security screening process for employees",
+   "publisher": "CBS LA",
+   "published_at": "2025-12-13",
+   "observed_at": "2026-12-13",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/rFHSF9-hPP4/hqdefault.jpg",
+   "note": "YouTube 搜索「Aman airport new security screening」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=rFHSF9-hPP4"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=pn67IIyqIXE",
+   "title": "Denver airport opening new security checkpoint",
+   "publisher": "CC",
+   "published_at": "2025-12-13",
+   "observed_at": "2026-12-13",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/pn67IIyqIXE/hqdefault.jpg",
+   "note": "YouTube 搜索「airport opens new security checkpoint 2026」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=pn67IIyqIXE"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=BzTveYdhAXw",
+   "title": "New security checkpoint opens at the Denver's airport on Tuesday",
+   "publisher": "CBS Colorado",
+   "published_at": "2025-12-13",
+   "observed_at": "2026-12-13",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/BzTveYdhAXw/hqdefault.jpg",
+   "note": "YouTube 搜索「airport opens new security checkpoint 2026」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=BzTveYdhAXw"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  }
+ ]
+}

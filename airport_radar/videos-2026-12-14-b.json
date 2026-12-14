@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14",
+ "queries": [
+  "manual yt-dlp supplement: airport security checkpoint CT/ATRS"
+ ],
+ "fetched": 4,
+ "new": 4,
+ "items": [
+  {
+   "video_url": "https://www.youtube.com/watch?v=qBOuAyWFeQY",
+   "title": "Sydney Airport T1 Security Screening Upgrade",
+   "publisher": "Sydney Airport",
+   "published_at": "2026-03-23",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/qBOuAyWFeQY/hqdefault.jpg",
+   "note": "悉尼机场 T1 完成 15 条 CT 安检通道升级，旅客可保留液体、电脑。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=qBOuAyWFeQY"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=_C5RlWXJRzs",
+   "title": "New Terminal 1 Security Screening Experience",
+   "publisher": "Melbourne Airport",
+   "published_at": "2025-03-20",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/_C5RlWXJRzs/hqdefault.jpg",
+   "note": "墨尔本机场 T1 新安检流程，引入人体扫描等设备。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=_C5RlWXJRzs"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=ragFFFhB6do",
+   "title": "“Faster screening”: New CT X-ray machine comes to Edmonton International Airport",
+   "publisher": "CityNews",
+   "published_at": "2025-12-10",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/ragFFFhB6do/hqdefault.jpg",
+   "note": "埃德蒙顿国际机场启用新 CT X 光机，媒体报道称可加快安检。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=ragFFFhB6do"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=Sbdnfe6FMNg",
+   "title": "Bradley International Airport opens expanded security checkpoint with additional lanes",
+   "publisher": "MassLive",
+   "published_at": "2026-09-09",
+   "observed_at": "2026-12-14",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/Sbdnfe6FMNg/hqdefault.jpg",
+   "note": "布拉德利国际机场扩建安检口启用，增加安检通道与排队空间。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=Sbdnfe6FMNg"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  }
+ ]
+}
