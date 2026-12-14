@@ -10,6 +10,18 @@
 
 **根目录的 `index.html` 是总览入口。** 下载仓库后双击该文件，即可浏览总览、五个主页面和 12 个国别页，不需要安装 Python，也不需要启动服务器。GitHub 在线文件页只显示 HTML 源码；下载到本地后双击才会按页面渲染。需要更新数据或使用后台时，再执行本地启动命令。
 
+## 打包给别人
+
+需要把整套内容发给同事时，用 `dist/德利BHS资源雷达-便携版.zip`。解压后是一个完整文件夹，双击其中的 `index.html` 即可浏览，不需要安装 Python，也不需要启动服务器。**不要只把单个 `index.html` 拿出来**，否则同目录的 `airport_radar` 页面、缩略图和地图会缺失。
+
+重新生成便携版：
+
+```bash
+python airport_radar/portable_bundle.py
+```
+
+脚本和页面源文件进 Git；`dist/` 下的文件夹与压缩包不进版本库，日更重建后再生成即可。旧的单文件版仍保留作应急，但单文件用 iframe 承载页面，会出现重复页眉，且动态缩略图容易丢失，正式分发以文件夹版为准。
+
 ## 平台构成
 
 - **数据层**：`airport_radar/radar.sqlite3` 是唯一现状基准。`resources` 存监测来源，`curated_items` 存线索/招标/视频/要闻/过往项目，`country_profiles` 存 12 国档案，`tracked_items` 存人工归档，`link_reports` 存链接反馈，`tender_access` 存招标入口探测结果。
