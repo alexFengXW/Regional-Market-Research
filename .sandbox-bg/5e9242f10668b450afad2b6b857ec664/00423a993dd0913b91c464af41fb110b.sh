@@ -1,1 +1,0 @@
-cd "C:/Users/Alexf/.wpscomate/agent/projects/bhs-radar/airport_radar" && python macro_scan.py --days 10 2>&1 | tail -20

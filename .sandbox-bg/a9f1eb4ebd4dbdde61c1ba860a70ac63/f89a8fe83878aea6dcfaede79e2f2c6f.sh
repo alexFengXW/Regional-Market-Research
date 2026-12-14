@@ -1,1 +1,0 @@
-cd "$HOME/.wpscomate/agent/projects/bhs-radar" && git add -A && git commit -q -m "Daily sweep 2026-12-14: 全量 215 条覆盖，新增 4 条线索、3 条过往项目与 5 个来源" && git log --oneline -1 && git remote -v | head -2

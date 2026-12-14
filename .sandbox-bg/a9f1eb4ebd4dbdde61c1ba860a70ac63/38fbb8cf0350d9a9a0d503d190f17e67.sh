@@ -1,1 +1,0 @@
-cd "$HOME/.wpscomate/agent/projects/bhs-radar/airport_radar" && python video_scan.py --import videos-2026-12-14.json 2>&1 | tail -3 && python video_scan.py --fetch --per-query 12 --channels 16 --min-days 1200 2>&1 | tail -12
