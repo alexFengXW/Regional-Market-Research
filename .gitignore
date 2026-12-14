@@ -244,3 +244,7 @@ reports-inbox/
 .scratch/tot-chrome-profile/
 .scratch/*chrome-profile*/
 .browsers/
+
+# 本地过程文件与沙箱缓存，不进仓库
+.scratch/
+.sandbox-bg/
