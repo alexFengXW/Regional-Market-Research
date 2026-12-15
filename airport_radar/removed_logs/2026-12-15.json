@@ -1,0 +1,38 @@
+[
+ {
+  "id": 614,
+  "url": "https://www.youtube.com/watch?v=vnpp-o_eADY",
+  "target": "video",
+  "reason": "产品演示，非项目实拍",
+  "replacement_url": "",
+  "note": "Reveal Explosives Detection Systems",
+  "removed_at": "2026-12-15T09:18:15+08:00"
+ },
+ {
+  "id": 615,
+  "url": "https://www.youtube.com/watch?v=eivkgurcAHI",
+  "target": "video",
+  "reason": "产品演示，非项目实拍",
+  "replacement_url": "",
+  "note": "Analogic Checkpoint CT",
+  "removed_at": "2026-12-15T09:18:15+08:00"
+ },
+ {
+  "id": 616,
+  "url": "https://www.youtube.com/watch?v=ThyF-lTaJtU",
+  "target": "video",
+  "reason": "产品演示，非项目实拍",
+  "replacement_url": "",
+  "note": "EDS is RTT® - Close the gap!",
+  "removed_at": "2026-12-15T09:18:15+08:00"
+ },
+ {
+  "id": 612,
+  "url": "https://www.youtube.com/watch?v=6gO4MLlr3ww",
+  "target": "video",
+  "reason": "产品演示，非项目实拍",
+  "replacement_url": "",
+  "note": "Leidos MV 3D EDS Machine Integrated with Fully Automated Baggage Handling System",
+  "removed_at": "2026-12-15T09:18:15+08:00"
+ }
+]

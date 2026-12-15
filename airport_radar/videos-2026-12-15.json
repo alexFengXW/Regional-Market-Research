@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15",
+ "queries": [
+  "YouTube 搜索结果（经 ZenRows 渲染抓取，本地网络封 YouTube）"
+ ],
+ "fetched": 14,
+ "new": 14,
+ "items": [
+  {
+   "video_url": "https://www.youtube.com/watch?v=pjA3AAyRhSk",
+   "country": "跨区域",
+   "title": "TSA completes installation of computed tomography screening technology at PGV",
+   "publisher": "WNCT-TV 9 On Your Side",
+   "published_at": "Feb 27, 2023",
+   "note": "TSA 在 PGV 完成 CT 安检设备安装的现场报道，画面为值机后旅检通道 CT 扫描仪。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=pjA3AAyRhSk"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=RidMppcisAs",
+   "country": "沙特阿拉伯",
+   "title": "MAFA & BELTCON Factory Inauguration | First Saudi-Made Baggage Handling Facility | Jeddah 2026 🇸🇦",
+   "publisher": "Hassaan",
+   "published_at": "Feb 20, 2026",
+   "note": "吉达 MAFA 与 BELTCON 合资 1.8 万平米行李处理设备工厂 2026-02-12 投产仪式，画面含行李输送线与分拣部件产线。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=RidMppcisAs"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=smH3M2dYKQE",
+   "country": "阿联酋",
+   "title": "Baggage Handling System Trial at Abu Dhabi Airport",
+   "publisher": "BEUMER Group TV",
+   "published_at": "Jul 14, 2016",
+   "note": "阿布扎比机场行李处理系统试运行，画面为值机输送线与分拣段。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=smH3M2dYKQE"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=n45rF62kN9c",
+   "country": "沙特阿拉伯",
+   "title": "Global Airports Forum - Saudi Airports Exhibition 2025",
+   "publisher": "Robson Handling Technology",
+   "published_at": "Dec 9, 2025",
+   "note": "Global Airports Forum / 沙特机场展 2025 展台，展示行李输送与旅检设备。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=n45rF62kN9c"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=c5blQxBqXPw",
+   "country": "跨区域",
+   "title": "New tech at MIA: CT Scanners",
+   "publisher": "Miami International Airport",
+   "published_at": "Aug 21, 2020",
+   "note": "迈阿密机场 CT 随身行李扫描仪上岗，旅客无需取出电子设备。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=c5blQxBqXPw"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=6nKs_-26OEQ",
+   "country": "卡塔尔",
+   "title": "Fast Pass | Hamad International Airport ",
+   "publisher": "HIA Qatar",
+   "published_at": "Jul 7, 2026",
+   "note": "哈马德国际机场 Fast Pass 旅检快速通道实拍。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=6nKs_-26OEQ"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=6gO4MLlr3ww",
+   "country": "跨区域",
+   "title": "Leidos MV 3D EDS Machine Integrated with Fully Automated Baggage Handling System",
+   "publisher": "Saiful Islam",
+   "published_at": "Dec 18, 2024",
+   "note": "Leidos MV 3D EDS 与全自动行李处理系统集成演示，画面含输送线与判读台。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=6gO4MLlr3ww"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=vl0Nk2OtigQ",
+   "country": "阿联酋",
+   "title": "New tech for faster security checks at DXB",
+   "publisher": "Dubai Eye 103.8",
+   "published_at": "May 7, 2025",
+   "note": "迪拜国际机场试运行新型安检扫描技术，旅客无需取出电子设备、不必受 100ml 限制。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=vl0Nk2OtigQ"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=vnpp-o_eADY",
+   "country": "跨区域",
+   "title": "Reveal Explosives Detection Systems",
+   "publisher": "Leidos",
+   "published_at": "Jul 10, 2014",
+   "note": "Leidos Reveal 爆炸物检测系统（EDS）产品演示。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=vnpp-o_eADY"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=eivkgurcAHI",
+   "country": "跨区域",
+   "title": "Analogic Checkpoint CT",
+   "publisher": "Analogic",
+   "published_at": "May 20, 2016",
+   "note": "Analogic 旅检 CT 通道设备演示。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=eivkgurcAHI"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=ThyF-lTaJtU",
+   "country": "跨区域",
+   "title": "EDS is RTT® - Close the gap!",
+   "publisher": "Rapiscan Systems",
+   "published_at": "Apr 10, 2018",
+   "note": "Rapiscan RTT 旋转 CT 安检系统介绍片。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=ThyF-lTaJtU"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=Q-CA2aVKfUg",
+   "country": "跨区域",
+   "title": "Inside Look: Inline Baggage Screening Systems",
+   "publisher": "TSA",
+   "published_at": "May 24, 2016",
+   "note": "美国 TSA 内联式托运行李安检系统（HBS）实拍。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=Q-CA2aVKfUg"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=50Soktdoj9Q",
+   "country": "跨区域",
+   "title": "Is That a CT SCANNER I Saw at the AIRPORT??!!",
+   "publisher": "The Radiology Coach",
+   "published_at": "Jan 30, 2021",
+   "note": "机场 CT 扫描仪现场实拍与判读讲解。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=50Soktdoj9Q"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=nAEgupTRUkA",
+   "country": "跨区域",
+   "title": "Your carry-on might be too big for TSA's new CT scanners",
+   "publisher": "9NEWS",
+   "published_at": "Jul 22, 2026",
+   "note": "TSA 新 CT 扫描仪对随身行李尺寸要求变化的报道，画面为旅检通道。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=nAEgupTRUkA"
+   ]
+  }
+ ]
+}

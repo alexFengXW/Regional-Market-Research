@@ -1,0 +1,108 @@
+{
+  "new_resources": [
+    {
+      "country": "沙特阿拉伯",
+      "category": "项目",
+      "title": "MAFA · 沙特机场行李系统集成商",
+      "url": "https://www.mafa-co.com/en",
+      "purpose": "追踪沙特区域机场 BHS、行李转盘与 24/7 运维项目",
+      "access": "公开网页",
+      "frequency": "每周",
+      "priority": "A",
+      "summary": "官网可读（HTTP 200），机场业务页明确列出 baggage handling systems、carousels、vertical conveyors、sorting 与 24/7 O&M；服务沙特及 GCC 机场，未列具体招标编号。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.mafa-co.com/en"
+    },
+    {
+      "country": "跨区域",
+      "category": "行业",
+      "title": "Aviation Souk · BHS 产品与供应商目录",
+      "url": "https://aviationsouk.com/catalog/baggage-handling-systems/",
+      "purpose": "按 BHS 部件查找厂商与机场装机线索",
+      "access": "公开网页",
+      "frequency": "每周",
+      "priority": "B",
+      "summary": "页面可读（HTTP 200），列出 127 项 BHS 产品、27 家供应商，覆盖值机输送、分拣、早到存储、到达转盘与 HBS；是厂商发现入口，不含招标公告。",
+      "summary_status": "verified",
+      "evidence_url": "https://aviationsouk.com/catalog/baggage-handling-systems/"
+    },
+    {
+      "country": "沙特阿拉伯",
+      "category": "行业",
+      "title": "Saudi Airport Exhibition · 沙特机场展",
+      "url": "https://www.saudiairportexhibition.com/",
+      "purpose": "追踪沙特机场建设与 BHS/安检参展商动态",
+      "access": "公开网页",
+      "frequency": "每周",
+      "priority": "B",
+      "summary": "展会官网可读（HTTP 200），提供利雅得机场展的参展商、会议与项目对接信息；可作为 BHS/安检厂商与沙特业主的线索入口，页面本身不是招标公告。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.saudiairportexhibition.com/"
+    },
+    {
+      "country": "跨区域",
+      "category": "项目",
+      "title": "ACI-NA German Pavilion · BELTCON 展商页",
+      "url": "https://aci-na.german-pavilion.com/en/sites/exhibitors/143165",
+      "purpose": "核对 BELTCON 在中东机场的 BHS 交付范围",
+      "access": "公开网页",
+      "frequency": "每月",
+      "priority": "B",
+      "summary": "展商页可读（HTTP 200），BELTCON 自述已交付 NEOM Bay 完整 BHS、红海机场及多项 retrofit 项目；大马士革机场仅提及“recent baggage system project”，范围与年份待原刊核对。",
+      "summary_status": "verified",
+      "evidence_url": "https://aci-na.german-pavilion.com/en/sites/exhibitors/143165"
+    },
+    {
+      "country": "跨区域",
+      "category": "行业",
+      "title": "Daifuku · 机场行李系统",
+      "url": "https://www.daifuku.com/",
+      "purpose": "追踪 Daifuku 在中东机场的 BHS/ICS 项目",
+      "access": "公开网页",
+      "frequency": "每周",
+      "priority": "B",
+      "summary": "官网可读（HTTP 200），机场物流板块覆盖 BHS、ICS、分拣与维保；本次未见中东 12 国具体招标或授标条目，需结合项目新闻回查。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.daifuku.com/"
+    },
+    {
+      "country": "跨区域",
+      "category": "行业",
+      "title": "Nuctech · 安检与行李检查设备",
+      "url": "https://www.nuctech.com/en/",
+      "purpose": "追踪机场旅检 CT/X 光与行李安检设备项目",
+      "access": "公开网页",
+      "frequency": "每周",
+      "priority": "B",
+      "summary": "官网可读（HTTP 200），产品覆盖机场安检、行李与货物 CT/X 光；未见 12 国具体招标条目，作为厂商发现与设备参数核对来源。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.nuctech.com/en/"
+    },
+    {
+      "country": "跨区域",
+      "category": "行业",
+      "title": "Analogic · 机场 CT 安检",
+      "url": "https://www.analogic.com/",
+      "purpose": "追踪机场随身/托运行李 CT 与 EDS 项目",
+      "access": "公开网页",
+      "frequency": "每周",
+      "priority": "B",
+      "summary": "官网可读（HTTP 200），提供机场 CT/EDS 产品与案例入口；未见 12 国具体招标条目，适合作为旅检设备参数与厂商动态来源。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.analogic.com/"
+    },
+    {
+      "country": "跨区域",
+      "category": "行业",
+      "title": "Rapiscan Systems · 机场安检",
+      "url": "https://www.rapiscan-ase.com/",
+      "purpose": "追踪机场 X 光/CT 与安检通道项目",
+      "access": "公开网页",
+      "frequency": "每周",
+      "priority": "B",
+      "summary": "官网可读（HTTP 200），产品覆盖机场随身行李、托运行李与货物安检；本次未见 12 国具体招标条目，作为厂商与设备来源。",
+      "summary_status": "verified",
+      "evidence_url": "https://www.rapiscan-ase.com/"
+    }
+  ]
+}
