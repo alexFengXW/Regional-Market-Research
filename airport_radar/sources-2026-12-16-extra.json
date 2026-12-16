@@ -1,0 +1,18 @@
+{
+ "new_resources": [
+  {
+   "country": "科威特",
+   "category": "招标",
+   "title": "科威特民航总局招标公告页",
+   "url": "https://www.dgca.gov.kw/Tenders?menuid=11",
+   "purpose": "按公告类型、部门、截止日筛选民航局在售标",
+   "access": "公开网页",
+   "frequency": "每日",
+   "priority": "A",
+   "summary": "页面列出 2026 年 9 月至 12 月多批招标/询价，最新可见 18 号标（2026-11-15 发布，2026-12-09 截止）为存储货架供应安装维护；当前列表未见 BHS 或旅检设备。",
+   "summary_status": "verified",
+   "evidence_url": "https://www.dgca.gov.kw/Tenders?menuid=11",
+   "source_published_at": "2026-11-15"
+  }
+ ]
+}

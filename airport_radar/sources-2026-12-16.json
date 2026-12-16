@@ -1,0 +1,88 @@
+{
+ "new_resources": [
+  {
+   "country": "伊拉克",
+   "category": "项目",
+   "title": "埃尔比勒国际机场官网（新闻与招标）",
+   "url": "https://erbilairport.com/",
+   "purpose": "跟踪机场新闻、公告与 Tenders 入口",
+   "access": "公开网页",
+   "frequency": "每周",
+   "priority": "A",
+   "summary": "埃尔比勒国际机场官网提供航班、货运、机场指南及 News and Notices、Tenders 入口；本次可见首页导航与机场概况，未见当前 BHS 或旅检招标条目。",
+   "summary_status": "verified",
+   "evidence_url": "https://erbilairport.com/",
+   "source_published_at": null
+  },
+  {
+   "country": "科威特",
+   "category": "招标",
+   "title": "科威特民航总局 DGCA 官网",
+   "url": "https://www.dgca.gov.kw/",
+   "purpose": "民航局项目、建设与采购公告",
+   "access": "公开网页",
+   "frequency": "每周",
+   "priority": "A",
+   "summary": "科威特民航总局官网列有 Projects、Construction、Engineering 等部门及 Media & Information 入口；本次可见首页与部门导航，未显示当前 BHS/旅检招标列表。",
+   "summary_status": "verified",
+   "evidence_url": "https://www.dgca.gov.kw/",
+   "source_published_at": null
+  },
+  {
+   "country": "阿曼",
+   "category": "招标",
+   "title": "阿曼民航局 CAA 官网",
+   "url": "https://www.caa.gov.om/",
+   "purpose": "民航局新闻、法规与机场安全公告",
+   "access": "公开网页",
+   "frequency": "每周",
+   "priority": "A",
+   "summary": "阿曼民航局官网提供新闻、媒体发布、航空安全与机场安全栏目；本次可见首页导航，未显示当前 BHS/旅检招标条目。",
+   "summary_status": "verified",
+   "evidence_url": "https://www.caa.gov.om/",
+   "source_published_at": null
+  },
+  {
+   "country": "阿联酋",
+   "category": "项目",
+   "title": "沙迦机场新闻中心",
+   "url": "https://www.sharjahairport.ae/en/media-centre/news",
+   "purpose": "机场扩建、航线与商务机会新闻",
+   "access": "公开网页",
+   "frequency": "每周",
+   "priority": "A",
+   "summary": "沙迦机场官网新闻中心列有 News Highlights 与 Business Opportunities 入口；本次可见新闻页框架与商务导航，具体 BHS/旅检项目未披露。",
+   "summary_status": "verified",
+   "evidence_url": "https://www.sharjahairport.ae/en/media-centre/news",
+   "source_published_at": null
+  },
+  {
+   "country": "黎巴嫩",
+   "category": "项目",
+   "title": "贝鲁特 Rafic Hariri 国际机场官网",
+   "url": "https://www.beirutairport.gov.lb/",
+   "purpose": "机场运行、统计与服务公告",
+   "access": "公开网页",
+   "frequency": "每周",
+   "priority": "B",
+   "summary": "贝鲁特国际机场官网提供航班、行李、统计与服务信息；本次可见阿拉伯语首页及航班/服务导航，未见招标或 BHS 项目页面。",
+   "summary_status": "verified",
+   "evidence_url": "https://www.beirutairport.gov.lb/",
+   "source_published_at": null
+  },
+  {
+   "country": "巴林",
+   "category": "招标",
+   "title": "巴林交通与电信部新闻与招标",
+   "url": "https://www.mtt.gov.bh/news",
+   "purpose": "民航与机场相关新闻、招标入口",
+   "access": "公开网页",
+   "frequency": "每周",
+   "priority": "A",
+   "summary": "巴林交通与电信部官网新闻页列有 Civil Aviation、Tenders 与 Media Center 入口；本次可见新闻列表框架，未显示当前 BHS/旅检招标。",
+   "summary_status": "verified",
+   "evidence_url": "https://www.mtt.gov.bh/news",
+   "source_published_at": null
+  }
+ ]
+}

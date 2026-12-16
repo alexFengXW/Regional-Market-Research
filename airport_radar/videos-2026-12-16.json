@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16",
+ "queries": [
+  "YouTube 搜索结果（yt-dlp flat 检索；详情接口触发机器人验证）"
+ ],
+ "fetched": 5,
+ "new": 5,
+ "items": [
+  {
+   "video_url": "https://www.youtube.com/watch?v=5jzCIpBl5dU",
+   "country": "跨区域",
+   "title": "INSIDE Birmingham Airport 2026: The NEW Security Experience (Full Walkthrough)",
+   "publisher": "Travel Walks TV",
+   "published_at": "2026-03-01",
+   "note": "伯明翰机场 2026 年新安检区实拍走查，画面为旅检通道、托盘与随身行李扫描区。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=5jzCIpBl5dU"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=HLsITm4m0pI",
+   "country": "跨区域",
+   "title": "30 Hikvision AI MMW Security Screeners Deployed at Urumqi Airport to Support Spring Travel Rush",
+   "publisher": "Hikrayin MEA",
+   "published_at": "2026-02-10",
+   "note": "乌鲁木齐机场部署 30 台海康 AI 毫米波人体安检设备的现场画面，属旅检通道设备扩容。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=HLsITm4m0pI"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=NrG194q2cA0",
+   "country": "跨区域",
+   "title": "Zurich Airport Security: Huge Changes from 2026",
+   "publisher": "Destinations2see",
+   "published_at": "2026-06-26",
+   "note": "苏黎世机场 2026 年安检流程与通道改造实拍，画面覆盖旅检入口和随身行李检查区。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=NrG194q2cA0"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=Xl29nNk8w9E",
+   "country": "跨区域",
+   "title": "[So much better!] Love 2026 Upgrades at KLIA Terminal 2",
+   "publisher": "Toshio Watanabe (NABEPØN)",
+   "published_at": "2026-11-22",
+   "note": "吉隆坡 KLIA 第二航站楼 2026 年改造后实拍，含值机与出发层旅检区域。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=Xl29nNk8w9E"
+   ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=2PojECMFkPM",
+   "country": "跨区域",
+   "title": "Terminal 2 Upgrade - Sydney Airport",
+   "publisher": "Sydney Airport",
+   "published_at": "2025-03-11",
+   "note": "悉尼机场 T2 航站楼改造官方视频，画面含值机岛、行李输送与旅检入口。",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=2PojECMFkPM"
+   ]
+  }
+ ]
+}

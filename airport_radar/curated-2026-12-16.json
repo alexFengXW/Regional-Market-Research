@@ -1,0 +1,1311 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "沙特阿拉伯",
+   "item_key": "news-e9bfba673b",
+   "title": "利雅得机场试行刷脸登机：SITA FacePod 替代登机牌",
+   "status": "published",
+   "source_url": "https://saudipress.com/faceprint-instead-of-boarding-pass-at-riyadh-airport",
+   "published_at": "2026-12-14",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "利雅得机场公司在哈立德国王国际机场试点 SITA Smart Path，旅客刷脸即可登机，称可缩短至少 20% 登机时间。",
+    "publisher": "SaudiPress",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://saudipress.com/faceprint-instead-of-boarding-pass-at-riyadh-airport"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "沙特阿拉伯",
+   "item_key": "news-a497009bc1",
+   "title": "利雅得国际机场短暂停降后恢复起降",
+   "status": "published",
+   "source_url": "https://tass.com/world/2230965",
+   "published_at": "2026-12-07",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "塔斯社援引空管消息称，利雅得国际机场在短暂暂停进港后恢复起降，原因未披露。",
+    "publisher": "TASS",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://tass.com/world/2230965"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "沙特阿拉伯",
+   "item_key": "news-d886c4e3b3",
+   "title": "无人机袭击扰动沙特航班：利雅得、艾卜哈航线取消",
+   "status": "published",
+   "source_url": "https://www.khaleejtimes.com/business/drone-attacks-disrupt-saudi-flights-services-to-riyadh-abha-cancelled",
+   "published_at": "2026-12-13",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "12 月 13 日利雅得、麦地那、艾卜哈部分航班取消；阿提哈德暂停阿布扎比至达曼、利雅得航班至 12 月 31 日。",
+    "publisher": "Khaleej Times",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.khaleejtimes.com/business/drone-attacks-disrupt-saudi-flights-services-to-riyadh-abha-cancelled"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "沙特阿拉伯",
+   "item_key": "news-8fd3a5fc57",
+   "title": "胡塞武装再袭利雅得机场，3 号航站楼受损",
+   "status": "published",
+   "source_url": "https://k.sina.com.cn/article_7399894004_m1b9116bf403301iu8i.html",
+   "published_at": "2026-12-10",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "低分辨率卫星图像显示哈立德国王国际机场 3 号航站楼再次遭袭受损；损失与运行影响待官方核实。",
+    "publisher": "新浪网",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://k.sina.com.cn/article_7399894004_m1b9116bf403301iu8i.html"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "沙特阿拉伯",
+   "item_key": "news-a478276fd8",
+   "title": "Affinity 在冲突中推进沙特 FBO 与机库计划",
+   "status": "published",
+   "source_url": "https://www.ainonline.com/aviation-news/business-aviation/2026-10-24/universal-moves-ahead-saudi-plans-despite-security",
+   "published_at": "2026-12-09",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "Affinity Aviation 已在达曼机场启用新通航航站楼，计划本月在吉达启用机库，利雅得项目待定。",
+    "publisher": "Aviation International News",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.ainonline.com/aviation-news/business-aviation/2026-10-24/universal-moves-ahead-saudi-plans-despite-security"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "阿联酋",
+   "item_key": "news-81c184356b",
+   "title": "马克图姆机场再授 AED 565 亿合同，累计约 AED 800 亿",
+   "status": "published",
+   "source_url": "https://okazinvest.com/okaz/newDetails.aspx?id=1309989&nb=2",
+   "published_at": "2026-12-14",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "迪拜王储宣布马克图姆国际机场新一批合同约 AED 565 亿，覆盖航站楼、指廊、交通与电力；前期已授 BHS 与 APM 包。",
+    "publisher": "Okaz Invest / WAM",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://okazinvest.com/okaz/newDetails.aspx?id=1309989&nb=2"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "阿联酋",
+   "item_key": "news-a9cb783e58",
+   "title": "迪拜机场在 2026 航空商业中东奖获三项荣誉",
+   "status": "published",
+   "source_url": "https://www.wam.ae/en/article/c3p58pq-dubai-airports-wins-three-honours-aviation",
+   "published_at": "2026-12-11",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "DXB 获年度机场，Paul Griffiths 获年度机场高管，垃圾零填埋项目获可持续倡议奖。",
+    "publisher": "WAM",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.wam.ae/en/article/c3p58pq-dubai-airports-wins-three-honours-aviation"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "阿联酋",
+   "item_key": "news-faca85bf38",
+   "title": "阿联酋航空在迪拜 T3 开设家庭值机区",
+   "status": "published",
+   "source_url": "https://www.emirates.com/media-centre/emirates-opens-dedicated-family-check-in-area-ahead-of-busy-festive-travel-season/",
+   "published_at": "2026-12-08",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "阿联酋航空在迪拜国际机场 T3 设立家庭值机区，预计 12 月承运 180 万出境与 190 万人次入境旅客。",
+    "publisher": "Emirates",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.emirates.com/media-centre/emirates-opens-dedicated-family-check-in-area-ahead-of-busy-festive-travel-season/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "阿联酋",
+   "item_key": "news-1acedb4584",
+   "title": "富查伊拉机场 12 月 10 日举行全规模应急演练",
+   "status": "published",
+   "source_url": "https://gulfnews.com/uae/fujairah/fujairah-airport-to-hold-major-emergency-drill-on-december-10-1.500777616",
+   "published_at": "2026-12-09",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "演练由机场与当地航空部门联合举行，机场称航班运行不受影响。",
+    "publisher": "Gulf News",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://gulfnews.com/uae/fujairah/fujairah-airport-to-hold-major-emergency-drill-on-december-10-1.500777616"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "阿联酋",
+   "item_key": "news-d196807e00",
+   "title": "DXB 2026 年仍居全球国际机场客流首位",
+   "status": "published",
+   "source_url": "https://gulfnews.com/business/aviation/dubai-retains-worlds-busiest-international-airport-title-in-2026-despite-regional-war-1.500769153",
+   "published_at": "2026-12-02",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "OAG 数据显示 DXB 2026 年国际出港座位 5,400 万，同比降 13.4%；前三季度旅客 5,040 万，同比降 28.1%。",
+    "publisher": "Gulf News",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://gulfnews.com/business/aviation/dubai-retains-worlds-busiest-international-airport-title-in-2026-despite-regional-war-1.500769153"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "卡塔尔",
+   "item_key": "news-7bba39e52d",
+   "title": "卡塔尔民航局主席检查哈马德机场空管与气象设施",
+   "status": "published",
+   "source_url": "https://caa.gov.qa/en/news/president-civil-aviation-authority-inspects-air-traffic-control-and-meteorology-facilities",
+   "published_at": "2026-12-07",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "检查覆盖哈马德国际机场塔台、多哈空管中心与气象大楼，重点为运行程序与技术系统。",
+    "publisher": "QCAA",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://caa.gov.qa/en/news/president-civil-aviation-authority-inspects-air-traffic-control-and-meteorology-facilities"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "卡塔尔",
+   "item_key": "news-54a146ec5d",
+   "title": "卡塔尔航空 12 月 19 日起马尼拉增至每日三班",
+   "status": "published",
+   "source_url": "https://www.qatarairways.com/press-releases/en-WW/278008-qatar-airways-enhances-manila-connectivity-with-triple-daily-flights/",
+   "published_at": "2026-12-09",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "多哈—马尼拉由每周 18 班增至 21 班，使用 Starlink 装备的 777-300ER。",
+    "publisher": "Qatar Airways",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.qatarairways.com/press-releases/en-WW/278008-qatar-airways-enhances-manila-connectivity-with-triple-daily-flights/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "卡塔尔",
+   "item_key": "news-53c818e521",
+   "title": "卡塔尔对卡航中转旅客推出免费过境签证",
+   "status": "published",
+   "source_url": "https://www.legit.ng/world/1744906-qatar-announces-category-visa-foreigners-free-charge/",
+   "published_at": "2026-12-04",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "卡塔尔航空旅客可免费获得过境签证，中转停留 12—48 小时或城市停留 4—12 小时，条件不同。",
+    "publisher": "Legit.ng",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.legit.ng/world/1744906-qatar-announces-category-visa-foreigners-free-charge/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "卡塔尔",
+   "item_key": "news-940838be8b",
+   "title": "QAIA 成为中东首个获机场碳认证最高等级机场",
+   "status": "published",
+   "source_url": "https://caa.gov.qa/en/aviation-news",
+   "published_at": "2026-12-10",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "卡塔尔民航局新闻页转载：安曼皇后国际机场获 ACA 5 级认证；同页还列中东空域绕飞增加 7,330 万公里。",
+    "publisher": "QCAA",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://caa.gov.qa/en/aviation-news"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "卡塔尔",
+   "item_key": "news-3adc51e363",
+   "title": "卡塔尔民航局承办 ICAO 网络安全工作组会议",
+   "status": "published",
+   "source_url": "https://caa.gov.qa/en/all?%3Bsort_by=title%27&page=4",
+   "published_at": "2026-12-06",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "ICAO 民航网络安全工作组 11 月 30 日至 12 月 4 日在卡塔尔开会，讨论监管与信息共享。",
+    "publisher": "QCAA",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://caa.gov.qa/en/all?%3Bsort_by=title%27&page=4"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "科威特",
+   "item_key": "news-818257842e",
+   "title": "科威特称正拦截针对美军基地的无人机袭击",
+   "status": "published",
+   "source_url": "https://www.newsday.com/news/nation/mideast-wars-kuwait-iran-houthis-d13928",
+   "published_at": "2026-12-14",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "伊朗称袭击阿里·萨利姆空军基地的美军无人机通信中心；科威特军方称正在应对敌对无人机。",
+    "publisher": "Newsday / AP",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.newsday.com/news/nation/mideast-wars-kuwait-iran-houthis-d13928"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "科威特",
+   "item_key": "news-586727429c",
+   "title": "科威特全境批准制空域措施延至 12 月 30 日",
+   "status": "published",
+   "source_url": "https://avi-go.com/news/articles/83b0b649f6aa5b025f1ede7907a4c79a",
+   "published_at": "2026-12-08",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "科威特民航局要求所有进出港与飞越航班事先获批；15L/33R 跑道因长期改造关闭，机场运行受限。",
+    "publisher": "AviNews",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://avi-go.com/news/articles/83b0b649f6aa5b025f1ede7907a4c79a"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "科威特",
+   "item_key": "news-cf1cdb2ef7",
+   "title": "半岛航空 12 月 14 日恢复科威特 T5 中转服务",
+   "status": "published",
+   "source_url": "https://www.travelandtourworld.com/news/article/kuwait-unlocks-new-travel-opportunities-as-jazeera-airways-resumes-transit-services/",
+   "published_at": "2026-12-12",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "半岛航空恢复经科威特国际机场 T5 的转机与过境服务，覆盖其 60 多个目的地网络。",
+    "publisher": "Travel And Tour World",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.travelandtourworld.com/news/article/kuwait-unlocks-new-travel-opportunities-as-jazeera-airways-resumes-transit-services/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "科威特",
+   "item_key": "news-54eca81b91",
+   "title": "科威特防空部队称应对敌对无人机威胁",
+   "status": "published",
+   "source_url": "https://ysxw.cctv.cn/article.html?item_id=14628155404013071827&toc_style_id=feeds_default",
+   "published_at": "2026-12-14",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "科威特军方 12 月 14 日早间称正在应对敌对无人机，未说明来源；此前科威特城听到拦截爆炸声。",
+    "publisher": "央视新闻",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://ysxw.cctv.cn/article.html?item_id=14628155404013071827&toc_style_id=feeds_default"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "科威特",
+   "item_key": "news-807219ed43",
+   "title": "科威特空域仍受限，海湾航班基本正常",
+   "status": "published",
+   "source_url": "https://www.thetraveler.org/kuwait-airspace-stays-restricted-as-gulf-flights-keep-moving/",
+   "published_at": "2026-12-08",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "科威特空域维持批准制，迪拜、多哈、巴林航班大体正常；科威特机场受单跑道与施工限制。",
+    "publisher": "The Traveler",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.thetraveler.org/kuwait-airspace-stays-restricted-as-gulf-flights-keep-moving/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "巴林",
+   "item_key": "news-c935977cb6",
+   "title": "美国将巴林旅行警告维持在 Level 3",
+   "status": "published",
+   "source_url": "https://www.thetraveler.org/us-raises-bahrain-travel-warning-as-gulf-risks-hit-tourism/",
+   "published_at": "2026-12-08",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "美国务院建议重新考虑前往巴林，理由为恐怖主义与武装冲突风险；加拿大建议避免非必要旅行。",
+    "publisher": "The Traveler",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.thetraveler.org/us-raises-bahrain-travel-warning-as-gulf-risks-hit-tourism/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "巴林",
+   "item_key": "news-9667f45824",
+   "title": "海湾四国水域上空仍保留航空运行警告",
+   "status": "published",
+   "source_url": "https://arabpress.com/gulf-airspace-warnings-remain-active-over-waters-of-bahrain-kuwait-qatar-and-the-united-arab-emirates",
+   "published_at": "2026-12-03",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "风险监测机构建议航司避开巴林、科威特、卡塔尔、阿联酋水域上空，航班需绕飞。",
+    "publisher": "Arab Press",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://arabpress.com/gulf-airspace-warnings-remain-active-over-waters-of-bahrain-kuwait-qatar-and-the-united-arab-emirates"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "巴林",
+   "item_key": "news-45f81960d9",
+   "title": "伊朗称打击巴林境内美军雷达，美方说法不一",
+   "status": "published",
+   "source_url": "https://news.qq.com/rain/a/20261203A0CH5N00",
+   "published_at": "2026-12-03",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "伊方称 11 月 21 日无人机与导弹打击巴林两处美军防空阵地；巴林最初称拦截，美方官员说法不同。",
+    "publisher": "腾讯新闻",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://news.qq.com/rain/a/20261203A0CH5N00"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "巴林",
+   "item_key": "news-19862a2b99",
+   "title": "中国驻巴林大使拜会旅游大臣，谈及直航与免签",
+   "status": "published",
+   "source_url": "https://www.fmprc.gov.cn/wjdt_674879/zwbd_674895/202612/t20261215_12080098.shtml",
+   "published_at": "2026-12-14",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "巴林旅游大臣称重视中国客源，愿推出便利化措施；双方提及直航与中方单方面免签。",
+    "publisher": "中国外交部",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.fmprc.gov.cn/wjdt_674879/zwbd_674895/202612/t20261215_12080098.shtml"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "巴林",
+   "item_key": "news-2b09a16d34",
+   "title": "海湾航空冬季增开 25 班，覆盖伦敦、曼谷等",
+   "status": "published",
+   "source_url": "https://www.travelandtourworld.com/news/article/gulf-air-expands-winter-holiday-schedule-with-25-additional-flights-through-january/",
+   "published_at": "2026-11-27",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "海湾航空 12 月 15 日至 1 月 14 日增开伦敦 5 班、曼谷 9 班、马累—科伦坡 10 班、多哈 1 班。",
+    "publisher": "Travel And Tour World",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.travelandtourworld.com/news/article/gulf-air-expands-winter-holiday-schedule-with-25-additional-flights-through-january/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "阿曼",
+   "item_key": "news-9945828c6c",
+   "title": "伊拉克航空开通巴士拉—马斯喀特每周航班",
+   "status": "published",
+   "source_url": "https://gulfnews.com/world/mena/iraqi-airways-launches-direct-basramuscat-flights-expanding-regional-aviation-network-1.500775596",
+   "published_at": "2026-12-08",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "12 月 8 日首航，每周二一班；阿曼机场称将扩大马斯喀特机场目的地网络。",
+    "publisher": "Gulf News",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://gulfnews.com/world/mena/iraqi-airways-launches-direct-basramuscat-flights-expanding-regional-aviation-network-1.500775596"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "阿曼",
+   "item_key": "news-c8c9294e6e",
+   "title": "阿曼机场 2026 年前 10 个月客流下降 6.8%",
+   "status": "published",
+   "source_url": "https://www.omanobserver.om/article/1201083/business/aviation/oman-airport-passenger-traffic-falls-68-in-first-10-months-of-2026",
+   "published_at": "2026-12-13",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "马斯喀特、塞拉莱、苏哈尔机场旅客 1,151 万人次，低于上年同期 1,235 万；国际航班量降 8.5%。",
+    "publisher": "Oman Observer",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.omanobserver.om/article/1201083/business/aviation/oman-airport-passenger-traffic-falls-68-in-first-10-months-of-2026"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "阿曼",
+   "item_key": "news-550126fc4e",
+   "title": "IATA 称正与印度协商马斯喀特—孟买航班转场",
+   "status": "published",
+   "source_url": "https://www.omanobserver.om/article/1201175/oman/community/talks-ongoing-on-shifting-muscat-mumbai-flights-to-new-airport-iata",
+   "published_at": "2026-12-15",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "孟买新机场拟 2027 年启用，IATA 与印度民航部 12 月 21 日会商外国航司时刻；阿曼航空等受影响。",
+    "publisher": "Oman Observer",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.omanobserver.om/article/1201175/oman/community/talks-ongoing-on-shifting-muscat-mumbai-flights-to-new-airport-iata"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "阿曼",
+   "item_key": "news-0cf01dabd3",
+   "title": "阿曼民航局要求先进空中交通企业先办审批",
+   "status": "published",
+   "source_url": "https://www.omanobserver.om/article/1200722/business/aviation/caa-calls-for-aam-firms-to-follow-regulatory-procedures",
+   "published_at": "2026-12-06",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "企业建设起降点、跑道与开展 AAM 应用前须取得许可，并准确披露项目审批状态。",
+    "publisher": "Oman Observer",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.omanobserver.om/article/1200722/business/aviation/caa-calls-for-aam-firms-to-follow-regulatory-procedures"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "阿曼",
+   "item_key": "news-ace2b75bed",
+   "title": "阿曼 AAM 沙盒收到 55 家企业 77 个项目",
+   "status": "published",
+   "source_url": "https://www.omanobserver.om/article/1200836/business/aviation/omans-aam-strategy-gets-closers-to-real-world-implementiaation",
+   "published_at": "2026-12-08",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "来自 15 国 55 家企业的 77 个项目入选，首批沙盒飞行 11 月 28 日开始。",
+    "publisher": "Oman Observer",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.omanobserver.om/article/1200836/business/aviation/omans-aam-strategy-gets-closers-to-real-world-implementiaation"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "约旦",
+   "item_key": "news-efcef800b1",
+   "title": "Flynas 12 月 6 日开通安曼城市机场—达曼每周 5 班",
+   "status": "published",
+   "source_url": "https://www.travelandtourworld.com/news/article/saudi-arabia-and-jordan-boost-air-links-as-flynas-plans-five-weekly-amman-dammam-flights/",
+   "published_at": "2026-12-03",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "新航线使用安曼城市机场（ADJ），与现有皇后机场（AMM）—达曼航线并行；约旦方面确认。",
+    "publisher": "Travel And Tour World",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.travelandtourworld.com/news/article/saudi-arabia-and-jordan-boost-air-links-as-flynas-plans-five-weekly-amman-dammam-flights/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "约旦",
+   "item_key": "news-640819b0e2",
+   "title": "美国驻约旦使馆发布 12 月 11 日安全警报",
+   "status": "published",
+   "source_url": "https://jo.usembassy.gov/security-alert-u-s-embassy-amman-december-11-2026/",
+   "published_at": "2026-12-11",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "警报提示中东地区袭击威胁上升，可能影响航班、空域与旅行；建议旅客直接向航司确认航班状态。",
+    "publisher": "U.S. Embassy Jordan",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://jo.usembassy.gov/security-alert-u-s-embassy-amman-december-11-2026/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "约旦",
+   "item_key": "news-303e74e70b",
+   "title": "约旦称空域与机场运行正常，推 50 亿美元交通项目",
+   "status": "published",
+   "source_url": "https://www.travelandtourworld.com/news/article/86auc88uipbr/",
+   "published_at": "2026-11-15",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "CARC 称约旦航班运行正常；内阁拨 1,400 万第纳尔升级导航监视通信，交通部将在约欧投资会推介 50 亿美元项目。",
+    "publisher": "Travel And Tour World",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.travelandtourworld.com/news/article/86auc88uipbr/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "约旦",
+   "item_key": "news-7e4dda64e1",
+   "title": "阿联酋航空在安曼开设旅行商店",
+   "status": "published",
+   "source_url": "https://www.travelandtourworld.com/news/article/jordans-tourism-economy-gains-fresh-momentum-as-emirates-reinvents-travel-access-in-amman/",
+   "published_at": "2026-12-06",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "门店 12 月 1 日开业，提供机票、假期与高端旅行服务；约旦 10 月机场客流同比降 6.6%。",
+    "publisher": "Travel And Tour World",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.travelandtourworld.com/news/article/jordans-tourism-economy-gains-fresh-momentum-as-emirates-reinvents-travel-access-in-amman/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "约旦",
+   "item_key": "news-b8149a053b",
+   "title": "安曼皇后机场成为中东首个 ACA 5 级机场",
+   "status": "published",
+   "source_url": "https://caa.gov.qa/en/aviation-news",
+   "published_at": "2026-12-10",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "机场运营方 AIG 称 QAIA 获机场碳认证最高等级，为中东首个。",
+    "publisher": "QCAA",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://caa.gov.qa/en/aviation-news"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "黎巴嫩",
+   "item_key": "news-097311834c",
+   "title": "真主党支持者连续第六天堵塞贝鲁特机场公路",
+   "status": "published",
+   "source_url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
+   "published_at": "2026-12-06",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "抗议者用卡车、瓦砾与燃烧轮胎堵塞通往贝鲁特唯一国际机场的主路；总统呼吁保持和平。",
+    "publisher": "France 24",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "黎巴嫩",
+   "item_key": "news-6625f3925f",
+   "title": "贝鲁特机场公路冲突致 3 名黎军士兵受伤",
+   "status": "published",
+   "source_url": "https://www.aa.com.tr/en/world/3-lebanese-soldiers-injured-in-attack-near-beirut-airport-amid-hezbollah-protests/4147510",
+   "published_at": "2026-12-04",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "黎军称在执行机场公路安保时遭手榴弹与枪击，3 人受伤；事件与真主党炸药案抗议有关。",
+    "publisher": "Anadolu Ajansı",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.aa.com.tr/en/world/3-lebanese-soldiers-injured-in-attack-near-beirut-airport-amid-hezbollah-protests/4147510"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "黎巴嫩",
+   "item_key": "news-439c81f419",
+   "title": "黎巴嫩士兵在贝鲁特机场公路被车辆撞死",
+   "status": "published",
+   "source_url": "https://www.usnews.com/news/world/articles/2026-12-01/lebanese-soldier-dies-after-vehicle-runs-him-over-on-airport-road",
+   "published_at": "2026-12-01",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "12 月 1 日一名黎军士兵在机场公路执行安保时被车撞死，司机被拘；抗议者封锁多条道路。",
+    "publisher": "U.S. News / Reuters",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.usnews.com/news/world/articles/2026-12-01/lebanese-soldier-dies-after-vehicle-runs-him-over-on-airport-road"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "黎巴嫩",
+   "item_key": "news-5f5b3544f5",
+   "title": "真主党支持者封锁贝鲁特机场路，抗议持续",
+   "status": "published",
+   "source_url": "https://www.timesofisrael.com/hezbollah-supporters-block-beirut-airport-road-as-protests-flare-for-6th-straight-day/",
+   "published_at": "2026-12-07",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "第六天抗议中 80 多名安全人员受伤；示威针对政府将真主党炸药案移交司法委员会。",
+    "publisher": "The Times of Israel / AFP",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.timesofisrael.com/hezbollah-supporters-block-beirut-airport-road-as-protests-flare-for-6th-straight-day/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "黎巴嫩",
+   "item_key": "news-85e1c60f22",
+   "title": "贝鲁特机场路抗议再起，安全部队加强部署",
+   "status": "published",
+   "source_url": "https://www.nst.com.my/world/world/2026/12/1593888/hizbollah-supporters-block-beirut-airport-road-protests-flare",
+   "published_at": "2026-12-07",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "抗议者燃烧轮胎并封锁机场公路；内政部长称有人向安全部队投掷手榴弹。",
+    "publisher": "New Straits Times / AFP",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.nst.com.my/world/world/2026/12/1593888/hizbollah-supporters-block-beirut-airport-road-protests-flare"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "伊拉克",
+   "item_key": "news-d51d250f25",
+   "title": "纳杰夫机场称每日接收约 30 班，拟开土耳其、埃及航线",
+   "status": "published",
+   "source_url": "https://www.alarabiya.net/aswaq/iraq-economy/2026/12/08/%D9%85%D8%B7%D8%A7%D8%B1-%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D9%8A%D8%B3%D8%B9%D9%89-%D9%84%D9%81%D8%AA%D8%AD-%D8%AE%D8%B7%D9%88%D8%B7-%D8%AC%D9%88%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%85%D8%B9-%D9%85%D8%B5%D8%B1-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A7",
+   "published_at": "2026-12-08",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "纳杰夫机场新闻负责人称当前及预期每日 25—30 班，近期获美国制裁豁免，正与土耳其、埃及航司谈新航线。",
+    "publisher": "Al Arabiya",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.alarabiya.net/aswaq/iraq-economy/2026/12/08/%D9%85%D8%B7%D8%A7%D8%B1-%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D9%8A%D8%B3%D8%B9%D9%89-%D9%84%D9%81%D8%AA%D8%AD-%D8%AE%D8%B7%D9%88%D8%B7-%D8%AC%D9%88%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%85%D8%B9-%D9%85%D8%B5%D8%B1-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A7"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "伊拉克",
+   "item_key": "news-4d14886a82",
+   "title": "伊拉克航空开通巴士拉—马斯喀特直飞",
+   "status": "published",
+   "source_url": "https://gulfnews.com/world/mena/iraqi-airways-launches-direct-basramuscat-flights-expanding-regional-aviation-network-1.500775596",
+   "published_at": "2026-12-08",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "12 月 8 日首航，每周二一班；伊拉克交通部称将扩大国家航司国际网络。",
+    "publisher": "Gulf News",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://gulfnews.com/world/mena/iraqi-airways-launches-direct-basramuscat-flights-expanding-regional-aviation-network-1.500775596"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "伊拉克",
+   "item_key": "news-14371ccf3d",
+   "title": "Fly Erbil 开通埃尔比勒—大马士革航线",
+   "status": "published",
+   "source_url": "https://www.ccaonline.cn/hanglv/1260389.html",
+   "published_at": "2026-12-03",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "首班 12 月 2 日执飞，计划每周 3 班；12 月 4 日起开通埃尔比勒—阿勒颇。",
+    "publisher": "中国民用航空网",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.ccaonline.cn/hanglv/1260389.html"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "伊拉克",
+   "item_key": "news-ff97921bae",
+   "title": "伊朗航司获准恢复纳杰夫机场航班，每日 40 班",
+   "status": "published",
+   "source_url": "https://www.gmt8press.com/flash/detail/1540861",
+   "published_at": "2026-12-14",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "伊拉克总理新闻办公室称与美方沟通后达成协议，伊朗航司可每日往返纳杰夫共 40 班，马汉航空除外。",
+    "publisher": "GMT EIGHT",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.gmt8press.com/flash/detail/1540861"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "伊拉克",
+   "item_key": "news-566e0c930b",
+   "title": "伊拉克总理取消摩苏尔机场相关运营合同",
+   "status": "published",
+   "source_url": "https://news.qq.com/rain/a/20261206A09M4B00",
+   "published_at": "2026-12-06",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "报道称伊拉克政府 11 月 7 日取消摩苏尔国际机场与地方武装关联的运营服务合同，属中央收权行动。",
+    "publisher": "腾讯新闻",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://news.qq.com/rain/a/20261206A09M4B00"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "叙利亚",
+   "item_key": "news-7bd84dbffd",
+   "title": "大马士革机场迎来雅典、埃尔比勒首航",
+   "status": "published",
+   "source_url": "https://sana.sy/en/syria/2363731/",
+   "published_at": "2026-12-02",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "爱琴海航空开通雅典—大马士革每周 4 班；Fly Erbil 开通埃尔比勒—大马士革，并计划扩展至阿勒颇、代尔祖尔。",
+    "publisher": "SANA",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://sana.sy/en/syria/2363731/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "叙利亚",
+   "item_key": "news-1100b4807a",
+   "title": "大马士革机场以鲜花与纪念邮戳迎接返乡叙利亚人",
+   "status": "published",
+   "source_url": "https://sana.sy/en/syria/2365365/",
+   "published_at": "2026-12-06",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "机场在叙利亚“解放”两周年之际为返乡旅客提供可选纪念入境章与欢迎仪式。",
+    "publisher": "SANA",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://sana.sy/en/syria/2365365/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "叙利亚",
+   "item_key": "news-30635ffec4",
+   "title": "Air Cairo 恢复开罗—大马士革直航，中断近 14 年",
+   "status": "published",
+   "source_url": "https://sana.sy/en/syria/2364150/",
+   "published_at": "2026-12-03",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "首航 12 月 3 日抵达；埃及航空 12 月 4 日起每日一班大马士革、每周 4 班阿勒颇。",
+    "publisher": "SANA",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://sana.sy/en/syria/2364150/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "叙利亚",
+   "item_key": "news-0fd3e96021",
+   "title": "阿萨德下台两年：叙利亚重建航空业并重连世界",
+   "status": "published",
+   "source_url": "https://www.aa.com.tr/en/middle-east/factbox-2-years-after-assads-ouster-syria-rebuilds-aviation-sector-and-reconnects-with-world/4151732",
+   "published_at": "2026-12-08",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "大马士革、阿勒颇、代尔祖尔机场陆续复航；2025 年机场客流逾 163 万；大马士革机场 40 亿美元开发协议由卡塔尔 UCC 牵头。",
+    "publisher": "Anadolu Ajansı",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.aa.com.tr/en/middle-east/factbox-2-years-after-assads-ouster-syria-rebuilds-aviation-sector-and-reconnects-with-world/4151732"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "叙利亚",
+   "item_key": "news-e67b634cf2",
+   "title": "埃及航空恢复飞叙利亚航班，结束近 14 年停飞",
+   "status": "published",
+   "source_url": "https://www.arabnews.com/middle-east/egyptair-resumes-flights-to-syria-after-nearly-14-year-suspension-3015259",
+   "published_at": "2026-12-04",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "埃及航空 12 月 4 日恢复开罗—大马士革每日航班，12 月 6 日起每周 4 班阿勒颇。",
+    "publisher": "Arab News",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.arabnews.com/middle-east/egyptair-resumes-flights-to-syria-after-nearly-14-year-suspension-3015259"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "也门",
+   "item_key": "news-a301df5331",
+   "title": "亚丁机场因安全局势暂停航班",
+   "status": "published",
+   "source_url": "https://saudipress.com/aden-airport-suspended-as-tensions-between-saudi-arabia-and-uae-backed-forces-escalate",
+   "published_at": "2026-12-15",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "亚丁国际机场因沙特支持力量与阿联酋支持派系紧张升级而停航，航空公司与人道机构被建议暂停服务。",
+    "publisher": "SaudiPress",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://saudipress.com/aden-airport-suspended-as-tensions-between-saudi-arabia-and-uae-backed-forces-escalate"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "也门",
+   "item_key": "news-889305b839",
+   "title": "萨那国际机场人道航班 12 月 8 日起暂停",
+   "status": "published",
+   "source_url": "https://www.chinaview.cn/20261207/ac2b9f67652a4572814ff724b1585a13/c.html",
+   "published_at": "2026-12-07",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "联合国方面称未取得运行许可，所有赴萨那人道航班暂停；无国界医生吉布提—萨那包机取消。",
+    "publisher": "Xinhua",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.chinaview.cn/20261207/ac2b9f67652a4572814ff724b1585a13/c.html"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "也门",
+   "item_key": "news-719acafd6d",
+   "title": "也门政府称空军打击萨那胡塞目标，机场附近传出爆炸",
+   "status": "published",
+   "source_url": "https://www.aa.com.tr/en/middle-east/yemen-says-its-air-force-struck-houthi-sites-in-sanaa/4152062",
+   "published_at": "2026-12-08",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "也门新闻部官员称萨那机场内及以东发生爆炸，一处无人机机库被击中；伤亡与损失未披露。",
+    "publisher": "Anadolu Ajansı",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.aa.com.tr/en/middle-east/yemen-says-its-air-force-struck-houthi-sites-in-sanaa/4152062"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "也门",
+   "item_key": "news-baa00b8c1f",
+   "title": "也门航空 12 月 18 日恢复亚丁—吉布提航班",
+   "status": "published",
+   "source_url": "https://www.sabanew.net/story/en/157077",
+   "published_at": "2026-12-03",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "每两周一班，也门航空称将按发展计划继续扩展。",
+    "publisher": "Saba News",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.sabanew.net/story/en/157077"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "也门",
+   "item_key": "news-0c30a7104c",
+   "title": "胡塞袭利雅得机场致多国平民死伤",
+   "status": "published",
+   "source_url": "https://news.sina.cn/bignews/insight/2026-12-14/detail-inkczzwq4063990.d.html",
+   "published_at": "2026-12-14",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "报道称利雅得机场一周内第三次遇袭，12 名多国平民死亡、309 人受伤；数字来自媒体汇总，待官方核对。",
+    "publisher": "新浪新闻",
+    "cross_border": true,
+    "evidence_urls": [
+     "https://news.sina.cn/bignews/insight/2026-12-14/detail-inkczzwq4063990.d.html"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "塞浦路斯",
+   "item_key": "news-50926500a6",
+   "title": "拉纳卡机场因可疑空中物体暂停起降 25 分钟",
+   "status": "published",
+   "source_url": "https://knews.kathimerini.com.cy/en/news/suspicious-object-brings-larnaca-airport-flights-to-a-temporary-halt",
+   "published_at": "2026-12-08",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "12 月 8 日下午机场暂停起降 25 分钟，3 班进港延误、1 班备降；民航局与警方调查。",
+    "publisher": "Knews",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://knews.kathimerini.com.cy/en/news/suspicious-object-brings-larnaca-airport-flights-to-a-temporary-halt"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "塞浦路斯",
+   "item_key": "news-1b8d666497",
+   "title": "Bird Aviation 投资 1,100 万欧元扩建拉纳卡维修机库",
+   "status": "published",
+   "source_url": "https://en.sigmalive.com/bird-aviation-announces-e11m-for-larnaca-maintenance-hangar/",
+   "published_at": "2026-12-02",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "新机库可容纳 A330 宽体机，建成后维修位增至 7 个；工期与启用日期未披露。",
+    "publisher": "Sigmalive",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://en.sigmalive.com/bird-aviation-announces-e11m-for-larnaca-maintenance-hangar/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "塞浦路斯",
+   "item_key": "news-36df0608f3",
+   "title": "塞浦路斯入申根后英国旅客或仍需额外护照检查",
+   "status": "published",
+   "source_url": "https://www.travelandtourworld.com/news/article/cyprus-holidays-face-passport-check-uncertainty-for-uk-tourists-after-schengen-entry/",
+   "published_at": "2026-12-07",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "欧盟委员会称塞浦路斯满足技术条件，但最终政治决定未完成；拉纳卡、帕福斯出发旅客安排待明确。",
+    "publisher": "Travel And Tour World",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.travelandtourworld.com/news/article/cyprus-holidays-face-passport-check-uncertainty-for-uk-tourists-after-schengen-entry/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "塞浦路斯",
+   "item_key": "news-7b1bf5de99",
+   "title": "拉纳卡与帕福斯机场 2025 年客流创 1,375 万人次纪录",
+   "status": "published",
+   "source_url": "https://www.thetraveler.org/larnaca-and-paphos-airports-set-2025-passenger-record-for-cyprus/",
+   "published_at": "2026-12-08",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "2025 年两场合计 13,751,247 人次，拉纳卡 991 万、帕福斯 384 万；2026 年客流略低于去年峰值。",
+    "publisher": "The Traveler",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.thetraveler.org/larnaca-and-paphos-airports-set-2025-passenger-record-for-cyprus/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "country_news",
+   "track": "general",
+   "subtype": "国别要闻",
+   "country": "塞浦路斯",
+   "item_key": "news-516e05b88c",
+   "title": "塞浦路斯航空 12 月新增拉纳卡—罗马、慕尼黑航线",
+   "status": "published",
+   "source_url": "https://explorecyprus.org/blog/cyprus-this-week-10-december-2026/",
+   "published_at": "2026-12-10",
+   "observed_at": "2026-12-16",
+   "details": {
+    "note": "拉纳卡—罗马 12 月 11 日开通、—慕尼黑 12 月 17 日开通，均为每周 2 班全年航线。",
+    "publisher": "Explore Cyprus",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://explorecyprus.org/blog/cyprus-this-week-10-december-2026/"
+    ],
+    "topic": "country_news"
+   }
+  },
+  {
+   "kind": "lead_opportunity",
+   "track": "bhs",
+   "subtype": "机场开发",
+   "country": "叙利亚",
+   "item_key": "sy-dam-ucc-development-2026",
+   "title": "大马士革机场 40 亿美元开发协议：卡塔尔 UCC 牵头，分阶段扩至 3,100 万人次",
+   "status": "monitor",
+   "source_url": "https://www.aa.com.tr/en/middle-east/factbox-2-years-after-assads-ouster-syria-rebuilds-aviation-sector-and-reconnects-with-world/4151732",
+   "published_at": "2026-12-08",
+   "details": {
+    "airport": "大马士革国际机场（DAM）",
+    "owner": "叙利亚民航与航空运输总局",
+    "supplier": "UCC Holding（卡塔尔）牵头，Kalyon、Cengiz、Assets Investments 参与",
+    "scope": "航站楼分阶段扩建，年旅客容量目标 600 万并最终 3,100 万；BHS 范围未披露",
+    "stage": "协议签署/前期开发",
+    "note": "协议 2025 年 11 月签署；BHS 包件、预算与招标时间未披露，需跟踪业主与总包采购。",
+    "evidence_urls": [
+     "https://www.aa.com.tr/en/middle-east/factbox-2-years-after-assads-ouster-syria-rebuilds-aviation-sector-and-reconnects-with-world/4151732"
+    ]
+   },
+   "observed_at": "2026-12-16"
+  },
+  {
+   "kind": "lead_opportunity",
+   "track": "bhs",
+   "subtype": "机场扩建",
+   "country": "塞浦路斯",
+   "item_key": "cy-lca-pfo-phase2-2026",
+   "title": "拉纳卡与帕福斯机场二期扩建推进，投资 1.7 亿欧元",
+   "status": "monitor",
+   "source_url": "https://www.ice.it/it/news/notizie-dal-mondo/303247",
+   "published_at": "2026-05-12",
+   "details": {
+    "airport": "拉纳卡国际机场（LCA）、帕福斯国际机场（PFO）",
+    "owner": "Hermes Airports（BOT 运营方）",
+    "supplier": "未披露",
+    "scope": "两场二期扩建，提升容量；BHS 与旅检设备范围未披露",
+    "stage": "施工/设计",
+    "note": "Hermes 称二期由公司全额融资 1.7 亿欧元；BHS 包件与采购方式待核，来源日期较早。",
+    "evidence_urls": [
+     "https://www.ice.it/it/news/notizie-dal-mondo/303247"
+    ]
+   },
+   "observed_at": "2026-12-16"
+  }
+ ]
+}
