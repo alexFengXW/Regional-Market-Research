@@ -6,7 +6,7 @@
 
 全量覆盖：229 个启用来源全部扫描（222 条首轮 + 7 条新增来源补扫），171 条可读、58 条受限、未尝试 0；候选 98 条逐条比对，BHS/旅检实质命中仍集中在既有项目回链，未发现新的开放招标。受限 58 条中 35 条进入人工分类：付费覆盖 14、动态渲染 9、IP 硬拦截 5、登录墙 2（利雅得机场 #118、迪拜 DABID #121）、需住宅代理 2、死链/改版 1、未分类 1、WAF 1；本轮未出现可交互验证码，未代填登录。来源库新增 7 条（埃尔比勒机场、科威特 DGCA、科威特 DGCA 招标页、阿曼 CAA、沙迦机场新闻、贝鲁特机场、巴林交通部新闻），228→235、启用 222→229。
 
-招标：ZenRows 额度耗尽，TOT 12 国 airport-tenders 12 页全部 HTTP 402，成功 0；改用已登录 TOT profile 仍停在 Cloudflare「Just a moment」，未取得列表。TendersArabia 12 国各 2 页共 240 条，4 条为 eds 子串误匹配，BHS/旅检 0；Monaqasat 12 页全部 HTTPError、CARC 0，合计估算 10 credits 未产生有效页。官方平台 Etimad、JONEPS、GACA、DABID、Riyadh Airports、DAEP、AD Airports、CAPT 均未解。当前开放 BHS/旅检标 0。
+招标：ZenRows 额度耗尽，TOT 12 国 airport-tenders 12 页全部 HTTP 402，成功 0。随后改用可见 Chromium 直连 `.browsers/tto-live-profile`，12 国 airport/aviation 两类共 70 个有效分页（每类 3 页，伊拉克/也门 aviation 仅 2 页），去重 673 条；标题含 BHS/旅检 5 条，其中 1 条为 UNODC 非机场采购，其余 4 条为黎巴嫩人体扫描仪 2 条、巴林 ETD/LEDS 1 条、阿曼萨拉拉值机柜台改造 1 条，截止日均在 2026-10-14 前，当前开放 0。另 22 个第 4 页探测超时为已到末页后的无效点击，不影响 70 页覆盖。全程未触发 Cloudflare，未出现需人工验证的弹窗。TendersArabia 12 国各 2 页共 240 条，4 条为 eds 子串误匹配，BHS/旅检 0；Monaqasat 12 页全部 HTTPError、CARC 0，合计估算 10 credits 未产生有效页。官方平台 Etimad、JONEPS、GACA、DABID、Riyadh Airports、DAEP、AD Airports、CAPT 均未解。当前开放 BHS/旅检标 0。
 
 要闻与视频：Google News/RSS 仍不可用，改用检索逐国核对，写入 60 条国别要闻，12 国各 5 条，全部保留原始链接。YouTube 详情接口触发机器人验证，改用 yt-dlp flat 检索 + oEmbed 核对频道，两轮共收 11 条机场安检/航站楼改造实拍（伯明翰新安检、乌鲁木齐毫米波、苏黎世安检、KLIA T2、悉尼 T2、迪拜/阿布扎比/马斯喀特/安曼检索轮、自动回框系统、行李 CT 安装），达 10 条下限；11 条均为跨区域或非中东本地实拍，中东本地旅检实拍仍缺。
 
