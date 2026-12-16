@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "item_key": "sa-dmm-kfia-wsp-design-2026",
+   "kind": "lead_opportunity",
+   "country": "沙特阿拉伯",
+   "track": "bhs",
+   "title": "达曼法赫德国王国际机场扩建：WSP 承接设计合同，范围含行李处理系统",
+   "status": "monitor",
+   "published_at": "2026-09-13",
+   "source_url": "https://www.spa.gov.sa/en/N2675439",
+   "details": {
+    "airport": "法赫德国王国际机场（DMM）",
+    "owner": "Dammam Airports Co.",
+    "supplier": "WSP（设计方）",
+    "stage": "设计",
+    "scope": "航站楼扩建、设施升级、进出场道路，以及行李处理系统、数字服务与航站楼导视系统",
+    "evidence_urls": [
+     "https://www.spa.gov.sa/en/N2675439",
+     "https://www.arabnews.com/business/dammam-airports-signs-design-deal-to-expand-king-fahd-international-3001648"
+    ],
+    "note": "沙特通讯社与 Arab News 均载明设计范围包含 baggage-handling systems；BHS 包件是否另行招标、截止日与预算未披露，故标 monitor。"
+   },
+   "subtype": "机场扩建 · 设计阶段（含 BHS 设计）"
+  },
+  {
+   "item_key": "sa-aha-new-abha-airport-2030",
+   "kind": "lead_opportunity",
+   "country": "沙特阿拉伯",
+   "track": "bhs",
+   "title": "新阿卜哈机场项目：6.5 万平方米新航站楼，含自助值机与旅客处理设施",
+   "status": "monitor",
+   "published_at": "2024-10-09",
+   "source_url": "https://www.vision2030.gov.sa/en/explore/projects/new-abha-airport-project",
+   "details": {
+    "airport": "阿卜哈国际机场（AHB）",
+    "owner": "Matarat Holding / 沙特民航总局体系",
+    "stage": "规划",
+    "scope": "新航站楼 6.5 万平方米、20 个登机口、41 个值机办理位、7 个自助服务台、登机桥；行李处理系统未单列",
+    "evidence_urls": [
+     "https://www.vision2030.gov.sa/en/explore/projects/new-abha-airport-project"
+    ],
+    "note": "官方项目页列明航站楼与自助值机规模，未直接写 BHS 范围；按航站楼新建通常含行李系统，标 monitor 待招标公告。"
+   },
+   "subtype": "新建机场 / BHS 范围待确认"
+  },
+  {
+   "item_key": "ae-shj-terminal-expansion-2024",
+   "kind": "lead_opportunity",
+   "country": "阿联酋",
+   "track": "bhs",
+   "title": "沙迦机场 3.27 亿美元航站楼扩建（2024 开工，计划 2026 完成）",
+   "status": "monitor",
+   "published_at": "2024-08-14",
+   "source_url": "https://www.trade.gov/market-intelligence/united-arab-emirates-aerospace-and-aviation-opportunities",
+   "details": {
+    "airport": "沙迦国际机场（SHJ）",
+    "owner": "沙迦民航局（Sharjah Department of Civil Aviation）",
+    "stage": "施工",
+    "scope": "航站楼扩建使容量由 1530 万增至 2000 万人次；美方贸易报告把行李处理与流程自动化系统列为采购机会",
+    "evidence_urls": [
+     "https://www.trade.gov/market-intelligence/united-arab-emirates-aerospace-and-aviation-opportunities"
+    ],
+    "note": "来源为美国商务部 ITA 市场情报，属机会清单而非采购公告；BHS 是否单独发包待核，标 monitor。"
+   },
+   "subtype": "机场扩建 / BHS 范围待核"
+  },
+  {
+   "item_key": "sa-ruh-ksia-packages-2026",
+   "kind": "lead_opportunity",
+   "country": "沙特阿拉伯",
+   "track": "bhs",
+   "title": "利雅得萨勒曼国王国际机场：航站楼包进入采购，行李处理包属最早一批",
+   "status": "monitor",
+   "published_at": "2026-08-01",
+   "source_url": "https://www.researchandmarkets.com/report/africa-baggage-handling-market",
+   "details": {
+    "airport": "萨勒曼国王国际机场（KSIA，利雅得）",
+    "owner": "Matarat Holding / PIF 体系",
+    "stage": "采购",
+    "scope": "Bechtel 2025 年 5 月获 3 个航站楼包管理合同，Parsons 获飞行区与陆侧交付伙伴合同；行李处理专包列入最早采购批次",
+    "evidence_urls": [
+     "https://www.researchandmarkets.com/report/africa-baggage-handling-market"
+    ],
+    "note": "来源为 Mordor 市场报告摘要（二手），只用于提示采购节奏；具体包号、截止日与业主公告待回查，标 monitor。"
+   },
+   "subtype": "新建超级枢纽 · BHS 包早期采购（待原公告）"
+  },
+  {
+   "item_key": "ae-dwc-packages-2026",
+   "kind": "lead_opportunity",
+   "country": "阿联酋",
+   "track": "bhs",
+   "title": "马克图姆国际机场：2026 年拟授标逾 AED 550 亿合同，行李处理包先行",
+   "status": "monitor",
+   "published_at": "2026-08-01",
+   "source_url": "https://www.researchandmarkets.com/report/africa-baggage-handling-market",
+   "details": {
+    "airport": "马克图姆国际机场（DWC）",
+    "owner": "Dubai Aviation Engineering Projects（DAEP）",
+    "stage": "采购",
+    "scope": "一期工程按 2032 投运目标推进；报告称行李处理专包属最早采购批次，需 15000–20000 件/小时分拣能力",
+    "evidence_urls": [
+     "https://www.researchandmarkets.com/report/africa-baggage-handling-market",
+     "https://www.wam.ae/en/article/c0qknce-maktoum-international-airport-development-project"
+    ],
+    "note": "WAM 2026-06-15 报道确认已执行合同 AED 130 亿、下阶段拟授标逾 AED 550 亿；BHS 包件细节以 DAEP 公告为准，标 monitor。"
+   },
+   "subtype": "新建超级枢纽 · BHS 包早期采购（待原公告）"
+  },
+  {
+   "item_key": "om-duqm-bhs-om-2022",
+   "kind": "historical_project",
+   "country": "阿曼",
+   "track": "bhs",
+   "title": "杜库姆机场 BHS 运维纳入 Vanderlande 六年期合同（2022）",
+   "status": "renewed",
+   "published_at": "2025-02-25",
+   "source_url": "https://www.vanderlande.com/references/fast-forward-oman-airports/",
+   "details": {
+    "airport": "杜库姆机场（DQM）",
+    "owner": "Oman Airports",
+    "supplier": "Vanderlande",
+    "components": "行李处理系统运维；同合同覆盖马斯喀特与塞拉莱的 BHS 与登机桥系统",
+    "amount": "合同金额未公开",
+    "amount_scope": "合同金额未公开",
+    "year_note": "2022 年签署六年期运维合同（2022–2028），杜库姆首次纳入",
+    "evidence_urls": [
+     "https://www.vanderlande.com/references/fast-forward-oman-airports/"
+    ],
+    "note": "Vanderlande 官方案例页明确写 2022 年新签六年协议并把 Duqm 机场需求首次纳入；杜库姆是否自建独立 BHS 未披露，本条只记运维范围。"
+   },
+   "subtype": "运维"
+  }
+ ]
+}

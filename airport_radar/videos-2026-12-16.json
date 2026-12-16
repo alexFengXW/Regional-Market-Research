@@ -2,10 +2,17 @@
  "date": "2026-12-16",
  "generated_at": "2026-12-16",
  "queries": [
-  "YouTube 搜索结果（yt-dlp flat 检索；详情接口触发机器人验证）"
+  "Dubai airport security screening CT scanner",
+  "Abu Dhabi Zayed International airport security",
+  "卡塔尔 airport security screening",
+  "مطار دبي فحص الأمتعة",
+  "Muscat airport security screening",
+  "Amman airport security screening new",
+  "airport tray return system automated",
+  "airport baggage CT scanner installation"
  ],
- "fetched": 5,
- "new": 5,
+ "fetched": 6,
+ "new": 11,
  "items": [
   {
    "video_url": "https://www.youtube.com/watch?v=5jzCIpBl5dU",
@@ -61,6 +68,102 @@
    "evidence_urls": [
     "https://www.youtube.com/watch?v=2PojECMFkPM"
    ]
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=dZQsmQ-11SQ",
+   "title": "Airport Health Checks: A Look at the Current Situation for Travelers - Saudi Info",
+   "publisher": "Saudi Info",
+   "published_at": "2026-02-19",
+   "observed_at": "2026-12-16",
+   "country": "沙特阿拉伯",
+   "thumbnail_url": "https://i.ytimg.com/vi/dZQsmQ-11SQ/hqdefault.jpg",
+   "note": "YouTube 搜索「沙特阿拉伯 مطار فحص المسافرين」命中；页面显示发布时间 10mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=dZQsmQ-11SQ"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=P1jWCB0PI1g",
+   "title": "Noem announces a new TSA policy for screening passengers",
+   "publisher": "DD Cyprus1Click",
+   "published_at": "2025-12-16",
+   "observed_at": "2026-12-16",
+   "country": "塞浦路斯",
+   "thumbnail_url": "https://i.ytimg.com/vi/P1jWCB0PI1g/hqdefault.jpg",
+   "note": "YouTube 搜索「塞浦路斯 airport passenger screening upgrade video」命中；页面显示发布时间 Streamed 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=P1jWCB0PI1g"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=s__AOI887hk",
+   "title": "🛫 Adani Airport Security Screener 2026 | मौका हाथ से मत जाने देना! 🇮🇳",
+   "publisher": "Neeraj guruji",
+   "published_at": "2026-07-19",
+   "observed_at": "2026-12-16",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/s__AOI887hk/hqdefault.jpg",
+   "note": "YouTube 搜索「site:youtube.com ADANI Systems airport security screening」命中；页面显示发布时间 5mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=s__AOI887hk"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=OerVLWSTUxc",
+   "title": "The Future of Airport Security TSA’s 3D CT Scanners by 2025",
+   "publisher": "Henry Gamarra",
+   "published_at": "2025-12-16",
+   "observed_at": "2026-12-16",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/OerVLWSTUxc/hqdefault.jpg",
+   "note": "YouTube 搜索「也门 airport security screening CT scanner 2026」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=OerVLWSTUxc"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=nyG8XAmtYeQ",
+   "title": "Why Airport Security Suddenly Got Better",
+   "publisher": "Real Engineering",
+   "published_at": "2024-12-16",
+   "observed_at": "2026-12-16",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/nyG8XAmtYeQ/hqdefault.jpg",
+   "note": "YouTube 搜索「Amman airport security screening new」命中；页面显示发布时间 2y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=nyG8XAmtYeQ"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=PmRhbu15UB0",
+   "title": "Chapter:6 | Baggage Screening Techniques | Airlines security screening | Airport security",
+   "publisher": "The Runway Report",
+   "published_at": "2024-12-16",
+   "observed_at": "2026-12-16",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/PmRhbu15UB0/hqdefault.jpg",
+   "note": "YouTube 搜索「airport baggage CT scanner installation」命中；页面显示发布时间 2y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=PmRhbu15UB0"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
   }
  ]
 }
