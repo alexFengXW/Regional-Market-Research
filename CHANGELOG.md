@@ -4,6 +4,9 @@
 
 ## 2026-12-17
 
+**机场详情 v3（81 座并集）**：以微信《Airport List_Middle East_with BHS & PBB.xlsx》为主，剔除伊朗 6 座（IKA/THR/MHD/SYZ/IFN/TBZ），保留旧表 34 座补充机场，新增 XNH/KIB/TLV/ETM，共 81 座、13 国。机场总表 32 列，新增「状态」列（在用 78 / 在建 3：XNH、KIB、KAC），保留 T1/T2 字段并补充 TianDa PBB、PGL BHS、BPH 容量、代理与备注。覆盖率：2025 客流 50/81（61.7%）、Stand 50/81、PBB 50/81、T1 CI 50/81、T1 Carrousel 50/81、T1 BHS 28/81、T2 三项 8/81，全部字段绝对数与覆盖率均不低于旧表 77 座。HOF/ALP/SAH/KIB 的 CI/转盘用第三方估算并标注，LCA/PFO/ECN 已用机场官网核验，ADJ 仅保留 2012 年线索；AMM/DMM/MED/JED/RUH/KWI/DXB/AUH/SHJ/DOH/DWC 冲突按新表分列口径处理。5 个 sheet、审计 0 警告、30 项测试通过。
+
+
 机场详情下载：经济页新增「中东 12 国机场与航站楼明细」XLSX 下载卡片，覆盖 77 座在用商用机场（枢纽 13 / 国内商用 24 / 国际商用 40）。按用户口径只保留「机场总表」「统计」「缺失清单」「Research Notes」「来源」5 个 sheet；机场总表 21 列（No.、国家、机场、IATA、城市、2025 客流、Stand、PBB、Terminal 1/2 的 Nature/Year/CI/Carrousel/安检通道/Upgrade History/BHS Supplier），每座机场一行合并 T1/T2 字段。来源从 173 条扩至 652 条、平均 8.5 条/机场（原 2.2 条），全部经 HTTP 校验或来自官方/供应商新闻稿；新增 SkyVector、IATA 代码检索、Airport Technology、CAPA、机场官网、民航局等类型，并补入 JED 2026 朝觐季 407 值机柜台/463 护照柜台/56 登机桥/35 行李转盘、DMM 42 登机口/110 柜台/10 转盘、MCT 96 柜台/10 转盘/5,200 件每小时、BAH 104 柜台/8 转盘、MED 64 柜台/10 转盘/31 登机桥等可核对数字。2025 客流 21 座、任意年份 32 座；缺失 343/1,232（72.2% 完整度），未披露与不适用分开标注。`app.py` 静态路由补 URL 解码，中文文件名可正常下载。2026-12-17 追加：按用户提供的 2025 统计附件（伊拉克行 2-8）并入 BGW/EBL/BSR/ISU/NJF 的客流、Stand、T1 年份/CI/转盘/BHS；并合并《全球机场清单-白》Middle East-仔豪 页与微信《Airport List_Middle East_with BHS & PBB.xlsx》43 座重叠机场的 PBB、Stand、T1/T2 CI、Carrousel、BHS、年份与 2025 客流，来源 652 条、平均 8.5 条/座。XNH/KIB 为 0 客流/在建，未混入 77 座主表，已在 Research Notes 单列；AMM/KWI/MED/JED/DMM 等口径冲突保留现官方/较新值并标注待核；30 项测试通过。
 
 全量覆盖：235 个启用来源全部扫描（含今日新增 6 条），可读 167 / 受限 62 / 未尝试 0，checks 与 active 对齐（229→235 同步补扫）。受限 62 条中 31 条进入人工队列（Cloudflare/验证码 31），本机定时执行无法交互过验证，保留 `blocked` 待人工点验。
