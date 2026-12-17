@@ -1,10 +1,12 @@
+**逐项来源核验版（2026-12-17）**：新增《中东12国机场详情_逐项来源核验.xlsx》，把 79 座机场的每个非空字段拆成可审计证据行：Evidence 1,456 行、Gaps 396 行、Proposed Fills 7 条；字段级 698 个非空单元格中 verified 214（30.7%）、partial 370、internal 24、estimate 90。Source 列逐字段列出实际 URL 与状态，主表不再出现 `airport-list.xlsx`；KIB/XNH 补 Gulf News、People's Daily/Xinhua、CSCEC 来源并写入设计容量备注。审计 0 警告、30 项测试通过。
+
 # 更新日志
 
 本文件保存平台每次日更、改版与排障的执行记录，按日期倒序。README 只保留平台说明与运行方式。
 
 ## 2026-12-17
 
-**机场详情单表英文版（当前交付）**：按用户口径把「中东12国机场详情.xlsx」重建为**单 sheet、每座机场一行**的 79 座并集（12 国），按国家字母序分组，沙特、阿联酋不再分散。平台 12 国口径为叙利亚、黎巴嫩、塞浦路斯、伊拉克、约旦、科威特、沙特、巴林、卡塔尔、阿联酋、阿曼、也门；**不含以色列**，此前误并入的 TLV/ETM 已剔除。Terminal 分 A-D 四段：A/B 沿用旧表浅蓝/浅橙，C 绿、D 紫；每段含 Nature/Year/CI Counter/Carrousel/CT Count/Upgrade History（A 段另含 BPH Capacity）/BHS Supplier。CT Count 为第三方估算（1 台/约 90 万人次，按 CI 柜台分摊；表末注明不可用于投标承诺）。表末附国家汇总（12 国/79 座）。Source 列按字段列来源，如 `Pax Number: airport-list.xlsx`、`Terminal A CT Count: third-party estimate`。两行合并表头、列宽、字号、边框、冻结与筛选复刻旧表；全部英文，未披露项留空。审计 0 警告、30 项测试通过。
+**机场详情单表英文版（当前交付）**：按用户口径把「中东12国机场详情.xlsx」重建为**单 sheet、每座机场一行**的 79 座并集（12 国），按国家字母序分组，沙特、阿联酋不再分散。平台 12 国口径为叙利亚、黎巴嫩、塞浦路斯、伊拉克、约旦、科威特、沙特、巴林、卡塔尔、阿联酋、阿曼、也门；**不含以色列**，此前误并入的 TLV/ETM 已剔除。Terminal 分 A-D 四段：A/B 沿用旧表浅蓝/浅橙，C 绿、D 紫；每段含 Nature/Year/CI Counter/Carrousel/CT Count/Upgrade History（A 段另含 BPH Capacity）/BHS Supplier。CT Count 为第三方估算（1 台/约 90 万人次，按 CI 柜台分摊；表末注明不可用于投标承诺）。表末附国家汇总（12 国/79 座）。Source 列改为按字段列**实际 URL + 核验状态**（verified/partial/internal/estimate），不再把 `airport-list.xlsx` 当作来源；逐项审计见《中东12国机场详情_逐项来源核验.xlsx》的 Evidence / Gaps / Summary / Method / Proposed Fills 五页。两行合并表头、列宽、字号、边框、冻结与筛选复刻旧表；全部英文，未披露项留空。审计 0 警告、30 项测试通过。
 
 **机场详情 v3（历史 81 座并集，已修正为 79 座/12 国）**：以微信《Airport List_Middle East_with BHS & PBB.xlsx》为主，剔除伊朗 6 座（IKA/THR/MHD/SYZ/IFN/TBZ），保留旧表 34 座补充机场，新增 XNH/KIB；TLV/ETM 因不在平台 12 国口径，已在当前交付版剔除。v3 历史覆盖率按 81 座计算，不再作为当前口径。机场总表 32 列，新增「状态」列（在用 78 / 在建 3：XNH、KIB、KAC），保留 T1/T2 字段并补充 TianDa PBB、PGL BHS、BPH 容量、代理与备注；T1 安检通道右侧新增「CT 机数量」列，22 座主要机场按年客流×1.1 做第三方估算并标注。覆盖率：2025 客流 50/81（61.7%）、Stand 50/81、PBB 50/81、T1 CI 50/81、T1 Carrousel 50/81、T1 BHS 28/81、T2 三项 8/81，全部字段绝对数与覆盖率均不低于旧表 77 座。HOF/ALP/SAH/KIB 的 CI/转盘用第三方估算并标注，LCA/PFO/ECN 已用机场官网核验，ADJ 仅保留 2012 年线索；AMM/DMM/MED/JED/RUH/KWI/DXB/AUH/SHJ/DOH/DWC 冲突按新表分列口径处理。5 个 sheet、审计 0 警告、30 项测试通过。
 

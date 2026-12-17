@@ -18,7 +18,7 @@
 
 ## 数据口径
 
-- 经济页结构：区域概览 → 机场详情 XLSX 下载 → 今日要闻 → 国别卡（国旗 / GDP / 人均 / 增速 / 风险）→ 国家观察入口；每条要闻带原站配图或本地示意图。机场详情为单 sheet 英文表，覆盖 79 座机场（每座一行，12 国，按国家分组；不含以色列），Terminal A-D 四段（A/B 旧表配色，C 绿、D 紫），每段含 CT Count；CT 为第三方估算（1 台/约 90 万人次，按 CI 分摊），表末附国家汇总；Source 列按字段列来源（如 `Pax Number: airport-list.xlsx`）。
+- 经济页结构：区域概览 → 机场详情 XLSX 下载 → 今日要闻 → 国别卡（国旗 / GDP / 人均 / 增速 / 风险）→ 国家观察入口；每条要闻带原站配图或本地示意图。机场详情为单 sheet 英文表，覆盖 79 座机场（每座一行，12 国，按国家分组；不含以色列），Terminal A-D 四段（A/B 旧表配色，C 绿、D 紫），每段含 CT Count；CT 为第三方估算（1 台/约 90 万人次，按 CI 分摊），表末附国家汇总；Source 列按字段列实际 URL 与核验状态（verified/partial/internal/estimate）；逐项审计见同目录《中东12国机场详情_逐项来源核验.xlsx》。
 - `section` 表示前台页面：`lead`、`tender`、`economy`、`hidden`。
 - `stage` 表示进度：`tracking`、`planning`、`open`、`closed`、`awarded`、`portal` 等。
 - `bhs_scope` 是独立的证据强度，不等于“目前可投标”。
