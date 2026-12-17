@@ -4,7 +4,7 @@
 
 ## 2026-12-17
 
-**机场详情单表英文版（当前交付）**：按用户口径把「中东12国机场详情.xlsx」重建为**单 sheet 英文表**，替代此前的 5-sheet/81 座版本。仅保留附件《Airport List_Middle East_with BHS & PBB.xlsx》参数，删除「Highest Pax Volume」列；按既定 12 国口径剔除伊朗 6 座，保留 47 座机场、51 个航站楼行（多航站楼机场用额外行承载 T4/T5 等）。字段：No.、Country、Airport、IATA Code、City、2025 Passenger Volume、Terminal、Stand、PBB、TianDa PBB、PGL BHS、Terminal A/B 的 Nature/Year/CI Counters/Carousels/Upgrade History/BPH Capacity/BHS Supplier、PGL BHS Integration、TianDa Agent、PGL Agent、Remarks、Source。全部英文；未披露项直接留空，不写「未披露」或「N/A」；来源列统一为 S1，表末附 Sources/Note。审计 0 警告、30 项测试通过。
+**机场详情单表英文版（当前交付）**：按用户口径把「中东12国机场详情.xlsx」重建为**单 sheet 英文表**，替代此前的 5-sheet/81 座版本。仅保留附件《Airport List_Middle East_with BHS & PBB.xlsx》参数，删除「Highest Pax Volume」列；按既定 12 国口径剔除伊朗 6 座，保留 47 座机场、51 个航站楼行（多航站楼机场用额外行承载 T4/T5 等）。字段：No.、Middle East、Airport、Code、City、2025 Pax Volume、Airport Facility（Terminal/Stand/PBB）、TianDa PBB、PGL BHS、Terminal×2 的 Nature/Year/CI Counter/Carrousel/Upgrade History/BPH Capacity/BHS Supplier、PGL BHS Integrate、TianDa Agent、PGL Agent、Remark、Source。表头、列宽、字号、填充、边框、行高、冻结与筛选均复刻旧表（两行合并表头），仅删除 Highest Pax 列；全部英文，未披露项留空，来源列统一为 S1，表末附 Sources/Note。审计 0 警告、30 项测试通过。
 
 **机场详情 v3（81 座并集）**：以微信《Airport List_Middle East_with BHS & PBB.xlsx》为主，剔除伊朗 6 座（IKA/THR/MHD/SYZ/IFN/TBZ），保留旧表 34 座补充机场，新增 XNH/KIB/TLV/ETM，共 81 座、13 国。机场总表 32 列，新增「状态」列（在用 78 / 在建 3：XNH、KIB、KAC），保留 T1/T2 字段并补充 TianDa PBB、PGL BHS、BPH 容量、代理与备注；T1 安检通道右侧新增「CT 机数量」列，22 座主要机场按年客流×1.1 做第三方估算并标注。覆盖率：2025 客流 50/81（61.7%）、Stand 50/81、PBB 50/81、T1 CI 50/81、T1 Carrousel 50/81、T1 BHS 28/81、T2 三项 8/81，全部字段绝对数与覆盖率均不低于旧表 77 座。HOF/ALP/SAH/KIB 的 CI/转盘用第三方估算并标注，LCA/PFO/ECN 已用机场官网核验，ADJ 仅保留 2012 年线索；AMM/DMM/MED/JED/RUH/KWI/DXB/AUH/SHJ/DOH/DWC 冲突按新表分列口径处理。5 个 sheet、审计 0 警告、30 项测试通过。
 
