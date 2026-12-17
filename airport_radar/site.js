@@ -39,13 +39,14 @@ function renderMetrics(){
  // The box row is gone; only the two numbers that change daily sit next to the
  // 今日更新 heading. Everything else moved into the one-line notice below.
  const notices=items('tender_notice');
- const openBhs=notices.filter(x=>x.status!=='outside_scope'&&x.details.scope_grade==='explicit'&&x.track==='bhs'&&(x.effective_status||x.status)==='open'&&x.details.official_notice_url&&x.details.deadline).length;
+ const openBhs=notices.filter(x=>x.status!=='outside_scope'&&x.details.scope_grade==='explicit'&&['bhs','passenger'].includes(x.track)&&(x.effective_status||x.status)==='open'&&x.details.official_notice_url&&x.details.deadline).length;
  const todayFeed=((data.feeds&&data.feeds[page])||data.today_feed||[]);
  const closedN=notices.filter(x=>x.status==='closed'&&x.details.scope_grade==='explicit').length;
  const todayN=page==='tenders'?todayFeed.filter(x=>x.status!=='closed').length:todayFeed.length;
+ const todayLabel=page==='tenders'?'招标线索':'今日更新';
  $('today-summary').innerHTML=
-  `<span class="sum"><small>今日更新</small><b>${todayN}</b>条</span>`+
-  `<span class="sum${openBhs?' accent':''}"><small>官方仍开放 BHS 标</small><b>${openBhs}</b>条</span>`+
+  `<span class="sum"><small>${todayLabel}</small><b>${todayN}</b>条</span>`+
+  `<span class="sum${openBhs?' accent':''}"><small>官方仍开放 BHS/旅检 标</small><b>${openBhs}</b>条</span>`+
   (page==='tenders'?`<span class="sum"><small>已截止（累计）</small><b>${closedN}</b>条</span>`:'');
 }
 function renderNotice(){/* 说明行已按要求移除，口径写进各区块标题与详情 */}
@@ -67,10 +68,10 @@ function renderSpotlight(){
  const rawFeed=(data.feeds&&data.feeds[page])||data.today_feed||[];
  // 招标页今日区只放在招 / 新开公告；已截止与历史标在下方「具体公告」清单里按状态查看
  const feed=page==='tenders'?rawFeed.filter(x=>x.status!=='closed'):rawFeed;
- const SUB={home:'跨线索、招标与国别要闻',leads:'最新扩建、改造与翻新线索',tenders:'新开启的招标公告与 BHS 采购入口',economy:'区域内各国重要新闻',history:'近期装机与合同动态'};
+ const SUB={home:'跨线索、招标与国别要闻',leads:'最新扩建、改造与翻新线索',tenders:'BHS 与旅客安检招标（聚合站线索，逐条回查官方入口）',economy:'区域内各国重要新闻',history:'近期装机与合同动态'};
  $('spotlight').hidden=false;
  $('spot-subtitle').textContent=feed.length?`${SUB[page]||'今日更新'} · 共 ${feed.length} 条 · 左右滑动查看更多`:'';
- const EMPTY={leads:'今日无新增扩建 / 翻新线索',tenders:'今日无新开启的招标',economy:'今日无重要新闻',history:'今日无新装机证据'};
+ const EMPTY={leads:'今日无新增扩建 / 翻新线索',tenders:'当前没有 BHS / 旅检招标线索',economy:'今日无重要新闻',history:'今日无新装机证据'};
  const emptyText=EMPTY[page]||'今日无行业讯息';
  $('spot-cards').innerHTML=feed.length?feed.map(spotCard).join(''):`<article class="spot-empty">${emptyText}</article>`;
  $('spot-cards').querySelectorAll('[data-track-key]').forEach(b=>b.onclick=()=>archiveItem(b.dataset.trackKey,b));

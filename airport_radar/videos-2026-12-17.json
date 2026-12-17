@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17",
+ "queries": [
+  "airport security screening system contract awarded",
+  "explosive detection system airport deployment",
+  "airport security equipment installed terminal",
+  "Erbil airport security screening",
+  "Sulaymaniyah airport security",
+  "Baghdad International Airport new terminal security",
+  "Basra airport security screening",
+  "Bahrain International Airport security screening",
+  "Salalah airport security",
+  "Queen Alia airport security screening",
+  "Kuwait T4 security screening",
+  "Aqaba airport security",
+  "Riyadh airport security lanes opened",
+  "Jeddah Hajj terminal security screening",
+  "تركيب أجهزة التفتيش المطارات",
+  "تطوير صالة المغادرة المطار",
+  "أنظمة الأمن والسلامة المطار"
+ ],
+ "fetched": 8,
+ "new": 14,
+ "items": [
+  {
+   "video_url": "https://www.youtube.com/watch?v=cXX4XmmUdcI",
+   "title": "More security screening lanes now open at Calgary airport",
+   "publisher": "CityNews",
+   "published_at": "2026-11-17",
+   "observed_at": "2026-12-17",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/cXX4XmmUdcI/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security screening lanes new」命中；页面显示发布时间 1mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=cXX4XmmUdcI"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=Q2wAV8fHFqk",
+   "title": "How the Tri-Cities Airport security checkpoint upgrades fit into the airport's 'masterplan'",
+   "publisher": "WJHL",
+   "published_at": "2026-11-17",
+   "observed_at": "2026-12-17",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/Q2wAV8fHFqk/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security upgrade checkpoint」命中；页面显示发布时间 1mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=Q2wAV8fHFqk"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=ULfdtCw2g_A",
+   "title": "New Airport Security: What’s Changing",
+   "publisher": "KURIER TV",
+   "published_at": "2026-07-20",
+   "observed_at": "2026-12-17",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/ULfdtCw2g_A/hqdefault.jpg",
+   "note": "YouTube 搜索「Flughafen Sicherheitskontrolle neuer」命中；页面显示发布时间 5mo ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=ULfdtCw2g_A"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=EXBOVk9-U8E",
+   "title": "Checking In at SEA l Checkpoint Update – Renumbering",
+   "publisher": "Port of Seattle",
+   "published_at": "2025-12-17",
+   "observed_at": "2026-12-17",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/EXBOVk9-U8E/hqdefault.jpg",
+   "note": "YouTube 搜索「airport security upgrade checkpoint」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=EXBOVk9-U8E"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=_Hbwx8lxxWA",
+   "title": "Terminal 2 at Munich Airport is complete: CT scanner for hand luggage | Abendschau | BR24",
+   "publisher": "BR24",
+   "published_at": "2025-12-17",
+   "observed_at": "2026-12-17",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/_Hbwx8lxxWA/hqdefault.jpg",
+   "note": "YouTube 搜索「Flughafen Sicherheitskontrolle neuer」命中；页面显示发布时间 1y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=_Hbwx8lxxWA"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  },
+  {
+   "video_url": "https://www.youtube.com/watch?v=Ys_8vhQQlfA",
+   "title": "Hundreds of passengers bypassed a part of airport security screenings",
+   "publisher": "NBC News",
+   "published_at": "2024-12-17",
+   "observed_at": "2026-12-17",
+   "country": "跨区域",
+   "thumbnail_url": "https://i.ytimg.com/vi/Ys_8vhQQlfA/hqdefault.jpg",
+   "note": "YouTube 搜索「Basra airport security screening」命中；页面显示发布时间 2y ago",
+   "evidence_urls": [
+    "https://www.youtube.com/watch?v=Ys_8vhQQlfA"
+   ],
+   "components": [],
+   "relevance_type": "旅检视频",
+   "subtype": "旅检视频"
+  }
+ ]
+}

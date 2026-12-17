@@ -5,6 +5,8 @@
 import argparse, json, re, time
 from pathlib import Path
 
+from bhs_keywords import match as bhs_match
+
 PROFILE = Path(__file__).resolve().parent.parent / '.browsers' / 'tto-profile2'
 
 COUNTRIES = [
@@ -13,13 +15,6 @@ COUNTRIES = [
     ('qatar', '卡塔尔'), ('uae', '阿联酋'), ('oman', '阿曼'), ('yemen', '也门'),
 ]
 CATS = ['airport-tenders', 'aviation-tenders']
-
-HIT_WORDS = ('baggage', 'bhs', 'hbs', 'conveyor', 'carousel', 'reclaim', 'check-in', 'check in',
-             'screening', 'scanner', 'x-ray', 'xray', 'explosive', 'detection', 'ct scan',
-             'security equipment', 'metal detector', 'body scanner', 'hold baggage',
-             'أمتعة', 'حقيبة', 'مناولة', 'فحص', 'أجهزة')
-DROP_WORDS = ('lost baggage', 'luggage tag', 'trolley', 'cart rental', 'kiosk', 'food truck',
-              'flower', 'flower shop', 'car park', 'parking', 'advertising', 'billboard', 'shop rental')
 
 JS = ("els=>els.map(e=>{const a=e.querySelector('a[href]');"
       "return {text:e.innerText.replace(/\\s+/g,' ').slice(0,400), href:a?a.getAttribute('href'):''}})")
@@ -108,8 +103,7 @@ def main():
         if r['ref'] in seen:
             continue
         seen.add(r['ref'])
-        low = r['title'].lower()
-        r['hit'] = any(w in low for w in HIT_WORDS) and not any(w in low for w in DROP_WORDS)
+        r["hit"] = bool(bhs_match(r["title"], "airport"))
         uniq.append(r)
 
     hits = [r for r in uniq if r['hit']]

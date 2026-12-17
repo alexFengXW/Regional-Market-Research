@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "kind": "lead_opportunity",
+      "track": "bhs",
+      "subtype": "机场扩建",
+      "country": "沙特阿拉伯",
+      "item_key": "sa-kfia-wsp-design-2026",
+      "title": "达曼法赫德国王国际机场总体规划设计合同签约，明确包含行李处理系统开发",
+      "status": "planning",
+      "source_url": "https://www.spa.gov.sa/en/N2675439",
+      "published_at": "2026-09-13",
+      "observed_at": "2026-12-17",
+      "details": {
+        "airport": "King Fahd International Airport (DMM/OEDF), Dammam",
+        "owner": "Dammam Airports Company",
+        "consultant": "WSP (Middle East & Asia)",
+        "amount": "未披露（同批 6 月签约额约 12 亿里亚尔）",
+        "scope": "航站楼扩建设计、设施升级、进出场道路；明确含 baggage handling systems、数字服务与航站楼标识系统",
+        "phase": "设计阶段，2030 年目标 1930 万人次，最终 3200 万人次",
+        "note": "沙特通讯社原文明确列出 'developing baggage handling systems'；WSP 为设计方，BHS 供应商尚未招标。",
+        "evidence_urls": [
+          "https://www.spa.gov.sa/en/N2675439",
+          "https://www.arabnews.com/business/dammam-airports-signs-design-deal-to-expand-king-fahd-international-3001648"
+        ]
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "track": "bhs",
+      "subtype": "机场扩建",
+      "country": "叙利亚",
+      "item_key": "sy-aleppo-expansion-2026",
+      "title": "阿勒颇国际机场扩建工程开工：沙特 Elaf 投资基金/BinDawood 牵头，总额 75 亿里亚尔",
+      "status": "planning",
+      "source_url": "https://sana.sy/en/syria/2359017/",
+      "published_at": "2026-11-15",
+      "observed_at": "2026-12-17",
+      "details": {
+        "airport": "Aleppo International Airport (ALP/OSAP)",
+        "owner": "叙利亚民航与航空运输总局（GACA Syria）",
+        "investor": "Saudi Elaf Investment Fund (BinDawood Holding)",
+        "amount": "75 亿沙特里亚尔（分阶段）",
+        "scope": "一期改造基础设施、航站楼与技术/服务系统，年旅客容量提升至 200 万人次以上；后续新建国际机场初期 600 万、最终 1200 万人次",
+        "phase": "2026-11-15 一期开工",
+        "note": "原文未单独点明行李处理系统，属机场整体改造；BHS 是否单独招标待核实。",
+        "evidence_urls": [
+          "https://sana.sy/en/syria/2359017/",
+          "https://sana.sy/en/investment/2342030/",
+          "https://news.cgtn.com/news/2026-02-07/news-1KzE2zKUciQ/p.html"
+        ]
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "track": "bhs",
+      "subtype": "机场扩建",
+      "country": "塞浦路斯",
+      "item_key": "cy-larnaca-pafos-phase2",
+      "title": "拉纳卡与帕福斯机场二期扩建：新增行李提取带与安检区，投资 1.7 亿欧元",
+      "status": "planning",
+      "source_url": "https://cy.mofcom.gov.cn/jmxw/art/2024/art_1b398c1735f2482eb27df51c52512100.html",
+      "published_at": "2024-12-23",
+      "observed_at": "2026-12-17",
+      "details": {
+        "airport": "Larnaca (LCA/LCLK) / Paphos (PFO/LCPH)",
+        "owner": "Hermes Airports（长期特许经营商）",
+        "consultant": "Bouygues Batiment International + Egis Aviation（设计与监理）",
+        "amount": "1.7 亿欧元（拉纳卡 9500 万 + 帕福斯 7500 万）",
+        "scope": "拉纳卡扩建约 2 万㎡：新到达/出发指廊、新行李提取带、扩大的护照与安检区；帕福斯新增三个行李领取处并预留第四个",
+        "phase": "2025 年 3 月开工，工期 24–30 个月",
+        "note": "中国驻塞浦路斯经商处编译塞邮报报道；行李提取带与安检区是原文明确列出的扩建内容。",
+        "evidence_urls": [
+          "https://cy.mofcom.gov.cn/jmxw/art/2024/art_1b398c1735f2482eb27df51c52512100.html",
+          "https://cyprusdiscovery.com/key-airports-and-road-hubs-for-travel-in-cyprus/"
+        ]
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "track": "bhs",
+      "subtype": "机场扩建",
+      "country": "阿联酋",
+      "item_key": "ae-shj-terminal-expansion",
+      "title": "沙迦国际机场 3.27 亿美元航站楼扩建，明确含行李处理系统提升",
+      "status": "planning",
+      "source_url": "https://www.trade.gov/market-intelligence/united-arab-emirates-aerospace-and-aviation-opportunities",
+      "published_at": "2024-08-14",
+      "observed_at": "2026-12-17",
+      "details": {
+        "airport": "Sharjah International Airport (SHJ/OMSJ)",
+        "owner": "Sharjah Airport Authority",
+        "amount": "3.27 亿美元（航站楼扩建）",
+        "scope": "2024 年初动工，2026 年完成；年旅客容量由 1530 万提升至 2000 万；扩充后的行李处理系统用于缩短等待时间",
+        "phase": "在建",
+        "note": "美国商务部 ITA 市场情报原文将 baggage handling and process automation systems 列为机会；具体 BHS 标段与供应商未公开。",
+        "evidence_urls": [
+          "https://www.trade.gov/market-intelligence/united-arab-emirates-aerospace-and-aviation-opportunities",
+          "https://arabic.animalgoodnews.com/chyin/short_article/68770?locale=en"
+        ]
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "track": "bhs",
+      "subtype": "机场扩建",
+      "country": "阿联酋",
+      "item_key": "ae-dwc-contracts-2026",
+      "title": "马克图姆国际机场再授 565 亿迪拉姆合同，BHS 标段已在前期 238 亿包内授出",
+      "status": "planning",
+      "source_url": "https://okazinvest.com/okaz/newDetails.aspx?id=1309989&nb=2",
+      "published_at": "2026-12-14",
+      "observed_at": "2026-12-17",
+      "details": {
+        "airport": "Al Maktoum International Airport / Dubai World Central (DWC/OMDW)",
+        "owner": "Dubai Aviation Engineering Projects (DAEP)",
+        "amount": "新增约 AED 565 亿；累计约 AED 800 亿",
+        "scope": "航站楼、指廊、交通、电力等；前期 AED 238.15 亿包已含自动旅客捷运与行李处理系统（BHS）",
+        "phase": "一期大规模施工",
+        "note": "WAM 通稿（经 Okaz 转载）；BHS 具体承包商未在新一批公告中点名。",
+        "evidence_urls": [
+          "https://okazinvest.com/okaz/newDetails.aspx?id=1309989&nb=2",
+          "https://daep.gov.ae/en/our-airports/al-maktoum-international-amia/amia-the-ultimate-airport/baggage-handling-system/"
+        ]
+      }
+    },
+    {
+      "kind": "lead_opportunity",
+      "track": "bhs",
+      "subtype": "机场特许经营",
+      "country": "伊拉克",
+      "item_key": "iq-baghdad-ppp-2025",
+      "title": "巴格达国际机场 25 年 PPP 授标 CAAP Amwaj 联合体，7.64 亿美元含新航站楼",
+      "status": "awarded",
+      "source_url": "https://gulfnews.com/business/corporate-news/al-tamimi-company-advises-ifc-on-landmark-baghdad-international-airport-ppp-1.500359493",
+      "published_at": "2025-11-25",
+      "observed_at": "2026-12-17",
+      "details": {
+        "airport": "Baghdad International Airport (BGW/ORBI)",
+        "owner": "伊拉克内阁 / 伊拉克民航局（ICAA），IFC 任交易顾问",
+        "contractor": "CAAP Amwaj（Corporación América Airports + Amwaj）",
+        "amount": "约 7.64 亿美元，25 年特许经营",
+        "scope": "全面重建：新旅客航站楼、跑道修复、新货运与 VIP 设施",
+        "phase": "已授标，尚在融资与设计阶段",
+        "note": "BHS 未在通稿中单列，属新航站楼总包内的系统包；需在 EPC 招标中跟踪。",
+        "evidence_urls": [
+          "https://gulfnews.com/business/corporate-news/al-tamimi-company-advises-ifc-on-landmark-baghdad-international-airport-ppp-1.500359493",
+          "https://www.worldbank.org/en/about/corporate-procurement/business-opportunities/administrative-procurement/rfxnow-2002735-baghdad-international-airport-ppp-e-s-consultant"
+        ]
+      }
+    },
+    {
+      "kind": "portal_update",
+      "track": "bhs",
+      "subtype": "在建进度",
+      "country": "科威特",
+      "item_key": "kw-t2-fitout-2026",
+      "title": "科威特 T2 进入行李与安检系统内装阶段，2026 年四季度投运",
+      "status": "noted",
+      "source_url": "https://www.ibtimes.com.au/kuwait-airport-current-operations-future-expansion-1872549",
+      "published_at": "2026-07-19",
+      "observed_at": "2026-12-17",
+      "details": {
+        "airport": "Kuwait International Airport (KWI/OKBK) Terminal 2",
+        "owner": "科威特民航总局（DGCA）/ 公共工程部",
+        "contractor": "Limak İnşaat（主承包），Foster + Partners（设计）",
+        "amount": "58 亿美元现代化计划核心",
+        "scope": "70 万㎡ 航站楼，年容量 2500 万人次；当前重点为室内装修、行李系统与安检基础设施",
+        "phase": "土建 2026-11-30 完成，随后测试与试运行，年底投运",
+        "note": "媒体报道称行李系统与安检设施为当前内装重点；T1 因无人机袭击受损关闭，T4/T5 承担运行。",
+        "evidence_urls": [
+          "https://www.ibtimes.com.au/kuwait-airport-current-operations-future-expansion-1872549",
+          "https://www.ibtimes.com.au/kuwait-international-airport-open-today-airport-still-remains-closed-due-drone-attacks-1864991"
+        ]
+      }
+    },
+    {
+      "kind": "portal_update",
+      "track": "bhs",
+      "subtype": "特许经营",
+      "country": "阿曼",
+      "item_key": "om-airports-35y-concession-2026",
+      "title": "阿曼民航局与 Oman Airports 签署 35 年机场运营特许协议（马斯喀特/塞拉莱/苏哈尔）",
+      "status": "noted",
+      "source_url": "https://omannews.gov.om/topics/en/80/show/131161/ona",
+      "published_at": "2026-10-05",
+      "observed_at": "2026-12-17",
+      "details": {
+        "airport": "Muscat (MCT) / Salalah (SLL) / Sohar (OHS)",
+        "owner": "阿曼民航局（CAA）",
+        "operator": "Oman Airports",
+        "scope": "35 年运营、管理与开发特许；配套国家航空战略 2040，含机场城市、自贸区与物流",
+        "phase": "2026-10-05 签署",
+        "note": "特许协议本身不含 BHS 采购，但长期运维与扩容将带来系统更新与维保机会。",
+        "evidence_urls": [
+          "https://omannews.gov.om/topics/en/80/show/131161/ona",
+          "https://www.omanairports.co.om/en/oman-management"
+        ]
+      }
+    },
+    {
+      "kind": "portal_update",
+      "track": "bhs",
+      "subtype": "机场扩建",
+      "country": "巴林",
+      "item_key": "bh-bia-expansion-2026",
+      "title": "巴林国际机场 11 亿美元扩建推进，航站楼年容量提升至 1400 万人次",
+      "status": "noted",
+      "source_url": "https://aviationsouk.com/stories/bahrain-procurement-frontier/",
+      "published_at": "2026-04-24",
+      "observed_at": "2026-12-17",
+      "details": {
+        "airport": "Bahrain International Airport (BAH/OBBI)",
+        "owner": "Bahrain Airport Company (BAC)",
+        "amount": "约 11 亿美元",
+        "scope": "新旅客航站楼、空侧基础设施与货运设施升级；现有 BHS 8 条提取带、4700 袋/小时",
+        "phase": "扩建推进中",
+        "note": "行业分析文，供应商密度数据为第三方索引；BHS 扩容是否另行招标待核。",
+        "evidence_urls": [
+          "https://aviationsouk.com/stories/bahrain-procurement-frontier/",
+          "https://www.bahrainairport.bh/corporate/Why-BIA"
+        ]
+      }
+    },
+    {
+      "kind": "historical_project",
+      "track": "bhs",
+      "subtype": "行李系统投运",
+      "country": "约旦",
+      "item_key": "jo-aqaba-bhs-2024",
+      "title": "亚喀巴侯赛因国王国际机场新行李处理系统投运（含出发与到达系统）",
+      "status": "delivered",
+      "source_url": "https://www.internationalairportreview.com/article/221532/aqaba-the-jewel-of-the-red-sea-king-hussein-international-airport/",
+      "published_at": "2024-06-10",
+      "observed_at": "2026-12-17",
+      "details": {
+        "airport": "King Hussein International Airport, Aqaba (AQJ/OJAQ)",
+        "owner": "Aqaba Airports Company",
+        "supplier": "未公开（原文未点名 BHS 承包商）",
+        "components": "出发行李系统 + 到达行李系统；同期部署新 CUTE 与 FIDS",
+        "amount": "合同金额未公开",
+        "year_note": "2023 年底启动前期（CUTE/FIDS），BHS 计划 2024 年三季度投运",
+        "note": "由机场 CEO 撰文披露，未点名供应商与分拣机型号，属业主自述。",
+        "evidence_urls": [
+          "https://www.internationalairportreview.com/article/221532/aqaba-the-jewel-of-the-red-sea-king-hussein-international-airport/"
+        ]
+      }
+    }
+  ]
+}

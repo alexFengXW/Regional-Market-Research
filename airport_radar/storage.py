@@ -216,15 +216,17 @@ def _feed_relevant(item):
         return False
     if item.get('status') in DEAD_STATUS:
         return False
-    # 招标只看公告本身写明的设备范围：塔台屋面、玻璃隔断、银行网点这类
-    # 机场工程即使业主同一家，也不属于行李/安检设备。
-    if item.get('kind') == 'tender_notice' and d.get('scope_grade') != 'explicit':
-        return False
     blob = ' '.join(str(v) for v in (
         item.get('title'), d.get('note'), item.get('subtype'), d.get('latest_title'),
         d.get('airport'), ' '.join(d.get('components') or []),
         ' '.join(d.get('parts') or []),
     ) if v)
+    # 招标只收公告本身写明 BHS / 旅客（含随身行李）安检设备的条目。
+    # 机场电梯、Local DCS、语音通信、玻璃隔断、护照查验亭等设施/运营标，
+    # 即使同属一个机场，也不进入招标页。
+    if item.get('kind') == 'tender_notice':
+        if d.get('scope_grade') != 'explicit':
+            return False
     if not BHS_FEED_RE.search(blob):
         return False
     if item.get('track') == 'general':
@@ -287,12 +289,19 @@ def today_feed(con, scope='home', limit=None, on_day=None):
         feed.append(item)
 
     def add_tenders():
+        # 招标页看“当前在招”，不只看“今天第一次进库”；归档仍按 first_seen 分日。
+        open_only = scope == 'tenders' and on_day is None
         for x in sorted(rows, key=lambda v: (v['details'].get('deadline') or '9999')):
-            if x['kind'] != 'tender_notice' or x['status'] != 'open' or not is_new(x):
+            if x['kind'] != 'tender_notice' or x['status'] not in ('open', 'candidate'):
+                continue
+            if not open_only and not is_new(x):
                 continue
             dl = (x['details'].get('deadline') or '')[:10]
-            if dl and dl >= today_s and _feed_relevant(x):
-                add(_feed_item(x, 'tender', '开放招标 · 截止 ' + dl, '查看原公告'))
+            if not dl or dl < today_s or not _feed_relevant(x):
+                continue
+            label = ('BHS/旅检 · 待核 · 截止 ' if x['status'] == 'candidate'
+                     else '开放招标 · 截止 ') + dl
+            add(_feed_item(x, 'tender', label, '查看原公告'))
 
     def add_leads(days=90):
         for x in sorted(rows, key=lambda v: pub(v), reverse=True):

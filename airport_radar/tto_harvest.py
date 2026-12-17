@@ -15,6 +15,8 @@ import time
 from pathlib import Path
 from urllib.parse import quote
 
+from bhs_keywords import match as bhs_match
+
 PROFILE = Path(__file__).resolve().parent.parent / '.browsers' / 'tto-profile2'
 
 # 12 国在站内用的国家名（列表项里出现的英文写法）
@@ -31,16 +33,6 @@ KEYWORDS = [
     'security scanner', 'x-ray scanner', 'explosive detection', 'ct scanner',
     'passenger screening', 'security screening equipment',
 ]
-
-# 命中判据：标题里出现这些词才算 BHS / 旅检相关
-HIT_WORDS = (
-    'baggage', 'bhs', 'hbs', 'conveyor', 'carousel', 'reclaim', 'check-in', 'check in',
-    'screening', 'scanner', 'x-ray', 'xray', 'explosive', 'detection', 'ct scan',
-    'security equipment', 'metal detector', 'body scanner', 'hold baggage',
-)
-# 反向词：这些标题即使带 baggage/airport 也不是我们要的
-DROP_WORDS = ('lost baggage', 'baggage claim counter', 'luggage tag', 'trolley', 'cart rental')
-
 
 def slug(kw):
     return re.sub(r'[^a-z0-9]+', '-', kw.lower()).strip('-')
@@ -118,8 +110,7 @@ def main():
                     it['href'] = r['href']
                     seen[it['ref']] = it
                     allrows.append(it)
-                    low = it['title'].lower()
-                    if any(w in low for w in HIT_WORDS) and not any(w in low for w in DROP_WORDS):
+                    if bhs_match(it["title"], "airport"):
                         kept.append(it)
                 print(f'  {kw} p{page_no}: {len(rows)} 条，累计 {len(allrows)}，命中 {len(kept)}')
                 # 翻页
