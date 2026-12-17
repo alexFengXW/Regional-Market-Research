@@ -376,6 +376,10 @@ function renderEconBand(){
   return `<div class="gbar ${esc(c.metrics.risk)}"><span class="nm">${esc(c.name_zh)}</span><span class="track"><i style="width:${Math.max(2,Math.round(v/max*100))}%"></i></span><b>${v>=1000?(v/1000).toFixed(1)+'k':Math.round(v)}</b></div>`;
  }).join('');
 }
+function renderAirportDownload(){
+ const box=$('airport-download');if(!box)return;
+ box.hidden=page!=='economy';
+}
 function renderCountryProfiles(){
  const box=$('country-profiles');if(!box)return;
  box.hidden=page!=='economy';
@@ -410,7 +414,7 @@ function setup(){
   }
  }
  $('close-detail').onclick=()=>$('detail').close();$('detail').onclick=e=>{if(e.target===$('detail'))$('detail').close()};
- renderMetrics();renderNotice();renderEconBand();renderSpotlight();renderCountryProfiles();if(page==='home')renderVideo();
+ renderMetrics();renderNotice();renderEconBand();renderAirportDownload();renderSpotlight();renderCountryProfiles();if(page==='home')renderVideo();
  renderArchive();if(page!=='home')renderBody();
 }
 setup();

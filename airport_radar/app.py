@@ -8,7 +8,7 @@ import secrets
 import sqlite3
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import parse_qs, urlparse
+from urllib.parse import parse_qs, urlparse, unquote
 
 import storage
 import bhs_taxonomy as bhs
@@ -155,7 +155,7 @@ class Handler(BaseHTTPRequestHandler):
         if not 0<size<3_000_000: raise ValueError('提交内容为空或超过3MB')
         return json.loads(self.rfile.read(size))
     def do_GET(self):
-        parsed=urlparse(self.path); path=parsed.path
+        parsed=urlparse(self.path); path=unquote(parsed.path)
         if path=='/api/health': return self.respond(200,{'ok':True,'today':storage.today()})
         if path=='/api/state':
             # 页面打开后会再取一次实时状态；这里如果不补缩略图，
