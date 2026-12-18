@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-18",
+ "new_resources": [
+  {
+   "country": "阿曼",
+   "category": "行业",
+   "title": "马斯喀特国际机场官网 · 新闻与事件页",
+   "url": "https://www.muscatairport.co.om/en/news",
+   "purpose": "跟踪马斯喀特机场运营、扩容与设施改造公告",
+   "access": "公开网页",
+   "frequency": "每日",
+   "priority": "A",
+   "summary": "2026-12-18 实测可读（HTTP 200，正文约 6.2k 字符）。页面为马斯喀特国际机场“Latest News & Events”列表，含机场运营与设施相关条目；当前列表未见行李系统或安检设备专项公告。",
+   "summary_status": "verified",
+   "evidence_url": "https://www.muscatairport.co.om/en/news",
+   "source_published_at": "2026-12-18"
+  },
+  {
+   "country": "跨区域",
+   "category": "项目",
+   "title": "Airport Technology · 全球机场项目库",
+   "url": "https://www.airport-technology.com/projects/",
+   "purpose": "按行业/地区检索机场新建与扩建项目，定位含行李系统的工作包",
+   "access": "公开网页",
+   "frequency": "每周",
+   "priority": "B",
+   "summary": "2026-12-18 实测可读（HTTP 200，正文约 31k 字符）。页面为按行业分类的机场项目库入口（Airports / ATC / Facilities 等），可逐项目查看范围与承包商；用于项目背景检索，非招标公告源。",
+   "summary_status": "verified",
+   "evidence_url": "https://www.airport-technology.com/projects/",
+   "source_published_at": "2026-12-18"
+  },
+  {
+   "country": "跨区域",
+   "category": "行业",
+   "title": "Zawya · 航空新闻频道",
+   "url": "https://www.zawya.com/en/business/aviation",
+   "purpose": "海湾地区航空与机场合同、授标、扩建新闻",
+   "access": "公开网页",
+   "frequency": "每日",
+   "priority": "A",
+   "summary": "2026-12-18 实测可读（HTTP 200，正文约 3.2k 字符）。页面为 Zawya 航空频道列表页，按时间排列中东航空与机场商业新闻；可作为授标与扩建线索的发现入口，原文仍需回查。",
+   "summary_status": "verified",
+   "evidence_url": "https://www.zawya.com/en/business/aviation",
+   "source_published_at": "2026-12-18"
+  },
+  {
+   "country": "跨区域",
+   "category": "行业",
+   "title": "Airport World · 新闻频道",
+   "url": "https://airport-world.com/news/",
+   "purpose": "机场建设、改造与设备更新新闻（含中东项目）",
+   "access": "公开网页",
+   "frequency": "每周",
+   "priority": "B",
+   "summary": "2026-12-18 实测可读（HTTP 200，正文约 4.5k 字符）。页面为 Airport World 新闻列表，按周更新机场运营与基建报道；用于发现项目线索，设备范围须回查业主或厂商原文。",
+   "summary_status": "verified",
+   "evidence_url": "https://airport-world.com/news/",
+   "source_published_at": "2026-12-18"
+  },
+  {
+   "country": "也门",
+   "category": "招标",
+   "title": "也门民航与气象局（CAMA）招标公告页",
+   "url": "https://cama.gov.ye/en/tenders",
+   "purpose": "也门民航局公开招标入口，核对机场设备类公告",
+   "access": "公开网页",
+   "frequency": "每周",
+   "priority": "B",
+   "summary": "2026-12-18 实测可读（HTTP 200，正文约 1.9k 字符）。页面仅列 2 条历史招标（民航与气象类，文件名含 06-2018 与 Tender Extension），无机场行李或安检设备在招；作为也门民航局唯一公开招标入口纳入常规核对。",
+   "summary_status": "verified",
+   "evidence_url": "https://cama.gov.ye/en/tenders",
+   "source_published_at": "2018-06-01"
+  }
+ ]
+}

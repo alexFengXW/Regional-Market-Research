@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "kind": "lead_opportunity",
+   "track": "bhs",
+   "subtype": "机场扩建",
+   "country": "阿联酋",
+   "item_key": "ae-shj-expansion-2027-monitor",
+   "title": "沙迦机场 Dh24 亿扩建推进，目标 2027 年底容量超 2500 万人次（未披露行李系统范围）",
+   "status": "monitor",
+   "source_url": "https://gulfnews.com/business/aviation/sharjah-airport-targets-25-million-passengers-by-2027-with-dh24-billion-expansion-1.500732799",
+   "published_at": "2026-11-02",
+   "observed_at": "2026-12-18",
+   "details": {
+    "airport": "Sharjah International Airport (SHJ/OMSJ)",
+    "owner": "Sharjah Airport Authority (SAA)",
+    "amount": "Dh24 亿（约 6.5 亿美元）扩建与基建包",
+    "scope": "原文只写扩建与基础设施、提升运行能力与旅客服务，未出现 baggage handling / 行李系统字样",
+    "phase": "在建，目标 2027 年底年容量 >2500 万人次；2026 年前三季度旅客 1160.17 万人次",
+    "note": "仅作监测：机场有扩建但没有一手资料披露 BHS/旅检设备范围，不能升级为招标线索。",
+    "evidence_urls": [
+     "https://gulfnews.com/business/aviation/sharjah-airport-targets-25-million-passengers-by-2027-with-dh24-billion-expansion-1.500732799",
+     "https://www.trade.gov/market-intelligence/united-arab-emirates-aerospace-and-aviation-opportunities"
+    ]
+   }
+  },
+  {
+   "kind": "lead_opportunity",
+   "track": "bhs",
+   "subtype": "运营特许",
+   "country": "阿曼",
+   "item_key": "om-caa-concession-2026-monitor",
+   "title": "阿曼民航局与 Oman Airports 签署马斯喀特/塞拉莱/苏哈尔三机场运营与发展特许协议",
+   "status": "monitor",
+   "source_url": "https://www.omanobserver.om/article/1197298/business/economy/caa-signs-agreements-to-expand-aviation-services",
+   "published_at": "2026-10-05",
+   "observed_at": "2026-12-18",
+   "details": {
+    "airport": "Muscat (MCT), Salalah (SLL), Sohar (OHSH)",
+    "owner": "Civil Aviation Authority (CAA) Oman / Oman Airports",
+    "amount": "未披露",
+    "scope": "特许范围含三座机场运营、管理与开发；原文强调通过新技术提升容量与服务，未点名行李处理系统或安检设备",
+    "phase": "2026-10-05 签署，落实施工与设备采购计划未公开",
+    "note": "运营主体变更会带动后续 BHS/旅检维保与扩容采购，但当前无设备范围证据，只作监测。",
+    "evidence_urls": [
+     "https://www.omanobserver.om/article/1197298/business/economy/caa-signs-agreements-to-expand-aviation-services"
+    ]
+   }
+  },
+  {
+   "kind": "lead_opportunity",
+   "track": "bhs",
+   "subtype": "扩建授标",
+   "country": "阿联酋",
+   "item_key": "ae-dwc-nov2026-awards-ae80bn",
+   "title": "马克图姆机场 2026-11 再授 AED 565 亿合同，累计约 AED 800 亿；BHS 与 APM 属上一批 AED 238.15 亿包",
+   "status": "monitor",
+   "source_url": "https://protocol.dubai.ae/en/media-listing/news-events/hamdan-bin-mohammed-announces-award-of-contracts-worth-around-aed565-billion-for-al-maktoum-international-airport",
+   "published_at": "2026-11-26",
+   "observed_at": "2026-12-18",
+   "details": {
+    "airport": "Al Maktoum International Airport / Dubai World Central (DWC/OMDW)",
+    "owner": "Dubai Aviation Engineering Projects (DAEP)",
+    "amount": "本批约 AED 565 亿；累计约 AED 800 亿（其中上一批约 AED 238.15 亿含 BHS 与 APM 合同）",
+    "scope": "本批为航站楼、指廊、交通设施、电力系统等；原文明确 BHS 合同在上一批已授",
+    "phase": "一期大规模施工阶段，DXB 业务预计 2033 年前后整体迁移",
+    "note": "新增事实是累计授标规模与本批不含新 BHS 包；既有条目已记录 BHS 授标本身，此处不重复计为 BHS 招标。",
+    "evidence_urls": [
+     "https://protocol.dubai.ae/en/media-listing/news-events/hamdan-bin-mohammed-announces-award-of-contracts-worth-around-aed565-billion-for-al-maktoum-international-airport"
+    ]
+   }
+  },
+  {
+   "kind": "lead_opportunity",
+   "track": "passenger",
+   "subtype": "到达行李查验",
+   "country": "阿联酋",
+   "item_key": "ae-dxb-yusr-customs-2026",
+   "title": "迪拜海关 Yusr 免停到达行李查验系统：DXB 先行试点，DWC 为最终阶段",
+   "status": "monitor",
+   "source_url": "https://gulfnews.com/uae/dubai/zero-second-baggage-checks-dubai-customs-plans-gate-free-inspections-at-airport-1.500776758",
+   "published_at": "2026-12-09",
+   "observed_at": "2026-12-18",
+   "details": {
+    "airport": "Dubai International Airport (DXB/OMDB)；最终阶段 Al Maktoum (DWC)",
+    "owner": "Dubai Customs",
+    "amount": "未披露",
+    "scope": "整合 AI、数据分析、数字海关闸口、摄像与 X 光查验，旅客不停留通过；属海关到达查验流程，非 BHS 输送/分拣设备",
+    "phase": "GITEX Global 2026 展示，试点启动时间未公布",
+    "note": "只作技术路线监测：涉及到达行李 X 光查验方式变化，可能影响到达流程集成，但不构成我方 BHS/旅检设备招标。",
+    "evidence_urls": [
+     "https://gulfnews.com/uae/dubai/zero-second-baggage-checks-dubai-customs-plans-gate-free-inspections-at-airport-1.500776758"
+    ]
+   }
+  }
+ ]
+}

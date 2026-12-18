@@ -1,0 +1,38 @@
+[
+  {
+    "id": 4,
+    "url": "https://www.cas.gov.lb/dead-test-page",
+    "target": "c:x",
+    "reason": "HTTPError: HTTP Error 404: Not Found",
+    "replacement_url": "",
+    "note": "非线索直接引用，仅记录",
+    "removed_at": "2026-12-08T15:34:42+08:00"
+  },
+  {
+    "id": 3,
+    "url": "https://investpromo.gov.iq/this-page-does-not-exist-12345",
+    "target": "c:test",
+    "reason": "HTTPError: HTTP Error 403: Forbidden",
+    "replacement_url": "",
+    "note": "非线索直接引用，仅记录",
+    "removed_at": "2026-12-08T15:29:31+08:00"
+  },
+  {
+    "id": 1,
+    "url": "https://example.com/broken-page",
+    "target": "c:test",
+    "reason": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
+    "replacement_url": "",
+    "note": "非线索直接引用，仅记录",
+    "removed_at": "2026-12-08T15:29:16+08:00"
+  },
+  {
+    "id": 2,
+    "url": "https://example.com/x",
+    "target": "r:1",
+    "reason": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
+    "replacement_url": "",
+    "note": "非线索直接引用，仅记录",
+    "removed_at": "2026-12-08T15:29:16+08:00"
+  }
+]

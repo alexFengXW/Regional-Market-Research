@@ -4,6 +4,16 @@
 
 本文件保存平台每次日更、改版与排障的执行记录，按日期倒序。README 只保留平台说明与运行方式。
 
+## 2026-12-18
+
+全量覆盖：240 个启用来源全部扫描，checks 与 active 对齐（240/240），可读 152 / 受限 88 / 未尝试 0；今日无来源正文指纹变化（changed=0）。受限 88 条中 34 条进入人工验证队列（Cloudflare/验证码/动态渲染），本机定时执行无法交互过验证，保留 blocked 待人工点验。受限比例较昨日上升，主因是本机出口对 TendersOnTime 全站 403、对 Google/YouTube 连接重置。
+
+招标：TendersArabia 检索 136 条原始公告，BHS/旅检命中 0；TendersOnTime 24 个列表页全部被 Cloudflare 拦；ZenRows 返回 402（AUTH004 额度用尽），卡塔尔 Monaqasat 12 页与约旦 CARC 未取到内容，列入额度待补。当日开放 BHS/旅检标 0。
+
+线索与来源：新增 4 条监测级线索（沙迦 Dh24 亿扩建至 2027 年底 2500 万人次、阿曼民航局与 Oman Airports 三机场运营与发展特许、马克图姆 2026-11 再授 AED 565 亿累计约 AED 800 亿且 BHS 属上一批、迪拜海关 Yusr 免停到达行李查验），全部为 monitor，无一条构成设备招标。新增监测来源 5 条，库量 241 → 246（启用 235 → 240）。
+
+未达标项：旅检视频 0 条（本机对 youtube.com/google.com 连接被重置，5 个频道 + 14 组检索全部失败）；过往项目 0 条净新增（BELTCON 业绩页列有沙特多座机场 BHS，但未标年份，不满足「年份须能在原文找到」，不以无日期条目凑数）；国别要闻 0 条（news_scan.py 依赖 Google News RSS，本机不可达，改用六个可访问 RSS/新闻源替代采集，未见可入库的 BHS/旅检要闻）。链接反馈 0 条、死链删除 0 条，审计日志 removed_logs/2026-12-18.json（4 条历史删除记录）。30 项测试通过。
+
 ## 2026-12-17
 
 **机场详情单表英文版（当前交付）**：按用户口径把「中东12国机场详情.xlsx」重建为**单 sheet、每座机场一行**的 79 座并集（12 国），按国家字母序分组，沙特、阿联酋不再分散。平台 12 国口径为叙利亚、黎巴嫩、塞浦路斯、伊拉克、约旦、科威特、沙特、巴林、卡塔尔、阿联酋、阿曼、也门；**不含以色列**，此前误并入的 TLV/ETM 已剔除。Terminal 分 A-D 四段：A/B 沿用旧表浅蓝/浅橙，C 绿、D 紫；每段含 Nature/Year/CI Counter/Carrousel/CT Count/Upgrade History（A 段另含 BPH Capacity）/BHS Supplier。CT Count 为第三方估算（1 台/约 90 万人次，按 CI 柜台分摊；表末注明不可用于投标承诺）。表末附国家汇总（12 国/79 座）。Source 列改为按字段列**实际 URL + 核验状态**（verified/partial/internal/estimate），不再把 `airport-list.xlsx` 当作来源；逐项审计见《中东12国机场详情_逐项来源核验.xlsx》的 Evidence / Gaps / Summary / Method / Proposed Fills 五页。两行合并表头、列宽、字号、边框、冻结与筛选复刻旧表；全部英文，未披露项留空。审计 0 警告、30 项测试通过。
