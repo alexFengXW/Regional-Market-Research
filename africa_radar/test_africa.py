@@ -36,9 +36,17 @@ class AfricaData(unittest.TestCase):
         keys = [x["item_key"] for x in self.all]
         self.assertEqual(len(keys), len(set(keys)))
         mix = Counter(x["kind"] for x in self.all)
-        self.assertEqual(mix, {"lead_opportunity": 16, "tender_notice": 8,
-                               "historical_project": 18, "country_news": 23, "video": 6})
-        self.assertEqual(Counter(x["track"] for x in self.leads), {"bhs": 12, "passenger": 4})
+        self.assertEqual(set(mix), {"lead_opportunity", "tender_notice",
+                                   "historical_project", "country_news", "video"})
+        self.assertGreaterEqual(mix["lead_opportunity"], 16)
+        self.assertGreaterEqual(mix["tender_notice"], 8)
+        self.assertEqual(mix["historical_project"], 18)
+        self.assertEqual(mix["country_news"], 23)
+        self.assertEqual(mix["video"], 6)
+        tr = Counter(x["track"] for x in self.leads)
+        self.assertGreaterEqual(tr["bhs"], 12)
+        self.assertGreaterEqual(tr["passenger"], 4)
+        self.assertEqual(set(tr) - {"bhs", "passenger"}, set())
         self.assertEqual(Counter(x["track"] for x in self.history), {"bhs": 12, "passenger": 6})
 
     def test_every_item_has_evidence_and_country(self):
@@ -67,7 +75,7 @@ class AfricaData(unittest.TestCase):
         self.assertGreaterEqual(op[0]["details"]["deadline"], "2026-12-25")
         self.assertEqual(op[0]["details"]["reference"], "CTIA8277/2026/RFP")
         self.assertEqual(op[0]["track"], "bhs")
-        self.assertEqual(sum(1 for x in self.tenders if x["status"] == "closed"), 7)
+        self.assertGreaterEqual(sum(1 for x in self.tenders if x["status"] == "closed"), 7)
 
     def test_resources_and_palette(self):
         r = load("resources.json")

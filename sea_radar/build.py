@@ -418,7 +418,11 @@ def build_state():
         "feeds": feeds,
         "today_feed": feeds["home"],
         "archives": {p: [] for p in PAGE_SPECS},
-        "tracked": [],
+        "tracked": sorted(
+            [x for x in curated if x.get("kind") == "tender_notice"
+             and x.get("status") in ("open", "tracking", "planning")],
+            key=lambda x: ({"open": 0, "tracking": 1, "planning": 2}.get(x.get("status"), 9),
+                            str(x.get("published_at") or "")), reverse=False),
         "reports": {"open_urls": {}, "open": 0, "resolved": 0},
         "events_today": [], "runs": [], "today_changes": 0,
         "challenges": {"pending": 0, "items": []},

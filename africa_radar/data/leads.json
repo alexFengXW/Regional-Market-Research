@@ -1,16 +1,63 @@
 [
   {
     "kind": "lead_opportunity",
+    "item_key": "af-ng-ncaa-rfid-baggage-2026",
+    "country": "尼日利亚",
+    "track": "bhs",
+    "subtype": "行李跟踪 · 系统集成",
+    "parts": ["控制/集成", "分拣/转运"],
+    "title": "尼日利亚 NCAA 全国机场部署 RFID 行李跟踪，承包商已定，年内启动",
+    "status": "monitor",
+    "source_url": "https://punchng.com/ncaa-deploys-rfid-technology-to-curb-baggage-mishandling/",
+    "published_at": "2026-08-12",
+    "details": {
+      "airport": "尼日利亚全国机场（首批含拉各斯 MMIA）",
+      "owner": "Nigeria Civil Aviation Authority（NCAA）／FAAN",
+      "supplier": "Aviation 360 Solutions（报道口径）",
+      "scope": "在行李分拣与装机环节布置多点扫描，形成每件行李的数字轨迹；与航司 PSS/DCS 对接，并考虑将行李自动化写入强制规定",
+      "follow_up_action": "跟踪 NCAA 与 FAAN 的集成采购、分拣线改造与法规落地；确认是否需要 BHS 侧改造配合",
+      "amount_scope": "未披露",
+      "scope_grade": "explicit",
+      "note": "2026-08-12 报道，NCAA 已与航司、地面代理与 FAAN 会商，项目当年内启动；技术本身不新，但对尼日利亚是首次，实施依赖机场既有行李分拣基础设施。",
+      "publisher": "Punch（尼日利亚）",
+      "evidence_urls": [
+        "https://punchng.com/ncaa-deploys-rfid-technology-to-curb-baggage-mishandling/",
+        "https://allafrica.com/stories/202608120111.html"
+      ]
+    }
+  },
+  {
+    "kind": "lead_opportunity",
+    "item_key": "af-ng-faan-lagos-baggage-flow-2026",
+    "country": "尼日利亚",
+    "track": "bhs",
+    "subtype": "到达行李流程整改",
+    "parts": ["行李输送", "控制/集成"],
+    "title": "FAAN 局长夜查拉各斯到达行李延误，要求流程整改与临时到达厅",
+    "status": "monitor",
+    "source_url": "https://punchng.com/faan-probes-lagos-airports-persistent-baggage-delays/",
+    "published_at": "2026-12-01",
+    "details": {
+      "airport": "穆尔塔拉·穆罕默德国际机场（MMIA，拉各斯）",
+      "owner": "Federal Airports Authority of Nigeria（FAAN）",
+      "scope": "到达行李提取慢、多道行李复检、到达区拥堵；拟设临时到达厅、梳理行李安检流程、做时间动作研究",
+      "follow_up_action": "跟踪 FAAN 整改措施是否形成行李输送/提取设备采购；与 T1 改造 BHS 分包进度对照",
+      "amount_scope": "未披露",
+      "scope_grade": "inferred",
+      "note": "2026-12 报道：FAAN 董事总经理现场督导，指出「行李转盘后仍有多次复检」等瓶颈，要求与安检部门重审行李安检流程。属运营整改，未见设备采购公告。",
+      "publisher": "Punch（尼日利亚）",
+      "evidence_urls": [
+        "https://punchng.com/faan-probes-lagos-airports-persistent-baggage-delays/"
+      ]
+    }
+  },
+  {
+    "kind": "lead_opportunity",
     "item_key": "af-za-acsa-screening-2026",
     "country": "南非",
     "track": "passenger",
     "subtype": "安检区改造",
-    "parts": [
-      "安检区改造",
-      "随身行李 CT",
-      "安检机采购",
-      "安检系统集成"
-    ],
+    "parts": ["安检区改造", "随身行李 CT", "安检机采购", "安检系统集成"],
     "title": "ACSA 九机场安检将换装 3D CT 与自动通道：EOI 已截止，等待 RFP",
     "status": "tracking",
     "source_url": "https://travelnews.co.za/article/acsa-targets-five-minute-security-queues/print",
@@ -41,13 +88,7 @@
     "country": "肯尼亚",
     "track": "bhs",
     "subtype": "新航站楼 · 整包 BHS",
-    "parts": [
-      "值机托运/自助托运",
-      "行李输送",
-      "分拣/转运",
-      "到达提取",
-      "安检/HBS/EDS"
-    ],
+    "parts": ["值机托运/自助托运", "行李输送", "分拣/转运", "到达提取", "安检/HBS/EDS"],
     "title": "肯尼亚 JKIA 新航站楼签约 CRBC：容量由 750 万提升到 2,200 万人次",
     "status": "awarded",
     "source_url": "https://www.kaa.go.ke/jkia-modernisation-contract-signed/",
@@ -80,12 +121,7 @@
     "country": "埃塞俄比亚",
     "track": "bhs",
     "subtype": "新机场 · 整包 BHS",
-    "parts": [
-      "值机托运/自助托运",
-      "分拣/转运",
-      "安检/HBS/EDS",
-      "BRS/追踪"
-    ],
+    "parts": ["值机托运/自助托运", "分拣/转运", "安检/HBS/EDS", "BRS/追踪"],
     "title": "埃塞俄比亚比绍夫图新机场：BHS 规划明确，顾问与业主团队已就位",
     "status": "tracking",
     "source_url": "https://www.afdb.org/sites/default/files/final_esia_for_bia.pdf",
@@ -118,12 +154,7 @@
     "country": "摩洛哥",
     "track": "bhs",
     "subtype": "新航站楼 · BHS 总包",
-    "parts": [
-      "值机托运/自助托运",
-      "行李输送",
-      "分拣/转运",
-      "到达提取"
-    ],
+    "parts": ["值机托运/自助托运", "行李输送", "分拣/转运", "到达提取"],
     "title": "卡萨布兰卡新航站楼 BHS 标已截止：在 7,200 件/小时存量基础上再扩",
     "status": "tracking",
     "source_url": "https://www.onda.ma/fr/Je-suis-Professionnel/Appels-d'offres/Appels-d'offres-Achats",
@@ -158,13 +189,7 @@
     "country": "摩洛哥",
     "track": "bhs",
     "subtype": "机场群现代化",
-    "parts": [
-      "值机托运/自助托运",
-      "行李输送",
-      "分拣/转运",
-      "安检/HBS/EDS",
-      "安检区改造"
-    ],
+    "parts": ["值机托运/自助托运", "行李输送", "分拣/转运", "安检/HBS/EDS", "安检区改造"],
     "title": "摩洛哥 PEMIA：AfDB 2.70 亿欧元支持四大机场自动化 BHS 与安检升级",
     "status": "tracking",
     "source_url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-president-secures-eu270-million-financing-agreement-expand-moroccos-airport-infrastructure-97171",
@@ -196,12 +221,7 @@
     "country": "塞内加尔",
     "track": "bhs",
     "subtype": "航站楼扩建",
-    "parts": [
-      "值机托运/自助托运",
-      "行李输送",
-      "分拣/转运",
-      "到达提取"
-    ],
+    "parts": ["值机托运/自助托运", "行李输送", "分拣/转运", "到达提取"],
     "title": "达喀尔 AIBD 迫近容量上限：扩建技术方案与融资计划启动",
     "status": "planning",
     "source_url": "https://www.rts.sn/actualite/detail/economie/aeroport-international-blaise-diagne-un-protocole-signe-pour-preparer-lextension-des-aerogares",
@@ -233,12 +253,7 @@
     "country": "加纳",
     "track": "passenger",
     "subtype": "安检区改造",
-    "parts": [
-      "安检区改造",
-      "随身行李 CT",
-      "安检机采购",
-      "安检系统集成"
-    ],
+    "parts": ["安检区改造", "随身行李 CT", "安检机采购", "安检系统集成"],
     "title": "阿克拉机场新连接指廊开工：7 台 3D CT Connect 扫描仪列入配套",
     "status": "tracking",
     "source_url": "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-accra-airport-concourse-as-passenger-numbers-surge.html",
@@ -270,11 +285,7 @@
     "country": "乌干达",
     "track": "passenger",
     "subtype": "安检机采购",
-    "parts": [
-      "安检机采购",
-      "随身行李 CT",
-      "安检区改造"
-    ],
+    "parts": ["安检机采购", "随身行李 CT", "安检区改造"],
     "title": "霍伊马 Kabalega 机场冲刺 2027 年投运：安检扫描仪等设备仍缺 Shs300 亿",
     "status": "planning",
     "source_url": "https://allafrica.com/stories/202611110730.html",
@@ -307,11 +318,7 @@
     "country": "坦桑尼亚",
     "track": "passenger",
     "subtype": "安检机采购",
-    "parts": [
-      "安检机采购",
-      "安检门 / 人身检查",
-      "随身行李 CT"
-    ],
+    "parts": ["安检机采购", "安检门 / 人身检查", "随身行李 CT"],
     "title": "坦桑尼亚 2025/26 财年拟采购 17 台行李扫描仪、5 台人体扫描仪",
     "status": "planning",
     "source_url": "https://tfadatabase.org/en/members/tanzania/technical-assistance-projects/article-7-4",
@@ -342,13 +349,7 @@
     "country": "尼日利亚",
     "track": "bhs",
     "subtype": "航站楼改造",
-    "parts": [
-      "值机托运/自助托运",
-      "行李输送",
-      "分拣/转运",
-      "到达提取",
-      "安检/HBS/EDS"
-    ],
+    "parts": ["值机托运/自助托运", "行李输送", "分拣/转运", "到达提取", "安检/HBS/EDS"],
     "title": "拉各斯 T1 重建推进：N712bn 总包含行李处理与安检系统更新",
     "status": "tracking",
     "source_url": "https://www.thisdaylive.com/2026/10/09/infrastructural-transformation-of-lagos-intl-airport/",
@@ -381,10 +382,7 @@
     "country": "尼日利亚",
     "track": "bhs",
     "subtype": "BRS/追踪",
-    "parts": [
-      "BRS/追踪",
-      "控制/集成"
-    ],
+    "parts": ["BRS/追踪", "控制/集成"],
     "title": "尼日利亚民航局推全国 RFID 行李追踪：合同待签，目标年内上线",
     "status": "planning",
     "source_url": "https://punchng.com/ncaa-to-introduce-rfid-baggage-tracking-technology-in-nigerian-airports/",
@@ -416,12 +414,7 @@
     "country": "科特迪瓦",
     "track": "bhs",
     "subtype": "航站楼扩建",
-    "parts": [
-      "值机托运/自助托运",
-      "行李输送",
-      "分拣/转运",
-      "到达提取"
-    ],
+    "parts": ["值机托运/自助托运", "行李输送", "分拣/转运", "到达提取"],
     "title": "阿比让机场 2025–2029 扩建：新航站楼拟增 4 条到达行李转盘",
     "status": "tracking",
     "source_url": "https://gcpnd.gouv.ci/uploads/fiches/projets/fr/5.02-031_FR.pdf",
@@ -453,11 +446,7 @@
     "country": "卢旺达",
     "track": "bhs",
     "subtype": "新机场规划",
-    "parts": [
-      "行李输送",
-      "分拣/转运",
-      "安检/HBS/EDS"
-    ],
+    "parts": ["行李输送", "分拣/转运", "安检/HBS/EDS"],
     "title": "布格塞拉新机场获 1.62 亿欧元追加工程包，BHS 包件仍待核",
     "status": "monitor",
     "source_url": "https://www.mota-engil.com/app/uploads/2025/08/document-19.pdf",
@@ -490,10 +479,7 @@
     "country": "埃及",
     "track": "bhs",
     "subtype": "值机托运/自助托运",
-    "parts": [
-      "值机托运/自助托运",
-      "行李输送"
-    ],
+    "parts": ["值机托运/自助托运", "行李输送"],
     "title": "赫尔格达与沙姆沙伊赫：SRK 获自助行李托运改造订单",
     "status": "awarded",
     "source_url": "https://www.srk-baggage-handling.de/en/news-2/73-augusr-2025-self-bag-drop-uprade-in-egypt",
@@ -524,12 +510,7 @@
     "country": "乌干达",
     "track": "bhs",
     "subtype": "航站楼扩建",
-    "parts": [
-      "值机托运/自助托运",
-      "行李输送",
-      "分拣/转运",
-      "到达提取"
-    ],
+    "parts": ["值机托运/自助托运", "行李输送", "分拣/转运", "到达提取"],
     "title": "恩德培机场二期扩建推进：1.25 亿美元投向新航站楼与行李系统",
     "status": "tracking",
     "source_url": "https://caa.go.ug/ugandas-entebbe-airport-achieves-record-passenger-cargo-growth/",
@@ -560,11 +541,7 @@
     "country": "坦桑尼亚",
     "track": "bhs",
     "subtype": "新机场 · 行李安检",
-    "parts": [
-      "安检/HBS/EDS",
-      "行李输送",
-      "值机托运/自助托运"
-    ],
+    "parts": ["安检/HBS/EDS", "行李输送", "值机托运/自助托运"],
     "title": "多多马 Msalato 新机场进度 89%，航站楼行李安检设备进入安装",
     "status": "tracking",
     "source_url": "https://bongofive.com/en/msalato-international-airport-construction-reaches-8902-completion-muib8weh",

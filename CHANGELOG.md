@@ -4,6 +4,14 @@
 
 本文件保存平台每次日更、改版与排障的执行记录，按日期倒序。README 只保留平台说明与运行方式。
 
+## 2026-12-25（非洲频道试跑）
+
+**非洲 12 国频道首日实战**。南非 eTenders 只有 `GET /Home/SearchByTenderName/?tenderName=` 可用（分页 500/405、Excel 导	export 404、AwardedTenders 仅 1KB 壳页）；14 个关键词扫出 38 条在售标，机场类 20 条、BHS 仅开普敦 1 条（已在库，官方 status=Published、closing 2027-01-15、强制说明会 2026-12-04 已过）。新增 3 条招标：摩洛哥 CMN 新航站区 BHS（ONDA 403，两聚合站日期冲突 10-16 / 09-15，按未授标记 `tracking`）、尼日利亚 MMIA T1 BHS 分包（中土 CCECC，`CCECC-ZBB2026-265-WG056`，2026-08-09 截止，记 `closed`）、肯尼亚 JKIA 新航站楼 BHS 分包窗口（CRBC 总包，记 `planning`）；另加 2 条线索（NCAA RFID 行李跟踪、FAAN 拉各斯行李流程整改）。`tenders.json` 8→11、`leads.json` 16→18，重建 `76 curated items`。
+
+同时修一处平台缺陷：非洲/东南亚招标页「招投标跟踪」原本恒为空——`build.py` 里 `"tracked": []` 硬编码，前端 `data.tracked=LOCAL_TRACKED()` 又把它覆盖。改为服务端注入 `status in (open, tracking, planning)` 的招标条目，前端与 localStorage 合并（本地移除写 `TRACK_KEY:hidden`）。非洲招标页现在可见开普敦、摩洛哥、肯尼亚 3 条。
+
+`africa_radar/test_africa.py` 的数量断言由精确相等改为下限 + 集合一致，避免每增条目必改测试。
+
 ## 2026-12-25（更深夜）
 
 **国别页行政区划图例改为小字号自适应网格，全部显示不再裁切**。原 `.cp-leg-wrap` 是 15px 大字号 flex 居中流式排列（叙利亚 15 个省挤成 5 列 3 行、字大且末行被 `cp-sec{overflow:hidden}` + `cp-pair{height:680px}` 裁掉）。改为 `grid-template-columns:repeat(auto-fill,minmax(150px,1fr))`（compact 130px，窄屏 116px），字号 11.5px（compact 10.5px）、色块 10px（compact 9px）、允许长名换行（`overflow-wrap:anywhere`）；`.cp-leg-wrap.scroll` 的 `max-height:92px` 滚动裁切换成 `max-height:none;overflow:visible`。同时把 `.cp-pair` 的 680px 固定等高与 `.cp-sec` 的 `overflow:hidden` 去掉（中东站至此与非洲/东南亚一致），地图 `.cp-map-svg` 不再受 `calc(100% - 132px)` 限制。叙利亚 15 项、乌干达 112 区、泰国 77 府三页 fig 全项可见。三站测试全绿。

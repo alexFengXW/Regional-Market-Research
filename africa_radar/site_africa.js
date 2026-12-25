@@ -67,6 +67,8 @@ const TODAY_KEYS=new Set((data.today_feed||[]).map(f=>f.item_key||String(f.key||
 const TRACK_KEY='africaRadar.tracked.v1';
 const LOCAL_TRACKED=()=>{try{return JSON.parse(localStorage.getItem(TRACK_KEY)||'[]')}catch{return []}};
 const SAVE_TRACKED=q=>localStorage.setItem(TRACK_KEY,JSON.stringify(q));
+const LOCAL_HIDDEN=()=>{try{return JSON.parse(localStorage.getItem(TRACK_KEY+':hidden')||'[]')}catch{return []}};
+const SAVE_HIDDEN=q=>localStorage.setItem(TRACK_KEY+':hidden',JSON.stringify(q));
 function renderSpotlight(){
  const rawFeed=(data.feeds&&data.feeds[page])||data.today_feed||[];
  // 招标页今日区只放在招 / 新开公告；已截止与历史标在下方「具体公告」清单里按状态查看
@@ -118,7 +120,10 @@ function archiveItem(key,btn){
  toast('已加入「招投标跟踪」，保存在本机浏览器');
 }
 function untrackItem(key,btn){
- const rows=LOCAL_TRACKED().filter(x=>x.item_key!==key);SAVE_TRACKED(rows);data.tracked=rows;renderSpotlight();renderTracking();
+ const rows=LOCAL_TRACKED().filter(x=>x.item_key!==key);SAVE_TRACKED(rows);
+ if((Array.isArray(data.tracked)?data.tracked:[]).some(x=>x.item_key===key)){const h=LOCAL_HIDDEN();if(!h.includes(key)){h.push(key);SAVE_HIDDEN(h)}}
+ data.tracked=(Array.isArray(data.tracked)?data.tracked:[]).filter(x=>x.item_key!==key);
+ renderSpotlight();renderTracking();
  toast('已移出跟踪');
 }
 function renderTracking(){
@@ -416,7 +421,12 @@ function renderHomeCountryProfiles(){
 }
 function renderBody(){renderTracks();renderTabs();renderSubtypes();renderFilters();renderCountries();renderVideo();renderCards();renderTracking()}
 function setup(){
- data.tracked=LOCAL_TRACKED();
+ data.tracked=(()=>{
+  const base=Array.isArray(data.tracked)?data.tracked:[];
+  const hidden=LOCAL_HIDDEN();
+  const loc=LOCAL_TRACKED();
+  const seen=new Set(base.map(x=>x.item_key));
+  return base.filter(x=>!hidden.includes(x.item_key)).concat(loc.filter(x=>!seen.has(x.item_key)));})();
  document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===page)a.classList.add('current')});
  const asof=$('asof'); if(asof) asof.textContent=`快照 ${date(data.generated_at)} · 北京时间`;
  $('workbench').hidden=page==='home';

@@ -2019,6 +2019,76 @@
  "curated": [
   {
    "kind": "lead_opportunity",
+   "item_key": "af-ng-ncaa-rfid-baggage-2026",
+   "country": "尼日利亚",
+   "track": "bhs",
+   "subtype": "行李跟踪 · 系统集成",
+   "parts": [
+    "控制/集成",
+    "分拣/转运"
+   ],
+   "title": "尼日利亚 NCAA 全国机场部署 RFID 行李跟踪，承包商已定，年内启动",
+   "status": "monitor",
+   "source_url": "https://punchng.com/ncaa-deploys-rfid-technology-to-curb-baggage-mishandling/",
+   "published_at": "2026-08-12",
+   "details": {
+    "airport": "尼日利亚全国机场（首批含拉各斯 MMIA）",
+    "owner": "Nigeria Civil Aviation Authority（NCAA）／FAAN",
+    "supplier": "Aviation 360 Solutions（报道口径）",
+    "scope": "在行李分拣与装机环节布置多点扫描，形成每件行李的数字轨迹；与航司 PSS/DCS 对接，并考虑将行李自动化写入强制规定",
+    "follow_up_action": "跟踪 NCAA 与 FAAN 的集成采购、分拣线改造与法规落地；确认是否需要 BHS 侧改造配合",
+    "amount_scope": "未披露",
+    "scope_grade": "explicit",
+    "note": "2026-08-12 报道，NCAA 已与航司、地面代理与 FAAN 会商，项目当年内启动；技术本身不新，但对尼日利亚是首次，实施依赖机场既有行李分拣基础设施。",
+    "publisher": "Punch（尼日利亚）",
+    "evidence_urls": [
+     "https://punchng.com/ncaa-deploys-rfid-technology-to-curb-baggage-mishandling/",
+     "https://allafrica.com/stories/202608120111.html"
+    ]
+   },
+   "id": 1,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "monitor"
+  },
+  {
+   "kind": "lead_opportunity",
+   "item_key": "af-ng-faan-lagos-baggage-flow-2026",
+   "country": "尼日利亚",
+   "track": "bhs",
+   "subtype": "到达行李流程整改",
+   "parts": [
+    "行李输送",
+    "控制/集成"
+   ],
+   "title": "FAAN 局长夜查拉各斯到达行李延误，要求流程整改与临时到达厅",
+   "status": "monitor",
+   "source_url": "https://punchng.com/faan-probes-lagos-airports-persistent-baggage-delays/",
+   "published_at": "2026-12-01",
+   "details": {
+    "airport": "穆尔塔拉·穆罕默德国际机场（MMIA，拉各斯）",
+    "owner": "Federal Airports Authority of Nigeria（FAAN）",
+    "scope": "到达行李提取慢、多道行李复检、到达区拥堵；拟设临时到达厅、梳理行李安检流程、做时间动作研究",
+    "follow_up_action": "跟踪 FAAN 整改措施是否形成行李输送/提取设备采购；与 T1 改造 BHS 分包进度对照",
+    "amount_scope": "未披露",
+    "scope_grade": "inferred",
+    "note": "2026-12 报道：FAAN 董事总经理现场督导，指出「行李转盘后仍有多次复检」等瓶颈，要求与安检部门重审行李安检流程。属运营整改，未见设备采购公告。",
+    "publisher": "Punch（尼日利亚）",
+    "evidence_urls": [
+     "https://punchng.com/faan-probes-lagos-airports-persistent-baggage-delays/"
+    ]
+   },
+   "id": 2,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "monitor"
+  },
+  {
+   "kind": "lead_opportunity",
    "item_key": "af-za-acsa-screening-2026",
    "country": "南非",
    "track": "passenger",
@@ -2047,7 +2117,7 @@
     ],
     "publisher": "Travel News"
    },
-   "id": 1,
+   "id": 3,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2088,7 +2158,7 @@
     ],
     "publisher": "Kenya Airports Authority"
    },
-   "id": 2,
+   "id": 4,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2128,7 +2198,7 @@
     ],
     "publisher": "African Development Bank / Addis Fortune"
    },
-   "id": 3,
+   "id": 5,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2170,7 +2240,7 @@
     "official_notice_url": "https://www.onda.ma/en/Je-suis-Professionnel/Appels-d'offres/Appels-d'offres-Achats/N%c2%b0-153-26-CO-ONDA-publi%c3%a9-le-19-08-2026-Construction-d%e2%80%99une-nouvelle-zone-Terminale-%c3%a0-l%e2%80%99A%c3%a9roport-Casablanca-Mohammed-V-Fourniture,-installation,-mise-en-service-et-maintenance-d%e2%80%99un-syst%c3%a8me-de-traitement-des-bagages",
     "publisher": "ONDA / RSHP"
    },
-   "id": 4,
+   "id": 6,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2210,7 +2280,7 @@
     ],
     "publisher": "African Development Bank"
    },
-   "id": 5,
+   "id": 7,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2249,7 +2319,7 @@
     ],
     "publisher": "RTS1 Sénégal"
    },
-   "id": 6,
+   "id": 8,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2288,7 +2358,7 @@
     ],
     "publisher": "Graphic Online / Ministry of Transport"
    },
-   "id": 7,
+   "id": 9,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2327,7 +2397,7 @@
     ],
     "publisher": "allAfrica / Ecofin Agency"
    },
-   "id": 8,
+   "id": 10,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2364,7 +2434,7 @@
     ],
     "publisher": "WTO TFA Database"
    },
-   "id": 9,
+   "id": 11,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2405,7 +2475,7 @@
     ],
     "publisher": "ThisDay"
    },
-   "id": 10,
+   "id": 12,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2442,7 +2512,7 @@
     ],
     "publisher": "NCAA / Punch"
    },
-   "id": 11,
+   "id": 13,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2481,7 +2551,7 @@
     ],
     "publisher": "Gouvernement de Côte d'Ivoire / Ivoire Matin"
    },
-   "id": 12,
+   "id": 14,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2520,7 +2590,7 @@
     ],
     "publisher": "Mota-Engil"
    },
-   "id": 13,
+   "id": 15,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2556,7 +2626,7 @@
     ],
     "publisher": "SRK Systems"
    },
-   "id": 14,
+   "id": 16,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2594,7 +2664,7 @@
     ],
     "publisher": "Uganda Civil Aviation Authority"
    },
-   "id": 15,
+   "id": 17,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2631,13 +2701,140 @@
     ],
     "publisher": "BongoFive"
    },
-   "id": 16,
+   "id": 18,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
    "first_seen": "2026-12-25",
    "effective_status": "tracking",
    "thumb": "thumbs/cover-af-tz-msalato-2026.jpg"
+  },
+  {
+   "kind": "tender_notice",
+   "item_key": "af-ma-cmn-newterminal-bhs-2026",
+   "country": "摩洛哥",
+   "track": "bhs",
+   "subtype": "新建 · 新航站区",
+   "parts": [
+    "行李输送",
+    "分拣/转运",
+    "控制/集成",
+    "维保/升级"
+   ],
+   "title": "卡萨布兰卡穆罕默德五世机场新航站区 BHS 供应、安装、调试及维保（ONDA，截标日多源不一致）",
+   "status": "tracking",
+   "source_url": "https://www.globaltenders.com/tender-detail/construction-of-a-new-terminal-area-at-casab-LPTd4N39fEgm3rik",
+   "published_at": "2026-10-03",
+   "details": {
+    "buyer": "Office National Des Aéroports（ONDA，摩洛哥国家机场管理局）",
+    "reference": "",
+    "deadline": "",
+    "official_notice_url": "",
+    "airport": "穆罕默德五世国际机场（CMN，卡萨布兰卡）",
+    "owner": "ONDA",
+    "scope": "新航站区 BHS：固定标段＝供应、安装与调试；条件标段＝BHS 维保",
+    "amount_scope": "未披露",
+    "scope_grade": "unverified",
+    "follow_up_action": "每周核 ONDA 授标公告；确认招标编号与最终截标日；确认是否与登机桥标（197/26/AOO/ONDA）同批挂出",
+    "note": "ONDA 官网与 maroc.ma 均返回 403（含 cloudscraper 直连），无法核验官方原文。两个聚合站给出的日期不一致：GlobalTenders 记 2026-10-03 发布 / 2026-10-16 截止；TenderNews 记 2026-08-22 发布 / 2026-09-15 截止，疑为同一标的不同轮转载。摩洛哥媒体 2026-12-21 报道称，卡萨布兰卡新航站楼的控制塔、行李处理系统、安检设备与航班信息系统「至今没有授标公告」，故按未授标处理，状态记为 tracking。",
+    "publisher": "GlobalTenders（发现源，非官方）",
+    "evidence_urls": [
+     "https://www.globaltenders.com/tender-detail/construction-of-a-new-terminal-area-at-casab-LPTd4N39fEgm3rik",
+     "https://www.tendernews.com/tenderdetail.aspx?ref=663016260822",
+     "http://m.toutiao.com/group/7721567025843257883/"
+    ]
+   },
+   "id": 19,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "tracking"
+  },
+  {
+   "kind": "tender_notice",
+   "item_key": "af-ng-mmia-t1-bhs-subcontract-2026",
+   "country": "尼日利亚",
+   "track": "bhs",
+   "subtype": "改造 · 分包施工",
+   "parts": [
+    "行李输送",
+    "分拣/转运",
+    "控制/集成",
+    "值机托运/自助托运"
+   ],
+   "title": "拉各斯 MMIA T1 改造 BHS 设备材料采购及安装分包（中土 CCECC 招标，2026-08-09 截止）",
+   "status": "closed",
+   "source_url": "https://m.zbytb.com/25-0-68058598-1.html",
+   "published_at": "2026-07-20",
+   "details": {
+    "buyer": "中国土木工程集团有限公司（总包）／Federal Airports Authority of Nigeria（FAAN，业主）",
+    "reference": "CCECC-ZBB2026-265-WG056",
+    "deadline": "2026-08-09",
+    "official_notice_url": "",
+    "airport": "穆尔塔拉·穆罕默德国际机场 T1（MMIA，拉各斯）",
+    "owner": "FAAN",
+    "main_contractor": "中国土木工程集团有限公司（CCECC）",
+    "scope": "T1 改造项目全部行李处理系统：4 套标准离港系统、大件离港系统、离港互备线、离港 OOG 系统、4 套标准到港系统、控制监控系统，含辅件/管线/桥架供应、安装调试、出厂与整机测试、运维培训；不接受联合体，不允许再分包",
+    "amount_scope": "未披露",
+    "scope_grade": "explicit",
+    "follow_up_action": "跟踪定标结果与中标人；同一总包 T2 指廊扩建与后续标段是否再发 BHS 包",
+    "note": "中国土木供应链保障中心发布的国内公开招标，2026-07-20 公告、2026-08-09 15:00 截止；资金来自尼日利亚当地政府且已落实。公开渠道只见招标信息站转载，中土自有招标平台需注册，原始公告页未能直接打开。该标证明非洲机场 BHS 分包走中国总包的中文招标通道，国家门户查不到。",
+    "publisher": "中国招标与采购网（转载）/ 中国土木工程集团供应链保障中心（原始发布方）",
+    "evidence_urls": [
+     "https://m.zbytb.com/25-0-68058598-1.html",
+     "https://m.dlzb.com/23-0-67909032-1.html",
+     "https://bj.bidcenter.com.cn/zhaobiao/zbkeyw-31660-0-1-30.html"
+    ]
+   },
+   "id": 20,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "closed"
+  },
+  {
+   "kind": "tender_notice",
+   "item_key": "af-ke-jkia-newterminal-bhs-2027",
+   "country": "肯尼亚",
+   "track": "bhs",
+   "subtype": "新建 · 设计施工总包内分包",
+   "parts": [
+    "行李输送",
+    "分拣/转运",
+    "控制/集成",
+    "值机托运/自助托运"
+   ],
+   "title": "JKIA 新航站楼（CRBC 设计施工总包）BHS 分包窗口，预计 2027–2028 释放",
+   "status": "planning",
+   "source_url": "https://transport.go.ke/government-signs-contract-jkia-modernization",
+   "published_at": "2026-06-23",
+   "details": {
+    "buyer": "Kenya Airports Authority（KAA）",
+    "reference": "",
+    "deadline": "",
+    "official_notice_url": "",
+    "airport": "乔莫·肯雅塔国际机场（JKIA，内罗毕）",
+    "owner": "KAA",
+    "main_contractor": "China Road and Bridge Corporation（CRBC）",
+    "scope": "新航站楼 18.5 万㎡、初期 1000 万人次：28 个值机柜台、56 个行李托运位、12 台自助值机，含行李提取系统；总包为设计施工一体，BHS 预计在总包内分包",
+    "amount_scope": "总包 KSh 1542 亿（约 11.9 亿美元），BHS 分包额未披露",
+    "scope_grade": "inferred",
+    "follow_up_action": "跟踪 CRBC 供应链与 KAA 采购公告；土建封顶前后（2027 下半年）为 BHS 分包窗口；同时核 KAA 是否另设行李/安检独立包",
+    "note": "肯尼亚交通部 2026-06-23 公告签署设计施工合同，工期 54 个月；CRBC 2026 年 6 月进场。BHS 范围仅从航站楼配置参数推断（行李托运位与提取系统），官方未单列 BHS 包。",
+    "publisher": "Ministry of Roads and Transport, Kenya（官方）",
+    "evidence_urls": [
+     "https://transport.go.ke/government-signs-contract-jkia-modernization",
+     "https://constructionreviewonline.com/jkia-new-terminal-us1-19bn-project-advances-in-nairobi/"
+    ]
+   },
+   "id": 21,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "planning"
   },
   {
    "kind": "tender_notice",
@@ -2671,7 +2868,7 @@
     ],
     "publisher": "eTenders South Africa"
    },
-   "id": 17,
+   "id": 22,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2716,7 +2913,7 @@
     ],
     "publisher": "eTenders South Africa"
    },
-   "id": 18,
+   "id": 23,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2756,7 +2953,7 @@
     ],
     "publisher": "Kenya Airports Authority"
    },
-   "id": 19,
+   "id": 24,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2802,7 +2999,7 @@
     ],
     "publisher": "Ministry of Roads and Transport"
    },
-   "id": 20,
+   "id": 25,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2848,7 +3045,7 @@
     ],
     "publisher": "ONDA"
    },
-   "id": 21,
+   "id": 26,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2888,7 +3085,7 @@
     ],
     "publisher": "eTenders South Africa"
    },
-   "id": 22,
+   "id": 27,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2927,7 +3124,7 @@
     ],
     "publisher": "eTenders South Africa"
    },
-   "id": 23,
+   "id": 28,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2966,7 +3163,7 @@
     ],
     "publisher": "BidsStack / eTenders South Africa"
    },
-   "id": 24,
+   "id": 29,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3004,7 +3201,7 @@
      "https://alstefgroup.com/project/king-shaka-international-airport-durban-south-africa/"
     ]
    },
-   "id": 25,
+   "id": 30,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3041,7 +3238,7 @@
      "https://warehousetotaal.nl/en/news/Vanderlande-at-Johannesburg-Airport/68882/"
     ]
    },
-   "id": 26,
+   "id": 31,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3079,7 +3276,7 @@
      "https://www.airport-technology.com/contractors/baggage/alstef/pressreleases/press9-9/"
     ]
    },
-   "id": 27,
+   "id": 32,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3116,7 +3313,7 @@
      "https://www.mapexpress.ma/wp-content/uploads/2019/01/Communiqu%C3%A9-de-Presse-Terminal-1.pdf"
     ]
    },
-   "id": 28,
+   "id": 33,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3153,7 +3350,7 @@
      "https://www.kaa.go.ke/"
     ]
    },
-   "id": 29,
+   "id": 34,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3193,7 +3390,7 @@
      "http://zgcbb.cnepaper.com/zgcbb/h5/html5/2024-09/20/content_136192_17826839.htm"
     ]
    },
-   "id": 30,
+   "id": 35,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3233,7 +3430,7 @@
      "http://zgcbb.cnepaper.com/zgcbb/h5/html5/2024-09/20/content_136192_17826839.htm"
     ]
    },
-   "id": 31,
+   "id": 36,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3273,7 +3470,7 @@
      "https://fmino.gov.ng/the-federal-government-has-earmarked-over-n46-billion-for-the-reconstruction-of-aviation-facilities-at-mallam-aminu-kano-international-airport-makia-kano-to-meet-global-standard/"
     ]
    },
-   "id": 32,
+   "id": 37,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3311,7 +3508,7 @@
      "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-accra-airport-concourse-as-passenger-numbers-surge.html"
     ]
    },
-   "id": 33,
+   "id": 38,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3349,7 +3546,7 @@
      "https://www.investgo.cn/article/gb/slzn/201908/459020.html"
     ]
    },
-   "id": 34,
+   "id": 39,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3386,7 +3583,7 @@
      "https://newsaero.info/en/article/aeroports/senegal-allocates-354-million-for-blaise-diagne-intl-airport-expansion"
     ]
    },
-   "id": 35,
+   "id": 40,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3421,7 +3618,7 @@
      "https://egyptian-gazette.com/skyward/cairo-airport-honours-20-employees-for-baggage-screening-system-upgrade/"
     ]
    },
-   "id": 36,
+   "id": 41,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3460,7 +3657,7 @@
      "https://newsaero.info/fr/recherche?q=S%C3%BBret%C3%A9%20a%C3%A9roportuaire"
     ]
    },
-   "id": 37,
+   "id": 42,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3498,7 +3695,7 @@
      "https://www.traveldailynews.com/aviation/jkia-airport-technology-biometric-gates/"
     ]
    },
-   "id": 38,
+   "id": 43,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3534,7 +3731,7 @@
      "https://fosterfreeman.com/fosterfreeman-technology-supports-uk-ethiopia-aviation-security-partnership/"
     ]
    },
-   "id": 39,
+   "id": 44,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3569,7 +3766,7 @@
      "https://anacim.sn/spip.php?article2058"
     ]
    },
-   "id": 40,
+   "id": 45,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3606,7 +3803,7 @@
      "https://newtelegraphng.com/faan-targets-seamless-travel-at-mmia-with-biometric-gates-digital-upgrades/"
     ]
    },
-   "id": 41,
+   "id": 46,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3640,7 +3837,7 @@
      "https://www.aip.ci/cote-divoire-aip-laeroport-de-man-equipe-dun-scanner-de-derniere-generation-pour-renforcer-la-surete/"
     ]
    },
-   "id": 42,
+   "id": 47,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3665,7 +3862,7 @@
      "https://travelnews.co.za/article/acsa-targets-five-minute-security-queues/print"
     ]
    },
-   "id": 43,
+   "id": 48,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3691,7 +3888,7 @@
      "https://engineeringnews.co.za/article/cargo-and-fuel-projects-feature-strongly-in-r20bn-ortia-investment-plan-2026-07-17"
     ]
    },
-   "id": 44,
+   "id": 49,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3716,7 +3913,7 @@
      "https://www.cnbcafrica.com/2026/kenya-signs-1-2-billion-deal-with-chinese-firm-to-expand-nairobi-airport"
     ]
    },
-   "id": 45,
+   "id": 50,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3742,7 +3939,7 @@
      "https://www.kaa.go.ke/new-e-gates-and-3d-security-screening-open-at-jkia-terminal-1a/"
     ]
    },
-   "id": 46,
+   "id": 51,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3767,7 +3964,7 @@
      "https://addisfortune.news/ethiopian-airlines-to-pick-lead-contractor-for-bishoftu-project-in-june"
     ]
    },
-   "id": 47,
+   "id": 52,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3793,7 +3990,7 @@
      "https://fosterfreeman.com/fosterfreeman-technology-supports-uk-ethiopia-aviation-security-partnership/"
     ]
    },
-   "id": 48,
+   "id": 53,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3818,7 +4015,7 @@
      "https://punchng.com/fg-earmarked-n1-9tn-for-airport-upgrades-in-two-years-report/"
     ]
    },
-   "id": 49,
+   "id": 54,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3843,7 +4040,7 @@
      "https://punchng.com/ncaa-to-introduce-rfid-baggage-tracking-technology-in-nigerian-airports/"
     ]
    },
-   "id": 50,
+   "id": 55,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3869,7 +4066,7 @@
      "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-accra-airport-concourse-as-passenger-numbers-surge.html"
     ]
    },
-   "id": 51,
+   "id": 56,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3895,7 +4092,7 @@
      "https://centreforaviation.com/news/accra-airport-deploys-new-security-screening-equipment-at-t2-and-t3-1365821"
     ]
    },
-   "id": 52,
+   "id": 57,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3920,7 +4117,7 @@
      "https://tourismupdate.com/article/rwandas-us2bn-aviation-bet/print"
     ]
    },
-   "id": 53,
+   "id": 58,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3946,7 +4143,7 @@
      "https://www.mota-engil.com/app/uploads/2025/08/document-19.pdf"
     ]
    },
-   "id": 54,
+   "id": 59,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3971,7 +4168,7 @@
      "https://bongofive.com/en/msalato-international-airport-construction-reaches-8902-completion-muib8weh"
     ]
    },
-   "id": 55,
+   "id": 60,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3997,7 +4194,7 @@
      "https://caa.go.ug/ugandas-entebbe-airport-achieves-record-passenger-cargo-growth/"
     ]
    },
-   "id": 56,
+   "id": 61,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4022,7 +4219,7 @@
      "https://allafrica.com/stories/202611110730.html"
     ]
    },
-   "id": 57,
+   "id": 62,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4048,7 +4245,7 @@
      "https://www.rts.sn/actualite/detail/economie/aeroport-international-blaise-diagne-un-protocole-signe-pour-preparer-lextension-des-aerogares"
     ]
    },
-   "id": 58,
+   "id": 63,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4074,7 +4271,7 @@
      "https://anacim.sn/spip.php?article2058"
     ]
    },
-   "id": 59,
+   "id": 64,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4099,7 +4296,7 @@
      "https://africanpilot.africa/cote-divoire-studies-dubai-aviation-practices-for-abidjan-hub-strategy/"
     ]
    },
-   "id": 60,
+   "id": 65,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4124,7 +4321,7 @@
      "http://www.ivoirematin.com/fr/news/8/aeroport-dabidjan-le-ministere-des-transports-tape-du-poing-sur-la-table-pour-la-gestion-des-bagages_n_116501.html"
     ]
    },
-   "id": 61,
+   "id": 66,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4150,7 +4347,7 @@
      "https://rshp.com/news/design-for-new-terminal-at-mohammed-v-airport-in-casablanca-revealed/"
     ]
    },
-   "id": 62,
+   "id": 67,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4176,7 +4373,7 @@
      "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-president-secures-eu270-million-financing-agreement-expand-moroccos-airport-infrastructure-97171"
     ]
    },
-   "id": 63,
+   "id": 68,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4202,7 +4399,7 @@
      "https://english.ahram.org.eg/NewsContent/1/1235/581470/Egypt/Urban--Transport/-Cairo-airport-completes-CT-baggagescreening-upgra.aspx"
     ]
    },
-   "id": 64,
+   "id": 69,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4228,7 +4425,7 @@
      "https://egyptian-gazette.com/skyward/cairo-airport-honours-20-employees-for-baggage-screening-system-upgrade/"
     ]
    },
-   "id": 65,
+   "id": 70,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4260,7 +4457,7 @@
     "video_url": "https://www.youtube.com/watch?v=vl0Nk2OtigQ",
     "scope_grade": "explicit"
    },
-   "id": 66,
+   "id": 71,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4291,7 +4488,7 @@
     "video_url": "https://www.youtube.com/watch?v=7GV3pIil1o4",
     "weak_signal": false
    },
-   "id": 67,
+   "id": 72,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4322,7 +4519,7 @@
     "video_url": "https://www.youtube.com/watch?v=l1m1OGtKesA",
     "weak_signal": false
    },
-   "id": 68,
+   "id": 73,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4353,7 +4550,7 @@
     "video_url": "https://www.youtube.com/watch?v=qhbCinuG--k",
     "weak_signal": false
    },
-   "id": 69,
+   "id": 74,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4384,7 +4581,7 @@
     "video_url": "https://www.youtube.com/watch?v=EXBOVk9-U8E",
     "weak_signal": false
    },
-   "id": 70,
+   "id": 75,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4415,7 +4612,7 @@
     "video_url": "https://www.youtube.com/watch?v=_Hbwx8lxxWA",
     "weak_signal": false
    },
-   "id": 71,
+   "id": 76,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -6896,7 +7093,132 @@
   "history": [],
   "economy": []
  },
- "tracked": [],
+ "tracked": [
+  {
+   "kind": "tender_notice",
+   "item_key": "af-za-cpt-bhs-controls-2026",
+   "country": "南非",
+   "track": "bhs",
+   "subtype": "维保/升级",
+   "parts": [
+    "控制/集成",
+    "维保/升级"
+   ],
+   "title": "开普敦机场 BHS 电控系统维修保养（5 年）",
+   "status": "open",
+   "source_url": "https://www.etenders.gov.za/Home/tenderdetails/179950",
+   "published_at": "2026-11-25",
+   "details": {
+    "buyer": "Airports Company South Africa（ACSA）",
+    "reference": "CTIA8277/2026/RFP",
+    "deadline": "2027-01-15",
+    "official_notice_url": "https://www.etenders.gov.za/Home/tenderdetails/179950",
+    "scope": "BHS 电控系统硬件、服务器与软件（BagStage SAC、SCADA）、输送驱动设备（皮带、转盘、值机柜台）的维修保养 60 个月",
+    "note": "范围包括 BHS 电气控制系统硬件、服务器与软件（BagStage SAC、SCADA）以及输送机、行李转盘和值机柜台的维修保养，期限 60 个月。2026-11-25 发布，强制说明会 2026-12-04 11:00 已举行，投标截止 2027-01-15 12:00（南非时间）；错过说明会的投标资格须向采购人确认。",
+    "scope_grade": "explicit",
+    "components": [
+     "控制/集成",
+     "维保/升级"
+    ],
+    "evidence_urls": [
+     "https://www.etenders.gov.za/Home/tenderdetails/179950",
+     "https://wcgov.co.za/tenders/179950-supplier-to-provide-service-and-repairs-of-electrical-control-systems-for-acsas-baggage-handling-system-bhs-for-period-of-5-years-at-cape-town-international-airport"
+    ],
+    "publisher": "eTenders South Africa"
+   },
+   "id": 22,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "open",
+   "thumb": "thumbs/cover-af-za-cpt-bhs-controls-2026.jpg"
+  },
+  {
+   "kind": "tender_notice",
+   "item_key": "af-ma-cmn-newterminal-bhs-2026",
+   "country": "摩洛哥",
+   "track": "bhs",
+   "subtype": "新建 · 新航站区",
+   "parts": [
+    "行李输送",
+    "分拣/转运",
+    "控制/集成",
+    "维保/升级"
+   ],
+   "title": "卡萨布兰卡穆罕默德五世机场新航站区 BHS 供应、安装、调试及维保（ONDA，截标日多源不一致）",
+   "status": "tracking",
+   "source_url": "https://www.globaltenders.com/tender-detail/construction-of-a-new-terminal-area-at-casab-LPTd4N39fEgm3rik",
+   "published_at": "2026-10-03",
+   "details": {
+    "buyer": "Office National Des Aéroports（ONDA，摩洛哥国家机场管理局）",
+    "reference": "",
+    "deadline": "",
+    "official_notice_url": "",
+    "airport": "穆罕默德五世国际机场（CMN，卡萨布兰卡）",
+    "owner": "ONDA",
+    "scope": "新航站区 BHS：固定标段＝供应、安装与调试；条件标段＝BHS 维保",
+    "amount_scope": "未披露",
+    "scope_grade": "unverified",
+    "follow_up_action": "每周核 ONDA 授标公告；确认招标编号与最终截标日；确认是否与登机桥标（197/26/AOO/ONDA）同批挂出",
+    "note": "ONDA 官网与 maroc.ma 均返回 403（含 cloudscraper 直连），无法核验官方原文。两个聚合站给出的日期不一致：GlobalTenders 记 2026-10-03 发布 / 2026-10-16 截止；TenderNews 记 2026-08-22 发布 / 2026-09-15 截止，疑为同一标的不同轮转载。摩洛哥媒体 2026-12-21 报道称，卡萨布兰卡新航站楼的控制塔、行李处理系统、安检设备与航班信息系统「至今没有授标公告」，故按未授标处理，状态记为 tracking。",
+    "publisher": "GlobalTenders（发现源，非官方）",
+    "evidence_urls": [
+     "https://www.globaltenders.com/tender-detail/construction-of-a-new-terminal-area-at-casab-LPTd4N39fEgm3rik",
+     "https://www.tendernews.com/tenderdetail.aspx?ref=663016260822",
+     "http://m.toutiao.com/group/7721567025843257883/"
+    ]
+   },
+   "id": 19,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "tracking"
+  },
+  {
+   "kind": "tender_notice",
+   "item_key": "af-ke-jkia-newterminal-bhs-2027",
+   "country": "肯尼亚",
+   "track": "bhs",
+   "subtype": "新建 · 设计施工总包内分包",
+   "parts": [
+    "行李输送",
+    "分拣/转运",
+    "控制/集成",
+    "值机托运/自助托运"
+   ],
+   "title": "JKIA 新航站楼（CRBC 设计施工总包）BHS 分包窗口，预计 2027–2028 释放",
+   "status": "planning",
+   "source_url": "https://transport.go.ke/government-signs-contract-jkia-modernization",
+   "published_at": "2026-06-23",
+   "details": {
+    "buyer": "Kenya Airports Authority（KAA）",
+    "reference": "",
+    "deadline": "",
+    "official_notice_url": "",
+    "airport": "乔莫·肯雅塔国际机场（JKIA，内罗毕）",
+    "owner": "KAA",
+    "main_contractor": "China Road and Bridge Corporation（CRBC）",
+    "scope": "新航站楼 18.5 万㎡、初期 1000 万人次：28 个值机柜台、56 个行李托运位、12 台自助值机，含行李提取系统；总包为设计施工一体，BHS 预计在总包内分包",
+    "amount_scope": "总包 KSh 1542 亿（约 11.9 亿美元），BHS 分包额未披露",
+    "scope_grade": "inferred",
+    "follow_up_action": "跟踪 CRBC 供应链与 KAA 采购公告；土建封顶前后（2027 下半年）为 BHS 分包窗口；同时核 KAA 是否另设行李/安检独立包",
+    "note": "肯尼亚交通部 2026-06-23 公告签署设计施工合同，工期 54 个月；CRBC 2026 年 6 月进场。BHS 范围仅从航站楼配置参数推断（行李托运位与提取系统），官方未单列 BHS 包。",
+    "publisher": "Ministry of Roads and Transport, Kenya（官方）",
+    "evidence_urls": [
+     "https://transport.go.ke/government-signs-contract-jkia-modernization",
+     "https://constructionreviewonline.com/jkia-new-terminal-us1-19bn-project-advances-in-nairobi/"
+    ]
+   },
+   "id": 21,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "planning"
+  }
+ ],
  "reports": {
   "open_urls": {},
   "open": 0,
