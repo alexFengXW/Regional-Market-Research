@@ -1,0 +1,18 @@
+{
+ "resolved": [],
+ "failed": [
+  {
+   "resource_id": null,
+   "url": "https://capt.gov.kw/en/",
+   "title": "https://capt.gov.kw/en/",
+   "reason": "超时仍未通过验证"
+  },
+  {
+   "resource_id": null,
+   "url": "https://www.daep.gov.ae/en/open-contracts",
+   "title": "https://www.daep.gov.ae/en/open-contracts",
+   "reason": "超时仍未通过验证"
+  }
+ ],
+ "resolved_ids": []
+}

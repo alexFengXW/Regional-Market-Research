@@ -17,6 +17,7 @@ import math
 from pathlib import Path
 
 from shapely.geometry import shape
+from shapely.ops import unary_union
 
 ROOT = Path(__file__).resolve().parent
 GEO = ROOT / 'data' / 'admin1_subset.geojson'
@@ -50,8 +51,9 @@ W, H = 560, 420
 PAD = 12
 
 
-def rings(geom, tol):
-    geom = geom.simplify(tol, preserve_topology=True)
+def rings(geom, tol=0.0):
+    if tol:
+        geom = geom.simplify(tol, preserve_topology=True)
     polys = [geom] if geom.geom_type == 'Polygon' else list(getattr(geom, 'geoms', []))
     out = []
     for poly in polys:
@@ -93,11 +95,24 @@ def build(iso, code, feats):
     off_y = (H - span_y * scale) / 2
     used = set()
     placed = []
+    # silhouette underlay: shared borders are drawn once here, so gaps between
+    # provinces (old-vintage districts, reclaimed land) never show as blank canvas
+    silhouette = []
+    for ring in rings(unary_union([g for g, _ in geoms])):
+        pts = []
+        for x, y in ring:
+            pts.append(f'{off_x + (x - minx) * kx * scale:.1f},{off_y + (maxy - y) * scale:.1f}')
+        if len(pts) >= 3:
+            silhouette.append(f'<path d="M{"L".join(pts)}Z" fill="#dde9f0"/>')
+    # label budget: a 112-district country must not print every name on top of
+    # each other — colours carry the partition, the legend carries the names
+    n_prov = len(geoms)
+    lab_max = 26 if n_prov <= 20 else 16 if n_prov <= 50 else 9
     paths, labels = [], []
     for i, (g, props) in enumerate(sorted(geoms, key=lambda t: -t[0].area)):
         color = FILLS[i % len(FILLS)]
         name = props.get('name_zh') or props.get('name_en') or props.get('name') or ''
-        for ring in rings(g, max(span_x, span_y) / 900):
+        for ring in rings(g):
             pts = []
             for x, y in ring:
                 px = off_x + (x - minx) * kx * scale
@@ -106,9 +121,11 @@ def build(iso, code, feats):
             if len(pts) < 3:
                 continue
             paths.append(f'<path d="M{"L".join(pts)}Z" fill="{color}" stroke="#ffffff" '
-                         f'stroke-width="1.2" stroke-linejoin="round"><title>{name}</title></path>')
+                         f'stroke-width=".45" stroke-linejoin="round"><title>{name}</title></path>')
         # label only when the province is big enough on screen to hold text
-        if g.area / max((maxx - minx) * (maxy - miny), 1e-9) > 0.006:
+        # rank-based: always name the largest few provinces so a map never ships
+        # completely unlabelled, and stop once the budget is spent
+        if i < lab_max and g.area / max((maxx - minx) * (maxy - miny), 1e-9) > 0.0008:
             rp = g.representative_point()
             lx = off_x + (rp.x - minx) * kx * scale
             ly = off_y + (maxy - rp.y) * scale
