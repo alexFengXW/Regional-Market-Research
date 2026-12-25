@@ -129,14 +129,14 @@ def _theme_hex(value):
         return value
     nh, ns, nl = hue, sat, light
     if sat < 0.10 and light < 0.25 and hue < 80:
-        nh, ns, nl = 208, 0.10, light
+        nh, ns, nl = 212, 0.16, min(0.34, light + 0.16)
     elif light > 0.78 and 20 <= hue < 95:
         nh = 200 + (hue - 40) * 0.18
         ns = min(0.30, sat * 0.42 + 0.02)
         nl = min(0.975, light + 0.006) if light < 0.99 else light
     elif 150 <= hue <= 260:
         if light < 0.22:
-            nh, ns, nl = 208, min(0.58, max(0.26, sat * 0.78)), light
+            nh, ns, nl = 210, min(0.55, max(0.26, sat * 0.78)), min(0.40, light + 0.15)
         else:
             nh = 174 + (hue - 195) * 0.04
             ns = min(0.90, max(0.10, sat * 0.86))
@@ -152,7 +152,7 @@ def _theme_hex(value):
         nh = hue * 0.92 + 1.5
         ns = min(0.78, sat * 0.96)
     elif light < 0.25:
-        nh = 208
+        nh, nl = 210, min(0.40, light + 0.15)
     rgb = colorsys.hls_to_rgb(nh / 360, nl, ns)
     out = "".join(f"{max(0, min(255, round(v * 255))):02x}" for v in rgb)
     if alpha < 0.999:
@@ -161,7 +161,7 @@ def _theme_hex(value):
 
 COUNTRY_HERO_CSS = (
     '\n/* Southeast-Asia country pages: unify the banner with the deep-sea palette */'
-    '.cp-hero{background:linear-gradient(120deg,#041c2c,#0a3550 70%,#0c4a63)!important}'
+    '.cp-hero{background:linear-gradient(120deg,#0e3e60,#17547c 70%,#2b7ba6)!important}'
     '.cp-hero .en{color:#bfd8e6!important}'
 )
 
@@ -171,34 +171,34 @@ def retheme_css(css: str) -> str:
 
 SEA_OVERRIDES = r"""
 /* ---- Southeast Asia edition: deep sea navy + peacock teal + warm sand ---- */
-:root{--navy:#0a2e4a;--teal:#0e7c6b;--yellow:#e8c27a;--ink:#102f3a;--muted:#5c7583;--line:#d5e0e6;--bg:#eef4f6;--white:#ffffff;--card:#ffffff;--card-soft:#eaf1f5;--card-line:#d5e1e8;--region-base:#0a2e4a;--region-deep:#061d2d;--region-mid:#134b66;--region-sand:#e8c27a;--region-clay:#c98a4b;--region-olive:#4d8f8a}
+:root{--navy:#1a5b86;--teal:#2aa08a;--yellow:#e8c27a;--ink:#16394b;--muted:#5c7583;--line:#d5e0e6;--bg:#eef4f6;--white:#ffffff;--card:#ffffff;--card-soft:#eaf1f5;--card-line:#d5e1e8;--region-base:#1a5b86;--region-deep:#10395a;--region-mid:#22688f;--region-sand:#e8c27a;--region-clay:#c98a4b;--region-olive:#4d8f8a}
 body{background:var(--bg);color:var(--ink)}
 .topbar{background:#e7eff3;border-bottom:2px solid #b3c9d4}
-.brand{color:#0a2e4a}
+.brand{color:#1a5b86}
 .topnav a{color:#2c5266}
 .topnav a.current,.topnav a:hover{background:var(--card);box-shadow:inset 0 -3px var(--teal)}
 .topnav .admin-link{border-color:#9dbccb}
-.hero{background-color:#08263c;background-image:linear-gradient(96deg,#041c2c 3%,#0a3550d9 58%,#0c4a63a6),url("__HERO_DATA__")}
-.hero.leads{background-color:#082a41}.hero.tenders{background-color:#0a2f46}.hero.economy{background-color:#0b3247}.hero.history{background-color:#08293f}
+.hero{background-color:#11395c;background-image:linear-gradient(96deg,#0e3e60 3%,#17547cd9 58%,#2b7ba6a6),url("__HERO_DATA__")}
+.hero.leads{background-color:#12436a}.hero.tenders{background-color:#154a72}.hero.economy{background-color:#164d75}.hero.history{background-color:#134268}
 .countries-subtitle{font-size:12.5px!important;color:#dbe9f0!important}
 .regionbar{background:#e6eff3;border-bottom:1px solid #bfd4de}
 .regionbar .lead{color:#4e6d7d}
 .region-chip{background:#f7fbfd;border-color:#c2d6e0;color:#356075}
-.region-chip b{color:#0a2e4a}
+.region-chip b{color:#1a5b86}
 .region-chip.active{background:var(--navy);border-color:var(--navy);color:#fff}
 .region-chip.active b{color:#f3d79c}
 .region-chip.region-jump{border-style:dashed;background:transparent;color:#3d6b7e}
 .region-note{color:#6f8894}
 .today-summary .sum.accent b{color:#8a6114}
 .spot.lead{border-top-color:var(--teal)}.spot.tender{border-top-color:#d3a35c}.spot.portal{border-top-color:#6aa9bb}.spot.news{border-top-color:#9db8c4}
-.card:before{background:#3ea79b}.card.new:before{background:#e8c27a}
-.tag{background:#e6f1f3;color:#0c5f63}
+.card:before{background:#46b9a8}.card.new:before{background:#e8c27a}
+.tag{background:#e6f1f3;color:#0f6f74}
 .tag.stage.awarded{background:#fbf1dc;color:#8a6114}
-.tag.stage.open{background:#dcf1ec;color:#0c6b5a}
+.tag.stage.open{background:#dcf1ec;color:#12806c}
 .tag.stage.closed{background:#eceff2;color:#75858f}
-.video-card .frame{background:linear-gradient(140deg,#0a2e4a,#0e7c6b)}
+.video-card .frame{background:linear-gradient(140deg,#1a5b86,#2aa08a)}
 #country-profiles .ccard{transition:transform .18s,border-color .18s}
-#country-profiles .ccard:hover{transform:translateY(-3px);border-color:#7fb9c6}
+#country-profiles .ccard:hover{transform:translateY(-3px);border-color:#8fc6d8}
 /* keep long Chinese notes inside the fixed-height spotlight cards */
 .spot.no-img .spot-body h3{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .spot.no-img .spot-body p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -220,7 +220,7 @@ def region_bar_html():
         '<span class="region-chip">东帝汶 1</span>'
         '<a class="region-chip region-jump" href="../airport_radar/index.html">中东 12 国 ↗</a>'
         '<a class="region-chip region-jump" href="../africa/index.html">非洲 12 国 ↗</a>'
-        '<span class="region-note">首版 11 个优先市场 · 深海蓝 / 孔雀绿 / 暖沙 · 非东盟十国口径</span>'
+        '<span class="region-note">首版 11 个优先市场 · 海蓝 / 孔雀绿 / 暖沙 · 非东盟十国口径</span>'
     )
 
 COUNTRIES_LINE = (
@@ -229,17 +229,17 @@ COUNTRIES_LINE = (
 )
 
 HERO_LABELS = [
-    ("mm", "缅甸", 12.0, 31.0),
-    ("la", "老挝", 27.0, 35.0),
-    ("th", "泰国", 23.0, 45.0),
-    ("vn", "越南", 36.0, 44.0),
-    ("kh", "柬埔寨", 34.0, 53.0),
-    ("ph", "菲律宾", 76.0, 55.0),
-    ("my", "马来西亚", 22.0, 74.0),
-    ("sg", "新加坡", 31.0, 82.0),
-    ("bn", "文莱", 57.0, 70.0),
-    ("id", "印度尼西亚", 48.0, 85.0),
-    ("tl", "东帝汶", 85.0, 85.0),
+    ("mm", "缅甸", 10.3, 25.5),
+    ("th", "泰国", 19.2, 37.5),
+    ("la", "老挝", 24.6, 30.8),
+    ("vn", "越南", 32.8, 35.8),
+    ("kh", "柬埔寨", 26.9, 42.3),
+    ("ph", "菲律宾", 59.6, 35.9),
+    ("my", "马来西亚", 20.2, 58.3),
+    ("sg", "新加坡", 26.9, 66.0),
+    ("bn", "文莱", 46.1, 58.5),
+    ("id", "印度尼西亚", 44.9, 67.8),
+    ("tl", "东帝汶", 68.5, 84.8),
 ]
 
 def hero_map_wrap_html():
@@ -518,17 +518,26 @@ def _airports_html(p):
     )
 
 
-def _country_locator(p):
-    svg_path = OUT / "thumbs" / "maps" / f"{p['iso']}.svg"
+def _country_admin_map(p):
+    """Province map, same treatment as the Middle-East country pages."""
+    iso = (p.get("iso") or "").lower()
+    svg_path = OUT / "assets" / "maps" / f"{iso}.svg"
     if not svg_path.exists():
-        return '<div class="cp-map-empty">区位图待生成</div>'
-    svg = svg_path.read_text(encoding="utf-8")
-    return (
-        f'<div class="cp-map">{svg}<div class="cp-map-side"><div class="cp-leg-wrap">'
-        '<span class="cp-leg"><i style="background:#D3A35C"></i>本期目标市场</span>'
-        '<span class="cp-leg"><i style="background:#7FB6C4"></i>其他 10 个首发市场</span>'
-        "</div></div></div>"
-    )
+        return '<div class="cp-map-empty">行政区划图待生成</div>'
+    text = svg_path.read_text(encoding="utf-8")
+    pairs, seen = [], set()
+    for fill, name in re.findall(r'fill="([^"]+)"[^>]*>\s*<title>([^<]*)</title>', text):
+        name = (name or "").strip()
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        pairs.append((name, fill))
+    legend = "".join(f'<span class="cp-leg"><i style="background:{f}"></i>{_e(n)}</span>'
+                     for n, f in pairs)
+    cls = ("cp-leg-wrap compact scroll" if len(pairs) > 40 else
+           "cp-leg-wrap compact" if len(pairs) > 20 else "cp-leg-wrap")
+    return (f'<div class="cp-map">{text}'
+            f'<div class="cp-map-side"><div class="{cls}">{legend}</div></div></div>')
 
 
 def _country_leads(p, curated):
@@ -611,7 +620,7 @@ def build_country_pages(state, site_css):
 .cp-air td{border-bottom:1px solid #e2eadf!important}
 .cp-air{font-size:12.5px}
 .cp-air th:nth-child(1),.cp-air td:nth-child(1){width:25%}.cp-air th:nth-child(2),.cp-air td:nth-child(2){width:9%}.cp-air th:nth-child(3),.cp-air td:nth-child(3){width:22%}.cp-air th:nth-child(4),.cp-air td:nth-child(4){width:44%}
-.cp-map .cp-map-svg{border-radius:14px;border:1px solid #d9e6da}
+.cp-map .cp-map-svg{border-radius:14px;border:1px solid #cbdde8}
 .cp-todo{background:#f7f4e7!important;border-color:#eadbb8!important;color:#6b5828!important}
 .cp-back{color:#f5d892!important;text-decoration:none}
 .cp-pair{height:auto!important;min-height:0}
@@ -636,12 +645,12 @@ def build_country_pages(state, site_css):
             "__SECTORS__": "".join(f'<span class="cp-tag">{_e(s)}</span>' for s in (p.get("key_sectors") or [])),
             "__POLITICS__": _country_politics(p), "__SECURITY_LEVEL__": _e(p.get("security_level")),
             "__SECURITY_NOTE__": _e(p.get("security_note")), "__CROSS_BORDER__": "",
-            "__ADMIN_NOTE__": _e(p.get("admin_note")), "__ADMIN__": _country_locator(p),
+            "__ADMIN_NOTE__": _e(p.get("admin_note")), "__ADMIN__": _country_admin_map(p),
             "__AIRPORTS__": _airports_html(p), "__LEADS__": _country_leads(p, state["curated"]),
             "__CONFIDENCE__": _e(p.get("confidence")), "__SOURCES__": _country_sources(p),
         }.items():
             doc = doc.replace(token, value)
-        doc = doc.replace("<h2>行政区划</h2>", "<h2>区位与行政区划</h2>")
+        # province map now replaces the old continent locator, so keep the plain heading
         doc = doc.replace("核查日期 2026-12-11", "首版快照 2026-12-25")
         doc = doc.replace("本页数据来自公开统计与官方发布，标注年份；未能核实的字段写「未披露」，核查日期 2026-12-11，不做推测性填充。",
                           "本页数据来自公开统计、官方发布与公开报道，标注年份；未能核实的字段写「未披露」或「待核实」，首版快照 2026-12-25。")
@@ -668,7 +677,7 @@ def build_site(state):
         doc = site_themed
         # Head, brand and shared chrome. These exact strings come from the ME12 template.
         doc = doc.replace("<title>__PAGE_TITLE__｜德利BHS资源雷达</title>", f"<title>{title}｜德利BHS资源雷达 · 东南亚</title>")
-        doc = doc.replace('content="#102f3a"', 'content="#0a2e4a"')
+        doc = doc.replace('content="#16394b"', 'content="#1a5b86"')
         doc = doc.replace('<a href="admin.html" class="admin-link">维护后台</a>', '<a href="about.html" class="admin-link">首版说明</a>')
         # Big square map + labelled flags on home; wide alias map on the other pages
         # (matches the scoped design introduced upstream on 2026-12-25 11:13).
@@ -719,7 +728,7 @@ def build_site(state):
 
 
 ABOUT_CSS = r"""
-.about-hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(110deg,#041c2c 0%,#0a2e4a 48%,#0d4f63 100%)}
+.about-hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(110deg,#0e3e60 0%,#1a5b86 48%,#2f83ad 100%)}
 .about-hero .shell{display:flex;align-items:center;justify-content:space-between;gap:32px;padding-top:38px;padding-bottom:38px}
 .about-hero h1{font-size:clamp(30px,4vw,51px);line-height:1.14;margin:10px 0 12px;letter-spacing:-.015em}
 .about-hero p{max-width:800px;margin:0;color:#d4e6ef;font-size:14px;line-height:1.85}
@@ -774,12 +783,12 @@ def build_about(state, site_css):
     )
     html_doc = f'''<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0a2e4a"><title>首版说明｜德利BHS资源雷达 · 东南亚</title>
+<meta name="theme-color" content="#1a5b86"><title>首版说明｜德利BHS资源雷达 · 东南亚</title>
 <style>{css}</style></head><body data-page="about">
 <header class="topbar"><div class="shell"><a class="brand" href="index.html"><img src="data:image/png;base64,{logo}" alt="CIMC Pteris"><span>德利BHS资源雷达</span></a>{nav}</div></header>
 <div class="regionbar"><div class="shell"><span class="lead">区域</span>{region_bar_html()}</div></div>
 <section class="about-hero"><div class="shell"><div><span class="eyebrow">ABOUT THIS EDITION · SOUTHEAST ASIA</span>
-<h1>深海蓝 × 孔雀绿 × 暖沙</h1>
+<h1>海蓝 × 孔雀绿 × 暖沙</h1>
 <p>同一个德利 BHS 资源雷达、同一套五页结构与证据链；东南亚首版从 11 个优先市场起步，用更清冷的海域配色区分区域身份，与中东沙色、非洲雨林绿形成三代同源的视觉族。</p></div>
 <img src="assets/region-sea.svg" alt="东南亚 11 国区域标识"></div></section>
 <main class="shell about-main">
@@ -790,15 +799,15 @@ def build_about(state, site_css):
   <div class="about-stat"><b>{open_n}</b><small>截至 2026-12-25 官方仍开放的 BHS/旅检标</small></div>
 </div>
 <div class="about-grid">
-  <section class="about-card"><h2>为什么是深海蓝 + 孔雀绿 + 暖沙</h2>
+  <section class="about-card"><h2>为什么是海蓝 + 孔雀绿 + 暖沙</h2>
   <div class="swatches">
-    <div class="swatch"><i style="background:#0A2E4A"></i><b>深海蓝</b><code>#0A2E4A</code></div>
-    <div class="swatch"><i style="background:#0E7C6B"></i><b>孔雀绿</b><code>#0E7C6B</code></div>
+    <div class="swatch"><i style="background:#1A5B86"></i><b>海蓝</b><code>#1A5B86</code></div>
+    <div class="swatch"><i style="background:#2AA08A"></i><b>孔雀绿</b><code>#2AA08A</code></div>
     <div class="swatch"><i style="background:#E8C27A"></i><b>暖沙</b><code>#E8C27A</code></div>
     <div class="swatch"><i style="background:#EEF4F6"></i><b>海雾底</b><code>#EEF4F6</code></div>
   </div>
-  <p>中东平台是沙色，非洲平台是雨林绿与赤金；东南亚是群岛与长海岸线，主色取深海蓝作导航与 Hero，孔雀绿承接互动与状态，暖沙保留品牌里一贯的强调色。三个平台放在一起，能一眼分辨区域，但仍是同一套版式与证据口径。</p>
-  <div class="about-tags"><span class="about-tag">深海蓝导航与 Hero</span><span class="about-tag">孔雀绿互动状态</span><span class="about-tag">暖沙开放标提示</span><span class="about-tag">CIMC Pteris 标识不变</span></div>
+  <p>中东平台是沙色，非洲平台是雨林绿与赤金；东南亚是群岛与长海岸线，主色取海蓝作导航与 Hero，孔雀绿承接互动与状态，暖沙保留品牌里一贯的强调色。三个平台放在一起，能一眼分辨区域，但仍是同一套版式与证据口径。</p>
+  <div class="about-tags"><span class="about-tag">海蓝导航与 Hero</span><span class="about-tag">孔雀绿互动状态</span><span class="about-tag">暖沙开放标提示</span><span class="about-tag">CIMC Pteris 标识不变</span></div>
   <p class="about-foot-note">页眉、栏目标题、按钮、标签、图表与地图均沿用同一组颜色。地图轮廓来自 Natural Earth 公有领域 1:50m 数据（仅取 11 国），仅作市场定位，不构成边界立场。</p>
   </section>
   <section class="about-card"><h2>首版范围与选择</h2>

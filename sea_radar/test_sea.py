@@ -90,8 +90,8 @@ class SeaData(unittest.TestCase):
         for p in r["portals"]:
             self.assertIn(p["probe"]["status"], ("list", "partial", "blocked"), p["title"])
         build = (ROOT / "build.py").read_text(encoding="utf-8").lower()
-        self.assertIn("#0a2e4a", build)
-        self.assertIn("#0e7c6b", build)
+        self.assertIn("#1a5b86", build)   # shallow-sea blue, lighter than the ME teal
+        self.assertIn("#2aa08a", build)
         self.assertNotIn("africa_radar", build)
 
     def test_built_pages_exist(self):

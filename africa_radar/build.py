@@ -209,18 +209,18 @@ COUNTRIES_LINE = (
 # from the Middle-East map). Some crowded West/East Africa labels are nudged
 # a little from the geographic centroid so flags and names never overlap.
 HERO_LABELS = [
-    ("za", "南非", 60.0, 89.2),
-    ("ke", "肯尼亚", 82.5, 50.5),
-    ("et", "埃塞俄比亚", 84.0, 38.2),
-    ("ng", "尼日利亚", 37.2, 38.0),
-    ("gh", "加纳", 24.0, 40.3),
-    ("rw", "卢旺达", 65.0, 56.4),
-    ("tz", "坦桑尼亚", 78.0, 63.5),
-    ("ug", "乌干达", 69.5, 46.5),
-    ("sn", "塞内加尔", 9.0, 32.2),
-    ("ci", "科特迪瓦", 19.2, 46.5),
-    ("ma", "摩洛哥", 15.0, 11.0),
-    ("eg", "埃及", 67.2, 14.8),
+    ("sn", "塞内加尔", 8.0, 32.5),
+    ("ma", "摩洛哥", 16.1, 11.8),
+    ("ci", "科特迪瓦", 17.2, 44.2),
+    ("gh", "加纳", 27.6, 39.0),
+    ("ng", "尼日利亚", 38.2, 38.9),
+    ("za", "南非", 60.9, 90.5),
+    ("eg", "埃及", 67.3, 16.3),
+    ("rw", "卢旺达", 64.5, 57.5),
+    ("ug", "乌干达", 70.6, 50.0),
+    ("tz", "坦桑尼亚", 74.5, 64.0),
+    ("ke", "肯尼亚", 82.0, 55.0),
+    ("et", "埃塞俄比亚", 80.3, 40.2),
 ]
 
 
@@ -500,18 +500,26 @@ def _airports_html(p):
     )
 
 
-def _country_locator(p):
-    svg_path = OUT / "thumbs" / "maps" / f"{p['iso']}.svg"
+def _country_admin_map(p):
+    """Province map, same treatment as the Middle-East country pages."""
+    iso = (p.get("iso") or "").lower()
+    svg_path = OUT / "assets" / "maps" / f"{iso}.svg"
     if not svg_path.exists():
-        return '<div class="cp-map-empty">区位图待生成</div>'
-    svg = svg_path.read_text(encoding="utf-8")
-    return (
-        f'<div class="cp-map">{svg}<div class="cp-map-side"><div class="cp-leg-wrap">'
-        '<span class="cp-leg"><i style="background:#D59B3D"></i>本期目标市场</span>'
-        '<span class="cp-leg"><i style="background:#8CC6AA"></i>其他 11 个首发市场</span>'
-        '<span class="cp-leg"><i style="background:#CDE0D3"></i>非洲其他地区</span>'
-        "</div></div></div>"
-    )
+        return '<div class="cp-map-empty">行政区划图待生成</div>'
+    text = svg_path.read_text(encoding="utf-8")
+    pairs, seen = [], set()
+    for fill, name in re.findall(r'fill="([^"]+)"[^>]*>\s*<title>([^<]*)</title>', text):
+        name = (name or "").strip()
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        pairs.append((name, fill))
+    legend = "".join(f'<span class="cp-leg"><i style="background:{f}"></i>{_e(n)}</span>'
+                     for n, f in pairs)
+    cls = ("cp-leg-wrap compact scroll" if len(pairs) > 40 else
+           "cp-leg-wrap compact" if len(pairs) > 20 else "cp-leg-wrap")
+    return (f'<div class="cp-map">{text}'
+            f'<div class="cp-map-side"><div class="{cls}">{legend}</div></div></div>')
 
 
 def _country_leads(p, curated):
@@ -619,12 +627,12 @@ def build_country_pages(state, site_css):
             "__SECTORS__": "".join(f'<span class="cp-tag">{_e(s)}</span>' for s in (p.get("key_sectors") or [])),
             "__POLITICS__": _country_politics(p), "__SECURITY_LEVEL__": _e(p.get("security_level")),
             "__SECURITY_NOTE__": _e(p.get("security_note")), "__CROSS_BORDER__": "",
-            "__ADMIN_NOTE__": _e(p.get("admin_note")), "__ADMIN__": _country_locator(p),
+            "__ADMIN_NOTE__": _e(p.get("admin_note")), "__ADMIN__": _country_admin_map(p),
             "__AIRPORTS__": _airports_html(p), "__LEADS__": _country_leads(p, state["curated"]),
             "__CONFIDENCE__": _e(p.get("confidence")), "__SOURCES__": _country_sources(p),
         }.items():
             doc = doc.replace(token, value)
-        doc = doc.replace("<h2>行政区划</h2>", "<h2>区位与行政区划</h2>")
+        # province map now replaces the old continent locator, so keep the plain heading
         doc = doc.replace("核查日期 2026-12-11", "首版快照 2026-12-25")
         doc = doc.replace("本页数据来自公开统计与官方发布，标注年份；未能核实的字段写「未披露」，核查日期 2026-12-11，不做推测性填充。",
                           "本页数据来自公开统计、官方发布与公开报道，标注年份；未能核实的字段写「未披露」或「待核实」，首版快照 2026-12-25。")

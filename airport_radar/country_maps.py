@@ -2,10 +2,16 @@
 
 The country pages carry a wall of text today; a shape of the country with its
 provinces gives a reader an anchor in two seconds. Natural Earth is public
-domain, so the SVGs can live in the repository and the page stays offline-first.
+domain, so the SVGs live in the repository and the page stays offline-first.
+
+One generator serves all three editions: pick the region with --region and the
+country code table follows. Source data is the 34-country subset in
+airport_radar/data/admin1_subset.geojson (cut from the 10m global file so the
+repository stays rebuildable without the 40 MB download).
 """
 from __future__ import annotations
 
+import argparse
 import json
 import math
 from pathlib import Path
@@ -13,11 +19,29 @@ from pathlib import Path
 from shapely.geometry import shape
 
 ROOT = Path(__file__).resolve().parent
-OUT = ROOT / 'assets' / 'maps'
-GEO = Path('C:/Users/Alexf/.wpscomate/agent/workspace/.scratch/2268a673-5f29-44f8-b981-60b17e31d7b9/geo/admin1_10m.geojson')
-CODES = {'sy': 'SYR', 'lb': 'LBN', 'iq': 'IRQ', 'jo': 'JOR', 'kw': 'KWT',
-         'sa': 'SAU', 'bh': 'BHR', 'qa': 'QAT', 'ae': 'ARE', 'om': 'OMN', 'ye': 'YEM',
-         'eg': 'EGY', 'tr': 'TUR'}
+GEO = ROOT / 'data' / 'admin1_subset.geojson'
+
+REGIONS = {
+    'me': {
+        'out': ROOT / 'assets' / 'maps',
+        'codes': {'sy': 'SYR', 'lb': 'LBN', 'iq': 'IRQ', 'jo': 'JOR', 'kw': 'KWT',
+                  'sa': 'SAU', 'bh': 'BHR', 'qa': 'QAT', 'ae': 'ARE', 'om': 'OMN',
+                  'ye': 'YEM', 'eg': 'EGY', 'tr': 'TUR'},
+    },
+    'africa': {
+        'out': ROOT.parent / 'africa' / 'assets' / 'maps',
+        'codes': {'za': 'ZAF', 'ke': 'KEN', 'et': 'ETH', 'ng': 'NGA', 'gh': 'GHA',
+                  'rw': 'RWA', 'tz': 'TZA', 'ug': 'UGA', 'sn': 'SEN', 'ci': 'CIV',
+                  'ma': 'MAR', 'eg': 'EGY'},
+    },
+    'sea': {
+        'out': ROOT.parent / 'sea' / 'assets' / 'maps',
+        'codes': {'id': 'IDN', 'th': 'THA', 'vn': 'VNM', 'ph': 'PHL', 'my': 'MYS',
+                  'sg': 'SGP', 'mm': 'MMR', 'kh': 'KHM', 'la': 'LAO', 'bn': 'BRN',
+                  'tl': 'TLS'},
+    },
+}
+CODES = REGIONS['me']['codes']
 FILLS = ['#1f4e79', '#e07b39', '#2e86ab', '#c0392b', '#4f9d69', '#d4a72c',
          '#7b4b8a', '#b5485d', '#3d8b8b', '#a86b2d', '#5b7fa6', '#8fae3f',
          '#c96b8f', '#2f6f4f', '#9e5b2e', '#5566a8', '#c98a2b', '#4a8f6e',
@@ -60,8 +84,12 @@ def build(iso, code, feats):
     kx = math.cos(mid)
     span_x = max((maxx - minx) * kx, 1e-6)
     span_y = max(maxy - miny, 1e-6)
-    scale = min((W - 2 * PAD) / span_x, (H - 2 * PAD) / span_y)
-    off_x = (W - span_x * scale) / 2
+    # wide countries (Indonesia, Russia-shaped) waste vertical space on a 4:3
+    # canvas; widen the box so the archipelago fills it instead of floating
+    ratio = span_x / span_y
+    w = W if ratio < 1.5 else 760 if ratio < 2.6 else 900
+    scale = min((w - 2 * PAD) / span_x, (H - 2 * PAD) / span_y)
+    off_x = (w - span_x * scale) / 2
     off_y = (H - span_y * scale) / 2
     used = set()
     placed = []
@@ -97,7 +125,7 @@ def build(iso, code, feats):
                               f'fill-opacity=".92" text-anchor="middle" '
                               f'style="paint-order:stroke;stroke:#0a4550;stroke-width:2.4px;'
                               f'stroke-linejoin:round">{text}</text>')
-    svg = (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="行政区划示意图" '
+    svg = (f'<svg viewBox="0 0 {w} {H}" role="img" aria-label="行政区划示意图" '
            f'xmlns="http://www.w3.org/2000/svg" class="cp-map-svg">'
            f'<rect width="{W}" height="{H}" fill="#eef5f6" rx="14"/>'
            + ''.join(paths) + ''.join(labels) + '</svg>')
@@ -105,16 +133,21 @@ def build(iso, code, feats):
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--region', default='me', choices=sorted(REGIONS))
+    args = ap.parse_args()
+    cfg = REGIONS[args.region]
     data = json.loads(GEO.read_text(encoding='utf-8'))
     feats = data['features']
-    OUT.mkdir(parents=True, exist_ok=True)
-    for iso, code in CODES.items():
+    out = cfg['out']
+    out.mkdir(parents=True, exist_ok=True)
+    for iso, code in cfg['codes'].items():
         svg = build(iso, code, feats)
         if not svg:
             print(iso, 'no geometry')
             continue
-        (OUT / f'{iso}.svg').write_text(svg, encoding='utf-8')
-        print(f'{iso}: {(OUT / f"{iso}.svg").stat().st_size / 1024:.0f} KB')
+        (out / f'{iso}.svg').write_text(svg, encoding='utf-8')
+        print(f'{iso}: {(out / f"{iso}.svg").stat().st_size / 1024:.0f} KB')
 
 
 if __name__ == '__main__':

@@ -33,9 +33,9 @@ LON0, LON1, LAT0, LAT1 = 92.18, 140.98, -10.91, 28.52
 CX_LON, CX_LAT = (LON0 + LON1) / 2, (LAT0 + LAT1) / 2
 SPAN = max(LON1 - LON0, LAT1 - LAT0)
 
-OCEAN = "#0a2e4a"
-LAND = "#12506e"
-LAND_STROKE = "#4f93ab"
+OCEAN = "#1a5b86"
+LAND = "#22688f"
+LAND_STROKE = "#6bb4d2"
 FOCUS = "#e0b26a"
 FOCUS_STROKE = "#ffdc9f"
 
@@ -120,7 +120,7 @@ def badge(data):
             )
         else:
             other.append(
-                f'<path d="{d}" fill="url(#land)" stroke="#0a3247" '
+                f'<path d="{d}" fill="url(#land)" stroke="#154a72" '
                 'stroke-width=".7" stroke-opacity=".55" stroke-linejoin="round"/>'
             )
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
@@ -128,7 +128,7 @@ def badge(data):
 <desc id="desc">东南亚轮廓，11 个优先市场以暖沙色标出</desc>
 <defs>
   <radialGradient id="bg" cx="36%" cy="24%" r="88%">
-    <stop offset="0" stop-color="#14536f"/><stop offset=".58" stop-color="#0c3550"/><stop offset="1" stop-color="#061d2d"/>
+    <stop offset="0" stop-color="#256f99"/><stop offset=".58" stop-color="#0c3550"/><stop offset="1" stop-color="#061d2d"/>
   </radialGradient>
   <linearGradient id="land" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#4fa3b8"/><stop offset=".55" stop-color="#2c7c93"/><stop offset="1" stop-color="#175f77"/>
@@ -182,8 +182,8 @@ def hero():
     <stop offset=".78" stop-color="#f7e3b6" stop-opacity=".12"/><stop offset="1" stop-color="#f7e3b6" stop-opacity="0"/>
   </linearGradient>
   <linearGradient id="jade" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
-    <stop stop-color="#0e7c6b" stop-opacity="0"/><stop offset=".45" stop-color="#149c86" stop-opacity=".42"/>
-    <stop offset="1" stop-color="#149c86" stop-opacity="0"/>
+    <stop stop-color="#0e7c6b" stop-opacity="0"/><stop offset=".45" stop-color="#2aa08a" stop-opacity=".42"/>
+    <stop offset="1" stop-color="#2aa08a" stop-opacity="0"/>
   </linearGradient>
   <radialGradient id="sun" cx="50%" cy="50%" r="50%">
     <stop stop-color="#e8c27a" stop-opacity=".2"/><stop offset=".7" stop-color="#e8c27a" stop-opacity=".05"/><stop offset="1" stop-color="#e8c27a" stop-opacity="0"/>
@@ -291,9 +291,9 @@ def locator(data, iso):
             )
     grid = []
     for x in range(60, 780, 72):
-        grid.append(f'<line x1="{x}" y1="56" x2="{x}" y2="439" stroke="#5f9aab" stroke-opacity=".12"/>')
+        grid.append(f'<line x1="{x}" y1="56" x2="{x}" y2="439" stroke="#7cc0d8" stroke-opacity=".12"/>')
     for y in range(75, 440, 64):
-        grid.append(f'<line x1="36" y1="{y}" x2="780" y2="{y}" stroke="#5f9aab" stroke-opacity=".12"/>')
+        grid.append(f'<line x1="36" y1="{y}" x2="780" y2="{y}" stroke="#7cc0d8" stroke-opacity=".12"/>')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" class="cp-map-svg" viewBox="0 0 780 470" role="img" aria-labelledby="m-title-{iso}">
 <title id="m-title-{iso}">{name_zh}在东南亚的位置</title>
 <defs>

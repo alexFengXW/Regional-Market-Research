@@ -3,7 +3,7 @@
 <desc id="desc">东南亚轮廓，11 个优先市场以暖沙色标出</desc>
 <defs>
   <radialGradient id="bg" cx="36%" cy="24%" r="88%">
-    <stop offset="0" stop-color="#14536f"/><stop offset=".58" stop-color="#0c3550"/><stop offset="1" stop-color="#061d2d"/>
+    <stop offset="0" stop-color="#256f99"/><stop offset=".58" stop-color="#0c3550"/><stop offset="1" stop-color="#061d2d"/>
   </radialGradient>
   <linearGradient id="land" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#4fa3b8"/><stop offset=".55" stop-color="#2c7c93"/><stop offset="1" stop-color="#175f77"/>

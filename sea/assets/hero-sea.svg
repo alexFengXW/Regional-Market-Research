@@ -5,8 +5,8 @@
     <stop offset=".78" stop-color="#f7e3b6" stop-opacity=".12"/><stop offset="1" stop-color="#f7e3b6" stop-opacity="0"/>
   </linearGradient>
   <linearGradient id="jade" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
-    <stop stop-color="#0e7c6b" stop-opacity="0"/><stop offset=".45" stop-color="#149c86" stop-opacity=".42"/>
-    <stop offset="1" stop-color="#149c86" stop-opacity="0"/>
+    <stop stop-color="#0e7c6b" stop-opacity="0"/><stop offset=".45" stop-color="#2aa08a" stop-opacity=".42"/>
+    <stop offset="1" stop-color="#2aa08a" stop-opacity="0"/>
   </linearGradient>
   <radialGradient id="sun" cx="50%" cy="50%" r="50%">
     <stop stop-color="#e8c27a" stop-opacity=".2"/><stop offset=".7" stop-color="#e8c27a" stop-opacity=".05"/><stop offset="1" stop-color="#e8c27a" stop-opacity="0"/>
