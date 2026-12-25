@@ -15,8 +15,9 @@ from shapely.geometry import shape
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'assets' / 'maps'
 GEO = Path('C:/Users/Alexf/.wpscomate/agent/workspace/.scratch/2268a673-5f29-44f8-b981-60b17e31d7b9/geo/admin1_10m.geojson')
-CODES = {'sy': 'SYR', 'lb': 'LBN', 'cy': 'CYP', 'iq': 'IRQ', 'jo': 'JOR', 'kw': 'KWT',
-         'sa': 'SAU', 'bh': 'BHR', 'qa': 'QAT', 'ae': 'ARE', 'om': 'OMN', 'ye': 'YEM'}
+CODES = {'sy': 'SYR', 'lb': 'LBN', 'iq': 'IRQ', 'jo': 'JOR', 'kw': 'KWT',
+         'sa': 'SAU', 'bh': 'BHR', 'qa': 'QAT', 'ae': 'ARE', 'om': 'OMN', 'ye': 'YEM',
+         'eg': 'EGY', 'tr': 'TUR'}
 FILLS = ['#1f4e79', '#e07b39', '#2e86ab', '#c0392b', '#4f9d69', '#d4a72c',
          '#7b4b8a', '#b5485d', '#3d8b8b', '#a86b2d', '#5b7fa6', '#8fae3f',
          '#c96b8f', '#2f6f4f', '#9e5b2e', '#5566a8', '#c98a2b', '#4a8f6e',

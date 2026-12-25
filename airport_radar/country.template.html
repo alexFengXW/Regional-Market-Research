@@ -53,6 +53,12 @@
 .cp-leg-wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;padding:8px 4px 2px}
 .cp-leg{display:flex;align-items:center;gap:7px;font-size:15px;color:#2b4b55;line-height:1.7;font-weight:600}
 .cp-leg i{width:15px;height:15px;border-radius:3px;flex:0 0 auto;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+.cp-leg-wrap.compact{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px 7px;justify-items:start;padding:6px 2px 2px}
+.cp-leg-wrap.compact .cp-leg{font-size:11px;line-height:1.55;gap:4px;font-weight:600}
+.cp-leg-wrap.compact .cp-leg i{width:11px;height:11px;border-radius:2px}
+.cp-leg-wrap.scroll{max-height:92px;overflow-y:auto;scrollbar-width:thin;padding-right:4px}
+@media(max-width:1120px){.cp-leg-wrap.compact{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:640px){.cp-leg-wrap.compact{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .cp-map-empty{background:#f3f8f9;border:1px dashed #cfe0e3;border-radius:12px;padding:26px;
  text-align:center;color:#7b9298;font-size:13px}
 .cp-air-wrap{overflow-x:auto}
@@ -60,6 +66,11 @@
 .cp-air-code{display:inline-block;background:#eef6f7;border:1px solid #d8e9eb;color:#0d5f70;
  border-radius:6px;padding:1px 6px;font-size:11.5px;font-weight:750;margin-top:4px;letter-spacing:.04em}
 .cp-air-en{color:#8aa2a8;font-size:11px}
+.cp-air{width:100%;table-layout:fixed}
+.cp-air th:nth-child(1),.cp-air td:nth-child(1){width:29%}
+.cp-air th:nth-child(2),.cp-air td:nth-child(2){width:11%}
+.cp-air th:nth-child(3),.cp-air td:nth-child(3){width:24%}
+.cp-air th:nth-child(4),.cp-air td:nth-child(4){width:36%}
 .cp-air-y{font-variant-numeric:tabular-nums;color:#27454f;font-weight:700;white-space:nowrap}
 .cp-air-op{color:#8aa2a8;font-size:11.5px}
 .cp-air-note{font-size:12px;color:#5c757c;max-width:300px}
@@ -73,7 +84,7 @@
 .cp-pair>.cp-sec>h2,.cp-pair>.cp-sec>p{flex:0 0 auto}
 .cp-map-wrap{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .cp-map-wrap .cp-map{height:100%;width:100%;min-height:0;justify-content:flex-start;gap:8px}
-.cp-map-wrap .cp-map-svg{flex:1 1 0;min-height:0;height:0;width:100%;max-width:100%;object-fit:contain}
+.cp-map-wrap .cp-map-svg{flex:0 0 auto;width:100%;height:auto;max-height:calc(100% - 132px);object-fit:contain}
 .cp-air-body{flex:1;min-height:0;overflow:auto;padding-right:6px;scrollbar-width:thin}
 .cp-air-body::-webkit-scrollbar{width:7px}
 .cp-air-body::-webkit-scrollbar-thumb{background:#cfdcd6;border-radius:99px}

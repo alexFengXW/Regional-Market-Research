@@ -136,8 +136,10 @@ def _map(p):
         pairs.append((name, fill))
     legend = ''.join(f'<span class="cp-leg"><i style="background:{f}"></i>{_e(n)}</span>'
                      for n, f in pairs)
+    cls = ('cp-leg-wrap compact scroll' if len(pairs) > 40 else
+           'cp-leg-wrap compact' if len(pairs) > 20 else 'cp-leg-wrap')
     return (f'<div class="cp-map">{text}'
-            f'<div class="cp-map-side"><div class="cp-leg-wrap">{legend}</div></div></div>')
+            f'<div class="cp-map-side"><div class="{cls}">{legend}</div></div></div>')
 
 def _terminals(terms, idx, codes, name):
     """机场行下方的整行展开块（checkbox + :has 选择器，无需 JS）。"""
