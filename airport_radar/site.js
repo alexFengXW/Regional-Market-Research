@@ -429,7 +429,7 @@ function renderCountryProfiles(){
 function renderBody(){renderTracks();renderTabs();renderSubtypes();renderFilters();renderCountries();renderVideo();renderCards();renderTracking()}
 function setup(){
  document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===page)a.classList.add('current')});
- $('asof').textContent=`快照 ${date(data.generated_at)} · 北京时间`;
+ const asof=$('asof'); if(asof) asof.textContent=`快照 ${date(data.generated_at)} · 北京时间`;
  $('workbench').hidden=page==='home';
  if(page!=='home'){
   options($('country'),[['','全部国家'],...COUNTRIES.map(c=>[c,c]),['跨区域','跨区域']]);
