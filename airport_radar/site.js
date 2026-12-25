@@ -1,7 +1,7 @@
 const $ = id => document.getElementById(id);
 const page = document.body.dataset.page;
 const data = window.__SNAPSHOT__;
-const COUNTRIES = ['叙利亚','黎巴嫩','伊拉克','约旦','科威特','沙特阿拉伯','巴林','卡塔尔','阿联酋','阿曼','也门','埃及','土耳其'];
+const COUNTRIES = ['叙利亚','黎巴嫩','伊拉克','约旦','科威特','沙特阿拉伯','巴林','卡塔尔','阿联酋','阿曼','也门','土耳其'];
 const BHS_PARTS = ['值机托运/自助托运','行李输送','分拣/转运','到达提取','安检/HBS/EDS','BRS/追踪','控制/集成','维保/升级'];
 const PASSENGER_PARTS = ['安检区改造','随身行李 CT','安检机采购','安检门 / 人身检查','爆炸物痕量 / 液体检测','检查区升级','到达行李检查','安检系统集成','生物识别通行'];
 const STAGE = {tracking:'持续跟进',planning:'规划中',awarded:'已授标',closed:'已截止',cancelled:'已取消',candidate:'聚合站线索 · 原站待核',open:'开放中',portal:'采购入口',source:'动态来源',background:'背景资料',monitor:'范围待核',delivered:'已交付',renewed:'维保续约',unknown:'待核实',outside_scope:'非目标标',verified:'可触达',project_showcase:'项目落地展示',project_interview:'项目访谈',product_demo:'设备演示'};

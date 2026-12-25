@@ -28,7 +28,7 @@ for _iso in ('sy','lb','eg','iq','jo','kw','sa','bh','qa','ae','om','ye','tr'):
 _MIME={'.jpg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.json':'application/json'}
 ASSET_DIRS=('thumbs','assets')
 PAGES={
-    'home':('index.html','中东 13 国机场项目雷达','BHS + PASSENGER SCREENING',
+    'home':('index.html','中东 12 国机场项目雷达','BHS + PASSENGER SCREENING',
             ''),
     'leads':('leads.html','项目线索 / 持续跟踪','PROJECT WATCH',
              ''),
@@ -61,7 +61,7 @@ def region_bar_html():
         cls = 'region-chip active' if chip['active'] else 'region-chip soon'
         title = '' if chip['active'] else ' title="占位：该区域尚未接入来源"'
         out.append(f'<span class="{cls}"{title}>{chip["name"]} <b>{chip["count"]}</b></span>')
-    out.append('<span class="region-note">当前只收录中东 13 国资源；其他区域为占位，'
+    out.append('<span class="region-note">当前只收录中东 12 国资源；埃及 7 条已归入非洲区（页面建设中）；其他区域为占位，'
                '按 resources.region 字段填充后自动计入</span>')
     return ''.join(out)
 
@@ -86,13 +86,20 @@ def attach_all_thumbs(state):
 def build_static():
     import base64
     state=storage.state()
+    # 埃及已归入非洲区（2026-12-25）：主视图（快照与首页）不含埃及，国别页仍保留生成
+    def _me_only(st):
+        out=dict(st)
+        out['resources']=[r for r in st.get('resources') or [] if r.get('country')!='埃及']
+        out['curated']=[x for x in st.get('curated') or [] if x.get('country')!='埃及']
+        out['countries']=[c for c in st.get('countries') or [] if c.get('iso')!='eg']
+        return out
     try:
         import thumbs
         attach_all_thumbs(state)
     except Exception:  # noqa: BLE001
         for item in state.get('today_feed') or []:
             item.setdefault('thumb', None)
-    snapshot=json.dumps(state,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+    snapshot=json.dumps(_me_only(state),ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     terms=json.dumps({'components':bhs.COMPONENTS,'terms':bhs.SEARCH_TERMS,'general':bhs.GENERAL_BHS},ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     logo=base64.b64encode((ROOT/'logo.png').read_bytes()).decode('ascii')
     template=(ROOT/'site.template.html').read_text(encoding='utf-8')
@@ -117,7 +124,7 @@ def build_static():
         print('国别页生成跳过:',exc)
     try:
         import landing
-        landing.build(state)
+        landing.build(_me_only(state))
     except Exception as exc:  # noqa: BLE001
         print('总览入口生成跳过:',exc)
 

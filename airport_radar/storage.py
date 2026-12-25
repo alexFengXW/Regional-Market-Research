@@ -47,7 +47,7 @@ def init():
           bhs_note TEXT NOT NULL DEFAULT '',
           section TEXT NOT NULL DEFAULT 'unclassified',
           stage TEXT NOT NULL DEFAULT 'unknown',
-          region TEXT NOT NULL DEFAULT 'me13',
+          region TEXT NOT NULL DEFAULT 'me12',
           created_at TEXT NOT NULL, updated_at TEXT NOT NULL, added_at TEXT NOT NULL
         );
         CREATE TABLE IF NOT EXISTS events (
@@ -177,7 +177,7 @@ def init():
         # every existing row carries an explicit region instead of an implicit one.
         cols={r[1] for r in con.execute('PRAGMA table_info(resources)')}
         if 'region' not in cols:
-            con.execute("ALTER TABLE resources ADD COLUMN region TEXT NOT NULL DEFAULT 'me13'")
+            con.execute("ALTER TABLE resources ADD COLUMN region TEXT NOT NULL DEFAULT 'me12'")
         for row in con.execute("SELECT id,country,region FROM resources WHERE region='' OR region IS NULL"):
             con.execute('UPDATE resources SET region=? WHERE id=?',(regions.region_of(row['country']),row['id']))
         sync_source_links(con)
@@ -864,7 +864,7 @@ def validate_resource(data,partial=False):
     if not partial:
         for k in ('country','category','title','url','purpose','access','frequency','priority','summary'):
             if not result.get(k): raise ValueError(f'缺少字段: {k}')
-    if 'country' in result and result['country'] not in COUNTRIES: raise ValueError('国家不在12国或跨区域中')
+    if 'country' in result and result['country'] not in COUNTRIES: raise ValueError('国家不在收录范围内')
     if 'category' in result and result['category'] not in CATEGORIES: raise ValueError('类别无效')
     if 'priority' in result and result['priority'] not in ('A','B','C'): raise ValueError('优先级无效')
     if 'bhs_scope' in result and result['bhs_scope'] not in bhs.SCOPES: raise ValueError('BHS关联级别无效')
