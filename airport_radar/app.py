@@ -6,6 +6,7 @@ import re
 import os
 import secrets
 import sqlite3
+import mimetypes
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse, unquote
@@ -15,6 +16,7 @@ import bhs_taxonomy as bhs
 import regions
 
 ROOT=Path(__file__).resolve().parent
+AFRICA_ROOT=(ROOT.parent/'africa').resolve()
 TOKEN_FILE=ROOT/'.admin_token'
 STATIC={path:(name,'text/html; charset=utf-8') for path,name in {
     '/':'index.html','/index.html':'index.html','/leads.html':'leads.html',
@@ -58,11 +60,14 @@ def region_bar_html():
         con.close()
     out = []
     for chip in regions.placeholder_summary(counts):
+        if chip['code'] == 'africa':
+            # The Africa first edition is a separate, richer static site (12 markets).
+            out.append('<a class="region-chip region-jump" href="../africa/index.html">非洲 12 国平台 ↗</a>')
+            continue
         cls = 'region-chip active' if chip['active'] else 'region-chip soon'
         title = '' if chip['active'] else ' title="占位：该区域尚未接入来源"'
         out.append(f'<span class="{cls}"{title}>{chip["name"]} <b>{chip["count"]}</b></span>')
-    out.append('<span class="region-note">当前只收录中东 12 国资源；埃及 7 条已归入非洲区（页面建设中）；其他区域为占位，'
-               '按 resources.region 字段填充后自动计入</span>')
+    out.append('<span class="region-note">当前只收录中东 12 国资源；埃及与非洲其他国家见独立非洲平台（12 国 / 2026-12-25 首版）；其他区域为占位</span>')
     return ''.join(out)
 
 
@@ -189,6 +194,16 @@ class Handler(BaseHTTPRequestHandler):
             name,content_type=STATIC[path]
             raw=(ROOT/name).read_bytes()
             return self.respond(200,raw,content_type)
+        # 独立非洲平台（../africa/）：随仓库一起离线可用；本地服务也提供只读静态访问。
+        if path == '/africa' or path.startswith('/africa/'):
+            rel = path[len('/africa/'):].lstrip('/') or 'index.html'
+            f = (AFRICA_ROOT / rel).resolve()
+            if (f == AFRICA_ROOT or AFRICA_ROOT in f.parents) and f.is_file():
+                ctype = mimetypes.guess_type(f.name)[0] or 'application/octet-stream'
+                if ctype.startswith('text/') or ctype in ('application/javascript', 'application/json', 'image/svg+xml'):
+                    ctype += '; charset=utf-8'
+                return self.respond(200, f.read_bytes(), ctype)
+            return self.respond(404, {'error': '未找到非洲平台页面'})
         # 缩略图、国旗与地图底图：只放行 thumbs/ 与 assets/ 下的静态文件
         m=re.match(r'^/(thumbs|assets)/([\w./-]+)$', path)
         if m and '..' not in m.group(2):

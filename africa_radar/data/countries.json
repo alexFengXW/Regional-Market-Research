@@ -1,0 +1,1430 @@
+[
+  {
+    "iso": "za",
+    "name_zh": "南非",
+    "name_en": "South Africa",
+    "subregion": "南部非洲",
+    "capital": "比勒陀利亚（行政）/ 开普敦（立法）/ 布隆方丹（司法）",
+    "population": "约 6,475 万（2025，世界银行）",
+    "area_km2": "1,221,037",
+    "gdp_usd_bn": "约 4,497 亿美元（2025，世界银行现价）",
+    "gdp_per_capita_usd": "6,945 美元（2025，世界银行）",
+    "gdp_growth": "+0.9%（2025，世界银行）",
+    "currency": "南非兰特 ZAR",
+    "languages": "英语、南非荷兰语、祖鲁语、科萨语等 12 种官方语言",
+    "admin_note": "9 个省；行政、立法、司法三都并存。全国与省级选举每五年举行，2024 年大选后由非洲人国民大会主导组建民族团结政府。",
+    "head_of_state": "总统西里尔·拉马福萨（Cyril Ramaphosa），2024 年 6 月连任",
+    "head_of_government": "总统领导内阁；民族团结政府（GNU）由多党组成",
+    "ruling_party": "非洲人国民大会（ANC）主导的民族团结政府（GNU），民主联盟（DA）等参与",
+    "legislature": "国民议会（400 席）与全国省级事务委员会（NCOP，90 席）两院制",
+    "next_election": "全国及省级选举预计 2029 年举行",
+    "security_level": "局部风险",
+    "security_note": "制度与宏观环境总体稳定，但社会治安、电力与港口物流瓶颈、地方治理差异会影响工期和运营成本。2026 年 ACSA 把全国机场安检升级、BHS 维保和开普敦扩建列为资本开支重点。",
+    "economy_note": "非洲工业化程度最高的经济体之一，金融、矿业、汽车制造、旅游与物流为支柱；2025 年实际增速 0.9%（世界银行）。航空市场以约翰内斯堡、开普敦、德班三大枢纽为主，ACSA 规划未来五年约 R217 亿基础设施投入，并推进全国机场安检与行李系统升级。",
+    "key_sectors": [
+      "金融与专业服务",
+      "矿业与金属",
+      "汽车与先进制造",
+      "旅游与会展",
+      "航空物流",
+      "农业与食品加工"
+    ],
+    "risk": "mid",
+    "macro": {
+      "gdp_usd": 449658292723.5,
+      "gdp_pc": 6944.8,
+      "growth": 0.9,
+      "pop": 64747319,
+      "year": 2025
+    },
+    "macro_source_url": "https://data.worldbank.org/country/south-africa",
+    "major_airports": [
+      {
+        "name_zh": "奥利弗·雷金纳德·坦博国际机场（约翰内斯堡）",
+        "name_en": "O. R. Tambo International Airport",
+        "iata": "JNB",
+        "icao": "FAOR",
+        "city": "约翰内斯堡",
+        "opened": "1952",
+        "owner": "Airports Company South Africa（ACSA）",
+        "operator": "ACSA",
+        "type": "国际枢纽",
+        "pax": "非洲客流量最大的枢纽之一（2025 年分月数据见 ACSA）",
+        "bhs": "Vanderlande 中央航站楼行李输送与到港转盘（2009 年交付）；后续改造与 HBS 供应商待核",
+        "note": "中央航站楼经多轮扩建；ACSA 于 2026 年启动约 R200 亿 ORTIA 项目管线至 2031 年，重点含货运、公用设施与系统集成。",
+        "source": "https://engineeringnews.co.za/article/cargo-and-fuel-projects-feature-strongly-in-r20bn-ortia-investment-plan-2026-07-17"
+      },
+      {
+        "name_zh": "开普敦国际机场",
+        "name_en": "Cape Town International Airport",
+        "iata": "CPT",
+        "icao": "FACT",
+        "city": "开普敦",
+        "opened": "1954",
+        "owner": "ACSA",
+        "operator": "ACSA",
+        "type": "国际枢纽",
+        "bhs": "BHS 电控系统维修保养 5 年标在招（CTIA8277/2026/RFP，截止 2027-01-15）；R101 亿扩建计划含新自动化行李系统",
+        "note": "2026–2029 年 R101 亿升级计划，目标年吞吐 2,000 万人次以上；国际航站楼改造估算 R8.63 亿。",
+        "source": "https://www.etenders.gov.za/Home/tenderdetails/179950"
+      },
+      {
+        "name_zh": "沙卡国王国际机场（德班）",
+        "name_en": "King Shaka International Airport",
+        "iata": "DUR",
+        "icao": "FALE",
+        "city": "德班",
+        "opened": "2010",
+        "owner": "ACSA",
+        "operator": "ACSA",
+        "type": "国际枢纽",
+        "bhs": "Alstef 新航站楼 BHS + HBS：2,400 米以上多层输送线、72 个值机位、5 台 EDS、11 台自动读码、30 个分拣点",
+        "note": "为 2010 年世界杯新建；设计 750 万人次/年，处理能力 3,000 件/小时。2026 年 ACSA 另发 5 个月 BHS 运营维保询价（RFQ30269）。",
+        "source": "https://alstefgroup.com/project/king-shaka-international-airport-durban-south-africa/"
+      },
+      {
+        "name_zh": "阿平顿国际机场",
+        "name_en": "Upington International Airport",
+        "iata": "UTN",
+        "icao": "FAUP",
+        "city": "阿平顿",
+        "opened": "未披露",
+        "owner": "ACSA",
+        "operator": "ACSA",
+        "type": "区域机场",
+        "bhs": "ACSA BHS 5 年维保 RFQ7625（2026-04-10 截止，2026-07-31 授标）",
+        "note": "北开普省区域机场；BHS 维保服务存量市场的观察点。",
+        "source": "https://fetchtenders.co.za/tender/32335/rfq7625-airports-company-of-south-africa/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "World Bank — South Africa data",
+        "url": "https://data.worldbank.org/country/south-africa",
+        "publisher": "世界银行"
+      },
+      {
+        "title": "ACSA targets five-minute security queues",
+        "url": "https://travelnews.co.za/article/acsa-targets-five-minute-security-queues/print",
+        "publisher": "Travel News"
+      },
+      {
+        "title": "Cargo and fuel projects feature strongly in R20bn ORTIA investment plan",
+        "url": "https://engineeringnews.co.za/article/cargo-and-fuel-projects-feature-strongly-in-r20bn-ortia-investment-plan-2026-07-17",
+        "publisher": "Engineering News"
+      },
+      {
+        "title": "CTIA8277/2026/RFP — 5-year BHS electrical control systems service",
+        "url": "https://www.etenders.gov.za/Home/tenderdetails/179950",
+        "publisher": "eTenders South Africa"
+      },
+      {
+        "title": "CTIA7995/2025/RFP — BHS mechanical conveyor maintenance",
+        "url": "https://app.bidsstack.com/tender/details/131443",
+        "publisher": "BidsStack"
+      },
+      {
+        "title": "ACSA expression of interest — integrated security screening (COR10925/2026/EOI)",
+        "url": "https://www.etenders.gov.za/Home/TenderDetails/177236",
+        "publisher": "eTenders South Africa"
+      }
+    ],
+    "confidence": "中高。宏观、政权与主要项目有一手或行业来源；BHS 供应商只在有明确项目案例时填写，未把“未披露”写成没有系统。"
+  },
+  {
+    "iso": "ke",
+    "name_zh": "肯尼亚",
+    "name_en": "Kenya",
+    "subregion": "东非",
+    "capital": "内罗毕（Nairobi）",
+    "population": "约 5,753 万（2025，世界银行）",
+    "area_km2": "580,367",
+    "gdp_usd_bn": "约 1,359 亿美元（2025，世界银行现价）",
+    "gdp_per_capita_usd": "2,363 美元（2025，世界银行）",
+    "gdp_growth": "+4.6%（2025，世界银行）",
+    "currency": "肯尼亚先令 KES",
+    "languages": "斯瓦希里语、英语（均为官方语言）",
+    "admin_note": "47 个郡（counties）；2010 年宪法推行分权治理，民航政策与机场基础设施由中央政府及肯尼亚机场管理局（KAA）主导。",
+    "head_of_state": "总统威廉·鲁托（William Ruto），2022 年 9 月就任",
+    "head_of_government": "总统领导内阁；Musalia Mudavadi 任首席内阁秘书",
+    "ruling_party": "联合民主联盟（UDA）主导的 Kenya Kwanza 联盟",
+    "legislature": "国民议会（349 席）与参议院（67 席）两院制",
+    "next_election": "总统与议会大选预计 2027 年举行",
+    "security_level": "局部风险",
+    "security_note": "内罗毕与主要旅游区总体可控；东北部、沿海部分地区存在索马里青年党（Al-Shabaab）恐袭风险；大选周期内社会抗议与政策不确定性与项目审批节奏相关。",
+    "economy_note": "东非航空与物流枢纽，侨汇、旅游、茶叶园艺、金融科技与交通基建是增长引擎；2025 年实际增速 4.6%（世界银行）。JKIA 2025 年客流 890 万人次，已超 750 万设计容量；2026 年 6 月签署约 KSh1542 亿（约 12 亿美元）现代化合同，目标年容量 2,200 万人次。",
+    "key_sectors": [
+      "航空与物流",
+      "金融科技与移动支付",
+      "旅游",
+      "茶叶与园艺",
+      "建筑与基础设施",
+      "制造业"
+    ],
+    "risk": "mid",
+    "macro": {
+      "gdp_usd": 135941278878.8,
+      "gdp_pc": 2362.9,
+      "growth": 4.6,
+      "pop": 57532493,
+      "year": 2025
+    },
+    "macro_source_url": "https://data.worldbank.org/country/kenya",
+    "major_airports": [
+      {
+        "name_zh": "乔莫·肯雅塔国际机场（内罗毕）",
+        "name_en": "Jomo Kenyatta International Airport",
+        "iata": "NBO",
+        "icao": "HKJK",
+        "city": "内罗毕",
+        "opened": "1958",
+        "owner": "Kenya Airports Authority（KAA）",
+        "operator": "KAA",
+        "type": "国际枢纽",
+        "pax": "890 万人次（2025，KAA 招标说明；设计容量 750 万）",
+        "bhs": "现有 BHS；2026 年新航站楼合同含 28 个值机位、56 个行李托运位、12 台自助值机、安检与行李提取系统",
+        "note": "CRBC 于 2026 年 6 月签署设计—建造合同（约 KSh1542 亿 / 12 亿美元）；T1A 于 2026 年 12 月投用 10 台电子闸机与 2 台 3D CT 安检机。",
+        "source": "https://www.kaa.go.ke/jkia-modernisation-contract-signed/"
+      },
+      {
+        "name_zh": "莫伊国际机场（蒙巴萨）",
+        "name_en": "Moi International Airport",
+        "iata": "MBA",
+        "icao": "HKMO",
+        "city": "蒙巴萨",
+        "opened": "1979",
+        "owner": "KAA",
+        "operator": "KAA",
+        "type": "沿海门户",
+        "bhs": "未披露",
+        "note": "2026 年 KAA 发布登机桥、A-VDGS 及配套工程招标，属于航站楼扩建配套；BHS 范围未披露。",
+        "source": "https://gaa.go.ke/sites/default/files/2026-04/Kenya%20Airports%20Authority%20Tender%20Advertisement%20Notice.pdf"
+      },
+      {
+        "name_zh": "基苏木国际机场",
+        "name_en": "Kisumu International Airport",
+        "iata": "KIS",
+        "icao": "HKKI",
+        "city": "基苏木",
+        "opened": "未披露",
+        "owner": "KAA",
+        "operator": "KAA",
+        "type": "区域国际机场",
+        "bhs": "新到达航站楼行李提取转盘招标 KAA/OT/KIA/0076/2025-2026（2026-04-28 截止）",
+        "note": "维多利亚湖区域门户；2026 年推进到达设施扩建与配套设备采购。",
+        "source": "https://gaa.go.ke/sites/default/files/2026-04/Kenya%20Airports%20Authority%20Tender%20Advertisement%20Notice.pdf"
+      },
+      {
+        "name_zh": "埃尔多雷特国际机场",
+        "name_en": "Eldoret International Airport",
+        "iata": "EDL",
+        "icao": "HKEL",
+        "city": "埃尔多雷特",
+        "opened": "1997",
+        "owner": "KAA",
+        "operator": "KAA",
+        "type": "货运与区域机场",
+        "bhs": "未披露",
+        "note": "西部货运门户；2026 年 KAA 推进水处理等配套修复，暂未发现公开 BHS 项目。",
+        "source": "https://www.kaa.go.ke/procurement/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "World Bank — Kenya data",
+        "url": "https://data.worldbank.org/country/kenya",
+        "publisher": "世界银行"
+      },
+      {
+        "title": "Contract signed for the JKIA Modernisation Project",
+        "url": "https://www.kaa.go.ke/jkia-modernisation-contract-signed/",
+        "publisher": "Kenya Airports Authority"
+      },
+      {
+        "title": "Kenya Airports Authority Tender Advertisement Notice (April 2026)",
+        "url": "https://gaa.go.ke/sites/default/files/2026-04/Kenya%20Airports%20Authority%20Tender%20Advertisement%20Notice.pdf",
+        "publisher": "KAA"
+      },
+      {
+        "title": "JKIA Modernisation pre-bid site visit minutes",
+        "url": "https://transport.go.ke/sites/default/files/2026-04/Minutes%20of%20Pre-Bid%20%20Site%20Visit%20on%20JKIA%20Modernization.pdf",
+        "publisher": "Ministry of Roads and Transport"
+      },
+      {
+        "title": "New e-gates and 3D security screening open at JKIA Terminal 1A",
+        "url": "https://www.kaa.go.ke/new-e-gates-and-3d-security-screening-open-at-jkia-terminal-1a/",
+        "publisher": "KAA"
+      },
+      {
+        "title": "JKIA new terminal: US$1.19bn project advances in Nairobi",
+        "url": "https://constructionreviewonline.com/jkia-new-terminal-us1-19bn-project-advances-in-nairobi/",
+        "publisher": "Construction Review"
+      }
+    ],
+    "confidence": "中高。容量、合同金额和值机/托运位来自 KAA/交通部招标文件与行业报道；部分航站楼启用的具体年份未核的，已留白写未披露。"
+  },
+  {
+    "iso": "et",
+    "name_zh": "埃塞俄比亚",
+    "name_en": "Ethiopia",
+    "subregion": "东非",
+    "capital": "亚的斯亚贝巴（Addis Ababa）",
+    "population": "约 1.355 亿（2025，世界银行）",
+    "area_km2": "1,104,300",
+    "gdp_usd_bn": "约 1,264 亿美元（2025，世界银行现价）",
+    "gdp_per_capita_usd": "933 美元（2025，世界银行）",
+    "gdp_growth": "+9.8%（2025，世界银行）",
+    "currency": "埃塞俄比亚比尔 ETB",
+    "languages": "阿姆哈拉语（联邦工作语言）、奥罗莫语、索马里语、提格里尼亚语等；英语在航空与商务通用",
+    "admin_note": "联邦制，按民族设州和特区；目前为 12 个地区州和 2 个特许市（亚的斯亚贝巴、德雷达瓦）。",
+    "head_of_state": "总统塔耶·阿茨克·塞拉西（Taye Atske Selassie），2024 年 10 月就任（礼仪性国家元首）",
+    "head_of_government": "总理阿比·艾哈迈德（Abiy Ahmed），2018 年就任",
+    "ruling_party": "繁荣党（Prosperity Party）",
+    "legislature": "联邦议会两院制：人民代表院（547 席）与联邦院（153 席）",
+    "next_election": "全国大选预计 2026 年举行",
+    "security_level": "高风险关注",
+    "security_note": "阿姆哈拉、奥罗米亚部分地区冲突、提格雷停火后的紧张局势、厄立特里亚边境风险，以及苏丹和索马里不稳定外溢。亚的斯亚贝巴机场及周边总体可控，但差旅与供应链需做安全评估。",
+    "economy_note": "东非人口与经济大国，农业、服务业与制造业并进；2025 年实际增速 9.8%（世界银行）。埃塞俄比亚航空是非洲主要航司之一，带动亚的斯亚贝巴枢纽与比绍夫图新机场投资；外汇短缺、债务重组与通胀仍制约设备进口和付款周期。",
+    "key_sectors": [
+      "航空与旅游",
+      "农业与咖啡",
+      "制造业与工业园",
+      "采矿与黄金",
+      "建筑与基础设施",
+      "数字与电信"
+    ],
+    "risk": "high",
+    "macro": {
+      "gdp_usd": 126358758691.7,
+      "gdp_pc": 932.7,
+      "growth": 9.8,
+      "pop": 135472051,
+      "year": 2025
+    },
+    "macro_source_url": "https://data.worldbank.org/country/ethiopia",
+    "major_airports": [
+      {
+        "name_zh": "亚的斯亚贝巴博莱国际机场",
+        "name_en": "Addis Ababa Bole International Airport",
+        "iata": "ADD",
+        "icao": "HAAB",
+        "city": "亚的斯亚贝巴",
+        "opened": "1962",
+        "owner": "Ethiopian Airports（EAG 旗下）",
+        "operator": "Ethiopian Airports",
+        "type": "国际枢纽",
+        "bhs": "T1 改扩建（2019–2025）含行李传送、柜台与安检设施；2026 年英国资助的先进安检设备在 Bole 交付",
+        "note": "非洲重要中转枢纽；2026 年 Foster+Freeman 技术随 UK–Ethiopia 航空安全伙伴项目在 Bole 部署，投入 2,500 万比尔。",
+        "source": "https://fosterfreeman.com/fosterfreeman-technology-supports-uk-ethiopia-aviation-security-partnership/"
+      },
+      {
+        "name_zh": "比绍夫图国际机场（在建）",
+        "name_en": "Bishoftu International Airport",
+        "iata": "待分配",
+        "icao": "待分配",
+        "city": "奥罗米亚州比绍夫图",
+        "opened": "在建（首期目标 6,000 万人次）",
+        "owner": "Ethiopian Airlines Group（EAG）",
+        "operator": "EAG（规划）",
+        "type": "新建超级枢纽",
+        "bhs": "规划含早到行李存储、分拣、make-up、到港与安检；BNP Associates 参与 BHS 顾问，EAG 正招聘 BHS Expert",
+        "note": "非洲最大航空基建之一；首期 60M、远期 110–120M 人次，AfDB 牵头动员最高 80 亿美元融资；2026 年 6–7 月遴选主承包商。",
+        "source": "https://www.afdb.org/sites/default/files/final_esia_for_bia.pdf"
+      },
+      {
+        "name_zh": "德雷达瓦国际机场",
+        "name_en": "Dire Dawa International Airport",
+        "iata": "DIR",
+        "icao": "HADR",
+        "city": "德雷达瓦",
+        "opened": "未披露",
+        "owner": "Ethiopian Airports",
+        "operator": "Ethiopian Airports",
+        "type": "区域机场",
+        "bhs": "未披露",
+        "note": "东部区域门户，暂无公开 BHS 采购证据。",
+        "source": "https://www.ethiopianairports.com/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "World Bank — Ethiopia data",
+        "url": "https://data.worldbank.org/country/ethiopia",
+        "publisher": "世界银行"
+      },
+      {
+        "title": "Bishoftu International Airport fact sheet",
+        "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/fact-sheet-bishoftu-international-airport-english-version-i.pdf",
+        "publisher": "Ethiopian Airlines Group"
+      },
+      {
+        "title": "Bishoftu International Airport ESIA",
+        "url": "https://www.afdb.org/sites/default/files/final_esia_for_bia.pdf",
+        "publisher": "African Development Bank"
+      },
+      {
+        "title": "Ethiopian Airlines to pick lead contractor for Bishoftu project in June",
+        "url": "https://addisfortune.news/ethiopian-airlines-to-pick-lead-contractor-for-bishoftu-project-in-june",
+        "publisher": "Addis Fortune"
+      },
+      {
+        "title": "foster+freeman technology supports UK–Ethiopia aviation security partnership",
+        "url": "https://fosterfreeman.com/fosterfreeman-technology-supports-uk-ethiopia-aviation-security-partnership/",
+        "publisher": "foster+freeman"
+      },
+      {
+        "title": "Bole International Airport T1 expansion project summary",
+        "url": "http://mp.weixin.qq.com/s?__biz=MzIwODY1MjM3OA==&mid=2247515018&idx=2&sn=d57df64c6ed8f8ce5eae286fe9c176cb",
+        "publisher": "中国一带一路网转载"
+      }
+    ],
+    "confidence": "中。Bishoftu 的规划 BHS 与 BNP 顾问角色有 AfDB ESIA、Addis Fortune 与 EAG 招聘信息相互指向；投资/工期仍处早期，金额与节点后续可能调整。"
+  },
+  {
+    "iso": "ng",
+    "name_zh": "尼日利亚",
+    "name_en": "Nigeria",
+    "subregion": "西非",
+    "capital": "阿布贾（Abuja）",
+    "population": "约 2.375 亿（2025，世界银行）",
+    "area_km2": "923,768",
+    "gdp_usd_bn": "约 2,908 亿美元（2025，世界银行现价）",
+    "gdp_per_capita_usd": "1,224 美元（2025，世界银行）",
+    "gdp_growth": "+4.0%（2025，世界银行）",
+    "currency": "尼日利亚奈拉 NGN",
+    "languages": "英语（官方）；豪萨语、约鲁巴语、伊博语及尼日利亚皮钦语广泛使用",
+    "admin_note": "36 个州与联邦首都区（FCT）；总统制联邦，州长与州议会由地方选举产生。",
+    "head_of_state": "总统博拉·蒂努布（Bola Ahmed Tinubu），2023 年 5 月就职",
+    "head_of_government": "总统领导联邦执行委员会",
+    "ruling_party": "全体进步大会（APC）",
+    "legislature": "国民议会两院制：参议院（109 席）与众议院（360 席）",
+    "next_election": "总统与国会选举预计 2027 年举行",
+    "security_level": "高风险关注",
+    "security_note": "全国治安与恐袭风险分化明显：东北部极端组织、西北部绑架与匪盗、东南部分离主义冲突、沿海武装抢劫；拉各斯和阿布贾机场安保级别较高。",
+    "economy_note": "非洲人口最多经济体，石油天然气、农业、金融科技、建筑与贸易为支柱；2025 年实际增速 4.0%（世界银行）。拉各斯 T1 重建、AfCFTA 与航空客货运需求带来设备升级窗口，但汇率波动、外汇管制和业主付款能力须逐项尽调。",
+    "key_sectors": [
+      "油气与石化",
+      "农业与食品加工",
+      "金融科技",
+      "电信与数字服务",
+      "建筑与交通基础设施",
+      "制造业"
+    ],
+    "risk": "high",
+    "macro": {
+      "gdp_usd": 290794361542.1,
+      "gdp_pc": 1224.3,
+      "growth": 4.0,
+      "pop": 237527782,
+      "year": 2025
+    },
+    "macro_source_url": "https://data.worldbank.org/country/nigeria",
+    "major_airports": [
+      {
+        "name_zh": "穆尔塔拉·穆罕默德国际机场（拉各斯）",
+        "name_en": "Murtala Muhammed International Airport",
+        "iata": "LOS",
+        "icao": "DNMM",
+        "city": "拉各斯",
+        "opened": "1979",
+        "owner": "Federal Airports Authority of Nigeria（FAAN）",
+        "operator": "FAAN",
+        "type": "国际枢纽",
+        "bhs": "T1 重建（2025 年起，N712bn，CCECC 总包）含行李处理、安检、机电与布局改造；新航站楼主行李转盘 2026 年发生故障",
+        "note": "西非主门户；2025 年 FAAN 在旧/新航站楼投用 Rapiscan 安检机与监控，取消人工开包检查。",
+        "source": "https://punchng.com/reconstruction-of-terminal-1-murtala-muhammed-international-airport-lagos/"
+      },
+      {
+        "name_zh": "纳姆迪·阿齐基韦国际机场（阿布贾）",
+        "name_en": "Nnamdi Azikiwe International Airport",
+        "iata": "ABV",
+        "icao": "DNAA",
+        "city": "阿布贾",
+        "opened": "1982",
+        "owner": "FAAN",
+        "operator": "FAAN",
+        "type": "首都门户",
+        "bhs": "KSEC/中土集团于 2017 年实施 BHS；2020 年起转入维保服务期",
+        "note": "中国船舶集团昆船机场公司与 CCECC 合作的三个尼日利亚 BHS 项目之一。",
+        "source": "http://ksec-airport.com/cnMb/xtjc/134.html"
+      },
+      {
+        "name_zh": "马拉姆·阿米努·卡诺国际机场",
+        "name_en": "Mallam Aminu Kano International Airport",
+        "iata": "KAN",
+        "icao": "DNKN",
+        "city": "卡诺",
+        "opened": "1936",
+        "owner": "FAAN",
+        "operator": "FAAN",
+        "type": "北部枢纽",
+        "bhs": "KSEC 于 2019 年实施 BHS；2025/26 年国内航站楼改造新增现代化 BHS 与输送系统",
+        "note": "朝觐与北部区域客流为主；中资 BHS 存量项目+升级改造并存。",
+        "source": "https://ncaa.gov.ng/media/news/"
+      },
+      {
+        "name_zh": "哈科特港国际机场",
+        "name_en": "Port Harcourt International Airport",
+        "iata": "PHC",
+        "icao": "DNPO",
+        "city": "哈科特港",
+        "opened": "未披露",
+        "owner": "FAAN",
+        "operator": "FAAN",
+        "type": "南部枢纽",
+        "bhs": "未披露",
+        "note": "尼日尔三角洲门户；2023 年联邦执行委员会批准向阿布贾、拉各斯、卡诺、哈科特港和埃努古提供定制爆炸物与毒品检测系统。",
+        "source": "https://punchng.com/fg-earmarked-n1-9tn-for-airport-upgrades-in-two-years-report/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "World Bank — Nigeria data",
+        "url": "https://data.worldbank.org/country/nigeria",
+        "publisher": "世界银行"
+      },
+      {
+        "title": "Reconstruction of Terminal 1, Murtala Muhammed International Airport, Lagos",
+        "url": "https://punchng.com/reconstruction-of-terminal-1-murtala-muhammed-international-airport-lagos/",
+        "publisher": "Punch"
+      },
+      {
+        "title": "FAAN moves to eliminate manual checks at Lagos airport",
+        "url": "https://fmino.gov.ng/faan-moves-to-eliminate-manual-checks-at-lagos-airport/",
+        "publisher": "Federal Ministry of Information"
+      },
+      {
+        "title": "Kunming Shipbuilding airport references — Nigeria",
+        "url": "http://ksec-airport.com/cnMb/xtjc/134.html",
+        "publisher": "KSEC Airport"
+      },
+      {
+        "title": "Chinese state shipbuilding paper — Kunming Shipbuilding in Africa",
+        "url": "http://zgcbb.cnepaper.com/zgcbb/h5/html5/2024-09/20/content_136192_17826839.htm",
+        "publisher": "中国船舶报"
+      },
+      {
+        "title": "NCAA moves to end missing, misrouted luggage with RFID",
+        "url": "https://ncaa.gov.ng/media/news/ncaa-moves-to-end-missing-misrouted-luggage-with-baggage-tracking-technology/",
+        "publisher": "Nigeria Civil Aviation Authority"
+      }
+    ],
+    "confidence": "中。竞争格局（KSEC 在尼日利亚三机场的存量）有企业/行业媒体来源；部分项目金额口径与安全形势变化快，执行前需向业主或总包复核。"
+  },
+  {
+    "iso": "gh",
+    "name_zh": "加纳",
+    "name_en": "Ghana",
+    "subregion": "西非",
+    "capital": "阿克拉（Accra）",
+    "population": "约 3,506 万（2025，世界银行）",
+    "area_km2": "238,533",
+    "gdp_usd_bn": "约 1,142 亿美元（2025，世界银行现价）",
+    "gdp_per_capita_usd": "3,257 美元（2025，世界银行）",
+    "gdp_growth": "+6.0%（2025，世界银行）",
+    "currency": "加纳塞地 GHS",
+    "languages": "英语（官方）；契维语、埃维语、加语、达巴尼语等广泛使用",
+    "admin_note": "16 个大区（regions）；总统制共和国，1979 年以来多次和平政党轮替。",
+    "head_of_state": "总统约翰·德拉马尼·马哈马（John Dramani Mahama），2025 年 1 月就职；副总统 Jane Naana Opoku-Agyemang",
+    "head_of_government": "总统领导内阁",
+    "ruling_party": "全国民主大会（NDC）",
+    "legislature": "国民议会（一院制）",
+    "next_election": "总统与议会选举预计 2028 年举行",
+    "security_level": "总体稳定",
+    "security_note": "西非较稳定的民主国家；北部靠近萨赫勒存在极端组织渗透和边境风险，几内亚湾海盗影响海上通道，城市治安总体良好。",
+    "economy_note": "可可、黄金、油气、服务业与侨汇为经济支柱；2025 年实际增速 6.0%（世界银行）。科托卡机场 T3 容量趋紧，2026 年启动新连接指廊、T2 翻新与 3D 安检升级，是西非最有行动力的机场升级市场之一。",
+    "key_sectors": [
+      "可可与农业",
+      "黄金与矿业",
+      "油气",
+      "旅游与会展",
+      "建筑与基础设施",
+      "金融服务"
+    ],
+    "risk": "low",
+    "macro": {
+      "gdp_usd": 114209908310.2,
+      "gdp_pc": 3257.2,
+      "growth": 6.0,
+      "pop": 35064272,
+      "year": 2025
+    },
+    "macro_source_url": "https://data.worldbank.org/country/ghana",
+    "major_airports": [
+      {
+        "name_zh": "科托卡国际机场（阿克拉）",
+        "name_en": "Kotoka International Airport",
+        "iata": "ACC",
+        "icao": "DGAA",
+        "city": "阿克拉",
+        "opened": "1969",
+        "owner": "Ghana Airports Company Limited（GACL）",
+        "operator": "GACL",
+        "type": "国际枢纽",
+        "bhs": "T3 全自动行李系统（2018 年投用）；T2 1,500 万美元升级含 BHS 改善，目标 2026 年 12 月完工",
+        "note": "2026 年 4 月新连接指廊开工，配套 7 台 3D CT Connect 行李扫描仪与车辆扫描系统；7 月 14 日首批 3D 扫描与自动托盘回送系统在 T2/T3 投用。",
+        "source": "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-accra-airport-concourse-as-passenger-numbers-surge.html"
+      },
+      {
+        "name_zh": "普雷姆佩一世国际机场（库马西）",
+        "name_en": "Prempeh I International Airport",
+        "iata": "KMS",
+        "icao": "DGSI",
+        "city": "库马西",
+        "opened": "2024",
+        "owner": "GACL",
+        "operator": "GACL",
+        "type": "区域国际机场",
+        "bhs": "未披露",
+        "note": "阿散蒂地区门户；新航站楼投用后具备国际航班保障能力，暂无公开 BHS 采购信息。",
+        "source": "https://www.gacl.com.gh/"
+      },
+      {
+        "name_zh": "塔马利国际机场",
+        "name_en": "Tamale International Airport",
+        "iata": "TML",
+        "icao": "DGLE",
+        "city": "塔马利",
+        "opened": "未披露",
+        "owner": "GACL",
+        "operator": "GACL",
+        "type": "北部区域机场",
+        "bhs": "未披露",
+        "note": "北部枢纽；受萨赫勒安全形势影响，暂无公开 BHS 项目证据。",
+        "source": "https://www.gacl.com.gh/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "World Bank — Ghana data",
+        "url": "https://data.worldbank.org/country/ghana",
+        "publisher": "世界银行"
+      },
+      {
+        "title": "Travellers to enjoy hassle-free screening at Accra International Airport",
+        "url": "https://www.isd.gov.gh/travellers-to-enjoy-hassle-free-screening-at-accra-international-airport/",
+        "publisher": "Information Services Department"
+      },
+      {
+        "title": "President Mahama cuts sod for new Accra Airport concourse",
+        "url": "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-accra-airport-concourse-as-passenger-numbers-surge.html",
+        "publisher": "Graphic Online"
+      },
+      {
+        "title": "Accra airport deploys new security screening equipment at T2 and T3",
+        "url": "https://centreforaviation.com/news/accra-airport-deploys-new-security-screening-equipment-at-t2-and-t3-1365821",
+        "publisher": "CAPA"
+      },
+      {
+        "title": "Kotoka International Airport Terminal 3 — Airport Technology project profile",
+        "url": "https://www.airport-technology.com/projects/terminal-3-kotoka-international-airport-accra/",
+        "publisher": "Airport Technology"
+      }
+    ],
+    "confidence": "中。3D 扫描与自动托盘回送有加纳政府新闻稿及 CAPA 佐证；具体设备供应商未公开，未将 Smiths Detection 等合作历史写成此次合同。"
+  },
+  {
+    "iso": "rw",
+    "name_zh": "卢旺达",
+    "name_en": "Rwanda",
+    "subregion": "东非",
+    "capital": "基加利（Kigali）",
+    "population": "约 1,457 万（2025，世界银行）",
+    "area_km2": "26,338",
+    "gdp_usd_bn": "约 164 亿美元（2025，世界银行现价）",
+    "gdp_per_capita_usd": "1,124 美元（2025，世界银行）",
+    "gdp_growth": "+9.4%（2025，世界银行）",
+    "currency": "卢旺达法郎 RWF",
+    "languages": "基尼亚卢旺达语、英语、法语、斯瓦希里语",
+    "admin_note": "4 个省与基加利市，下设 30 个区；高度集中的治理结构，中央主导大型基础设施项目。",
+    "head_of_state": "总统保罗·卡加梅（Paul Kagame），2024 年 7 月连任",
+    "head_of_government": "总理爱德华·恩吉伦特（Édouard Ngirente），2017 年起任职",
+    "ruling_party": "卢旺达爱国阵线（RPF）主导的执政联盟",
+    "legislature": "众议院（80 席）与参议院（26 席）两院制",
+    "next_election": "总统选举预计 2029 年举行",
+    "security_level": "局部风险",
+    "security_note": "国内治安与治理在非洲属较好水平，营商环境便利；东部与刚果（金）边境紧张及 M23 冲突存在外溢风险，需关注区域空域与供应链。",
+    "economy_note": "服务业主导的小型开放经济体，旅游、会展、ICT、咖啡茶叶与采矿为支柱；2025 年实际增速 9.4%（世界银行）。布格塞拉新国际机场是国家级旗舰项目，Mota-Engil 2025 年获追加 1.62 亿欧元工程包，首期目标 800 万人次/年。",
+    "key_sectors": [
+      "旅游与会展",
+      "ICT与创新",
+      "咖啡与茶叶",
+      "采矿",
+      "金融服务",
+      "建筑与基础设施"
+    ],
+    "risk": "mid",
+    "macro": {
+      "gdp_usd": 16372132985.5,
+      "gdp_pc": 1123.7,
+      "growth": 9.4,
+      "pop": 14569341,
+      "year": 2025
+    },
+    "macro_source_url": "https://data.worldbank.org/country/rwanda",
+    "major_airports": [
+      {
+        "name_zh": "基加利国际机场",
+        "name_en": "Kigali International Airport",
+        "iata": "KGL",
+        "icao": "HRYR",
+        "city": "基加利",
+        "opened": "1973",
+        "owner": "Rwanda Civil Aviation Authority / Rwanda Airports Company",
+        "operator": "Rwanda Airports Company",
+        "type": "现主门户",
+        "bhs": "未披露；2025 年报道称将新增第三条行李传送带",
+        "note": "现容量约 150 万人次/年，长期超负荷运行；新机场建成后逐步转场。",
+        "source": "https://www.theeastafrican.co.ke/tea/rwanda-today/congested-kigali-airport-to-be-expanded-in-rwf12b-project-10772262"
+      },
+      {
+        "name_zh": "布格塞拉国际机场（新基加利国际机场，在建）",
+        "name_en": "Bugesera International Airport (New Kigali International Airport)",
+        "iata": "待分配",
+        "icao": "待分配",
+        "city": "布格塞拉县",
+        "opened": "在建",
+        "owner": "卢旺达政府 / Bugesera Airport Company",
+        "operator": "规划中",
+        "type": "新建枢纽",
+        "bhs": "航站楼规划含行李处理；具体 BHS 包件、顾问及供应商未公开",
+        "note": "首期航站楼约 13 万㎡、目标 800 万人次/年、远期超过 1,400 万；Mota-Engil 2025 年 8 月获追加 1.62 亿欧元合同，项目总投资约 20 亿美元级，工期存在调整。",
+        "source": "https://www.mota-engil.com/app/uploads/2025/08/document-19.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "World Bank — Rwanda data",
+        "url": "https://data.worldbank.org/country/rwanda",
+        "publisher": "世界银行"
+      },
+      {
+        "title": "Mota-Engil informs on the signing of contracts in Portugal, Mexico and Rwanda",
+        "url": "https://www.mota-engil.com/app/uploads/2025/08/document-19.pdf",
+        "publisher": "Mota-Engil"
+      },
+      {
+        "title": "Rwanda's US$2bn aviation bet",
+        "url": "https://tourismupdate.com/article/rwandas-us2bn-aviation-bet/print",
+        "publisher": "Tourism Update"
+      },
+      {
+        "title": "Congested Kigali airport to be expanded in Rwf12b project",
+        "url": "https://www.theeastafrican.co.ke/tea/rwanda-today/congested-kigali-airport-to-be-expanded-in-rwf12b-project-10772262",
+        "publisher": "The EastAfrican"
+      }
+    ],
+    "confidence": "中。宏观与追加合同有世行及承包商公告；布格塞拉 BHS 尚无公开专项采购，仅确认航站楼规划中有相关功能，列为待核。"
+  },
+  {
+    "iso": "tz",
+    "name_zh": "坦桑尼亚",
+    "name_en": "Tanzania",
+    "subregion": "东非",
+    "capital": "多多马（法定首都）/ 达累斯萨拉姆（经济与航空中心）",
+    "population": "约 7,055 万（2025，世界银行）",
+    "area_km2": "947,303",
+    "gdp_usd_bn": "约 959 亿美元（2025，世界银行现价）",
+    "gdp_per_capita_usd": "1,319 美元（2025，世界银行）",
+    "gdp_growth": "+5.9%（2025，世界银行）",
+    "currency": "坦桑尼亚先令 TZS",
+    "languages": "斯瓦希里语、英语",
+    "admin_note": "31 个省级行政区（大陆 26 个省 + 桑给巴尔 5 个省）；联合共和国，桑给巴尔保有民航、旅游等自治权。",
+    "head_of_state": "总统萨米亚·苏卢胡·哈桑（Samia Suluhu Hassan），2021 年继任，2025 年 10 月选后连任",
+    "head_of_government": "总理卡西姆·马贾利瓦（Kassim Majaliwa），2015 年起任职",
+    "ruling_party": "革命党（Chama Cha Mapinduzi，CCM）",
+    "legislature": "国民议会（一院制）",
+    "next_election": "总统与议会选举预计 2030 年举行",
+    "security_level": "局部风险",
+    "security_note": "国内总体稳定，旅游区安全良好；莫桑比克北部德尔加杜角冲突、刚果（金）东部战事及边境犯罪需关注。2025 年大选后政治空间收窄，西方融资环境受到影响。",
+    "economy_note": "农业、旅游、采矿、天然气与交通基建驱动增长；2025 年实际增速 5.9%（世界银行）。JNIA T3 已装高速 BHS，多多马 Msalato 新机场接近完工，2025/26 财年计划采购 17 台行李扫描仪、5 台人体扫描仪及 5 台货运扫描仪。",
+    "key_sectors": [
+      "农业与食品",
+      "旅游",
+      "黄金与采矿",
+      "天然气",
+      "建筑与交通",
+      "港口与物流"
+    ],
+    "risk": "low",
+    "macro": {
+      "gdp_usd": 95897488050.0,
+      "gdp_pc": 1318.8,
+      "growth": 5.9,
+      "pop": 70545865,
+      "year": 2025
+    },
+    "macro_source_url": "https://data.worldbank.org/country/tanzania",
+    "major_airports": [
+      {
+        "name_zh": "朱利叶斯·尼雷尔国际机场（达累斯萨拉姆）",
+        "name_en": "Julius Nyerere International Airport",
+        "iata": "DAR",
+        "icao": "HTDA",
+        "city": "达累斯萨拉姆",
+        "opened": "1984（T3 于 2019 年投用）",
+        "owner": "Tanzania Airports Authority（TAA）",
+        "operator": "TAA",
+        "type": "国际枢纽",
+        "bhs": "T3 高速行李处理系统（2019 年投用）；T3 配 9 台行李扫描仪与 293 个监控点",
+        "note": "设计年吞吐 900 万人次；TAA 称其为非洲少数安装高速 BHS 的机场之一。",
+        "source": "https://www.taa.go.tz/index.php/news/julius-nyerere-international-airport-main-gateway-to-tanzania-interview-with-airport-director-rehema-myeya"
+      },
+      {
+        "name_zh": "阿贝德·阿马尼·卡鲁梅国际机场（桑给巴尔）",
+        "name_en": "Abeid Amani Karume International Airport",
+        "iata": "ZNZ",
+        "icao": "HTZA",
+        "city": "桑给巴尔",
+        "opened": "1970 年代（T3 约 2022 年投用）",
+        "owner": "Zanzibar Airports Authority",
+        "operator": "dnata / EGIS（T3 运营合作）",
+        "type": "旅游门户",
+        "bhs": "T3 行李处理系统；供应商与合同金额未公开",
+        "note": "T3 投资约 1.28 亿美元；由 dnata、EGIS 与 Zanzibar Airports Authority 合作运营。",
+        "source": "https://www.dnata.com/fr/global-network/tanzania/"
+      },
+      {
+        "name_zh": "姆萨拉托国际机场（多多马，在建）",
+        "name_en": "Msalato International Airport",
+        "iata": "待分配",
+        "icao": "待分配",
+        "city": "多多马",
+        "opened": "在建",
+        "owner": "坦桑尼亚政府 / TANROADS（建设管理）",
+        "operator": "TAA（规划）",
+        "type": "新建首都机场",
+        "bhs": "航站楼行李安检/处理设备安装中；BHS 专项包件与供应商待核",
+        "note": "2026 年 9 月 24 日总体进度 89.02%，航站楼 81%，建筑包件目标 12 月 30 日完成；机场跑道等基础设施目标 11 月 27 日完成。",
+        "source": "https://bongofive.com/en/msalato-international-airport-construction-reaches-8902-completion-muib8weh"
+      },
+      {
+        "name_zh": "乞力马扎罗国际机场",
+        "name_en": "Kilimanjaro International Airport",
+        "iata": "JRO",
+        "icao": "HTKJ",
+        "city": "阿鲁沙 / 莫希",
+        "opened": "1971",
+        "owner": "KADCO",
+        "operator": "KADCO",
+        "type": "旅游门户",
+        "bhs": "未披露",
+        "note": "北部旅游与登山门户；暂无公开 BHS 采购证据。",
+        "source": "https://www.kilimanjaroairport.go.tz/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "World Bank — Tanzania data",
+        "url": "https://data.worldbank.org/country/tanzania",
+        "publisher": "世界银行"
+      },
+      {
+        "title": "Julius Nyerere International Airport main gateway interview",
+        "url": "https://www.taa.go.tz/index.php/news/julius-nyerere-international-airport-main-gateway-to-tanzania-interview-with-airport-director-rehema-myeya",
+        "publisher": "Tanzania Airports Authority"
+      },
+      {
+        "title": "Msalato International Airport construction reaches 89.02% completion",
+        "url": "https://bongofive.com/en/msalato-international-airport-construction-reaches-8902-completion-muib8weh",
+        "publisher": "BongoFive"
+      },
+      {
+        "title": "Tanzania WTO Trade Facilitation Agreement Annex — scanner procurement",
+        "url": "https://tfadatabase.org/en/members/tanzania/technical-assistance-projects/article-7-4",
+        "publisher": "WTO TFA Database"
+      },
+      {
+        "title": "Tanzania National e-Procurement System (NeST)",
+        "url": "https://nest.go.tz/",
+        "publisher": "PPRA Tanzania"
+      }
+    ],
+    "confidence": "中。JNIA 高速 BHS、Msalato 进度和采购计划有来源；桑给巴尔 T3 合同与设备供应商未公开。"
+  },
+  {
+    "iso": "ug",
+    "name_zh": "乌干达",
+    "name_en": "Uganda",
+    "subregion": "东非",
+    "capital": "坎帕拉（Kampala）",
+    "population": "约 5,138 万（2025，世界银行）",
+    "area_km2": "241,038",
+    "gdp_usd_bn": "约 620 亿美元（2025，世界银行现价）",
+    "gdp_per_capita_usd": "1,206 美元（2025，世界银行）",
+    "gdp_growth": "+6.3%（2025，世界银行）",
+    "currency": "乌干达先令 UGX",
+    "languages": "英语、斯瓦希里语（官方）；卢干达语等本地语言通用",
+    "admin_note": "4 个大区与首都坎帕拉，下辖 135 个以上区；总统制，全国抵抗运动长期执政。",
+    "head_of_state": "总统约韦里·穆塞韦尼（Yoweri Museveni），2026 年 1 月大选获胜，5 月宣誓就任第七个任期（2026–2031）",
+    "head_of_government": "总理罗宾娜·纳班贾（Robinah Nabbanja），2021 年起任职",
+    "ruling_party": "全国抵抗运动（NRM）",
+    "legislature": "国民议会（一院制）",
+    "next_election": "总统与议会选举预计 2031 年举行",
+    "security_level": "局部风险",
+    "security_note": "国内总体稳定，但索马里青年党在东部边境及坎帕拉有恐袭记录；刚果（金）东部冲突、南苏丹局势及石油开发区域的安全治理需关注。",
+    "economy_note": "农业与服务业为主，石油开发（EACOP）与基础设施投资是中期增长引擎；2025 年实际增速 6.3%（世界银行）。恩德培二期 1.25 亿美元扩建、霍伊马 Kabalega 新机场与 AFCON 2027 筹备，带动行李和安检设备需求。",
+    "key_sectors": [
+      "农业与咖啡",
+      "油气与能源",
+      "旅游",
+      "建筑与基础设施",
+      "ICT与金融服务",
+      "制造业"
+    ],
+    "risk": "mid",
+    "macro": {
+      "gdp_usd": 61985829290.1,
+      "gdp_pc": 1206.3,
+      "growth": 6.3,
+      "pop": 51384894,
+      "year": 2025
+    },
+    "macro_source_url": "https://data.worldbank.org/country/uganda",
+    "major_airports": [
+      {
+        "name_zh": "恩德培国际机场",
+        "name_en": "Entebbe International Airport",
+        "iata": "EBB",
+        "icao": "HUEN",
+        "city": "恩德培 / 坎帕拉",
+        "opened": "1951",
+        "owner": "Uganda Civil Aviation Authority（UCAA）",
+        "operator": "UCAA",
+        "type": "国际枢纽",
+        "bhs": "2024–2025 年新航站楼/到达大厅改造含更长行李提取带；二期改善 BHS（具体合同未公开）",
+        "note": "2024 年国际客流 224.3 万人次；2025 年 8 月单月 24.3 万创纪录。二期投资 1.25 亿美元，目标 350 万容量、2029 年 500 万。",
+        "source": "https://caa.go.ug/ugandas-entebbe-airport-achieves-record-passenger-cargo-growth/"
+      },
+      {
+        "name_zh": "卡巴莱加国际机场（霍伊马）",
+        "name_en": "Kabalega International Airport",
+        "iata": "待分配",
+        "icao": "待分配",
+        "city": "霍伊马",
+        "opened": "在建（计划 2027-01 投运）",
+        "owner": "UCAA",
+        "operator": "UCAA",
+        "type": "新建石油与旅游机场",
+        "bhs": "未披露；SAMCO 承建新航站楼，尚需采购安检扫描仪等设备",
+        "note": "2026 年 10 月 30 日与埃及 SAMCO 签署 Shs232bn（约 6,270 万美元）航站楼合同，计划 2027 年 5 月完工；一期 2026 年 9 月 27 日迎首架客机，为 AFCON 2027 赶工。",
+        "source": "https://www.ecofinagency.com/news-infrastructures/1112-61776-uganda-faces-deadline-to-open-western-airport-fully-before-2027-africa-cup-of-nations"
+      }
+    ],
+    "sources": [
+      {
+        "title": "World Bank — Uganda data",
+        "url": "https://data.worldbank.org/country/uganda",
+        "publisher": "世界银行"
+      },
+      {
+        "title": "Uganda's Entebbe Airport achieves record passenger, cargo growth",
+        "url": "https://caa.go.ug/ugandas-entebbe-airport-achieves-record-passenger-cargo-growth/",
+        "publisher": "Uganda Civil Aviation Authority"
+      },
+      {
+        "title": "Uganda launches Phase II of Entebbe expansion",
+        "url": "https://indiaoutbound.info/aviation/uganda-launches-phase-ii-of-entebbe-expansion-to-boost-connectivity/",
+        "publisher": "India Outbound"
+      },
+      {
+        "title": "Uganda: CAA seeks Shs30bn for critical equipment at Kabalega",
+        "url": "https://allafrica.com/stories/202611110730.html",
+        "publisher": "allAfrica"
+      },
+      {
+        "title": "Uganda faces deadline to open western airport fully before 2027 AFCON",
+        "url": "https://www.ecofinagency.com/news-infrastructures/1112-61776-uganda-faces-deadline-to-open-western-airport-fully-before-2027-africa-cup-of-nations",
+        "publisher": "Ecofin Agency"
+      },
+      {
+        "title": "Entebbe International Airport — UCAA",
+        "url": "https://caa.go.ug/entebbe-international-airport/",
+        "publisher": "UCAA"
+      }
+    ],
+    "confidence": "中。二期投资、客流与 Kabalega 节点有 UCAA 等来源；BHS 具体合同未公开，安检扫描仪属拟采购预算，未当成已招标。"
+  },
+  {
+    "iso": "sn",
+    "name_zh": "塞内加尔",
+    "name_en": "Senegal",
+    "subregion": "西非",
+    "capital": "达喀尔（Dakar）",
+    "population": "约 1,893 万（2025，世界银行）",
+    "area_km2": "196,722",
+    "gdp_usd_bn": "约 425 亿美元（2025，世界银行现价）",
+    "gdp_per_capita_usd": "2,244 美元（2025，世界银行）",
+    "gdp_growth": "+6.5%（2025，世界银行）",
+    "currency": "西非法郎 XOF（与欧元挂钩）",
+    "languages": "法语（官方）；沃洛夫语、普拉尔语、塞雷尔语等广泛使用",
+    "admin_note": "14 个大区（regions）；总统制，2024 年和平交接给反对派候选人。",
+    "head_of_state": "总统巴西鲁·迪奥马耶·法耶（Bassirou Diomaye Faye），2024 年 4 月就职",
+    "head_of_government": "总理奥斯曼·松科（Ousmane Sonko），2024 年 4 月任命",
+    "ruling_party": "塞内加尔争取工作、伦理与博爱爱国者（PASTEF）",
+    "legislature": "国民议会（一院制，165 席）",
+    "next_election": "总统选举预计 2029 年举行",
+    "security_level": "总体稳定",
+    "security_note": "西非较稳定民主国家；南部卡萨芒斯存在低烈度分离主义风险，北部靠近萨赫勒、几内亚湾海盗需关注。",
+    "economy_note": "农业、渔业、旅游、磷酸盐与服务业为传统支柱，Sangomar 等油气项目投产带来新增长；2025 年实际增速 6.5%（世界银行）。AIBD 2025 年客流 293.9 万人次、已用原设计容量约 98%，扩建进入技术方案与融资准备阶段。",
+    "key_sectors": [
+      "农业与渔业",
+      "油气",
+      "旅游",
+      "磷酸盐与采矿",
+      "金融与服务业",
+      "建筑与基础设施"
+    ],
+    "risk": "low",
+    "macro": {
+      "gdp_usd": 42486288397.5,
+      "gdp_pc": 2244.2,
+      "growth": 6.5,
+      "pop": 18931966,
+      "year": 2025
+    },
+    "macro_source_url": "https://data.worldbank.org/country/senegal",
+    "major_airports": [
+      {
+        "name_zh": "布莱斯·迪亚涅国际机场（达喀尔）",
+        "name_en": "Blaise Diagne International Airport",
+        "iata": "DSS",
+        "icao": "GOBD",
+        "city": "迪亚斯 / 达喀尔",
+        "opened": "2017",
+        "owner": "AIBD SA",
+        "operator": "AIBD SA（2AS 提供地服）",
+        "type": "国际枢纽",
+        "bhs": "自动行李处理系统；扩建研究提出 14,000㎡ 地下行李分拣层，尚处方案/融资准备阶段",
+        "note": "初始设计 300 万人次/年；2025 年实际 293.9 万。2026 年 9 月 30 日 AIBD SA 与阿联酋 ADS 签协议，编制客运和货运航站楼扩建技术方案与融资计划；10 月接收美国资助的双视角 X 光设备。",
+        "source": "https://www.rts.sn/actualite/detail/economie/aeroport-international-blaise-diagne-un-protocole-signe-pour-preparer-lextension-des-aerogares"
+      },
+      {
+        "name_zh": "卡普斯基林机场",
+        "name_en": "Cap Skirring Airport",
+        "iata": "CSK",
+        "icao": "GOGS",
+        "city": "卡普斯基林",
+        "opened": "未披露",
+        "owner": "塞内加尔民航与机场管理局",
+        "operator": "AIBD SA / 国家机场管理",
+        "type": "旅游机场",
+        "bhs": "未披露",
+        "note": "卡萨芒斯旅游门户，规模较小；暂无公开 BHS 项目证据。",
+        "source": "https://www.anacim.sn/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "World Bank — Senegal data",
+        "url": "https://data.worldbank.org/country/senegal",
+        "publisher": "世界银行"
+      },
+      {
+        "title": "AIBD : un protocole signé pour préparer l'extension des aérogares",
+        "url": "https://www.rts.sn/actualite/detail/economie/aeroport-international-blaise-diagne-un-protocole-signe-pour-preparer-lextension-des-aerogares",
+        "publisher": "RTS1 Sénégal"
+      },
+      {
+        "title": "Nouveaux équipements de sûreté à l'AIBD",
+        "url": "https://anacim.sn/spip.php?article2058",
+        "publisher": "ANACIM"
+      },
+      {
+        "title": "Sénégal : 354 millions de dollars pour l'extension de l'AIBD",
+        "url": "https://newsaero.info/en/article/aeroports/senegal-allocates-354-million-for-blaise-diagne-intl-airport-expansion",
+        "publisher": "NewsAero"
+      },
+      {
+        "title": "AIBD extension project overview",
+        "url": "https://ilove-senegal.com/le-projet-dextension-de-laibd/",
+        "publisher": "I Love Sénégal"
+      }
+    ],
+    "confidence": "中高。2025 客流、扩建优先级和 X 光设备交付有 RTS/ANACIM 一手来源；BHS 地下分拣层规模来自行业媒体，官方协议文本只提客运/货运航站楼，故保留待核。"
+  },
+  {
+    "iso": "ci",
+    "name_zh": "科特迪瓦",
+    "name_en": "Côte d'Ivoire",
+    "subregion": "西非",
+    "capital": "亚穆苏克罗（政治首都）/ 阿比让（经济中心）",
+    "population": "约 3,271 万（2025，世界银行）",
+    "area_km2": "322,463",
+    "gdp_usd_bn": "约 998 亿美元（2025，世界银行现价）",
+    "gdp_per_capita_usd": "3,050 美元（2025，世界银行）",
+    "gdp_growth": "+6.5%（2025，世界银行）",
+    "currency": "西非法郎 XOF（与欧元挂钩）",
+    "languages": "法语（官方）；迪乌拉语、鲍勒语、贝特语等本地语言广泛使用",
+    "admin_note": "14 个自治区/区与 31 个大区；总统制，2025 年 10 月总统选举后现任总统开启第四个任期。",
+    "head_of_state": "总统阿拉萨内·瓦塔拉（Alassane Ouattara），2025 年 10 月当选第四任，12 月宣誓就职",
+    "head_of_government": "总理罗贝尔·伯格雷·芒贝（Robert Beugré Mambé），2023 年起任职",
+    "ruling_party": "乌弗埃提斯特争取民主与和平联盟（RHDP）",
+    "legislature": "国民议会（255 席）与参议院（99 席）两院制",
+    "next_election": "总统选举预计 2030 年举行",
+    "security_level": "局部风险",
+    "security_note": "南部经济区总体稳定，北部与马里、布基纳法索接壤地带有萨赫勒武装组织渗透和边境袭击风险；几内亚湾海盗活动需关注。",
+    "economy_note": "世界最大可可生产国，同时出口腰果、石油、黄金与橡胶，服务业与建筑业活跃；2025 年实际增速 6.5%（世界银行）。阿比让机场 2025–2029 年扩建与货运、维护基地建设是西非重点航空项目。",
+    "key_sectors": [
+      "可可与农业",
+      "腰果与农产品加工",
+      "油气",
+      "建筑与基础设施",
+      "电信与数字服务",
+      "港口与物流"
+    ],
+    "risk": "mid",
+    "macro": {
+      "gdp_usd": 99773555666.2,
+      "gdp_pc": 3050.1,
+      "growth": 6.5,
+      "pop": 32711547,
+      "year": 2025
+    },
+    "macro_source_url": "https://data.worldbank.org/country/cote-divoire",
+    "major_airports": [
+      {
+        "name_zh": "费利克斯·乌弗埃-博瓦尼国际机场（阿比让）",
+        "name_en": "Félix-Houphouët-Boigny International Airport",
+        "iata": "ABJ",
+        "icao": "DIAP",
+        "city": "阿比让",
+        "opened": "1950 年代（现航站区 2003 年后多次扩建）",
+        "owner": "科特迪瓦国家 / AERIA（特许经营）",
+        "operator": "AERIA",
+        "type": "西非枢纽",
+        "bhs": "2025 年 12 月已有两条大容量到达行李带投运；2025–2029 扩建计划未来新航站楼增加四条行李转盘",
+        "note": "2026 年 7 月 PND 2026–2030 项目清单列明扩建客运和货运航站楼，周期 2025–2029；政府文件同时提出机场现代化与客运流程数字化。",
+        "source": "https://gcpnd.gouv.ci/uploads/fiches/projets/fr/5.02-031_FR.pdf"
+      },
+      {
+        "name_zh": "曼机场",
+        "name_en": "Man Airport",
+        "iata": "MJC",
+        "icao": "DIMN",
+        "city": "曼",
+        "opened": "未披露",
+        "owner": "SODEXAM",
+        "operator": "SODEXAM",
+        "type": "西部区域机场",
+        "bhs": "不适用（区域机场未披露 BHS）",
+        "note": "2025 年 6 月安装最新一代安检扫描仪，用于加强旅客安检；显示 SODEXAM 对区域机场安检设备的更新需求。",
+        "source": "https://www.aip.ci/cote-divoire-aip-laeroport-de-man-equipe-dun-scanner-de-derniere-generation-pour-renforcer-la-surete/"
+      },
+      {
+        "name_zh": "布瓦凯机场",
+        "name_en": "Bouaké Airport",
+        "iata": "BYK",
+        "icao": "DIYO",
+        "city": "布瓦凯",
+        "opened": "未披露",
+        "owner": "SODEXAM",
+        "operator": "SODEXAM",
+        "type": "中部区域机场",
+        "bhs": "未披露",
+        "note": "中部经济与交通节点，暂无公开 BHS 项目。",
+        "source": "https://www.sodexam.com/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "World Bank — Côte d'Ivoire data",
+        "url": "https://data.worldbank.org/country/cote-divoire",
+        "publisher": "世界银行"
+      },
+      {
+        "title": "Extension et modernisation de l'aéroport international Félix Houphouët-Boigny — PND 2026–2030",
+        "url": "https://gcpnd.gouv.ci/uploads/fiches/projets/fr/5.02-031_FR.pdf",
+        "publisher": "Gouvernement de Côte d'Ivoire"
+      },
+      {
+        "title": "Abidjan : le ministère des Transports tape du poing sur la table pour la gestion des bagages",
+        "url": "http://www.ivoirematin.com/fr/news/8/aeroport-dabidjan-le-ministere-des-transports-tape-du-poing-sur-la-table-pour-la-gestion-des-bagages_n_116501.html",
+        "publisher": "Ivoire Matin"
+      },
+      {
+        "title": "Côte d'Ivoire : l'aéroport de Man équipé d'un scanner de dernière génération",
+        "url": "https://www.aip.ci/cote-divoire-aip-laeroport-de-man-equipe-dun-scanner-de-derniere-generation-pour-renforcer-la-surete/",
+        "publisher": "AIP"
+      },
+      {
+        "title": "Côte d'Ivoire studies Dubai aviation practices for Abidjan hub strategy",
+        "url": "https://africanpilot.africa/cote-divoire-studies-dubai-aviation-practices-for-abidjan-hub-strategy/",
+        "publisher": "African Pilot"
+      }
+    ],
+    "confidence": "中。阿比让扩建在 PND 清单中有政府来源，四条新增行李带来自行业媒体；BHS 具体招标渠道与时间尚未公开。"
+  },
+  {
+    "iso": "ma",
+    "name_zh": "摩洛哥",
+    "name_en": "Morocco",
+    "subregion": "北非",
+    "capital": "拉巴特（Rabat）",
+    "population": "约 3,843 万（2025，世界银行）",
+    "area_km2": "446,550（不含西撒哈拉争议地区）",
+    "gdp_usd_bn": "约 1,840 亿美元（2025，世界银行现价）",
+    "gdp_per_capita_usd": "4,713 美元（2025，世界银行）",
+    "gdp_growth": "+4.9%（2025，世界银行）",
+    "currency": "摩洛哥迪拉姆 MAD",
+    "languages": "阿拉伯语、阿马齐格语（官方）；法语在商务、教育与工程领域广泛使用",
+    "admin_note": "12 个大区；君主立宪制，国王掌握国防与宗教事务重大权限，政府首脑由议会最大党提名、国王任命。",
+    "head_of_state": "国王穆罕默德六世（Mohammed VI），1999 年即位",
+    "head_of_government": "首相阿齐兹·阿汉努什（Aziz Akhannouch），2021 年 10 月任命",
+    "ruling_party": "全国自由人士联盟（RNI）主导的执政联盟（RNI、PAM、PI）",
+    "legislature": "众议院（395 席）与参议院（120 席）两院制",
+    "next_election": "众议院选举按五年任期举行（2021 年后下届原定 2026 年，具体以官方公告为准）",
+    "security_level": "总体稳定",
+    "security_note": "社会治理与治安总体稳定，旅游城市安全良好；西撒哈拉争议、阿尔及利亚边境关闭及萨赫勒—马格里布恐怖主义残余风险需跟踪。",
+    "economy_note": "旅游、汽车与航空制造、磷酸盐、金融与可再生能源为支柱；2025 年实际增速 4.9%（世界银行）。摩洛哥将以 2030 年世界杯为契机扩机场：AfDB 2.70 亿欧元 PEMIA 覆盖马拉喀什、阿加迪尔、非斯、丹吉尔，卡萨布兰卡新航站楼和 BHS 招标同步推进。",
+    "key_sectors": [
+      "旅游",
+      "汽车与航空制造",
+      "磷酸盐与化工",
+      "金融与离岸服务",
+      "可再生能源",
+      "建筑与基础设施"
+    ],
+    "risk": "low",
+    "macro": {
+      "gdp_usd": 183972813706.5,
+      "gdp_pc": 4713.4,
+      "growth": 4.9,
+      "pop": 38430770,
+      "year": 2025
+    },
+    "macro_source_url": "https://data.worldbank.org/country/morocco",
+    "major_airports": [
+      {
+        "name_zh": "穆罕默德五世国际机场（卡萨布兰卡）",
+        "name_en": "Mohammed V International Airport",
+        "iata": "CMN",
+        "icao": "GMMN",
+        "city": "卡萨布兰卡",
+        "opened": "1950 年代（新 T1 2019 年启用）",
+        "owner": "Office National Des Aéroports（ONDA）",
+        "operator": "ONDA",
+        "type": "国际枢纽",
+        "bhs": "T1 自动分拣 7,200 件/小时（2019）；新航站区 BHS 供货/安装/调试/维保标 2026-08-19 发布，2026-09-15 截止",
+        "note": "新航站楼由 RSHP/ALA 设计，SGTM–TGCC 联合体 2026 年 1 月获主施工合同，首期目标 2029 年交付；BHS 标结果待核。",
+        "source": "https://www.onda.ma/en/Je-suis-Professionnel/Appels-d'offres/Appels-d'offres-Achats/"
+      },
+      {
+        "name_zh": "马拉喀什迈纳拉国际机场",
+        "name_en": "Marrakesh Menara Airport",
+        "iata": "RAK",
+        "icao": "GMMX",
+        "city": "马拉喀什",
+        "opened": "未披露",
+        "owner": "ONDA",
+        "operator": "ONDA",
+        "type": "旅游枢纽",
+        "bhs": "PEMIA 计划含自动化行李处理系统与新一代安检设备（2026-09 融资签署，采购待发）",
+        "note": "PEMIA 还包含航站楼扩建、站坪与跑道工程、马拉喀什新空管塔；预计直接拉动 BHS 与安检设备包。",
+        "source": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-president-secures-eu270-million-financing-agreement-expand-moroccos-airport-infrastructure-97171"
+      },
+      {
+        "name_zh": "阿加迪尔阿尔马西拉国际机场",
+        "name_en": "Agadir Al Massira Airport",
+        "iata": "AGA",
+        "icao": "GMAD",
+        "city": "阿加迪尔",
+        "opened": "未披露",
+        "owner": "ONDA",
+        "operator": "ONDA",
+        "type": "旅游枢纽",
+        "bhs": "PEMIA 覆盖机场之一，拟现代化行李处理与安检设备",
+        "note": "面向欧洲度假客流；具体包件与投运年份待 ONDA 公告。",
+        "source": "https://www.afdb.org/sites/default/files/documents/projects-and-operations/morocco_-_airport_infrastructure_extension_and_modernisation_program.pdf"
+      },
+      {
+        "name_zh": "乌季达安加德国际机场",
+        "name_en": "Oujda Angads Airport",
+        "iata": "OUD",
+        "icao": "GMFO",
+        "city": "乌季达",
+        "opened": "新航站楼约 2010 年",
+        "owner": "ONDA",
+        "operator": "ONDA",
+        "type": "区域国际机场",
+        "bhs": "Alstef 交钥匙 BHS + DCV Autover 分拣 + PEDS/EDS，设计 1,440 件/小时；2009 年计划、2014 年已在运行",
+        "note": "Alstef 称为当时非洲最先进的自动分拣 BHS 之一；作为历史项目与本地参考案例。",
+        "source": "https://alstefgroup.naphix.com/project/oujda-angads-morocco/"
+      },
+      {
+        "name_zh": "非斯—萨伊斯国际机场",
+        "name_en": "Fes–Saïss Airport",
+        "iata": "FEZ",
+        "icao": "GMFF",
+        "city": "非斯",
+        "opened": "未披露",
+        "owner": "ONDA",
+        "operator": "ONDA",
+        "type": "区域国际机场",
+        "bhs": "PEMIA 覆盖机场之一，BHS 与安检现代化待具体采购",
+        "note": "北部文化与旅游门户。",
+        "source": "https://www.finances.gov.ma/fr/Pages/detail-actualite.aspx?fiche=7814"
+      }
+    ],
+    "sources": [
+      {
+        "title": "World Bank — Morocco data",
+        "url": "https://data.worldbank.org/country/morocco",
+        "publisher": "世界银行"
+      },
+      {
+        "title": "ONDA — Appels d'offres achats (including N° 153/26/CO/ONDA)",
+        "url": "https://www.onda.ma/fr/Je-suis-Professionnel/Appels-d'offres/Appels-d'offres-Achats",
+        "publisher": "ONDA"
+      },
+      {
+        "title": "AfDB — €270m financing for Morocco airport infrastructure programme",
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-president-secures-eu270-million-financing-agreement-expand-moroccos-airport-infrastructure-97171",
+        "publisher": "African Development Bank"
+      },
+      {
+        "title": "RSHP and ALA Concept to design new terminal at Mohammed V Airport",
+        "url": "https://rshp.com/news/design-for-new-terminal-at-mohammed-v-airport-in-casablanca-revealed/",
+        "publisher": "RSHP"
+      },
+      {
+        "title": "ONDA — Nouveau Terminal 1 de l'aéroport Mohammed V press kit",
+        "url": "https://www.onda.ma/content/download/10578/97436/version/1/fichier/Dossier+de+presse+Visite+T1+VF.pdf",
+        "publisher": "ONDA"
+      },
+      {
+        "title": "Alstef — Oujda Angads Airport project",
+        "url": "https://alstefgroup.naphix.com/project/oujda-angads-morocco/",
+        "publisher": "Alstef Group"
+      }
+    ],
+    "confidence": "中高。PEMIA 覆盖机场、卡萨布兰卡主施工合同与 BHS 招标有 AfDB/ONDA/RSHP 来源；BHS 标尚无法查到中标结果，标为待核。"
+  },
+  {
+    "iso": "eg",
+    "name_zh": "埃及",
+    "name_en": "Egypt",
+    "subregion": "北非",
+    "capital": "开罗（Cairo）",
+    "population": "约 1.184 亿（2025，世界银行）",
+    "area_km2": "1,001,450",
+    "gdp_usd_bn": "约 3,653 亿美元（2025，世界银行现价）",
+    "gdp_per_capita_usd": "3,086 美元（2025，世界银行）",
+    "gdp_growth": "+4.4%（2025，世界银行）",
+    "currency": "埃及镑 EGP",
+    "languages": "阿拉伯语（官方）；英语在商务、旅游与航空业广泛使用",
+    "admin_note": "27 个省（muhafazah）；国土约 96% 为沙漠，人口与经济高度集中于尼罗河谷和三角洲。",
+    "head_of_state": "总统阿卜杜勒法塔赫·塞西（Abdel Fattah El-Sisi），2014 年首次当选，2024 年宣誓就任第三任期",
+    "head_of_government": "总理穆斯塔法·马德布利（Mostafa Madbouly），2018 年起任职",
+    "ruling_party": "祖国未来党（Mostaqbal Watan）为议会第一大党并支持总统",
+    "legislature": "众议院（不少于 450 席）与参议院（300 席）两院制",
+    "next_election": "两院 2025 年完成换届，下次预计 2030 年；总统任期至 2030 年",
+    "security_level": "局部风险",
+    "security_note": "城市与旅游区总体可控，但西奈半岛、西部沙漠和利比亚/苏丹边境风险突出；2026 年红海及区域紧张对航运和航空有阶段性影响，出行须参照使领馆提醒。",
+    "economy_note": "开放型市场经济，石油天然气、旅游、侨汇与苏伊士运河为四大外汇来源；2025 年实际增速 4.4%（世界银行）。开罗机场 T2 完成 BHS 内 CT 安检升级，计划新 T4；红海度假机场推进自助托运升级；埃及也是中东平台已覆盖的跨区域市场。",
+    "key_sectors": [
+      "石油与天然气",
+      "旅游",
+      "侨汇",
+      "苏伊士运河",
+      "纺织与食品加工",
+      "信息通信与外包",
+      "建筑与基础设施"
+    ],
+    "risk": "mid",
+    "macro": {
+      "gdp_usd": 365254631390.5,
+      "gdp_pc": 3085.8,
+      "growth": 4.4,
+      "pop": 118365995,
+      "year": 2025
+    },
+    "macro_source_url": "https://data.worldbank.org/country/egypt-arab-rep",
+    "major_airports": [
+      {
+        "name_zh": "开罗国际机场",
+        "name_en": "Cairo International Airport",
+        "iata": "CAI",
+        "icao": "HECA",
+        "city": "开罗",
+        "opened": "1960",
+        "owner": "Cairo Airport Company（埃及民航部）",
+        "operator": "Cairo Airport Company",
+        "type": "国际枢纽",
+        "bhs": "T2 BHS 的 CT 安检设备更换与升级 2025-01 至 2026-09 完成，2026-11 全部投用；曾用 EDS/Smiths Heimann 等",
+        "note": "2026 年宣布研究/推进新 T4，以提升容量；T2 CT 改造被开罗机场公司作为样板工程表彰。",
+        "source": "https://egyptian-gazette.com/skyward/cairo-airport-honours-20-employees-for-baggage-screening-system-upgrade/"
+      },
+      {
+        "name_zh": "赫尔格达国际机场",
+        "name_en": "Hurghada International Airport",
+        "iata": "HRG",
+        "icao": "HEGN",
+        "city": "赫尔格达",
+        "opened": "未披露",
+        "owner": "Egyptian Airports Company",
+        "operator": "Egyptian Airports Company",
+        "type": "红海度假门户",
+        "bhs": "SRK Systems 2025 年 8 月获订单，将 2017 年交付的常规值机改造为自助行李托运（Self-Bag-Drop）",
+        "note": "与沙姆沙伊赫机场同类改造，显示埃及度假机场向自助托运升级。",
+        "source": "https://www.srk-baggage-handling.de/en/news-2/73-augusr-2025-self-bag-drop-uprade-in-egypt"
+      },
+      {
+        "name_zh": "沙姆沙伊赫国际机场",
+        "name_en": "Sharm El Sheikh International Airport",
+        "iata": "SSH",
+        "icao": "HESH",
+        "city": "沙姆沙伊赫",
+        "opened": "未披露",
+        "owner": "Egyptian Airports Company",
+        "operator": "Egyptian Airports Company",
+        "type": "红海度假门户",
+        "bhs": "SRK 2025 年 8 月自助行李托运改造（与赫尔格达同批）",
+        "note": "西奈半岛南端旅游机场，安全与安检投入持续。",
+        "source": "https://www.srk-baggage-handling.de/en/news-2/73-augusr-2025-self-bag-drop-uprade-in-egypt"
+      },
+      {
+        "name_zh": "博格埃尔阿拉伯国际机场（亚历山大）",
+        "name_en": "Borg El Arab International Airport",
+        "iata": "HBE",
+        "icao": "HEBA",
+        "city": "亚历山大",
+        "opened": "2010（T2 2024 年试运营）",
+        "owner": "Egyptian Airports Company",
+        "operator": "Egyptian Airports Company",
+        "type": "区域国际机场",
+        "bhs": "T1 BHS 供应商 Metco；T2 BHS 供应商 SRK Systems GmbH，新航站楼 2024 试运营",
+        "note": "亚历山大新航站楼项目是中东北非 BHS 供应商竞争的重要案例。",
+        "source": "https://www.elaosboa.com/1902891/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "World Bank — Egypt data",
+        "url": "https://data.worldbank.org/country/egypt-arab-rep",
+        "publisher": "世界银行"
+      },
+      {
+        "title": "Cairo airport completes CT baggage-screening upgrade at Terminal 2",
+        "url": "https://english.ahram.org.eg/NewsContent/1/1235/581470/Egypt/Urban--Transport/-Cairo-airport-completes-CT-baggagescreening-upgra.aspx",
+        "publisher": "Ahram Online"
+      },
+      {
+        "title": "SRK — August 2025: self-bag-drop upgrade in Egypt",
+        "url": "https://www.srk-baggage-handling.de/en/news-2/73-augusr-2025-self-bag-drop-uprade-in-egypt",
+        "publisher": "SRK Systems"
+      },
+      {
+        "title": "New Terminal 4 at Cairo International Airport",
+        "url": "https://www.travelandtourworld.cn/news/article/new-terminal-4-at-cairo-international-airport-to-elevate-passenger-experience-and-regional-hub-status-in-egypt/",
+        "publisher": "Travel And Tour World"
+      },
+      {
+        "title": "Egypt — country profile (Middle East radar, 2026-12-25)",
+        "url": "https://www.gov.uk/foreign-travel-advice/egypt",
+        "publisher": "UK FCDO"
+      }
+    ],
+    "confidence": "中高。开罗 T2 CT 改造、红海自助托运订单有行业/官方媒体来源；埃及同时纳入中东平台，本页仅保留非洲视角，不重复整国档案。"
+  }
+]

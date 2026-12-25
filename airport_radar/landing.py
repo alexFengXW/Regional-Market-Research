@@ -9,6 +9,7 @@ from __future__ import annotations
 import base64
 import collections
 import html
+import json
 from pathlib import Path
 
 import storage
@@ -18,6 +19,27 @@ REPO = ROOT.parent
 OUT = REPO / 'index.html'
 
 COUNTRY_ORDER = ('sa', 'ae', 'qa', 'kw', 'bh', 'om', 'iq', 'jo', 'lb', 'sy', 'ye', 'tr')
+def africa_banner_html():
+    """A visual bridge from the ME landing to the standalone Africa edition."""
+    cur = {}
+    open_n = countries = curated_n = resources_n = 0
+    try:
+        cur = json.loads((REPO / 'africa' / 'snapshot.json').read_text(encoding='utf-8'))
+        countries = len(cur.get('countries') or [])
+        curated_n = len(cur.get('curated') or [])
+        resources_n = sum(1 for r in cur.get('resources') or [] if r.get('is_active'))
+        open_n = sum(1 for x in cur.get('curated') or [] if x.get('kind') == 'tender_notice' and x.get('status') == 'open')
+    except Exception:
+        pass
+    return f'''<div class="africa-banner">
+<img class="africa-badge" src="africa/assets/region-africa.svg" alt="非洲 12 国区域标识">
+<div class="africa-copy"><div class="eyebrow">AFRICA EDITION · 2026-12-25</div>
+<h2>新增非洲 12 国平台 <span>雨林绿 × 赤金</span></h2>
+<p>独立的五页结构、12 张国别页与 40 座重点机场。埃塞俄比亚比绍夫图、肯尼亚 JKIA、摩洛哥卡萨布兰卡等 BHS 线索，以及 ACSA 九机场 3D CT 换装、加纳/塞内加尔旅检升级等旅检信号，均按与中东平台相同的证据链整理。</p>
+<div class="africa-chips"><span>首发 {countries} 国</span><span>{resources_n} 个来源与入口</span><span>{curated_n} 条证据</span><span>{open_n} 条开放 BHS/旅检标</span></div></div>
+<a class="africa-open" href="africa/index.html">进入非洲平台 <span aria-hidden="true">→</span></a></div>'''
+
+
 KIND_NAMES = {
     'lead_opportunity': '项目线索',
     'tender_notice': '招标公告',
@@ -103,6 +125,7 @@ def build(state=None):
         '__COUNTRY_COUNT__': str(len(iso_order)),
         '__COUNTRY_CARDS__': ''.join(country_cards),
         '__INVENTORY__': ''.join(inventory),
+        '__AFRICA_BANNER__': africa_banner_html(),
         '__BUILT_AT__': _e(built_at),
         '__SERVER_DATE__': server_date,
     }
@@ -132,6 +155,8 @@ TEMPLATE = r'''<!doctype html>
 .nav a{color:#31545d;text-decoration:none;font-size:13px;padding:7px 10px;border-radius:7px}
 .nav a:hover{background:var(--card);color:var(--navy)}
 .nav .download{background:var(--navy);color:#fff;border-radius:8px;padding:8px 13px}
+.nav .africa-cta{background:#0b3b2e;color:#ffe3a5}
+.nav .africa-cta:hover{background:#16583f;color:#fff}
 .hero{position:relative;overflow:hidden;background:var(--navy);color:#fff}
 .hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:46px 46px;mask-image:linear-gradient(90deg,#000,transparent 78%)}
 .hero:after{content:"";position:absolute;right:-150px;top:-210px;width:620px;height:620px;border:1px solid #dce01f35;border-radius:50%;box-shadow:0 0 0 70px #dce01f08,0 0 0 140px #dce01f05;pointer-events:none}
@@ -140,6 +165,7 @@ TEMPLATE = r'''<!doctype html>
 .hero h1{font-size:clamp(38px,5vw,70px);line-height:1.04;letter-spacing:-.02em;margin:12px 0 14px;max-width:880px}
 .hero .lead{font-size:16px;line-height:1.85;color:#d3e5e5;max-width:760px;margin:0}
 .hero .lead b{color:#fff;font-weight:750}
+.btn.africa{background:#0b3b2e;color:#ffe3a5;border-color:#eab851}
 .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}
 .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;border-radius:9px;padding:11px 17px;font-weight:800;font-size:13px;border:1px solid #ffffff2b}
 .btn.primary{background:var(--yellow);color:#152d32;border-color:var(--yellow)}
@@ -179,6 +205,19 @@ main{padding:40px 0 60px}
 .country-head b{font-size:16px}.country-head span{font-size:10px;color:#80918c;letter-spacing:.08em}
 .country-en{font-size:10.5px;color:#7b8d88;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
 .country-stats{display:flex;flex-wrap:wrap;gap:5px 9px;margin-top:11px;padding-top:9px;border-top:1px solid #e8e0cc;font-size:10.5px;color:#5e777a}
+
+.africa-banner{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:22px;background:linear-gradient(108deg,#06261d,#0b3b2e 48%,#125c46);border:1px solid #d0ac5c;border-radius:20px;padding:20px 24px;color:#fff;box-shadow:0 18px 44px #0b3b2e24;overflow:hidden}
+.africa-badge{width:142px;height:142px;display:block;filter:drop-shadow(0 14px 28px #0005)}
+.africa-copy .eyebrow{color:#eab851;font-size:10.5px;font-weight:850;letter-spacing:.18em;margin-bottom:5px}
+.africa-banner h2{font-size:26px;line-height:1.2;margin:0 0 7px;letter-spacing:-.01em}
+.africa-banner h2 span{display:inline-block;font-size:12px;font-weight:750;border:1px solid #eab85180;color:#ffe3a5;border-radius:99px;padding:3px 10px;margin-left:8px;vertical-align:3px;letter-spacing:.05em}
+.africa-banner p{margin:0;color:#cfe5d9;font-size:12.5px;line-height:1.8;max-width:760px}
+.africa-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.africa-chips span{display:inline-flex;border:1px solid #ffffff25;background:#ffffff10;border-radius:99px;padding:3px 9px;font-size:11px;color:#d9ede1}
+.africa-open{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;background:#eab851;color:#15382b;text-decoration:none;font-size:13px;font-weight:850;border-radius:10px;padding:11px 15px}
+.africa-open:hover{background:#f5d074;transform:translateY(-1px)}
+@media(max-width:1100px){.africa-banner{grid-template-columns:auto 1fr}.africa-open{grid-column:1/-1;justify-self:start}}
+@media(max-width:760px){.africa-banner{grid-template-columns:1fr;padding:17px}.africa-badge{width:112px;height:112px}.africa-banner h2{font-size:22px}.africa-open{grid-column:auto}}
 .how{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .how .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
 .how .num{font-size:11px;font-weight:850;letter-spacing:.14em;color:var(--clay)}
@@ -205,14 +244,14 @@ main{padding:40px 0 60px}
 <body>
 <header class="top"><div class="shell">
 <a class="brand" href="index.html"><img src="__LOGO__" alt="CIMC Pteris"><span>中东 12 国<br>BHS / 旅客安检</span></a>
-<nav class="nav"><a href="#start">功能入口</a><a href="#ledger">台账</a><a href="#countries">12 国</a><a href="#how">运行方式</a><a class="download" href="README.md">说明文档</a></nav>
+<nav class="nav"><a href="#start">功能入口</a><a href="#ledger">台账</a><a href="#countries">12 国</a><a href="#how">运行方式</a><a class="download africa-cta" href="africa/index.html">非洲平台 ↗</a><a class="download" href="README.md">说明文档</a></nav>
 </div></header>
 
 <section class="hero"><div class="shell">
 <div class="kicker">下载即用 · 本地总览</div>
 <h1>德利 BHS 资源雷达</h1>
-<p class="lead">中东 12 国机场<b>行李处理系统（BHS）</b>与<b>旅客安检</b>的项目台账。下载仓库后，直接双击根目录的 <b>index.html</b> 就能浏览全部页面，不需要安装 Python，也不需要启动服务器。</p>
-<div class="cta"><a class="btn primary" href="#start">选择入口 →</a><a class="btn ghost" href="#use">下载后怎么用</a></div>
+<p class="lead">中东 12 国机场<b>行李处理系统（BHS）</b>与<b>旅客安检</b>的项目台账。下载仓库后，直接双击根目录的 <b>index.html</b> 就能浏览全部页面，不需要安装 Python，也不需要启动服务器。2026-12-25 新增独立的 <b>非洲 12 国平台</b>，采用雨林绿 × 赤金主题。</p>
+<div class="cta"><a class="btn primary" href="#start">选择入口 →</a><a class="btn africa" href="africa/index.html">进入非洲平台 →</a><a class="btn ghost" href="#use">下载后怎么用</a></div>
 <div class="hero-stats">
 <div class="hero-stat"><b>__ACTIVE_SOURCES__</b><small>启用监测来源 / 共 __TOTAL_SOURCES__</small></div>
 <div class="hero-stat"><b>__CURATED__</b><small>证据条目</small></div>
@@ -232,6 +271,10 @@ main{padding:40px 0 60px}
 <a class="entry" href="airport_radar/history.html"><span class="n">04</span><h3>过往项目</h3><p>12 国装机矩阵、供应商、部件与合同信息。</p><span class="go">看装机 →</span></a>
 <a class="entry" href="airport_radar/economy.html"><span class="n">05</span><h3>国别窗口</h3><p>经济、局势、机场统计与该国相关线索。</p><span class="go">看国家 →</span></a>
 </div>
+</section>
+
+<section class="section" id="africa">
+__AFRICA_BANNER__
 </section>
 
 <section class="section" id="ledger">

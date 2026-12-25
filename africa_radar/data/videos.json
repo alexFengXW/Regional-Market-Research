@@ -1,0 +1,153 @@
+[
+  {
+    "kind": "video",
+    "item_key": "dxb-smiths-interview",
+    "country": "跨区域",
+    "track": "passenger",
+    "subtype": "项目访谈",
+    "title": "DXB 旅检升级：Smiths Detection 中东负责人访谈",
+    "status": "project_interview",
+    "source_url": "https://www.youtube.com/watch?v=vl0Nk2OtigQ",
+    "published_at": "2025-05-07",
+    "details": {
+      "airport": "Dubai International Airport",
+      "evidence_urls": [
+        "https://www.smithsdetection.com/press-releases/smiths-detection-awarded-contract-by-daep-to-provide-cutting-edge-checkpoint-screening-technology-for-dubai-international-airport-dxb/"
+      ],
+      "note": "全球旅检方案参考（非非洲装机）：视频由媒体采访供应商中东负责人；DXB CT 合同可由 Smiths 官方新闻稿核实，但采访画面不是设备安装/验收影像。",
+      "project_title": "DXB CT 旅检升级：供应商访谈对应已授标项目",
+      "project_url": "https://www.smithsdetection.com/press-releases/smiths-detection-awarded-contract-by-daep-to-provide-cutting-edge-checkpoint-screening-technology-for-dubai-international-airport-dxb/",
+      "publisher": "Dubai Eye 103.8",
+      "relevance_type": "方案参考（非非洲装机）",
+      "supplier": "Smiths Detection",
+      "thumbnail_url": "thumbs/video-vl0Nk2OtigQ.jpg",
+      "video_url": "https://www.youtube.com/watch?v=vl0Nk2OtigQ",
+      "scope_grade": "explicit"
+    }
+  },
+  {
+    "kind": "video",
+    "item_key": "video:youtube:7GV3pIil1o4",
+    "country": "跨区域",
+    "track": "passenger",
+    "subtype": "旅检视频",
+    "title": "Rapiscan® Systems Advanced Checkpoint Security at Avalon Airport",
+    "status": "project_showcase",
+    "source_url": "https://www.youtube.com/watch?v=7GV3pIil1o4",
+    "published_at": "2019-06-04",
+    "details": {
+      "components": [],
+      "evidence_urls": [
+        "https://www.youtube.com/watch?v=7GV3pIil1o4"
+      ],
+      "note": "全球旅检方案参考（非非洲装机）：Rapiscan 在阿瓦隆机场安装 920CT 与 TRS 安检设备。",
+      "project_url": "",
+      "publisher": "Rapiscan Systems",
+      "relevance_type": "方案参考（非非洲装机）",
+      "scope_grade": "explicit",
+      "thumbnail_url": "thumbs/video-7GV3pIil1o4.jpg",
+      "video_url": "https://www.youtube.com/watch?v=7GV3pIil1o4",
+      "weak_signal": false
+    }
+  },
+  {
+    "kind": "video",
+    "item_key": "video:youtube:l1m1OGtKesA",
+    "country": "跨区域",
+    "track": "passenger",
+    "subtype": "旅检视频",
+    "title": "Enhancing Bristol Airports checkpoint security with CT technology",
+    "status": "project_showcase",
+    "source_url": "https://www.youtube.com/watch?v=l1m1OGtKesA",
+    "published_at": "2020-03-11",
+    "details": {
+      "components": [],
+      "evidence_urls": [
+        "https://www.youtube.com/watch?v=l1m1OGtKesA"
+      ],
+      "note": "全球旅检方案参考（非非洲装机）：Smiths Detection 与布里斯托机场合作试点 HI-SCAN 6040 CTiX 安检通道。",
+      "project_url": "",
+      "publisher": "Smiths Detection",
+      "relevance_type": "方案参考（非非洲装机）",
+      "scope_grade": "explicit",
+      "thumbnail_url": "thumbs/video-l1m1OGtKesA.jpg",
+      "video_url": "https://www.youtube.com/watch?v=l1m1OGtKesA",
+      "weak_signal": false
+    }
+  },
+  {
+    "kind": "video",
+    "item_key": "video:youtube:qhbCinuG--k",
+    "country": "跨区域",
+    "track": "passenger",
+    "subtype": "旅检视频",
+    "title": "New centralized security screening at YYC Calgary International Airport",
+    "status": "project_showcase",
+    "source_url": "https://www.youtube.com/watch?v=qhbCinuG--k",
+    "published_at": "2025-12-13",
+    "details": {
+      "components": [],
+      "evidence_urls": [
+        "https://www.youtube.com/watch?v=qhbCinuG--k"
+      ],
+      "note": "全球旅检方案参考（非非洲装机）：YouTube 搜索「new passenger security screening area airport opens 2026」命中；页面显示发布时间 1y ago",
+      "project_url": "",
+      "publisher": "CityNews",
+      "relevance_type": "方案参考（非非洲装机）",
+      "scope_grade": "explicit",
+      "thumbnail_url": "thumbs/video-qhbCinuG--k.jpg",
+      "video_url": "https://www.youtube.com/watch?v=qhbCinuG--k",
+      "weak_signal": false
+    }
+  },
+  {
+    "kind": "video",
+    "item_key": "video:youtube:EXBOVk9-U8E",
+    "country": "跨区域",
+    "track": "passenger",
+    "subtype": "旅检视频",
+    "title": "Checking In at SEA l Checkpoint Update – Renumbering",
+    "status": "project_showcase",
+    "source_url": "https://www.youtube.com/watch?v=EXBOVk9-U8E",
+    "published_at": "2025-12-17",
+    "details": {
+      "components": [],
+      "evidence_urls": [
+        "https://www.youtube.com/watch?v=EXBOVk9-U8E"
+      ],
+      "note": "全球旅检方案参考（非非洲装机）：YouTube 搜索「airport security upgrade checkpoint」命中；页面显示发布时间 1y ago",
+      "project_url": "",
+      "publisher": "Port of Seattle",
+      "relevance_type": "方案参考（非非洲装机）",
+      "scope_grade": "explicit",
+      "thumbnail_url": "thumbs/video-EXBOVk9-U8E.jpg",
+      "video_url": "https://www.youtube.com/watch?v=EXBOVk9-U8E",
+      "weak_signal": false
+    }
+  },
+  {
+    "kind": "video",
+    "item_key": "video:youtube:_Hbwx8lxxWA",
+    "country": "跨区域",
+    "track": "passenger",
+    "subtype": "旅检视频",
+    "title": "Terminal 2 at Munich Airport is complete: CT scanner for hand luggage | Abendschau | BR24",
+    "status": "project_showcase",
+    "source_url": "https://www.youtube.com/watch?v=_Hbwx8lxxWA",
+    "published_at": "2025-12-17",
+    "details": {
+      "components": [],
+      "evidence_urls": [
+        "https://www.youtube.com/watch?v=_Hbwx8lxxWA"
+      ],
+      "note": "全球旅检方案参考（非非洲装机）：YouTube 搜索「Flughafen Sicherheitskontrolle neuer」命中；页面显示发布时间 1y ago",
+      "project_url": "",
+      "publisher": "BR24",
+      "relevance_type": "方案参考（非非洲装机）",
+      "scope_grade": "explicit",
+      "thumbnail_url": "thumbs/video-_Hbwx8lxxWA.jpg",
+      "video_url": "https://www.youtube.com/watch?v=_Hbwx8lxxWA",
+      "weak_signal": false
+    }
+  }
+]

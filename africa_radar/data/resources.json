@@ -1,0 +1,644 @@
+{
+  "portals": [
+    {
+      "country": "南非",
+      "title": "南非 eTenders 国家招标门户",
+      "url": "https://www.etenders.gov.za/",
+      "source_type": "政府门户",
+      "priority": "A",
+      "purpose": "全国政府采购公告与招标文件",
+      "summary": "国家财政部 eTenders：可按编号、部门与类别检索公告。2026-12-25 自动探测 HTTP 200（约 745 KB）；CTIA8277/2026/RFP 等 BHS、安检标已在该门户核到。",
+      "probe": {
+        "status": "list",
+        "note": "可读取公告列表与详情页；本轮已核 CTIA8277/2026/RFP（开放）及 COR10925/2026/EOI（已截止）。"
+      }
+    },
+    {
+      "country": "南非",
+      "title": "ACSA 官网 · 新闻与采购公告",
+      "url": "https://www.airports.co.za/",
+      "source_type": "机构/业主",
+      "priority": "B",
+      "purpose": "机场运营商资本计划与重大项目动态",
+      "summary": "ACSA 运营南非九大机场；官网 HTTP 200。采购公告主要通过 eTenders 发布，官网的 /tenders 与 /business/procurement 路径本轮 404；新闻页对 R21.7bn 基建计划、安检升级有更新。",
+      "probe": {
+        "status": "partial",
+        "note": "官网首页可读；未找到独立招标列表。采购机会以 eTenders 与 ACSA 新闻交叉核对。"
+      }
+    },
+    {
+      "country": "肯尼亚",
+      "title": "KAA 采购公告 · Kenya Airports Authority Procurement",
+      "url": "https://www.kaa.go.ke/procurement/",
+      "source_type": "机构/业主",
+      "priority": "A",
+      "purpose": "KAA 招标公告、供应商门户与开标信息",
+      "summary": "KAA 官网采购栏目发布招标广告和结果；2026-04 公告含 Kisumu 到达行李转盘（KAA/OT/KIA/0076/2025-2026）。自动访问 2026-12-25 返回 Cloudflare 403，建议浏览器手动访问。",
+      "probe": {
+        "status": "blocked",
+        "note": "自动请求返回 HTTP 403 / Cloudflare；KAA 供应商门户同样 403。公开 PDF 公告可从镜像域名读取。"
+      }
+    },
+    {
+      "country": "肯尼亚",
+      "title": "Kenya PPIP · tenders.go.ke",
+      "url": "https://tenders.go.ke/",
+      "source_type": "政府门户",
+      "priority": "A",
+      "purpose": "公共采购信息门户",
+      "summary": "肯尼亚公共采购信息门户（PPIP）集中发布政府采购计划、招标与授标信息。2026-12-25 自动访问 HTTP 200，但返回约 1.3 KB 的前端壳，需浏览器启用 JavaScript 查看。",
+      "probe": {
+        "status": "partial",
+        "note": "HTTP 200 但为前端壳，自动读取不到公告明细；保留入口供人工浏览器核查。"
+      }
+    },
+    {
+      "country": "埃塞俄比亚",
+      "title": "Ethiopia eGP · 电子政府采购门户",
+      "url": "https://egp.gov.et/",
+      "source_type": "政府门户",
+      "priority": "A",
+      "purpose": "埃塞俄比亚政府采购公告与计划",
+      "summary": "埃塞俄比亚电子政府采购入口（eGP）HTTP 200（约 4.5 KB），为前端应用；本轮自动读取不到长期公告索引，Bishoftu 等 EAG 项目更依赖业主与主承包渠道。",
+      "probe": {
+        "status": "partial",
+        "note": "HTTP 200，应用型页面；需浏览器人工检索。"
+      }
+    },
+    {
+      "country": "尼日利亚",
+      "title": "BPP Nigeria Open Contracting Portal (NOCOPO)",
+      "url": "https://bpp.gov.ng/nigeria-open-contracting-portal/",
+      "source_type": "政府门户",
+      "priority": "A",
+      "purpose": "联邦采购、授标与合同公开入口",
+      "summary": "尼日利亚公共采购局（BPP）介绍 NOCOPO 开放合同门户，可查招标机会、授标与合同。BPP 介绍页 HTTP 200；NOCOPO 直连地址本轮 SSL 错误，需浏览器或网络调整。",
+      "probe": {
+        "status": "partial",
+        "note": "BPP 介绍页 HTTP 200，NOCOPO 入口 nocopo.bpp.gov.ng 自动探测 SSL 失败。尚未完成公告级检索。"
+      }
+    },
+    {
+      "country": "加纳",
+      "title": "GHANEPS · Ghana Electronic Procurement System",
+      "url": "https://www.ghaneps.gov.gh/",
+      "source_type": "政府门户",
+      "priority": "A",
+      "purpose": "电子采购公告与招标文件",
+      "summary": "加纳电子采购系统 GHANEPS（跳转 /epps/home.do）HTTP 200、约 23 KB；可读取公开采购公告列表。加纳机场公司（GACL）公告可通过采购人过滤。",
+      "probe": {
+        "status": "list",
+        "note": "HTTP 200，公开公告列表可读；尚未在本轮筛出 BHS/旅检专项标。"
+      }
+    },
+    {
+      "country": "卢旺达",
+      "title": "Umucyo · 卢旺达电子采购系统",
+      "url": "https://www.umucyo.gov.rw/",
+      "source_type": "政府门户",
+      "priority": "A",
+      "purpose": "全国公共采购公告与供应商注册",
+      "summary": "Umucyo 是 RPPA 电子采购主入口；2026-12-25 自动访问返回 HTTP 500。OCDS 公开镜像 ocds.umucyo.gov.rw 可访问，建议结合浏览器查询。",
+      "probe": {
+        "status": "blocked",
+        "note": "主入口 HTTP 500；ocds.umucyo.gov.rw 返回 HTTP 200（公开合同数据镜像）。"
+      }
+    },
+    {
+      "country": "卢旺达",
+      "title": "Umucyo Open Contracting · OCDS 公开数据",
+      "url": "https://ocds.umucyo.gov.rw/",
+      "source_type": "政府门户",
+      "priority": "B",
+      "purpose": "公开采购公告、授标与合同数据",
+      "summary": "卢旺达 Umucyo 的 OCDS 开放合同门户，HTTP 200；可看到供应商注册数、授标与已发布招标统计，适合做机场项目交叉核验。",
+      "probe": {
+        "status": "list",
+        "note": "HTTP 200，公开合同信息门户可读；需按关键词/采购人进一步筛选。"
+      }
+    },
+    {
+      "country": "坦桑尼亚",
+      "title": "NeST · National e-Procurement System of Tanzania",
+      "url": "https://nest.go.tz/",
+      "source_type": "政府门户",
+      "priority": "A",
+      "purpose": "国家电子采购公告与投标",
+      "summary": "PPRA 运营的 NeST 电子采购系统；2026-12-25 自动访问 HTTP 200（约 85 KB）。TAA 与坦桑税务局（TRA）的扫描设备采购应在该系统按采购人检索。",
+      "probe": {
+        "status": "list",
+        "note": "HTTP 200；公开入口可读，具体招标需用系统内检索/登录查看。"
+      }
+    },
+    {
+      "country": "乌干达",
+      "title": "GPP · Government Procurement Portal Uganda",
+      "url": "https://gpp.ppda.go.ug/",
+      "source_type": "政府门户",
+      "priority": "A",
+      "purpose": "乌干达政府采购计划与招标公告",
+      "summary": "乌干达 PPDA 运营的 GPP 门户；HTTP 200（约 40 KB）。可检索 UCAA 等采购人的采购计划、招标与授标；例如扫描仪等采购在 GPP 有记录。",
+      "probe": {
+        "status": "list",
+        "note": "HTTP 200，入口可读；应结合 PPDA 主站和 UCAA 招标页复核。"
+      }
+    },
+    {
+      "country": "塞内加尔",
+      "title": "Sénégal Marchés Publics · DGMP",
+      "url": "https://www.marches-publics.gouv.sn/",
+      "source_type": "政府门户",
+      "priority": "B",
+      "purpose": "塞内加尔公共采购门户",
+      "summary": "塞内加尔公共采购总局（DCMP/DGMP）门户；2026-12-25 自动探测 HTTPS 证书错误，HTTP 502。AIBD 扩建处于前期阶段，可先跟踪 RTS/ANACIM 与 AIBD 公告。",
+      "probe": {
+        "status": "blocked",
+        "note": "HTTPS 证书错误、HTTP 502；本轮无法自动读取，需人工浏览器核验。"
+      }
+    },
+    {
+      "country": "科特迪瓦",
+      "title": "Marchés Publics Côte d'Ivoire",
+      "url": "http://marchespublics.ci/accueil/index_intro",
+      "source_type": "政府门户",
+      "priority": "A",
+      "purpose": "科特迪瓦公共采购公告与结果",
+      "summary": "科特迪瓦公共采购门户，2026-12-25 访问 https://www.dgmp.ci/ 重定向到 marchespublics.ci，HTTP 200（约 12 KB）；应按机场/交通部和 AERIA 等采购人过滤。",
+      "probe": {
+        "status": "list",
+        "note": "HTTP 200，公开入口可读；本轮未逐条筛标。"
+      }
+    },
+    {
+      "country": "摩洛哥",
+      "title": "ONDA · Appels d'offres achats",
+      "url": "https://www.onda.ma/fr/Je-suis-Professionnel/Appels-d'offres/Appels-d'offres-Achats",
+      "source_type": "机构/业主",
+      "priority": "A",
+      "purpose": "摩洛哥机场管理局采购招标公告",
+      "summary": "ONDA 采购招标列表发布机场 BHS、航站楼与设备类国际标；2026-08-19 第 153/26/CO/ONDA 号 BHS 标即在此。自动访问返回 Cloudflare 403，需浏览器。",
+      "probe": {
+        "status": "blocked",
+        "note": "自动请求返回 HTTP 403 / Cloudflare。公告标题、日期与截止已通过公开检索与行业转引交叉核验。"
+      }
+    },
+    {
+      "country": "埃及",
+      "title": "Egyptian Government e-Procurement Portal (EPS-GAGS)",
+      "url": "https://www.eps-gags.gov.eg/",
+      "source_type": "政府门户",
+      "priority": "B",
+      "purpose": "埃及政府电子采购公告",
+      "summary": "埃及政府电子采购公告系统，2026-12-25 自动探测 HTTP 200（228 字节，框架页）；需浏览器加载，可按机场/民航部门筛选。",
+      "probe": {
+        "status": "partial",
+        "note": "HTTP 200，应用框架需浏览器；未完成公告级核查。"
+      }
+    },
+    {
+      "country": "跨区域",
+      "title": "African Development Bank · Procurement",
+      "url": "https://www.afdb.org/en/projects-and-operations/procurement",
+      "source_type": "国际机构",
+      "priority": "A",
+      "purpose": "AfDB 融资项目的采购机会与规则",
+      "summary": "非洲开发银行采购门户，可查资助项目的招标与咨询机会。自动访问 2026-12-25 返回 Cloudflare 403；PEMIA（摩洛哥）等可先在 AfDB 项目页确认融资与执行机构，再回到 ONDA 采购渠道。",
+      "probe": {
+        "status": "blocked",
+        "note": "HTTP 403；同日 afdb.org 新闻/项目页在公开检索中可读，但自动访问受 Cloudflare 限制。"
+      }
+    },
+    {
+      "country": "跨区域",
+      "title": "UNGM · United Nations Global Marketplace",
+      "url": "https://www.ungm.org/",
+      "source_type": "国际机构",
+      "priority": "B",
+      "purpose": "联合国系统采购公告",
+      "summary": "UNGM 是联合国机构集中招标入口；HTTP 200。适用于非洲机场项目的多边资金、技术援助与安全设备，但需按机构与国别筛选。",
+      "probe": {
+        "status": "list",
+        "note": "HTTP 200，公开采购机会可检索。"
+      }
+    },
+    {
+      "country": "跨区域",
+      "title": "TendersOnTime · Africa & Middle East",
+      "url": "https://www.tendersontime.com/",
+      "source_type": "第三方聚合",
+      "priority": "C",
+      "purpose": "第三方招标发现入口",
+      "summary": "第三方招标聚合平台，用于发现候选线索而非直接作为证据；自动访问 Cloudflare 403。任何相关条必须回到采购人原公告确认。",
+      "probe": {
+        "status": "blocked",
+        "note": "HTTP 403 / Cloudflare；首版未用其条目入库。"
+      }
+    },
+    {
+      "country": "跨区域",
+      "title": "TendersInfo · Global Tenders",
+      "url": "https://www.tendersinfo.com/",
+      "source_type": "第三方聚合",
+      "priority": "C",
+      "purpose": "全球招标信息发现",
+      "summary": "全球招标信息聚合站，HTTP 200（约 112 KB）。条目可能包含采购计划而非正式招标；只作为发现入口，标题与截止日必须回查采购人。",
+      "probe": {
+        "status": "list",
+        "note": "HTTP 200；公开主页可读，具体公告多需订阅/登录，未入库其条目为证据。"
+      }
+    },
+    {
+      "country": "跨区域",
+      "title": "GlobalTenders.com",
+      "url": "https://www.globaltenders.com/",
+      "source_type": "第三方聚合",
+      "priority": "C",
+      "purpose": "全球政府采购与项目商机聚合",
+      "summary": "第三方聚合平台，2026-12-25 自动访问 403。首版检索中见 Benin Aéroports 行李系统等条目，但未能直达官方原文者未计入。",
+      "probe": {
+        "status": "blocked",
+        "note": "HTTP 403 Cloudflare；仅作发现工具。"
+      }
+    }
+  ],
+  "specialists": [
+    {
+      "country": "南非",
+      "title": "Alstef Group｜德班 King Shaka 国际机场整包 BHS",
+      "url": "https://alstefgroup.com/project/king-shaka-international-airport-durban-south-africa/",
+      "source_type": "专业厂商",
+      "purpose": "跟踪 BHS 总集成商资质、参考案例与技术路线",
+      "summary": "法国 Alstef Group 为 2010 年世界杯配套的 King Shaka 新航站楼交付从值机到分拣、HBS 和到港的整包 BHS：2,400+ 米输送线、72 值机、5 EDS、30 个分拣点、11 台自动读码。",
+      "bhs_scope": "specialized",
+      "bhs_components": [
+        "值机托运/自助托运",
+        "行李输送",
+        "分拣/转运",
+        "安检/HBS/EDS",
+        "到达提取"
+      ],
+      "bhs_note": "南非大型枢纽 BHS 的已落地直接竞争者；在多国也有参考项目。"
+    },
+    {
+      "country": "摩洛哥",
+      "title": "Alstef Group｜乌季达安加德机场自动分拣 BHS",
+      "url": "https://alstefgroup.naphix.com/project/oujda-angads-morocco/",
+      "source_type": "专业厂商",
+      "purpose": "北非自动分拣标杆案例及本地化参考",
+      "summary": "ONDA 委托 Alstef 为乌季达新航站楼提供交钥匙 BHS，采用 BEUMER DCV Autover 托盘技术；含自动值机、出港分拣、到港提取、PEDS/EDS 冗余，1,440 件/小时。",
+      "bhs_scope": "specialized",
+      "bhs_components": [
+        "值机托运/自助托运",
+        "分拣/转运",
+        "安检/HBS/EDS",
+        "到达提取"
+      ],
+      "bhs_note": "摩洛哥 ONDA 既有供应商关系与执行经验；与 BEUMER 联合交付。"
+    },
+    {
+      "country": "南非",
+      "title": "Vanderlande｜O.R. Tambo 中央航站楼行李系统",
+      "url": "https://warehousetotaal.nl/en/news/Vanderlande-at-Johannesburg-Airport/68882/",
+      "source_type": "专业厂商",
+      "purpose": "主要 BHS 供应商在南非最大枢纽的存量案例",
+      "summary": "Vanderlande 获 O.R. Tambo 新中央航站楼行李带与到港转盘合同，含 3 个值机岛、复托运、早到行李存储、100% HBS 和航班预备线，2009 年计划完工。",
+      "bhs_scope": "specialized",
+      "bhs_components": [
+        "值机托运/自助托运",
+        "行李输送",
+        "安检/HBS/EDS",
+        "到达提取"
+      ],
+      "bhs_note": "全球头部 BHS 厂商；在南非有最高流量枢纽的长期装机基础。"
+    },
+    {
+      "country": "尼日利亚",
+      "title": "昆船机场公司（KSEC）｜尼日利亚阿布贾、拉各斯、卡诺机场 BHS",
+      "url": "http://ksec-airport.com/cnMb/xtjc/134.html",
+      "source_type": "专业厂商",
+      "purpose": "中资 BHS 集成商在西非的存量与服务网络",
+      "summary": "KSEC 官网称 2017、2018、2019 年与中土集团（CCECC）合作实施阿布贾、拉各斯、卡诺三机场 BHS；2024 年行业报道显示三项目自 2020 年起进入维保期并派团队驻场。",
+      "bhs_scope": "specialized",
+      "bhs_components": [
+        "值机托运/自助托运",
+        "行李输送",
+        "分拣/转运",
+        "到达提取",
+        "维保/升级"
+      ],
+      "bhs_note": "西非 BHS 竞争格局核心参照；官网证书首版探测已过期，浏览器访问可能有安全提示。"
+    },
+    {
+      "country": "埃及",
+      "title": "SRK Systems｜埃及自助行李托运与出发行李系统",
+      "url": "https://www.srk-baggage-handling.de/en/news-2/73-augusr-2025-self-bag-drop-uprade-in-egypt",
+      "source_type": "专业厂商",
+      "purpose": "埃及机场 BHS 存量改造供应商追踪",
+      "summary": "SRK Systems 2025 年 8 月获订单，把 2017 年交付赫尔格达与沙姆沙伊赫机场的常规值机单元升级为 Self-Bag-Drop；另有 2026 年 1 月向亚历山大机场交付出发行李系统的信息。",
+      "bhs_scope": "specialized",
+      "bhs_components": [
+        "值机托运/自助托运",
+        "行李输送"
+      ],
+      "bhs_note": "既有装机带来的改装/自助托运机会，是存量竞争的直接参照。"
+    },
+    {
+      "country": "摩洛哥",
+      "title": "BEUMER Group｜DCV Autover 托盘分拣技术（Oujda）",
+      "url": "https://www.airport-technology.com/contractors/baggage/alstef/pressreleases/press9-9/",
+      "source_type": "专业厂商",
+      "purpose": "自动分拣技术路线与联合体追踪",
+      "summary": "BEUMER DCV Autover 托盘分拣系统是 Oujda BHS 的核心，Alstef 与 BEUMER 联合交付；技术强调 100% 路由冗余、适用于中大型机场。",
+      "bhs_scope": "specialized",
+      "bhs_components": [
+        "分拣/转运",
+        "控制/集成"
+      ],
+      "bhs_note": "可作为高端托盘分拣技术对比对象；中国厂商在成本/交付周期上有差异化空间。"
+    },
+    {
+      "country": "埃塞俄比亚",
+      "title": "BNP Associates｜Bishoftu 新机场 BHS 顾问",
+      "url": "https://addisfortune.news/ethiopian-airlines-to-pick-lead-contractor-for-bishoftu-project-in-june",
+      "source_type": "专业顾问",
+      "purpose": "Bishoftu 项目 BHS 设计顾问与业主决策链",
+      "summary": "Addis Fortune 报道 Sidara 协调设计联合体，成员 BNP Associates 负责行李处理系统咨询；EAG 同时招聘 BHS Expert 进入项目管理层。说明新机场 BHS 正处设计/规格阶段。",
+      "bhs_scope": "specialized",
+      "bhs_components": [
+        "分拣/转运",
+        "安检/HBS/EDS",
+        "BRS/追踪"
+      ],
+      "bhs_note": "顾问影响力大，是进入 Bishoftu BHS 供应商短名单前必须识别的关键方。"
+    },
+    {
+      "country": "摩洛哥",
+      "title": "Smiths Heimann SAS｜卡萨布兰卡 T1 EDS 设备伙伴",
+      "url": "https://www.onda.ma/content/download/10578/97436/version/1/fichier/Dossier+de+presse+Visite+T1+VF.pdf",
+      "source_type": "专业厂商",
+      "purpose": "摩洛哥 BHS 内 EDS 安检设备竞争参照",
+      "summary": "ONDA 新 T1 新闻资料列出分拣/EDS 设备伙伴 Technology et Smith Heimann SAS，T1 于 2019 年启用，配备自动分拣 7,200 件/小时、BRS 与 EDS。",
+      "bhs_scope": "specialized",
+      "bhs_components": [
+        "安检/HBS/EDS",
+        "BRS/追踪"
+      ],
+      "bhs_note": "大型航站楼 HBS/EDS 的既有供应商，可作为 CT 升级或新航站楼比较对象。"
+    },
+    {
+      "country": "尼日利亚",
+      "title": "Rapiscan Systems｜拉各斯机场安检设备（FAAN 宣布）",
+      "url": "https://fmino.gov.ng/faan-moves-to-eliminate-manual-checks-at-lagos-airport/",
+      "source_type": "专业厂商",
+      "purpose": "西非旅检设备竞争格局",
+      "summary": "FAAN 宣布拉各斯 MMIA 新旧国际航站楼投用 Rapiscan 安检与监控系统，逐步取消人工行李检查；只有 Rapiscan 标记可疑时才做人工开包。",
+      "bhs_scope": "specialized",
+      "bhs_components": [
+        "安检区改造",
+        "随身行李 CT",
+        "安检机采购"
+      ],
+      "bhs_note": "Rapiscan 在尼日利亚旅检装机直接竞争；后续维保与升级机会可跟踪。"
+    }
+  ],
+  "monitors": [
+    {
+      "country": "南非",
+      "title": "ACSA News｜机场资本计划与运营动态",
+      "url": "https://www.airports.co.za/news",
+      "source_type": "机构/业主",
+      "purpose": "跟踪 ACSA 九机场资本项目、采购与安全事件",
+      "summary": "ACSA 官方新闻，可关注机场基建投资、安检服务转移、航线与客流。2026 年新闻多次涉及 HBS 服务内化与安检采购争议，需与 eTenders 对照。",
+      "bhs_components": [
+        "待核"
+      ]
+    },
+    {
+      "country": "肯尼亚",
+      "title": "KAA Newsroom｜JKIA 现代化与机场项目",
+      "url": "https://www.kaa.go.ke/newsroom/",
+      "source_type": "机构/业主",
+      "purpose": "JKIA、Mombasa、Kisumu 等项目进展与合同",
+      "summary": "KAA 官方新闻；2026 年发布 JKIA 现代化合同、Dar Al-Handasah 顾问、T1A 电子闸机/3D 安检等。Cloudflare 限制自动访问，浏览器可读。",
+      "bhs_components": [
+        "待核"
+      ]
+    },
+    {
+      "country": "摩洛哥",
+      "title": "ONDA｜Appels d'offres & actualités",
+      "url": "https://www.onda.ma/fr/Je-suis-Professionnel/Appels-d'offres/Appels-d'offres-Achats",
+      "source_type": "机构/业主",
+      "purpose": "摩洛哥机场管理局招标与项目发布",
+      "summary": "ONDA 官方采购页及新闻，覆盖 Casablanca 新航站区、PEMIA 与全国机场现代化。自动访问可能被 Cloudflare 拦截。",
+      "bhs_components": [
+        "待核"
+      ]
+    },
+    {
+      "country": "埃塞俄比亚",
+      "title": "Ethiopian Airlines Group｜Bishoftu 项目与集团新闻",
+      "url": "https://corporate.ethiopianairlines.com/",
+      "source_type": "机构/业主",
+      "purpose": "EAG 新机场、Bole 扩建与航空安全投入",
+      "summary": "EAG 官网、Bishoftu 项目事实清单、招聘（BHS Expert）与 AfDB 信息披露是核验 Bishoftu BHS 进度的一手来源。",
+      "bhs_components": [
+        "待核"
+      ]
+    },
+    {
+      "country": "塞内加尔",
+      "title": "RTS1 Sénégal｜AIBD 扩建与运营报道",
+      "url": "https://www.rts.sn/actualite/detail/economie/aeroport-international-blaise-diagne-un-protocole-signe-pour-preparer-lextension-des-aerogares",
+      "source_type": "行业媒体",
+      "purpose": "AIBD 运营、扩建与融资动态",
+      "summary": "塞内加尔国家电视台 RTS 报道 AIBD 客流转折、扩建协议与融资计划；与 ANACIM 官方公告交叉核验。",
+      "bhs_components": [
+        "待核"
+      ]
+    },
+    {
+      "country": "加纳",
+      "title": "GACL｜Ghana Airports Company 官方动态",
+      "url": "https://www.gacl.com.gh/",
+      "source_type": "机构/业主",
+      "purpose": "Kotoka、Kumasi、Tamale 机场升级与采购",
+      "summary": "加纳机场公司官网发布航站楼工程、旅客服务与安全设备动态；2026 年重点为新连接指廊、T2 翻新、3D 扫描和自动回框。",
+      "bhs_components": [
+        "待核"
+      ]
+    },
+    {
+      "country": "尼日利亚",
+      "title": "FAAN｜Federal Airports Authority of Nigeria",
+      "url": "https://faan.gov.ng/",
+      "source_type": "机构/业主",
+      "purpose": "拉各斯 T1 重建、机场安检与设备更新",
+      "summary": "FAAN 官网及联邦信息部新闻稿：T1 重建、Rapiscan 安检、机场改造预算等；部分招标信息由 BPP/NOCOPO 发布。",
+      "bhs_components": [
+        "待核"
+      ]
+    },
+    {
+      "country": "坦桑尼亚",
+      "title": "TAA News｜Tanzania Airports Authority",
+      "url": "https://www.taa.go.tz/index.php/news",
+      "source_type": "机构/业主",
+      "purpose": "JNIA、Msalato、Zanzibar 等机场项目动态",
+      "summary": "TAA 官网新闻与采访：JNIA T3 高速 BHS、Msalato 项目、客运数字化等。采购公告需与 NeST 交叉。",
+      "bhs_components": [
+        "待核"
+      ]
+    },
+    {
+      "country": "乌干达",
+      "title": "UCAA News｜Entebbe 与 Kabalega 机场进展",
+      "url": "https://caa.go.ug/",
+      "source_type": "机构/业主",
+      "purpose": "乌干达机场扩建、客流、设备与预算申请",
+      "summary": "乌干达民航局新闻：恩德培客流与二期扩建、Kabalega 投运准备、安检设备需求等；采购需与 GPP 交叉。",
+      "bhs_components": [
+        "待核"
+      ]
+    },
+    {
+      "country": "科特迪瓦",
+      "title": "PND 2026–2030｜Côte d'Ivoire 项目库",
+      "url": "https://gcpnd.gouv.ci/",
+      "source_type": "政府门户",
+      "purpose": "阿比让机场扩建项目融资与时间表",
+      "summary": "科特迪瓦国家发展规划咨询项目库；机场扩建与现代化列在交通领域项目清单，2025–2029 年实施，可用于跟踪年度预算与招标。",
+      "bhs_components": [
+        "待核"
+      ]
+    }
+  ],
+  "economy_extra": [
+    {
+      "country": "南非",
+      "category": "战略",
+      "title": "ACSA Corporate Plan 2026/27–2028/29",
+      "url": "https://www.airports.co.za/com/Documents/Corporate%20Plan%202026-27%20to%202028-29.pdf",
+      "source_type": "机构/业主",
+      "purpose": "资本计划、HBS 内化与机场现代化战略",
+      "summary": "ACSA 企业规划把基础设施与容量现代化列为核心任务，提出将 HBS 服务转入 ACSA 并启动翻新计划；是理解其安检与行李维保采购节奏的重要内部文件。"
+    },
+    {
+      "country": "南非",
+      "category": "经济",
+      "title": "ACSA infrastructure investment plan, South Africa – update",
+      "url": "https://engineeringnews.co.za/article/acsa-infrastructure-investment-plan-south-africa-update-2026-02-13",
+      "source_type": "行业媒体",
+      "purpose": "R21.7bn 五年基础设施投资计划",
+      "summary": "Engineering News 2026-02-13：ACSA 未来五年安排约 R217 亿资本开支用于翻新、改善与法规合规，包括 O.R. Tambo 登机口、开普敦扩建等；具体 BHS 与安检包可从中拆分跟踪。"
+    },
+    {
+      "country": "肯尼亚",
+      "category": "战略",
+      "title": "JKIA Master Plan — Final Report (February 2026)",
+      "url": "https://transport.go.ke/sites/default/files/2026-03/Final%20Master%20Plan%20Report_0.pdf",
+      "source_type": "政府门户",
+      "purpose": "JKIA 长期扩建与行李/安检系统规划",
+      "summary": "肯尼亚交通部发布 JKIA 总体规划，含客运航站楼、旅客与托运行李安检专章、跑道与陆侧交通蓝图；是 CRBC 新航站楼合同与后续设备采购的上位规划。"
+    },
+    {
+      "country": "埃塞俄比亚",
+      "category": "战略",
+      "title": "Bishoftu International Airport — fact sheet",
+      "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/fact-sheet-bishoftu-international-airport-english-version-i.pdf",
+      "source_type": "机构/业主",
+      "purpose": "Bishoftu 新机场定位、容量与投资安排",
+      "summary": "EAG 官方事实清单介绍 Bishoftu 为大型多机场体系中的新国际枢纽，定位缓解 Bole 容量瓶颈；项目将分期建设，具体采购由 EAG 项目办推进。"
+    },
+    {
+      "country": "尼日利亚",
+      "category": "概况",
+      "title": "Nigeria Open Contracting Portal (NOCOPO)",
+      "url": "https://bpp.gov.ng/nigeria-open-contracting-portal/",
+      "source_type": "政府门户",
+      "purpose": "公开采购、授标与合同数据",
+      "summary": "BPP 官方介绍 NOCOPO：集中公开招标机会、授标与合同，是核验 FAAN/民航部项目合同与供应商的公共入口。"
+    },
+    {
+      "country": "加纳",
+      "category": "历史",
+      "title": "Kotoka International Airport Terminal 3 — Airport Technology project profile",
+      "url": "https://www.airport-technology.com/projects/terminal-3-kotoka-international-airport-accra/",
+      "source_type": "行业组织",
+      "purpose": "Kotoka T3 航站楼规模、自动化行李与运营",
+      "summary": "Airport Technology 项目页：T3 占地约 15 万㎡、6 座固定登机桥，2018 年 9 月建成；全自动行李系统按 ECAC HBS 要求设计，处理能力 3,000 件/小时，是评估 T2/T3 后续改造的重要基线。"
+    },
+    {
+      "country": "加纳",
+      "category": "战略",
+      "title": "New concourse at Accra International Airport — Ministry of Transport",
+      "url": "https://www.mot.gov.gh/10/16/1/338/",
+      "source_type": "政府门户",
+      "purpose": "阿克拉新指廊与 7 台 3D CT 扫描仪配套",
+      "summary": "加纳交通部长在动工仪式上说明新连接指廊旨在缓解客流、提升转机；配套含 7 台 3D CT Connect 增强型行李扫描仪及车辆扫描系统。"
+    },
+    {
+      "country": "卢旺达",
+      "category": "战略",
+      "title": "Rwanda’s US$2bn aviation bet",
+      "url": "https://tourismupdate.com/article/rwandas-us2bn-aviation-bet/print",
+      "source_type": "行业媒体",
+      "purpose": "Bugesera 新机场投资规模与分期",
+      "summary": "报道称布格塞拉新机场总投资约 20 亿美元，首期航站楼 13 万㎡、年容量 800 万，未来可扩展到 1,400 万；2025 年中进度 25–30%，原定 2026 年完工存在调整。"
+    },
+    {
+      "country": "坦桑尼亚",
+      "category": "概况",
+      "title": "TAA interview — Julius Nyerere International Airport main gateway",
+      "url": "https://www.taa.go.tz/index.php/news/julius-nyerere-international-airport-main-gateway-to-tanzania-interview-with-airport-director-rehema-myeya",
+      "source_type": "机构/业主",
+      "purpose": "JNIA 容量、T3 高速 BHS 与数字化",
+      "summary": "TAA  airport director 采访：T3 设计把容量从 250 万提升到 900 万，JNIA 为非洲少数安装高速 BHS 的机场，已部署自助值机、电子护照闸机和数字化安检。"
+    },
+    {
+      "country": "乌干达",
+      "category": "战略",
+      "title": "UCAA — Entebbe Airport achieves record passenger, cargo growth",
+      "url": "https://caa.go.ug/ugandas-entebbe-airport-achieves-record-passenger-cargo-growth/",
+      "source_type": "机构/业主",
+      "purpose": "恩德培二期扩建与容量目标",
+      "summary": "UCAA 2025-10-27 转载 Aviation Week：恩德培 2024 年 224.3 万国际旅客；二期 1.25 亿美元建设第二航站楼与设施升级，容量目标 350 万、2029 年 500 万。"
+    },
+    {
+      "country": "塞内加尔",
+      "category": "历史",
+      "title": "AFD — Évaluation du projet de construction de l'aéroport AIBD",
+      "url": "https://www.afd.fr/sites/afd/files/2023-07-05-32-00/resume-evaluation-projet-construction-aeroport-international-blaise-diagne-senegal-CSN1230.jpg_.pdf",
+      "source_type": "国际机构",
+      "purpose": "AIBD 建设融资、总包与完工评价",
+      "summary": "法国开发署 2020 年 12 月项目评价；记录 AIBD 建设由 SBG 总包、2016 年由 SUMMA-LIMAK 接手，2016/2017 年完成。可作为机场资本项目进度与融资结构的历史参考。"
+    },
+    {
+      "country": "科特迪瓦",
+      "category": "战略",
+      "title": "PND 2026–2030 — Extension et modernisation de l'aéroport Félix Houphouët-Boigny",
+      "url": "https://gcpnd.gouv.ci/uploads/fiches/projets/fr/5.02-031_FR.pdf",
+      "source_type": "政府门户",
+      "purpose": "阿比让机场 2025–2029 扩建项目与融资",
+      "summary": "科特迪瓦 PND 项目单页：扩建客运和货运航站楼，项目周期 2025–2029 年，属于阿比让打造西非航空枢纽的旗舰交通项目。"
+    },
+    {
+      "country": "摩洛哥",
+      "category": "战略",
+      "title": "AfDB — Airport Infrastructure Extension and Modernisation Programme (PEMIA)",
+      "url": "https://www.afdb.org/sites/default/files/documents/projects-and-operations/morocco_-_airport_infrastructure_extension_and_modernisation_program.pdf",
+      "source_type": "国际机构",
+      "purpose": "PEMIA 项目成本、覆盖机场与设备范围",
+      "summary": "AfDB 项目文件明确 PEMIA 覆盖阿加迪尔、非斯、马拉喀什、丹吉尔四机场；含航站楼、站坪、跑道、空管塔及自动化行李/安检设备现代化。"
+    },
+    {
+      "country": "埃及",
+      "category": "战略",
+      "title": "New Terminal 4 at Cairo International Airport to elevate passenger experience",
+      "url": "https://www.travelandtourworld.cn/news/article/new-terminal-4-at-cairo-international-airport-to-elevate-passenger-experience-and-regional-hub-status-in-egypt/",
+      "source_type": "行业媒体",
+      "purpose": "开罗新 T4 规划与后续 BHS/安检机会",
+      "summary": "2026-02 报道埃及把开罗机场第四航站楼列为国家优先项目，但尚无可核招标、预算或时间表；当前可作为监测级线索，不把行业推测写成合同。"
+    }
+  ]
+}

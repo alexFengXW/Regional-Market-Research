@@ -1,0 +1,90 @@
+"""Offline checks for the Africa first-edition data and generated site."""
+from __future__ import annotations
+
+import json
+import unittest
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+REPO = ROOT.parent
+OUT = REPO / "africa"
+
+
+def load(name):
+    return json.loads((ROOT / "data" / name).read_text(encoding="utf-8"))
+
+
+class AfricaData(unittest.TestCase):
+    def setUp(self):
+        self.countries = load("countries.json")
+        self.leads = load("leads.json")
+        self.tenders = load("tenders.json")
+        self.history = load("history.json")
+        self.news = load("news.json")
+        self.videos = load("videos.json")
+        self.all = self.leads + self.tenders + self.history + self.news + self.videos
+
+    def test_twelve_priority_markets_and_40_airports(self):
+        self.assertEqual(len(self.countries), 12)
+        self.assertEqual(len({c["iso"] for c in self.countries}), 12)
+        self.assertEqual(sum(len(c["major_airports"]) for c in self.countries), 40)
+        self.assertIn("埃及", [c["name_zh"] for c in self.countries])
+        self.assertNotIn("以色列", [c["name_zh"] for c in self.countries])
+
+    def test_unique_curated_keys_and_expected_mix(self):
+        keys = [x["item_key"] for x in self.all]
+        self.assertEqual(len(keys), len(set(keys)))
+        mix = Counter(x["kind"] for x in self.all)
+        self.assertEqual(mix, {"lead_opportunity": 16, "tender_notice": 8,
+                               "historical_project": 18, "country_news": 23, "video": 6})
+        self.assertEqual(Counter(x["track"] for x in self.leads), {"bhs": 12, "passenger": 4})
+        self.assertEqual(Counter(x["track"] for x in self.history), {"bhs": 12, "passenger": 6})
+
+    def test_every_item_has_evidence_and_country(self):
+        allowed = {c["name_zh"] for c in self.countries} | {"跨区域"}
+        for x in self.all:
+            self.assertIn(x["country"], allowed, x["item_key"])
+            self.assertTrue(x["source_url"].startswith(("http://", "https://")), x["item_key"])
+            self.assertTrue((x.get("details") or {}).get("note"), x["item_key"])
+            if x["kind"] not in ("country_news", "video"):
+                self.assertTrue(x.get("parts"), x["item_key"])
+
+    def test_video_section_uses_global_references_with_local_thumbs(self):
+        self.assertEqual(len(self.videos), 6)
+        for x in self.videos:
+            self.assertEqual(x["track"], "passenger")
+            self.assertEqual(x["country"], "跨区域")
+            self.assertTrue(x["details"]["thumbnail_url"].startswith("thumbs/video-"))
+            self.assertTrue((REPO / "africa" / x["details"]["thumbnail_url"]).is_file())
+            self.assertIn("非非洲装机", x["details"]["note"])
+            self.assertTrue(x["details"]["video_url"].startswith("https://www.youtube.com/watch?v="))
+
+    def test_single_open_tender_is_recent_and_not_expired(self):
+        op = [x for x in self.tenders if x["status"] == "open"]
+        self.assertEqual(len(op), 1)
+        self.assertEqual(op[0]["item_key"], "af-za-cpt-bhs-controls-2026")
+        self.assertGreaterEqual(op[0]["details"]["deadline"], "2026-12-25")
+        self.assertEqual(op[0]["details"]["reference"], "CTIA8277/2026/RFP")
+        self.assertEqual(op[0]["track"], "bhs")
+        self.assertEqual(sum(1 for x in self.tenders if x["status"] == "closed"), 7)
+
+    def test_resources_and_palette(self):
+        r = load("resources.json")
+        self.assertEqual(len(r["portals"]), 20)
+        self.assertEqual(len(r["specialists"]), 9)
+        self.assertEqual(len(r["monitors"]), 10)
+        self.assertIn("0B3B2E".lower(), (ROOT / "build.py").read_text(encoding="utf-8").lower())
+
+    def test_built_pages_exist(self):
+        for name in ("index.html", "leads.html", "tenders.html", "history.html", "economy.html", "about.html"):
+            self.assertTrue((OUT / name).is_file(), name)
+        for c in self.countries:
+            self.assertTrue((OUT / f"country-{c['iso']}.html").is_file(), c["iso"])
+        self.assertTrue((OUT / "assets" / "非洲12国重点机场.xlsx").is_file())
+        self.assertTrue((OUT / "assets" / "region-map-africa.svg").is_file())
+        self.assertTrue((OUT / "assets" / "region-map-africa-wide.svg").is_file())
+
+
+if __name__ == "__main__":
+    unittest.main()

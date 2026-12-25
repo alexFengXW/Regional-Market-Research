@@ -1,0 +1,588 @@
+[
+  {
+    "kind": "historical_project",
+    "item_key": "af-za-kingshaka-bhs-2010",
+    "country": "南非",
+    "track": "bhs",
+    "subtype": "整包 BHS · 新建航站楼",
+    "parts": [
+      "值机托运/自助托运",
+      "行李输送",
+      "分拣/转运",
+      "安检/HBS/EDS",
+      "到达提取"
+    ],
+    "title": "德班沙卡国王机场：Alstef 交付整包 BHS 与托运行李安检系统",
+    "status": "delivered",
+    "source_url": "https://alstefgroup.com/project/king-shaka-international-airport-durban-south-africa/",
+    "published_at": null,
+    "details": {
+      "airport": "沙卡国王国际机场（DUR）",
+      "award_year": "2010 投运",
+      "supplier": "Alstef Group",
+      "main_contractor": "未公开",
+      "components": "整包 BHS：2,400+ 米多层输送线、72 个值机位、30 个分拣点、5 台 EDS、11 台自动读码",
+      "amount_scope": "未公开",
+      "spares_supplier": "原厂 Alstef；当前另有 ACSA 短期 O&M 询价",
+      "scope_grade": "explicit",
+      "note": "Alstef 为 2010 年世界杯配套的新机场交付从值机到分拣、安检和到港的整包行李系统，设计 3,000 件/小时、750 万旅客/年。该案例可作为南非高端 BHS 与备件服务市场的标杆。",
+      "evidence_urls": [
+        "https://alstefgroup.com/project/king-shaka-international-airport-durban-south-africa/"
+      ]
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-za-ortambo-bhs-2009",
+    "country": "南非",
+    "track": "bhs",
+    "subtype": "航站楼扩建 BHS/HBS",
+    "parts": [
+      "值机托运/自助托运",
+      "行李输送",
+      "安检/HBS/EDS",
+      "到达提取",
+      "BRS/追踪"
+    ],
+    "title": "约翰内斯堡 O.R. Tambo 中央航站楼：Vanderlande 行李输送与 100% HBS",
+    "status": "delivered",
+    "source_url": "https://warehousetotaal.nl/en/news/Vanderlande-at-Johannesburg-Airport/68882/",
+    "published_at": null,
+    "details": {
+      "airport": "O.R. Tambo 国际机场（JNB）",
+      "award_year": "约 2006 授标，2009 计划竣工",
+      "supplier": "Vanderlande Industries",
+      "components": "3 个值机岛、复托运设施、早到行李存储（EBS）、100% 托运行李安检（HBS）、航班预备输送线、到港转盘",
+      "amount_scope": "未公开",
+      "spares_supplier": "待核实",
+      "scope_grade": "explicit",
+      "note": "Vanderlande 获得 O.R. Tambo 新中央航站楼行李输送与到港转盘合同，系统通过全自动 HBS 并连接既有两座航站楼。该合同是南非最大枢纽较早的现代化 BHS/HBS 案例。",
+      "evidence_urls": [
+        "https://warehousetotaal.nl/en/news/Vanderlande-at-Johannesburg-Airport/68882/"
+      ]
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-ma-oujda-bhs-2009",
+    "country": "摩洛哥",
+    "track": "bhs",
+    "subtype": "自动分拣 BHS",
+    "parts": [
+      "值机托运/自助托运",
+      "行李输送",
+      "分拣/转运",
+      "安检/HBS/EDS",
+      "到达提取"
+    ],
+    "title": "乌季达安加德机场：Alstef + BEUMER DCV 的非洲标杆自动分拣系统",
+    "status": "delivered",
+    "source_url": "https://alstefgroup.naphix.com/project/oujda-angads-morocco/",
+    "published_at": null,
+    "details": {
+      "airport": "乌季达安加德国际机场（OUD）",
+      "award_year": "2009 计划投运；2014 确认在运行",
+      "supplier": "Alstef Group；BEUMER Group（DCV Autover）",
+      "components": "自动值机、出港分拣与到港提取；1,440 件/小时；100% 路由冗余；PEDS/EDS 冗余",
+      "amount_scope": "未公开",
+      "spares_supplier": "原厂维保体系（待核）",
+      "scope_grade": "explicit",
+      "note": "ONDA 新国际航站楼采用 ALSTEF 交钥匙 BHS，基于 BEUMER DCV Autover 托盘分拣，带自动值机、100% 路由冗余和 PEDS/EDS。Alstef 称其为当时非洲最先进的自动分拣系统之一，是摩洛哥后续 BHS 采购的重要本地参考。",
+      "evidence_urls": [
+        "https://alstefgroup.naphix.com/project/oujda-angads-morocco/",
+        "https://www.airport-technology.com/contractors/baggage/alstef/pressreleases/press9-9/"
+      ]
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-ma-cmn-t1-bhs-2019",
+    "country": "摩洛哥",
+    "track": "bhs",
+    "subtype": "航站楼扩建 BHS/EDS",
+    "parts": [
+      "值机托运/自助托运",
+      "分拣/转运",
+      "安检/HBS/EDS",
+      "BRS/追踪"
+    ],
+    "title": "卡萨布兰卡穆罕默德五世机场 T1：7,200 件/小时自动分拣与 BRS",
+    "status": "delivered",
+    "source_url": "https://www.onda.ma/content/download/10578/97436/version/1/fichier/Dossier+de+presse+Visite+T1+VF.pdf",
+    "published_at": "2019-01-22",
+    "details": {
+      "airport": "穆罕默德五世国际机场（CMN）",
+      "award_year": "2019-01-22 启用",
+      "supplier": "总集成商未公开；分拣/EDS 伙伴 Technology et Smith Heimann SAS",
+      "components": "自动分拣 7,200 件/小时；2 台自动分拣机、50 个分拣口；EDS 安检；BRS 行李全程追踪；自助值机/行李托运",
+      "amount_scope": "未公开",
+      "spares_supplier": "待核实",
+      "scope_grade": "explicit",
+      "note": "新 T1 由摩洛哥国王 2019-01-22 揭幕，配全新自动分拣系统，处理能力 7,200 件/小时，较原手动分拣显著提升；现场还部署 BRS 与 EDS。2026 年新航站区 BHS 招标是在此基础上的再一次扩容。",
+      "evidence_urls": [
+        "https://www.onda.ma/content/download/10578/97436/version/1/fichier/Dossier+de+presse+Visite+T1+VF.pdf",
+        "https://www.mapexpress.ma/wp-content/uploads/2019/01/Communiqu%C3%A9-de-Presse-Terminal-1.pdf"
+      ]
+    },
+    "cover": {
+      "code": "MA / CMN · T1",
+      "line1": "7,200 BAGS / HOUR",
+      "line2": "AUTOMATED SORTATION · 2019"
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-et-bole-t1-expansion-2025",
+    "country": "埃塞俄比亚",
+    "track": "bhs",
+    "subtype": "航站楼改扩建",
+    "parts": [
+      "值机托运/自助托运",
+      "行李输送",
+      "安检/HBS/EDS"
+    ],
+    "title": "亚的斯亚贝巴博莱机场 T1：中资联合体完成改扩建，新增行李传送与安检",
+    "status": "delivered",
+    "source_url": "http://mp.weixin.qq.com/s?__biz=MzIwODY1MjM3OA==&mid=2247515018&idx=2&sn=d57df64c6ed8f8ce5eae286fe9c176cb",
+    "published_at": null,
+    "details": {
+      "airport": "博莱国际机场（ADD）",
+      "award_year": "2019–2025",
+      "supplier": "中交一公局集团、山西国际经济技术合作、中标建设集团（项目摘要所列中资实施方）",
+      "components": "T1 扩建 13,954㎡、改建 9,572㎡；新增行李传送系统、值机柜台、安检设施、电气与机场弱电",
+      "amount_scope": "未公开",
+      "spares_supplier": "待核实",
+      "scope_grade": "explicit",
+      "note": "项目摘要列明 2019–2025 建设周期，T1 扩建与改建增加行李传送系统、柜台、安检设施及弱电系统。作为 EAG 在 Bishoftu 新机场前的主力枢纽扩容，显示其在现有机场持续投入。",
+      "evidence_urls": [
+        "http://mp.weixin.qq.com/s?__biz=MzIwODY1MjM3OA==&mid=2247515018&idx=2&sn=d57df64c6ed8f8ce5eae286fe9c176cb",
+        "https://www.kaa.go.ke/"
+      ]
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-ng-abuja-bhs-2017",
+    "country": "尼日利亚",
+    "track": "bhs",
+    "subtype": "机场 BHS",
+    "parts": [
+      "值机托运/自助托运",
+      "行李输送",
+      "分拣/转运",
+      "到达提取",
+      "维保/升级"
+    ],
+    "title": "阿布贾纳姆迪·阿齐基韦机场 BHS：KSEC 与 CCECC 联合交付",
+    "status": "delivered",
+    "source_url": "http://ksec-airport.com/cnMb/xtjc/134.html",
+    "published_at": "2024-09-20",
+    "details": {
+      "airport": "纳姆迪·阿齐基韦国际机场（ABV）",
+      "award_year": "2017",
+      "supplier": "昆船机场公司（KSEC，中国船舶集团）",
+      "main_contractor": "中土集团（CCECC）",
+      "components": "机场行李处理系统；值机、输送、分拣、到达提取",
+      "amount_scope": "未公开",
+      "spares_supplier": "KSEC 驻场维保团队（2020 年起进入维保期）",
+      "scope_grade": "explicit",
+      "note": "KSEC 官网称与中土集团于 2017 年合作实施阿布贾机场 BHS。2024 年行业报道显示三座尼日利亚机场项目自 2020 年起陆续进入维保，KSEC 派团队驻场；是尼日利亚 BHS 存量市场最重要的中资竞争者之一。",
+      "evidence_urls": [
+        "http://ksec-airport.com/cnMb/xtjc/134.html",
+        "http://ksec-airport.com/cnPc/gsxw/423.html",
+        "http://zgcbb.cnepaper.com/zgcbb/h5/html5/2024-09/20/content_136192_17826839.htm"
+      ]
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-ng-lagos-bhs-2018",
+    "country": "尼日利亚",
+    "track": "bhs",
+    "subtype": "机场 BHS",
+    "parts": [
+      "值机托运/自助托运",
+      "行李输送",
+      "分拣/转运",
+      "到达提取",
+      "维保/升级"
+    ],
+    "title": "拉各斯穆尔塔拉·穆罕默德机场 BHS：KSEC 2018 年交付并转入维保",
+    "status": "delivered",
+    "source_url": "http://ksec-airport.com/cnMb/xtjc/134.html",
+    "published_at": "2024-09-20",
+    "details": {
+      "airport": "穆尔塔拉·穆罕默德国际机场（LOS）",
+      "award_year": "2018",
+      "supplier": "昆船机场公司（KSEC）",
+      "main_contractor": "中土集团（CCECC）",
+      "components": "机场行李处理系统；值机、输送、分拣、到达提取",
+      "amount_scope": "未公开",
+      "spares_supplier": "KSEC 驻场维保团队",
+      "scope_grade": "explicit",
+      "note": "KSEC 分别于 2017、2018、2019 年与中土集团实施阿布贾、拉各斯、卡诺三机场 BHS，2020 年起先后进入维保。拉各斯新航站楼 2026 年主转盘故障说明后期运维与改造需求仍在释放。",
+      "evidence_urls": [
+        "http://ksec-airport.com/cnMb/xtjc/134.html",
+        "http://ksec-airport.com/cnPc/gsxw/423.html",
+        "http://zgcbb.cnepaper.com/zgcbb/h5/html5/2024-09/20/content_136192_17826839.htm"
+      ]
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-ng-kano-bhs-2019",
+    "country": "尼日利亚",
+    "track": "bhs",
+    "subtype": "机场 BHS",
+    "parts": [
+      "值机托运/自助托运",
+      "行李输送",
+      "分拣/转运",
+      "到达提取",
+      "维保/升级"
+    ],
+    "title": "卡诺马拉姆·阿米努机场 BHS：KSEC 2019 年交付，2025/26 再迎升级",
+    "status": "delivered",
+    "source_url": "http://ksec-airport.com/cnMb/xtjc/134.html",
+    "published_at": "2024-09-20",
+    "details": {
+      "airport": "马拉姆·阿米努·卡诺国际机场（KAN）",
+      "award_year": "2019",
+      "supplier": "昆船机场公司（KSEC）",
+      "main_contractor": "中土集团（CCECC）",
+      "components": "机场行李处理系统；值机、输送、分拣、到达提取；2025/26 国内航站楼新增 BHS 与输送线",
+      "amount_scope": "未公开",
+      "spares_supplier": "KSEC 驻场维保团队",
+      "scope_grade": "explicit",
+      "note": "KSEC 2019 年交付卡诺机场 BHS。2025/26 年 FAAN 对 Dan Kabo 国内航站楼实施第四轮升级，新增现代化行李处理系统、输送带与转盘，显示原有供应商与设备更新需求重叠。",
+      "evidence_urls": [
+        "http://ksec-airport.com/cnMb/xtjc/134.html",
+        "https://nigerianflightdeck.com/makia-4th-major-upgrade/",
+        "https://fmino.gov.ng/the-federal-government-has-earmarked-over-n46-billion-for-the-reconstruction-of-aviation-facilities-at-mallam-aminu-kano-international-airport-makia-kano-to-meet-global-standard/"
+      ]
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-gh-kotoka-t3-bhs-2018",
+    "country": "加纳",
+    "track": "bhs",
+    "subtype": "新航站楼 · 自动化 BHS",
+    "parts": [
+      "值机托运/自助托运",
+      "行李输送",
+      "分拣/转运",
+      "安检/HBS/EDS",
+      "到达提取"
+    ],
+    "title": "阿克拉科托卡机场 T3：全自动行李系统随新航站楼 2018 年投运",
+    "status": "delivered",
+    "source_url": "https://www.airport-technology.com/projects/terminal-3-kotoka-international-airport-accra/",
+    "published_at": null,
+    "details": {
+      "airport": "科托卡国际机场（ACC）",
+      "award_year": "2018 投运",
+      "supplier": "未公开（整包总集成商未披露）",
+      "components": "T3 全自动行李系统按 ECAC HBS 要求设计，处理 3,000 件/小时；航站楼占地约 15 万㎡，6 座固定登机桥，设计 500 万旅客/年",
+      "amount_scope": "未公开",
+      "spares_supplier": "待核实",
+      "scope_grade": "explicit",
+      "note": "Airport Technology 项目页称 T3 2018 年 9 月建成，全自动行李系统处理能力 3,000 件/小时并符合 ECAC HBS 要求；页面还列出 fully automated baggage system、6 座固定登机桥、设计 500 万旅客/年。该航站楼是 GACL 2026 年 T2 改造、新指廊和 3D 安检升级的存量基础。",
+      "evidence_urls": [
+        "https://www.airport-technology.com/projects/terminal-3-kotoka-international-airport-accra/",
+        "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-accra-airport-concourse-as-passenger-numbers-surge.html"
+      ]
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-tz-jnia-t3-bhs-2019",
+    "country": "坦桑尼亚",
+    "track": "bhs",
+    "subtype": "新航站楼 · 高速 BHS",
+    "parts": [
+      "值机托运/自助托运",
+      "行李输送",
+      "分拣/转运",
+      "安检/HBS/EDS",
+      "到达提取"
+    ],
+    "title": "达累斯萨拉姆 JNIA T3：高速 BHS 与 9 台行李扫描仪于 2019 年投用",
+    "status": "delivered",
+    "source_url": "https://www.taa.go.tz/index.php/news/julius-nyerere-international-airport-main-gateway-to-tanzania-interview-with-airport-director-rehema-myeya",
+    "published_at": null,
+    "details": {
+      "airport": "朱利叶斯·尼雷尔国际机场（DAR）",
+      "award_year": "2019-08 投运",
+      "supplier": "未公开",
+      "components": "高速 BHS；9 台行李扫描仪；293 个监控摄像头；T3 设计年容量 900 万人次",
+      "amount_scope": "未公开",
+      "spares_supplier": "待核实",
+      "scope_grade": "explicit",
+      "note": "TAA 采访称 JNIA T3 是非洲少数安装高速 BHS 的机场之一；2019 年投运时配 9 台行李扫描仪和 293 个监控摄像头，设计容量 900 万人次。后续扫描仪/人体扫描仪增量采购显示持续升级。",
+      "evidence_urls": [
+        "https://www.taa.go.tz/index.php/news/julius-nyerere-international-airport-main-gateway-to-tanzania-interview-with-airport-director-rehema-myeyo",
+        "https://www.investgo.cn/article/gb/slzn/201908/459020.html"
+      ]
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-sn-aibd-bhs-2017",
+    "country": "塞内加尔",
+    "track": "bhs",
+    "subtype": "新机场 · 自动化 BHS",
+    "parts": [
+      "值机托运/自助托运",
+      "行李输送",
+      "分拣/转运",
+      "到达提取"
+    ],
+    "title": "达喀尔布莱斯·迪亚涅机场：自动化 BHS 支撑 300 万级枢纽",
+    "status": "delivered",
+    "source_url": "https://www.rts.sn/actualite/detail/economie/aeroport-international-blaise-diagne-un-protocole-signe-pour-preparer-lextension-des-aerogares",
+    "published_at": "2026-10-01",
+    "details": {
+      "airport": "布莱斯·迪亚涅国际机场（DSS）",
+      "award_year": "2017-12 投运",
+      "supplier": "未公开",
+      "components": "自动化行李处理系统（值机、分拣与到达）；初始容量 300 万人次/年",
+      "amount_scope": "未公开",
+      "spares_supplier": "地服 2AS 参与行李运营（维保待核）",
+      "scope_grade": "explicit",
+      "note": "AIBD 2017 年底投运，初始设计 300 万人次/年，自动化 BHS 是核心配置之一；2025 年达 293.9 万人次、接近满负荷，推动 2026 年扩建前期工作。",
+      "evidence_urls": [
+        "https://www.rts.sn/actualite/detail/economie/aeroport-international-blaise-diagne-un-protocole-signe-pour-preparer-lextension-des-aerogares",
+        "https://newsaero.info/en/article/aeroports/senegal-allocates-354-million-for-blaise-diagne-intl-airport-expansion"
+      ]
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-eg-cairo-t2-ct-2026",
+    "country": "埃及",
+    "track": "bhs",
+    "subtype": "安检/HBS/EDS",
+    "parts": [
+      "安检/HBS/EDS",
+      "控制/集成"
+    ],
+    "title": "开罗国际机场 T2 完成 BHS 内 CT 行李安检设备更换与升级",
+    "status": "delivered",
+    "source_url": "https://english.ahram.org.eg/NewsContent/1/1235/581470/Egypt/Urban--Transport/-Cairo-airport-completes-CT-baggagescreening-upgra.aspx",
+    "published_at": "2026-11-02",
+    "details": {
+      "airport": "开罗国际机场（CAI）",
+      "award_year": "2025-01 至 2026-09 实施",
+      "supplier": "未公开（开罗机场公司未披露 CT 供应商）",
+      "components": "T2 BHS 区域内 CT 行李安检设备更换与升级，分阶段切换",
+      "amount_scope": "未公开",
+      "spares_supplier": "待核实",
+      "scope_grade": "explicit",
+      "note": "开罗机场公司称 T2 BHS 内 CT 行李安检升级已完成并全部上线，实施期间未影响运营或航班正常性，并表彰 20 名工程、运维、IT 和航站楼人员。是 2026 年北非最明确的 CT 托运行李安检案例。",
+      "evidence_urls": [
+        "https://english.ahram.org.eg/NewsContent/1/1235/581470/Egypt/Urban--Transport/-Cairo-airport-completes-CT-baggagescreening-upgra.aspx",
+        "https://egyptian-gazette.com/skyward/cairo-airport-honours-20-employees-for-baggage-screening-system-upgrade/"
+      ]
+    },
+    "cover": {
+      "code": "EG / CAI · T2",
+      "line1": "CT BAGGAGE UPGRADE",
+      "line2": "BHS INTEGRATION · COMPLETED 2026"
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-gh-accra-3d-scanners-2026",
+    "country": "加纳",
+    "track": "passenger",
+    "subtype": "安检区改造",
+    "parts": [
+      "安检区改造",
+      "随身行李 CT",
+      "安检机采购",
+      "安检系统集成"
+    ],
+    "title": "阿克拉 T2/T3 投用 3D 扫描与自动托盘回送，旅客无需取出电子设备",
+    "status": "delivered",
+    "source_url": "https://www.isd.gov.gh/travellers-to-enjoy-hassle-free-screening-at-accra-international-airport/",
+    "published_at": "2026-07-14",
+    "details": {
+      "airport": "科托卡国际机场（ACC）",
+      "award_year": "2026-07-14 正式投用",
+      "supplier": "未公开",
+      "components": "3D 扫描仪 + 自动托盘回送（ATR），T2/T3 分阶段部署",
+      "amount_scope": "未公开",
+      "spares_supplier": "待核实",
+      "scope_grade": "explicit",
+      "note": "加纳交通部长 2026 年 7 月 14 日检视 T2/T3 新安检设备后宣布：旅客无需取出笔记本电脑、腰带、鞋及液体。先进成像配合自动托盘回送，提高安检效率。供应商与合同金额未公开。",
+      "evidence_urls": [
+        "https://www.isd.gov.gh/travellers-to-enjoy-hassle-free-screening-at-accra-international-airport/",
+        "https://centreforaviation.com/news/accra-airport-deploys-new-security-screening-equipment-at-t2-and-t3-1365821",
+        "https://newsaero.info/fr/recherche?q=S%C3%BBret%C3%A9%20a%C3%A9roportuaire"
+      ]
+    },
+    "cover": {
+      "code": "GH / ACC",
+      "line1": "3D CT + TRAY RETURN",
+      "line2": "CHECKPOINT UPGRADE · JUL 2026"
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-ke-jkia-3d-egates-2026",
+    "country": "肯尼亚",
+    "track": "passenger",
+    "subtype": "安检区改造",
+    "parts": [
+      "安检区改造",
+      "随身行李 CT",
+      "安检机采购",
+      "生物识别通行"
+    ],
+    "title": "JKIA 1A 航站楼投用 10 台电子闸机与 2 台 3D CT 安检机",
+    "status": "delivered",
+    "source_url": "https://www.kaa.go.ke/new-e-gates-and-3d-security-screening-open-at-jkia-terminal-1a/",
+    "published_at": "2026-12-16",
+    "details": {
+      "airport": "乔莫·肯雅塔国际机场（JKIA）",
+      "award_year": "2026-12-16 投运",
+      "supplier": "KAA / Directorate of Immigration Services / eCitizen 合作；设备厂商未公开",
+      "components": "10 台电子闸机（出发 5、到达 5）；2 台 3D CT 行李安检机，替换 T1A 中央安检区传统 X 光机",
+      "amount_scope": "未公开",
+      "spares_supplier": "待核实",
+      "scope_grade": "explicit",
+      "note": "KAA 称新设备可缩短入境与安检等待；3D CT 可旋转查看行李影像，笔记本电脑可留在包内，液体 100ml 限制仍有效。这是东非 2026 年最具代表性的旅检升级。",
+      "evidence_urls": [
+        "https://www.kaa.go.ke/new-e-gates-and-3d-security-screening-open-at-jkia-terminal-1a/",
+        "https://www.traveldailynews.com/aviation/jkia-airport-technology-biometric-gates/"
+      ]
+    },
+    "cover": {
+      "code": "KE / NBO · T1A",
+      "line1": "3D CT + 10 E-GATES",
+      "line2": "SCREENING GOES LIVE · DEC 2026"
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-et-bole-screening-2026",
+    "country": "埃塞俄比亚",
+    "track": "passenger",
+    "subtype": "安检设备升级",
+    "parts": [
+      "安检区改造",
+      "安检机采购",
+      "安检系统集成"
+    ],
+    "title": "博莱机场交付英国资助的先进安检技术，25M 比尔航空安全合作项目",
+    "status": "delivered",
+    "source_url": "https://fosterfreeman.com/fosterfreeman-technology-supports-uk-ethiopia-aviation-security-partnership/",
+    "published_at": "2026-08-06",
+    "details": {
+      "airport": "博莱国际机场（ADD）",
+      "award_year": "2026（文章 2026-08-06）",
+      "supplier": "foster+freeman（技术）；英国政府出资；NISS/Ethiopian Airlines/CAA 参与",
+      "components": "先进安检探测设备、培训与长期技术合作；项目总额 2,500 万埃塞俄比亚比尔",
+      "amount_scope": "2,500 万 ETB（英国政府出资）",
+      "spares_supplier": "foster+freeman 支持",
+      "scope_grade": "explicit",
+      "note": "英国政府资助的埃塞俄比亚航空安全现代化项目在博莱机场部署 Foster+Freeman 技术，移交仪式有英国使馆、NISS、埃塞航空、民航局等出席。报道称项目还面向 COP32 等未来大型活动安保。",
+      "evidence_urls": [
+        "https://fosterfreeman.com/fosterfreeman-technology-supports-uk-ethiopia-aviation-security-partnership/"
+      ]
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-sn-aibd-xray-2026",
+    "country": "塞内加尔",
+    "track": "passenger",
+    "subtype": "安检机采购",
+    "parts": [
+      "安检机采购",
+      "随身行李 CT",
+      "安检区改造"
+    ],
+    "title": "AIBD 接收美国合作支持的双视角 X 光安检设备",
+    "status": "delivered",
+    "source_url": "https://anacim.sn/spip.php?article2058",
+    "published_at": "2026-10-16",
+    "details": {
+      "airport": "布莱斯·迪亚涅国际机场（DSS）",
+      "award_year": "2026-10-15 接收",
+      "supplier": "设备厂商未公开；ANACIM/HAAS 接收",
+      "components": "双视角 X 光（radioscopique à double vue）设备及配套能力建设",
+      "amount_scope": "AIBD 自有资金 + 美国合作支持（金额未披露）",
+      "spares_supplier": "待核实",
+      "scope_grade": "explicit",
+      "note": "2026-10-15 AIBD 举行新安检设备接收仪式，ANACIM 称设备用于提高违禁品探测、强化检查并加快旅客通行。美方提供设备与人员能力建设支持，服务于塞内加尔 2026 年青奥会及未来大型赛事保障。",
+      "evidence_urls": [
+        "https://anacim.sn/spip.php?article2058"
+      ]
+    },
+    "cover": {
+      "code": "SN / DSS",
+      "line1": "DUAL-VIEW X-RAY",
+      "line2": "US PARTNERSHIP · OCT 2026"
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-ng-lagos-rapiscan-2025",
+    "country": "尼日利亚",
+    "track": "passenger",
+    "subtype": "安检机采购",
+    "parts": [
+      "安检区改造",
+      "安检机采购",
+      "安检系统集成"
+    ],
+    "title": "拉各斯 MMIA 部署 Rapiscan 与监控系统，逐步取消人工开包检查",
+    "status": "delivered",
+    "source_url": "https://fmino.gov.ng/faan-moves-to-eliminate-manual-checks-at-lagos-airport/",
+    "published_at": "2025-04-09",
+    "details": {
+      "airport": "穆尔塔拉·穆罕默德国际机场（LOS）",
+      "award_year": "2025（文章 2025-04-09）",
+      "supplier": "Rapiscan Systems（设备）；监控系统供应商未公开",
+      "components": "Rapiscan 行李安检设备 + 监控系统，覆盖新旧国际航站楼关键检查点",
+      "amount_scope": "未公开",
+      "spares_supplier": "待核实",
+      "scope_grade": "explicit",
+      "note": "FAAN 宣布在拉各斯机场旧、新国际航站楼投用 Rapiscan 安检与监控系统，逐步取消所有离港旅客的人工行李检查；仅当设备提示可疑时才进行人工开包。这是尼日利亚 2025 年最明确的旅检现代化信号。",
+      "evidence_urls": [
+        "https://fmino.gov.ng/faan-moves-to-eliminate-manual-checks-at-lagos-airport/",
+        "https://newtelegraphng.com/faan-targets-seamless-travel-at-mmia-with-biometric-gates-digital-upgrades/"
+      ]
+    }
+  },
+  {
+    "kind": "historical_project",
+    "item_key": "af-ci-man-scanner-2025",
+    "country": "科特迪瓦",
+    "track": "passenger",
+    "subtype": "安检机采购",
+    "parts": [
+      "安检机采购",
+      "安检区改造"
+    ],
+    "title": "科特迪瓦曼机场安装最新一代安检扫描仪",
+    "status": "delivered",
+    "source_url": "https://www.aip.ci/cote-divoire-aip-laeroport-de-man-equipe-dun-scanner-de-derniere-generation-pour-renforcer-la-surete/",
+    "published_at": "2025-06-16",
+    "details": {
+      "airport": "曼机场（MJC）",
+      "award_year": "2025-06",
+      "supplier": "SODEXAM（采购方）；设备厂商未公开",
+      "components": "最新一代旅客行李安检扫描仪",
+      "amount_scope": "未公开",
+      "spares_supplier": "待核实",
+      "scope_grade": "explicit",
+      "note": "SODEXAM 为西部区域机场曼机场配最新一代安检扫描仪，以加强检查并优化旅客处理。金额与厂商未披露；表明区域机场也在更新旧设备，是非洲二线机场设备下沉的例证。",
+      "evidence_urls": [
+        "https://www.aip.ci/cote-divoire-aip-laeroport-de-man-equipe-dun-scanner-de-derniere-generation-pour-renforcer-la-surete/"
+      ]
+    }
+  }
+]

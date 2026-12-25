@@ -1,0 +1,224 @@
+[
+  {
+    "kind": "tender_notice",
+    "item_key": "af-za-cpt-bhs-controls-2026",
+    "country": "南非",
+    "track": "bhs",
+    "subtype": "维保/升级",
+    "parts": ["控制/集成", "维保/升级"],
+    "title": "开普敦机场 BHS 电控系统维修保养（5 年）",
+    "status": "open",
+    "source_url": "https://www.etenders.gov.za/Home/tenderdetails/179950",
+    "published_at": "2026-11-25",
+    "details": {
+      "buyer": "Airports Company South Africa（ACSA）",
+      "reference": "CTIA8277/2026/RFP",
+      "deadline": "2027-01-15",
+      "official_notice_url": "https://www.etenders.gov.za/Home/tenderdetails/179950",
+      "scope": "BHS 电控系统硬件、服务器与软件（BagStage SAC、SCADA）、输送驱动设备（皮带、转盘、值机柜台）的维修保养 60 个月",
+      "note": "范围包括 BHS 电气控制系统硬件、服务器与软件（BagStage SAC、SCADA）以及输送机、行李转盘和值机柜台的维修保养，期限 60 个月。2026-11-25 发布，强制说明会 2026-12-04 11:00 已举行，投标截止 2027-01-15 12:00（南非时间）；错过说明会的投标资格须向采购人确认。",
+      "scope_grade": "explicit",
+      "components": ["控制/集成", "维保/升级"],
+      "evidence_urls": [
+        "https://www.etenders.gov.za/Home/tenderdetails/179950",
+        "https://wcgov.co.za/tenders/179950-supplier-to-provide-service-and-repairs-of-electrical-control-systems-for-acsas-baggage-handling-system-bhs-for-period-of-5-years-at-cape-town-international-airport"
+      ],
+      "publisher": "eTenders South Africa"
+    },
+    "cover": {"code": "ZA / CPT", "line1": "BHS CONTROLS RFP", "line2": "OPEN · CLOSES 15 JAN 2027"}
+  },
+  {
+    "kind": "tender_notice",
+    "item_key": "af-za-acsa-screening-eoi-2026",
+    "country": "南非",
+    "track": "passenger",
+    "subtype": "安检 EOI",
+    "parts": ["安检区改造", "随身行李 CT", "安检机采购", "安检系统集成"],
+    "title": "ACSA 九机场一体化航空安检方案（约 10 年生命周期）EOI",
+    "status": "closed",
+    "source_url": "https://www.etenders.gov.za/Home/TenderDetails/177236",
+    "published_at": "2026-11-06",
+    "details": {
+      "buyer": "Airports Company South Africa（ACSA）",
+      "reference": "COR10925/2026/EOI",
+      "deadline": "2026-12-07",
+      "official_notice_url": "https://www.etenders.gov.za/Home/TenderDetails/177236",
+      "scope": "ACSA 全国机场网络的一体化航空安检方案：设计、供货、安装、集成、调试、支持、退役、处理能力测试、项目管理与维护，预期生命周期约 10 年",
+      "note": "EOI 于 2026-12-07 截止。ACSA 拟以此替换其九个机场的存量 X 光安检，转向 3D CT 与自动安检通道；完整响应须覆盖全部设备类别，不接受部分标。正式 RFP 尚未公布。",
+      "scope_grade": "explicit",
+      "components": ["安检区改造", "随身行李 CT", "安检机采购", "安检系统集成"],
+      "evidence_urls": [
+        "https://www.etenders.gov.za/Home/TenderDetails/177236",
+        "https://travelnews.co.za/article/acsa-targets-five-minute-security-queues/print",
+        "https://tendernotices.co.za/tender-design-supply-install-integrate-commission-support-maintenance-integrated-aviation-security-screening-solution-airports-company-south-africa-national/"
+      ],
+      "publisher": "eTenders South Africa"
+    },
+    "cover": {"code": "ZA / ACSA", "line1": "INTEGRATED SCREENING", "line2": "EOI · CLOSED 07 DEC 2026"}
+  },
+  {
+    "kind": "tender_notice",
+    "item_key": "af-ke-kisumu-carousel-2026",
+    "country": "肯尼亚",
+    "track": "bhs",
+    "subtype": "到达提取",
+    "parts": ["到达提取", "行李输送"],
+    "title": "基苏木机场新到达航站楼行李提取转盘采购与安装",
+    "status": "closed",
+    "source_url": "https://gaa.go.ke/sites/default/files/2026-04/Kenya%20Airports%20Authority%20Tender%20Advertisement%20Notice.pdf",
+    "published_at": "2026-04-01",
+    "details": {
+      "buyer": "Kenya Airports Authority（KAA）",
+      "reference": "KAA/OT/KIA/0076/2025-2026",
+      "deadline": "2026-04-28",
+      "official_notice_url": "https://gaa.go.ke/sites/default/files/2026-04/Kenya%20Airports%20Authority%20Tender%20Advertisement%20Notice.pdf",
+      "scope": "基苏木国际机场新到达航站楼行李提取转盘供货与安装",
+      "note": "KAA 2026 年 4 月招标公告：Kisumu International Airport 新到达航站楼 Baggage Reclaim Carousel；可选现场踏勘 2026-04-14，投标截止 2026-04-28 11:00。招标文件未在检索范围内公开中标结果。",
+      "scope_grade": "explicit",
+      "components": ["到达提取", "行李输送"],
+      "evidence_urls": [
+        "https://gaa.go.ke/sites/default/files/2026-04/Kenya%20Airports%20Authority%20Tender%20Advertisement%20Notice.pdf",
+        "https://www.kaa.go.ke/procurement/"
+      ],
+      "publisher": "Kenya Airports Authority"
+    },
+    "cover": {"code": "KE / KIS", "line1": "NEW CAROUSEL", "line2": "ARRIVAL TERMINAL · APR 2026"}
+  },
+  {
+    "kind": "tender_notice",
+    "item_key": "af-ke-jkia-modernisation-tender-2026",
+    "country": "肯尼亚",
+    "track": "bhs",
+    "subtype": "机场现代化改造",
+    "parts": ["值机托运/自助托运", "分拣/转运", "到达提取", "安检/HBS/EDS", "安检区改造"],
+    "title": "JKIA 设计、开发与现代化改造国际招标（含 BHS 与安检）",
+    "status": "closed",
+    "source_url": "https://transport.go.ke/sites/default/files/2026-04/Minutes%20of%20Pre-Bid%20%20Site%20Visit%20on%20JKIA%20Modernization.pdf",
+    "published_at": "2026-04-08",
+    "details": {
+      "buyer": "State Department for Aviation and Aerospace Development / KAA",
+      "reference": "SDAAD/OT/001/2025-2026",
+      "deadline": "2026-04-23",
+      "official_notice_url": "https://transport.go.ke/sites/default/files/2026-04/Minutes%20of%20Pre-Bid%20%20Site%20Visit%20on%20JKIA%20Modernization.pdf",
+      "scope": "JKIA 设计、开发与现代化改造：新航站楼、跑道/滑行道/站坪、行李处理系统、安检区、公用设施与陆侧交通",
+      "note": "公开国际招标于 2026-04-23 截止，技术合格者最低价中标，要求 40% 本地含量。2026-04-08 标前会 135 人、09 日现场踏勘 110 人。招标文件称 JKIA 2025 年客流 890 万人次、设计容量 750 万；现场包含现役 BHS 和安检区。",
+      "scope_grade": "explicit",
+      "components": ["值机托运/自助托运", "分拣/转运", "到达提取", "安检/HBS/EDS", "安检区改造"],
+      "evidence_urls": [
+        "https://transport.go.ke/sites/default/files/2026-04/Minutes%20of%20Pre-Bid%20%20Site%20Visit%20on%20JKIA%20Modernization.pdf",
+        "https://www.kaa.go.ke/kenya-inks-consultancy-deal-with-dar-al-handasah-for-jkia-modernisation/"
+      ],
+      "publisher": "Ministry of Roads and Transport"
+    },
+    "cover": {"code": "KE / JKIA", "line1": "DESIGN & MODERNISE", "line2": "BHS · SCREENING · CLOSED APR 2026"}
+  },
+  {
+    "kind": "tender_notice",
+    "item_key": "af-ma-onda-casablanca-bhs-2026",
+    "country": "摩洛哥",
+    "track": "bhs",
+    "subtype": "BHS 供货安装",
+    "parts": ["值机托运/自助托运", "行李输送", "分拣/转运", "到达提取", "维保/升级"],
+    "title": "卡萨布兰卡新航站区行李处理系统供货、安装、调试及维保",
+    "status": "closed",
+    "source_url": "https://www.onda.ma/fr/Je-suis-Professionnel/Appels-d'offres/Appels-d'offres-Achats",
+    "published_at": "2026-08-19",
+    "details": {
+      "buyer": "Office National Des Aéroports（ONDA）",
+      "reference": "153/26/CO/ONDA",
+      "deadline": "2026-09-15",
+      "official_notice_url": "https://www.onda.ma/fr/Je-suis-Professionnel/Appels-d'offres/Appels-d'offres-Achats",
+      "scope": "Construction d'une nouvelle zone Terminale à l'Aéroport Casablanca Mohammed V — fourniture, installation, mise en service et maintenance d'un système de traitement des bagages",
+      "note": "招标范围为新航站区行李处理系统的供货、安装、投运和维护，2026-08-19 发布，截止 2026-09-15 10:00。ONDA 官网对自动访问返回 Cloudflare 403，公告可见于公开检索结果；中标结果未公开。",
+      "scope_grade": "explicit",
+      "components": ["值机托运/自助托运", "行李输送", "分拣/转运", "到达提取", "维保/升级"],
+      "evidence_urls": [
+        "https://www.onda.ma/fr/Je-suis-Professionnel/Appels-d'offres/Appels-d'offres-Achats",
+        "https://rshp.com/news/design-for-new-terminal-at-mohammed-v-airport-in-casablanca-revealed/"
+      ],
+      "publisher": "ONDA"
+    },
+    "cover": {"code": "MA / CMN", "line1": "BHS TURNKEY TENDER", "line2": "ISSUED 19 AUG · CLOSED 15 SEP"}
+  },
+  {
+    "kind": "tender_notice",
+    "item_key": "af-za-upington-bhs-maintenance-2026",
+    "country": "南非",
+    "track": "bhs",
+    "subtype": "维保/升级",
+    "parts": ["维保/升级", "行李输送"],
+    "title": "阿平顿机场 BHS 维保 5 年（RFQ7625）",
+    "status": "closed",
+    "source_url": "https://www.etenders.gov.za/home/Download/?blobName=f3312360-ccc0-46e7-869e-d3fd32033af8.pdf&downloadedFileName=First%20Addendum%207625.pdf",
+    "published_at": "2026-03-19",
+    "details": {
+      "buyer": "Airports Company South Africa（ACSA）",
+      "reference": "RFQ7625",
+      "deadline": "2026-04-10",
+      "official_notice_url": "https://www.etenders.gov.za/home/Download/?blobName=f3312360-ccc0-46e7-869e-d3fd32033af8.pdf&downloadedFileName=First%20Addendum%207625.pdf",
+      "scope": "Upington International Airport BHS 维护服务 5 年",
+      "note": "RFQ7625：Upington 机场 BHS 维保 5 年，2026-03-19 发布、2026-04-10 15:59 截止。聚合站 Tenders-SA 显示 2026-07-31 授标；官方中标人、金额未在可查范围内披露，需向 ACSA 核实。",
+      "scope_grade": "explicit",
+      "components": ["维保/升级", "行李输送"],
+      "evidence_urls": [
+        "https://www.etenders.gov.za/home/Download/?blobName=f3312360-ccc0-46e7-869e-d3fd32033af8.pdf&downloadedFileName=First%20Addendum%207625.pdf",
+        "https://fetchtenders.co.za/tender/32335/rfq7625-airports-company-of-south-africa/"
+      ],
+      "publisher": "eTenders South Africa"
+    }
+  },
+  {
+    "kind": "tender_notice",
+    "item_key": "af-za-kingshaka-bhs-om-2026",
+    "country": "南非",
+    "track": "bhs",
+    "subtype": "维保/升级",
+    "parts": ["维保/升级", "行李输送"],
+    "title": "沙卡国王机场 BHS 运营与维保（5 个月，RFQ30269）",
+    "status": "closed",
+    "source_url": "https://www.etenders.gov.za/home/Download/?blobName=1abc8b62-63e2-43e9-b9ae-66c48f9d6589.pdf&downloadedFileName=Addendum%20KSA-%20SCM%20-%20Bid%20Addendum%2001%20RFQ30269.pdf",
+    "published_at": "2026-07-01",
+    "details": {
+      "buyer": "Airports Company South Africa（ACSA）",
+      "reference": "RFQ30269",
+      "deadline": "2026-07-03",
+      "official_notice_url": "https://www.etenders.gov.za/home/Download/?blobName=1abc8b62-63e2-43e9-b9ae-66c48f9d6589.pdf&downloadedFileName=Addendum%20KSA-%20SCM%20-%20Bid%20Addendum%2001%20RFQ30269.pdf",
+      "scope": "King Shaka International Airport BHS 运营与维护 5 个月",
+      "note": "ACSA 发布 RFQ30269，采购 King Shaka 机场 BHS 的运营与维保，期限 5 个月；增补文件 2026-07-01 发布，标讯库显示 2026-07-03 16:00 截止。期限很短，推测为过渡性运维安排，但官方未解释原因。",
+      "scope_grade": "explicit",
+      "components": ["维保/升级", "控制/集成"],
+      "evidence_urls": [
+        "https://www.etenders.gov.za/home/Download/?blobName=1abc8b62-63e2-43e9-b9ae-66c48f9d6589.pdf&downloadedFileName=Addendum%20KSA-%20SCM%20-%20Bid%20Addendum%2001%20RFQ30269.pdf",
+        "https://app.tenderscout.co.za/tender/details/140928"
+      ],
+      "publisher": "eTenders South Africa"
+    }
+  },
+  {
+    "kind": "tender_notice",
+    "item_key": "af-za-cpt-bhs-mechanical-2026",
+    "country": "南非",
+    "track": "bhs",
+    "subtype": "维保/升级",
+    "parts": ["维保/升级", "行李输送"],
+    "title": "开普敦机场 BHS 机械输送设备维保及小修（5 年，CTIA7995）",
+    "status": "closed",
+    "source_url": "https://app.bidsstack.com/tender/details/131443",
+    "published_at": "2026-02-26",
+    "details": {
+      "buyer": "Airports Company South Africa（ACSA）",
+      "reference": "CTIA7995/2025/RFP",
+      "deadline": "2026-03-31",
+      "official_notice_url": "https://www.etenders.gov.za/home/Download/?blobName=c594d0e3-e577-446d-bce6-4076e4bb6e4d.pdf&downloadedFileName=CIDB%20ViewTenderNoticePdf.pdf",
+      "scope": "开普敦国际机场 BHS 机械输送机械的维护与小型翻新，5 年",
+      "note": "招标于 2026-02-26 发布，2026-03-31 12:00 截止。与正在招标的电控维保（CTIA8277/2026/RFP）分开采购，显示 ACSA 对 BHS 机械与电控维保分别设包。结果待核实。",
+      "scope_grade": "explicit",
+      "components": ["维保/升级", "行李输送"],
+      "evidence_urls": [
+        "https://app.bidsstack.com/tender/details/131443",
+        "https://www.etenders.gov.za/home/Download/?blobName=c594d0e3-e577-446d-bce6-4076e4bb6e4d.pdf&downloadedFileName=CIDB%20ViewTenderNoticePdf.pdf"
+      ],
+      "publisher": "BidsStack / eTenders South Africa"
+    }
+  }
+]
