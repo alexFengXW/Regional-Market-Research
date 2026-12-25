@@ -170,20 +170,20 @@ TEMPLATE = r'''<!doctype html>
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--teal)}
 .shell{max-width:1240px;margin:auto;padding:0 32px}
-/* no top bar: the logo sits where the title used to be, the title moves right */
-.hero{padding:42px 0 30px;border-bottom:1px solid var(--line2)}
-.hero-top{display:flex;align-items:center;gap:18px}
-.brand-logo{display:block;width:300px;max-width:52vw;height:auto}
-.doc-btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border:0;cursor:pointer;
+/* no top bar: logo owns the left column, title + copy live in the right column */
+.hero{padding:40px 0 34px;border-bottom:1px solid var(--line2)}
+.hero-grid{display:grid;grid-template-columns:minmax(200px,300px) minmax(0,1fr);gap:44px;align-items:start}
+.hero-left{padding-top:56px}
+.brand-logo{display:block;width:100%;max-width:300px;height:auto}
+.hero-right{position:relative;padding-right:160px}
+.doc-btn{position:absolute;right:0;top:0;display:inline-flex;align-items:center;gap:8px;
+ background:var(--ink);color:#fff;border:0;cursor:pointer;
  font:inherit;font-size:13.5px;font-weight:750;padding:10px 16px;border-radius:9px}
 .doc-btn:hover{background:#1b3944}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start;margin-top:26px}
-.hero-right{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;align-self:stretch;gap:8px;text-align:right}
-.kicker{font-size:11px;letter-spacing:.2em;font-weight:850;color:var(--gold);text-align:right}
-.hero h1{font-size:clamp(36px,4.5vw,62px);line-height:1.04;letter-spacing:-.02em;margin:0;color:#0d222a}
-.hero .lead{font-size:15.5px;line-height:1.85;color:#536a70;margin:0}
+.hero h1{font-size:clamp(34px,4.2vw,58px);line-height:1.05;letter-spacing:-.02em;margin:0 0 18px;color:#0d222a;text-align:right}
+.hero .lead{font-size:15.5px;line-height:1.85;color:#536a70;margin:0 0 0 auto;max-width:760px}
 .hero .lead b{color:var(--ink);font-weight:750}
-.totals{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:26px}
+.totals{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px;margin-left:auto;max-width:760px}
 .totals div{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 17px}
 .totals b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.02em}
 .totals span{display:block;font-size:11.5px;color:var(--muted);margin-top:3px}
@@ -236,18 +236,21 @@ dialog#doc-dialog::backdrop{background:#0b1f2a66;backdrop-filter:blur(3px)}
 .foot a:hover{color:var(--ink);border-color:var(--ink)}
 @media(max-width:1100px){.region-banner{grid-template-columns:auto 1fr}.region-open{grid-column:1/-1;justify-self:start;margin-left:174px}}
 @media(max-width:860px){.totals{grid-template-columns:1fr 1fr}.region-banner{grid-template-columns:1fr;padding:20px;gap:16px}.region-badge{width:118px;height:118px}.region-banner h2{font-size:23px}.region-open{grid-column:auto;margin-left:0;justify-self:start}
-.hero-grid{grid-template-columns:1fr;gap:18px}.hero-right{align-items:flex-start;text-align:left}.kicker{text-align:left}}
+.hero-grid{grid-template-columns:1fr;gap:16px}.hero-left{padding-top:0}.hero-right{padding-right:0}.hero .lead,.totals{margin-left:0}
+.doc-btn{position:static;margin-bottom:14px}.hero h1{text-align:left}}
 @media(max-width:760px){.shell{padding:0 18px}.brand-logo{width:210px}.hero{padding:34px 0 22px}.hero h1{font-size:34px}.hero .lead{font-size:14px}.list-head h2{font-size:19px}}
 @media(max-width:480px){.totals{grid-template-columns:1fr 1fr}.region-banner p{font-size:12.2px}}
 </style>
 </head>
 <body>
 <section class="hero"><div class="shell">
-<div class="hero-top">
-<img class="brand-logo" src="__LOGO__" alt="CIMC Pteris">
-</div>
 <div class="hero-grid">
 <div class="hero-left">
+<img class="brand-logo" src="__LOGO__" alt="CIMC Pteris">
+</div>
+<div class="hero-right">
+<button class="doc-btn" type="button" onclick="document.getElementById('doc-dialog').showModal()">说明文档</button>
+<h1>德利 BHS 资源雷达</h1>
 <p class="lead">同一套证据链，<b>三个区域</b>并行维护：中东 12 国、非洲 12 国、东南亚 11 国。每个区域是独立平台，同样五页结构、同样来源与核实口径，可直接离线打开；选择下方区域进入。</p>
 <div class="totals">
 <div><b>3</b><span>区域独立平台</span></div>
@@ -256,16 +259,11 @@ dialog#doc-dialog::backdrop{background:#0b1f2a66;backdrop-filter:blur(3px)}
 <div><b>__RESOURCES__</b><span>来源与观察入口</span></div>
 </div>
 </div>
-<div class="hero-right">
-<button class="doc-btn" type="button" onclick="document.getElementById('doc-dialog').showModal()">说明文档</button>
-<div class="kicker">REGIONAL OVERVIEW</div>
-<h1>德利 BHS 资源雷达</h1>
-</div>
 </div>
 </div></section>
 
 <main><div class="shell">
-<div class="list-head"><h2>选择区域</h2><p>截至 __SERVER_DATE__：三个平台合计 __OPEN_ALL__ 条开放 BHS/旅检标 · __RESOURCES__ 个来源与入口 · 离线快照，随仓库更新</p></div>
+<div class="list-head"><h2>选择区域</h2></div>
 <div class="region-list">
 __REGION_CARDS__
 </div>
