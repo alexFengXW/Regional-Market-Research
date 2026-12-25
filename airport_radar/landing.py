@@ -181,7 +181,7 @@ a{color:var(--teal)}
  background:var(--ink);color:#fff;border:0;cursor:pointer;
  font:inherit;font-size:13.5px;font-weight:750;padding:10px 16px;border-radius:9px}
 .doc-btn:hover{background:#1b3944}
-.hero h1{flex:0 0 auto;font-size:clamp(28px,3.2vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0;color:#0d222a;text-align:right}
+.hero h1{flex:0 0 auto;font-size:clamp(24px,2.6vw,30px);line-height:1.05;letter-spacing:-.02em;margin:0;color:#0d222a;text-align:right}
 .hero .lead{font-size:15.5px;line-height:1.85;color:#536a70;margin:0 0 0 auto;max-width:760px}
 .hero .lead b{color:var(--ink);font-weight:750}
 .totals{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px;margin-left:auto;max-width:760px}
