@@ -132,6 +132,13 @@ table.cp-air tr:has(.cp-term-chk:checked) .cp-term-btn i{transform:rotate(180deg
 .dl-btn:hover{background:#e9ed3b;transform:translateY(-1px)}
 .dl-btn span{font-size:16px;line-height:1}
 @media(max-width:720px){.dl-card{flex-direction:column;align-items:flex-start}.dl-btn{width:100%;justify-content:center}}
+
+/* dialog 尺寸覆盖：视频 / 归档弹窗放大（id 选择器优先级高于裸 dialog） */
+dialog#video-dialog,dialog#archive-dialog{max-height:92vh}
+dialog#video-dialog{width:min(1340px,calc(100vw - 64px));max-width:1340px}
+dialog#archive-dialog{width:min(1220px,calc(100vw - 64px));max-width:1220px}
+dialog#video-dialog .video-grid{max-height:calc(92vh - 170px)}
+dialog#archive-dialog .archive-list{max-height:calc(92vh - 175px)}
 </style></head>
 <body data-page="__PAGE_KIND__">
 <header class="topbar"><div class="shell"><a class="brand" href="index.html"><img src="__LOGO_DATA__" alt="CIMC Pteris"><span>德利BHS资源雷达</span></a><nav class="topnav" aria-label="主导航"><a href="index.html" data-nav="home">首页</a><a href="leads.html" data-nav="leads">线索</a><a href="tenders.html" data-nav="tenders">招标</a><a href="history.html" data-nav="history">过往项目</a><a href="economy.html" data-nav="economy">经济</a><a href="admin.html" class="admin-link">维护后台</a></nav></div></header><div class="regionbar"><div class="shell"><span class="lead">区域</span>__REGION_BAR__</div></div>
