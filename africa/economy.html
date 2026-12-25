@@ -570,14 +570,11 @@ function renderAirportDownload(){
  const box=$('airport-download');if(!box)return;
  box.hidden=page!=='economy';
 }
-function renderCountryProfiles(){
- const box=$('country-profiles');if(!box)return;
- box.hidden=page!=='economy';
- if(page!=='economy')return;
+function countryCardsHTML(){
  const RISK={high:'高风险',mid:'局部风险',low:'总体稳定'};
  const num=(v,d=1)=>v==null?'–':(Math.round(v*Math.pow(10,d))/Math.pow(10,d)).toLocaleString('en-US');
  const cap=v=>String(v||'').split(/[（(]/)[0].trim();
- $('country-cards').innerHTML=(data.countries||[]).map(function(c){
+ return (data.countries||[]).map(function(c){
   const m=c.metrics||{},g=m.growth;
   return '<a class="ccard" href="country-'+esc(c.iso)+'.html">'
    +'<div class="ccard-top"><img loading="lazy" src="thumbs/flags/'+esc(c.iso)+'.png" alt="'+esc(c.name_zh)+'国旗">'
@@ -589,6 +586,19 @@ function renderCountryProfiles(){
    +'<\/div>'
    +'<div class="ccard-foot"><span class="risk '+esc(m.risk||'')+'">'+esc(RISK[m.risk]||c.security_level||'待核实')+'<\/span><span>国别专页 →<\/span><\/div><\/a>';
  }).join('');
+}
+function renderCountryProfiles(){
+ const box=$('country-profiles');if(!box)return;
+ box.hidden=page!=='economy';
+ if(page!=='economy')return;
+ $('country-cards').innerHTML=countryCardsHTML();
+}
+function renderHomeCountryProfiles(){
+ const box=$('home-country-profiles');if(!box)return;
+ if(page!=='home'){box.hidden=true;return}
+ box.hidden=false;
+ const grid=$('home-country-cards');
+ if(grid&&!grid.innerHTML)grid.innerHTML=countryCardsHTML();
 }
 function renderBody(){renderTracks();renderTabs();renderSubtypes();renderFilters();renderCountries();renderVideo();renderCards();renderTracking()}
 function setup(){
@@ -605,7 +615,7 @@ function setup(){
   }
  }
  $('close-detail').onclick=()=>$('detail').close();$('detail').onclick=e=>{if(e.target===$('detail'))$('detail').close()};
- renderMetrics();renderNotice();renderEconBand();renderAirportDownload();renderSpotlight();renderCountryProfiles();if(page==='home')renderVideo();
+ renderMetrics();renderNotice();renderEconBand();renderAirportDownload();renderSpotlight();renderCountryProfiles();renderHomeCountryProfiles();if(page==='home')renderVideo();
  renderArchive();if(page!=='home')renderBody();
 }
 setup();

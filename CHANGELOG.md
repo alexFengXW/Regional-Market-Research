@@ -4,6 +4,10 @@
 
 本文件保存平台每次日更、改版与排障的执行记录，按日期倒序。README 只保留平台说明与运行方式。
 
+## 2026-12-25（深夜）
+
+**非洲 / 东南亚首页补上「国别专页」卡片区**。两站模板从 12-25 版中东站点派生时带上了 `#home-country-profiles` 容器与标题，但各自的 `site_africa.js` / `site_sea.js` 只有经济页用的 `renderCountryProfiles()`（首页直接 `hidden` + return），所以首页那块一直是空的。改法：把卡片 HTML 抽成 `countryCardsHTML()`（RISK 文案、GDP/人均/增速格式、国旗与「国别专页 →」页脚不变），经济页仍调 `renderCountryProfiles()`，新增 `renderHomeCountryProfiles()` 在 `page==='home'` 时填 `#home-country-cards`，并在 setup 末尾一并调用。两站首页现在分别出现「非洲 12 国 · 国别专页」（12 张）与「东南亚 11 国 · 国别专页」（11 张），样式与各自经济页一致。三站测试全绿。
+
 ## 2026-12-25（更晚）
 
 **根首页标题行重排**：说明文档按钮从右上角改为与大标题同一行、紧贴标题左侧；大标题字号 58 → 44px 上限（`clamp(28px,3.2vw,44px)`）（`justify-content:flex-end`，两者成组靠右）；大标题右缘与下方区域卡片右缘对齐。logo 上限 300 → 460px、左栏加宽到 280–460，窄屏 225 → 260px。文案块与四项合计仍在标题下方、右缘对齐。
