@@ -80,7 +80,22 @@ function renderVideo(){
  const show=page==='home'||((page==='leads'||page==='history')&&track==='passenger');
  $('video-section').hidden=!show;
  if(!show)return;
- $('video-cards').innerHTML=items('video').filter(x=>x.track==='passenger').sort((a,b)=>(b.first_seen||'').localeCompare(a.first_seen||'')||(b.published_at||'').localeCompare(a.published_at||'')).map(x=>{const d=x.details;const preview=d.thumbnail_url?`<img loading="lazy" src="${esc(d.thumbnail_url)}" alt="${esc(x.title)} 视频缩略图" onerror="this.style.display='none'">`:`<span class="poster">${esc(d.relevance_type||'公开视频')}<br>${esc(x.country)}</span>`;const evidence=d.project_url||d.evidence_urls?.[0]||x.source_url;return `<article class="video-card"><a class="frame" href="${esc(d.video_url||x.source_url)}" target="_blank" rel="noopener noreferrer">${preview}<span class="play" aria-hidden="true">▶</span></a><div class="info"><span class="eyetag">${esc(d.relevance_type||STAGE[x.status]||x.status)} · ${esc(x.country)}</span><h3>${esc(x.title)}</h3><p>${esc(d.publisher||'公开视频')} · 原站 ${esc(date(x.published_at))}</p><p>${esc(d.note)}</p><div class="video-links">${link(evidence,'项目/原始出处')} ${link(x.source_url,'视频页面')}</div></div></article>`}).join('');
+ const list=items('video').filter(x=>x.track==='passenger').sort((a,b)=>(b.first_seen||'').localeCompare(a.first_seen||'')||(b.published_at||'').localeCompare(a.published_at||''));
+ $('video-count').textContent=list.length;
+ $('video-cards').innerHTML=list.length?list.map(x=>{
+  const d=x.details;
+  const preview=d.thumbnail_url?`<img loading="lazy" src="${esc(d.thumbnail_url)}" alt="${esc(x.title)} 视频缩略图" onerror="this.style.display='none'">`:`<span class="poster">${esc(d.relevance_type||'公开视频')}<br>${esc(x.country)}</span>`;
+  const evidence=d.project_url||d.evidence_urls?.[0]||x.source_url;
+  return `<article class="video-card"><a class="frame" href="${esc(d.video_url||x.source_url)}" target="_blank" rel="noopener noreferrer">${preview}<span class="play" aria-hidden="true">▶</span></a><div class="info"><span class="eyetag">${esc(d.relevance_type||STAGE[x.status]||x.status)} · ${esc(x.country)}</span><h3>${esc(x.title)}</h3><p>${esc(d.publisher||'公开视频')} · 原站 ${esc(date(x.published_at))}</p><p>${esc(d.note)}</p><div class="video-links">${link(evidence,'项目/原始出处')} ${link(x.source_url,'视频页面')}</div></div></article>`;
+ }).join(''):'<p class="spot-empty">暂无旅检视频线索。</p>';
+ const dlg=$('video-dialog');
+ if(dlg&&!dlg.dataset.bound){
+  dlg.dataset.bound='1';
+  $('video-close').onclick=()=>dlg.close();
+  dlg.addEventListener('click',e=>{const r=dlg.getBoundingClientRect();
+   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close();});
+ }
+ $('video-open').onclick=()=>{if(list.length)dlg.showModal();};
 }
 
 // 同一个设备在多语种里写法不同：中文检索要能命中英文/阿语/法语等原文
