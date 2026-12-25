@@ -17,6 +17,7 @@ import regions
 
 ROOT=Path(__file__).resolve().parent
 AFRICA_ROOT=(ROOT.parent/'africa').resolve()
+SEA_ROOT=(ROOT.parent/'sea').resolve()
 TOKEN_FILE=ROOT/'.admin_token'
 STATIC={path:(name,'text/html; charset=utf-8') for path,name in {
     '/':'index.html','/index.html':'index.html','/leads.html':'leads.html',
@@ -63,11 +64,12 @@ def region_bar_html():
         if chip['code'] == 'africa':
             # The Africa first edition is a separate, richer static site (12 markets).
             out.append('<a class="region-chip region-jump" href="../africa/index.html">非洲 12 国平台 ↗</a>')
+            out.append('<a class="region-chip region-jump" href="../sea/index.html">东南亚 11 国平台 ↗</a>')
             continue
         cls = 'region-chip active' if chip['active'] else 'region-chip soon'
         title = '' if chip['active'] else ' title="占位：该区域尚未接入来源"'
         out.append(f'<span class="{cls}"{title}>{chip["name"]} <b>{chip["count"]}</b></span>')
-    out.append('<span class="region-note">当前只收录中东 12 国资源；埃及与非洲其他国家见独立非洲平台（12 国 / 2026-12-25 首版）；其他区域为占位</span>')
+    out.append('<span class="region-note">当前只收录中东 12 国资源；非洲 12 国与东南亚 11 国为独立平台（2026-12-25 首版）；其他区域为占位</span>')
     return ''.join(out)
 
 
@@ -204,6 +206,16 @@ class Handler(BaseHTTPRequestHandler):
                     ctype += '; charset=utf-8'
                 return self.respond(200, f.read_bytes(), ctype)
             return self.respond(404, {'error': '未找到非洲平台页面'})
+        # 独立东南亚平台（../sea/）：与非洲站同一套只读静态访问。
+        if path == '/sea' or path.startswith('/sea/'):
+            rel = path[len('/sea/'):].lstrip('/') or 'index.html'
+            f = (SEA_ROOT / rel).resolve()
+            if (f == SEA_ROOT or SEA_ROOT in f.parents) and f.is_file():
+                ctype = mimetypes.guess_type(f.name)[0] or 'application/octet-stream'
+                if ctype.startswith('text/') or ctype in ('application/javascript', 'application/json', 'image/svg+xml'):
+                    ctype += '; charset=utf-8'
+                return self.respond(200, f.read_bytes(), ctype)
+            return self.respond(404, {'error': '未找到东南亚平台页面'})
         # 缩略图、国旗与地图底图：只放行 thumbs/ 与 assets/ 下的静态文件
         m=re.match(r'^/(thumbs|assets)/([\w./-]+)$', path)
         if m and '..' not in m.group(2):

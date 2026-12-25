@@ -1,0 +1,301 @@
+[
+ {
+  "kind": "historical_project",
+  "item_key": "sea-vn-sgn-t3-bhs-2025",
+  "country": "越南",
+  "track": "bhs",
+  "subtype": "整包 BHS · 新航站楼",
+  "parts": [
+   "值机托运/自助托运",
+   "行李输送",
+   "分拣/转运",
+   "控制/集成"
+  ],
+  "title": "胡志明市新山一机场 T3：Vanderlande 供整包 BHS，CC1 总包施工",
+  "status": "awarded",
+  "source_url": "https://www.vanderlande.com/news-insights/vanderlande-to-provide-baggage-handling-systems-at-two-vietnamese-airports/",
+  "published_at": "2025-04-07",
+  "details": {
+   "airport": "新山一国际机场（SGN）T3 航站楼",
+   "award_year": "2025 签约（荷方贸易代表团期间）",
+   "supplier": "Vanderlande",
+   "main_contractor": "Construction Corporation No.1（CC1）",
+   "components": "从值机交运到 make-up 区的全流程行李系统，统一控制系统",
+   "amount_scope": "未公开",
+   "note": "Vanderlande 官方新闻稿；合同由 CC1 与 Vanderlande 签署，CC1 负责土建与航站楼设备安装。",
+   "evidence_urls": [
+    "https://www.vanderlande.com/news-insights/vanderlande-to-provide-baggage-handling-systems-at-two-vietnamese-airports/"
+   ]
+  },
+  "cover": {
+   "code": "SGN · T3",
+   "line1": "VANDERLANDE x SGN T3",
+   "line2": "CC1 MAIN CONTRACTOR · FULL BHS"
+  }
+ },
+ {
+  "kind": "historical_project",
+  "item_key": "sea-vn-lth-bhs-2025",
+  "country": "越南",
+  "track": "bhs",
+  "subtype": "整包 BHS · 新建机场",
+  "parts": [
+   "值机托运/自助托运",
+   "行李输送",
+   "分拣/转运",
+   "控制/集成"
+  ],
+  "title": "隆城国际机场：Vanderlande 经 IC Ictas 交付端到端 BHS，2026 投运",
+  "status": "awarded",
+  "source_url": "https://www.vanderlande.com/news-insights/vanderlande-to-provide-baggage-handling-systems-at-two-vietnamese-airports/",
+  "published_at": "2025-04-07",
+  "details": {
+   "airport": "隆城国际机场（LTH，同奈省）",
+   "award_year": "2025 签约",
+   "supplier": "Vanderlande",
+   "main_contractor": "IC Ictas Insaat（LTIA 项目总监 Sinan Uzun 署名）",
+   "components": "值机到航班配载的端到端行李处理；ICTAS 负责多个 BHS 包",
+   "amount_scope": "未公开",
+   "note": "Vanderlande 官方新闻稿明确机场 2026 年启用、距市区约 40 公里。",
+   "evidence_urls": [
+    "https://www.vanderlande.com/news-insights/vanderlande-to-provide-baggage-handling-systems-at-two-vietnamese-airports/"
+   ]
+  },
+  "cover": {
+   "code": "LTH · LONG THANH",
+   "line1": "LONG THANH END-TO-END BHS",
+   "line2": "IC ICTAS PACKAGE · OPENS 2026"
+  }
+ },
+ {
+  "kind": "historical_project",
+  "item_key": "sea-my-kul-t1-bhs-upgrade-2022",
+  "country": "马来西亚",
+  "track": "bhs",
+  "subtype": "BHS 升级 · 不停航施工",
+  "parts": [
+   "行李输送",
+   "分拣/转运",
+   "控制/集成"
+  ],
+  "title": "吉隆坡国际机场 T1 BHS 升级：VL T7 联合体承接，完工推迟至 2028 四季度",
+  "status": "awarded",
+  "source_url": "https://theedgemalaysia.com/node/790585",
+  "published_at": "2026-01-26",
+  "details": {
+   "airport": "吉隆坡国际机场（KUL）T1 主航站楼",
+   "award_year": "2022 年 10 月授标",
+   "supplier": "Vanderlande（VL，原 Siemens Logistics Pte Ltd）+ T7 Kemuncak",
+   "main_contractor": "Malaysia Airports (Sepang) Sdn Bhd 发包",
+   "components": "T1 行李处理系统整体升级",
+   "amount_scope": "未公开",
+   "note": "The Edge Malaysia 报道：原定 2025 年 12 月完工，经补充协议延至 2028 年四季度，原因是「不停航」施工条件。",
+   "evidence_urls": [
+    "https://theedgemalaysia.com/node/790585"
+   ]
+  },
+  "cover": {
+   "code": "KUL · T1",
+   "line1": "KLIA T1 BHS UPGRADE",
+   "line2": "VL T7 JV · COMPLETION 4Q2028"
+  }
+ },
+ {
+  "kind": "historical_project",
+  "item_key": "sea-ph-ilo-bhs-om-2026",
+  "country": "菲律宾",
+  "track": "bhs",
+  "subtype": "BHS 维修 · 授标",
+  "parts": [
+   "控制/集成",
+   "维保/升级"
+  ],
+  "title": "伊洛伊洛国际机场：BHS 检修合同授标 R. DAN AND CO.（PHP 863 万）",
+  "status": "delivered",
+  "source_url": "https://philgeps.gov.ph/Indexes/viewAmpAwardNotice/13095",
+  "published_at": "2026-06-23",
+  "details": {
+   "airport": "伊洛伊洛国际机场（ILO）",
+   "award_year": "2026-06-15 授标",
+   "supplier": "R. DAN AND CO., INC.（Cavite，Silang）",
+   "main_contractor": "CAAP – Iloilo Airport 发包",
+   "components": "行李处理系统维修与保养（Aboveground conveyor service，1 Lot）",
+   "amount_scope": "PHP 8,630,000（ABC 8,654,189.01）",
+   "note": "PhilGEPS 授标公告，采购方式为「紧急情况下的协商采购」，合同期 549 天。",
+   "evidence_urls": [
+    "https://philgeps.gov.ph/Indexes/viewAmpAwardNotice/13095"
+   ]
+  },
+  "cover": {
+   "code": "ILO · ILOILO",
+   "line1": "ILOILO BHS MAINTENANCE",
+   "line2": "PHP 8.63M AWARD · 549 DAYS"
+  }
+ },
+ {
+  "kind": "historical_project",
+  "item_key": "sea-th-bkk-hbs-surescan-2026",
+  "country": "泰国",
+  "track": "security",
+  "subtype": "HBS 托运行李安检 · 改造",
+  "parts": [
+   "托运行李安检/HBS",
+   "CT/爆炸物探测",
+   "控制/集成"
+  ],
+  "title": "素万那普机场：AOT 授标 SureScan 改造部分托运行李安检（HBS）系统",
+  "status": "awarded",
+  "source_url": "https://www.surescaneds.com/",
+  "published_at": "2026-05-01",
+  "details": {
+   "airport": "素万那普国际机场（BKK）",
+   "award_year": "2026-05-01 公布",
+   "supplier": "SureScan Corporation（美国 Binghamton，CT 安检设备商）",
+   "main_contractor": "Airports of Thailand（AOT）发包",
+   "components": "托运行李安检（Hold Baggage Screening）系统局部改造，项目已获 AOT 批准",
+   "amount_scope": "未公开",
+   "note": "SureScan 官网首页新闻条目（Redevelopment at Bangkok Suvarnabhumi Airport，2026-05-01 电头）；具体范围、台数与合同额未披露，待回查 AOT 采购公告。",
+   "evidence_urls": [
+    "https://www.surescaneds.com/",
+    "https://surescaneds.com/news/"
+   ]
+  },
+  "cover": {
+   "code": "BKK · HBS",
+   "line1": "SURESCAN HBS REDEVELOPMENT",
+   "line2": "AOT AWARD · MAY 2026"
+  }
+ },
+ {
+  "kind": "historical_project",
+  "item_key": "sea-th-aot-qps201-2026",
+  "country": "泰国",
+  "track": "security",
+  "subtype": "旅客安检 · 毫米波人体安检门",
+  "parts": [
+   "旅客安检/人身检查",
+   "AI 判图"
+  ],
+  "title": "AOT 五座机场：Rohde & Schwarz 中标供应 QPS201 毫米波安检门",
+  "status": "awarded",
+  "source_url": "https://www.rohde-schwarz.com/br/sobre-nos/noticias-e-imprensa/all-news/rohde-schwarz-installs-millimeter-wave-security-scanners-at-airports-of-thailand-aot-airports_229356-1657344.html",
+  "published_at": "2026-08-11",
+  "details": {
+   "airport": "素万那普（BKK）等 AOT 旗下 5 座机场",
+   "award_year": "2026-08 公布",
+   "supplier": "Rohde & Schwarz（QPS201，AIT 毫米波）",
+   "main_contractor": "Airports of Thailand（AOT）",
+   "components": "旅客安检通道毫米波人体安检门，ECAC 与 TSA 认证；全球已部署 2,000 台以上",
+   "amount_scope": "未公开",
+   "note": "R&S 官方新闻稿：中标范围覆盖 AOT 管理的 5 座机场，含素万那普。",
+   "evidence_urls": [
+    "https://www.rohde-schwarz.com/br/sobre-nos/noticias-e-imprensa/all-news/rohde-schwarz-installs-millimeter-wave-security-scanners-at-airports-of-thailand-aot-airports_229356-1657344.html"
+   ]
+  },
+  "cover": {
+   "code": "AOT · QPS201",
+   "line1": "MILLIMETRE-WAVE AIT",
+   "line2": "5 AIRPORTS · 2026"
+  }
+ },
+ {
+  "kind": "historical_project",
+  "item_key": "sea-kh-kte-sita-bag-2025",
+  "country": "柬埔寨",
+  "track": "bhs",
+  "subtype": "新建机场 · IT/行李追踪",
+  "parts": [
+   "值机托运/自助托运",
+   "早到存储/EBS",
+   "控制/集成"
+  ],
+  "title": "德崇国际机场：中国建筑总包，SITA Bag Manager 全面行李追踪 + 自助托运",
+  "status": "delivered",
+  "source_url": "http://www.caacnews.com.cn/1/88/202511/t20251127_1391534_wap.html",
+  "published_at": "2025-11-27",
+  "details": {
+   "airport": "德崇国际机场（KTI，金边）",
+   "award_year": "2025-09-09 开航",
+   "supplier": "SITA（Bag Manager / 自助托运 / CUTE / eGate）；BHS 输送与分拣设备商未公开",
+   "main_contractor": "中国建筑（CSCEC）；CAIC（OCIC 与民航国务秘书处合资）开发；VINCI Airports 运营",
+   "components": "自助值机亭、自助行李托运（E-Bag Drop）、早到行李（Early Bag）、SITA Bag Manager 实时追踪、29 家航司接入 CUTE",
+   "amount_scope": "未公开",
+   "note": "中国民航网报道 SITA 系统落地细节；德崇机场官网行李服务页确认早到行李与自助托运。一期 1,300 万人次，二期 3,000 万，三期 5,000 万；3 条跑道。BHS 机械段供应商待核实。",
+   "evidence_urls": [
+    "http://www.caacnews.com.cn/1/88/202511/t20251127_1391534_wap.html",
+    "https://www.techoairport.com.kh/facilities-and-services/baggage-services",
+    "https://www.techoairport.com.kh/km/news/vicci-selected-by-cica-to-operate-techo-international-airport"
+   ]
+  },
+  "cover": {
+   "code": "KTI · TECHO",
+   "line1": "TECHO BAG TRACKING",
+   "line2": "SITA BAG MANAGER · CSCEC BUILT"
+  }
+ },
+ {
+  "kind": "historical_project",
+  "item_key": "sea-ph-naia-t3-eds-2024",
+  "country": "菲律宾",
+  "track": "security",
+  "subtype": "HBS 爆炸物探测 · 设备更新",
+  "parts": [
+   "托运行李安检/HBS",
+   "CT/爆炸物探测"
+  ],
+  "title": "马尼拉 NAIA T3：NNIC 采购新 EDS 替换 20 年老系统，2025 年初安装",
+  "status": "delivered",
+  "source_url": "https://www.newnaia.com.ph/about-us/news/nnic-reports-strong-operational-results-for-undas-peak-period-launches-transparency-initiative",
+  "published_at": "2024-11-13",
+  "details": {
+   "airport": "尼诺伊·阿基诺国际机场（MNL）T3",
+   "award_year": "2024-07 采购",
+   "supplier": "未公开（NNIC 采购）",
+   "main_contractor": "New NAIA Infra Corp.（NNIC）",
+   "components": "爆炸物探测系统（EDS），整合进 T3 行李处理系统；旧系统已服役 20 年并发生故障",
+   "amount_scope": "未公开",
+   "note": "NNIC 官方新闻稿：新系统预计 2025 年初到货安装，期间以冗余措施维持安检能力。供应商未披露。",
+   "evidence_urls": [
+    "https://www.newnaia.com.ph/about-us/news/nnic-reports-strong-operational-results-for-undas-peak-period-launches-transparency-initiative"
+   ]
+  },
+  "cover": {
+   "code": "MNL · T3",
+   "line1": "NEW EDS FOR T3",
+   "line2": "20-YEAR SYSTEM REPLACED"
+  }
+ },
+ {
+  "kind": "historical_project",
+  "item_key": "sea-la-vte-japan-equipment-2026",
+  "country": "老挝",
+  "track": "security",
+  "subtype": "安检设备赠予 · 日本无偿援助",
+  "parts": [
+   "托运行李安检/HBS",
+   "CT/爆炸物探测",
+   "旅客安检/人身检查"
+  ],
+  "title": "老挝国际机场：日本无偿援助移交 21 项设备，含爆炸物探测系统与行李安检机",
+  "status": "delivered",
+  "source_url": "https://kpl.gov.la/en/detail.aspx?id=97655",
+  "published_at": "2026-04-02",
+  "details": {
+   "airport": "瓦岱国际机场（VTE）等老挝国际机场",
+   "award_year": "2026-04-01 移交",
+   "supplier": "日本无偿援助（设备原厂未公开）",
+   "main_contractor": "日本大使馆／JICA → 老挝机场公司（Lao Airports）与 Lao-Japan Airport Terminal Services",
+   "components": "21 项设备与服务车辆：旅客摆渡车、飞机牵引车、旅客登机桥、行李装载车、救护车、爆炸物探测系统（EDS）、行李安检机",
+   "amount_scope": "日本无偿援助 10 亿日元（约 877 万美元，2021 年起）",
+   "note": "KPL 官方报道：2026-04-01 在瓦岱机场移交。设备原厂与型号未披露，待核实。",
+   "evidence_urls": [
+    "https://kpl.gov.la/en/detail.aspx?id=97655"
+   ]
+  },
+  "cover": {
+   "code": "VTE · EDS",
+   "line1": "JAPAN GRANT EQUIPMENT",
+   "line2": "21 ITEMS INCL. EDS"
+  }
+ }
+]

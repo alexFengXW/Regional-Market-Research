@@ -1,0 +1,346 @@
+[
+ {
+  "kind": "lead_opportunity",
+  "item_key": "sea-vn-pqc-t2-ics-2026",
+  "country": "越南",
+  "track": "bhs",
+  "subtype": "新航站楼 · 运营合作",
+  "parts": [
+   "值机托运/自助托运",
+   "行李输送",
+   "分拣/转运",
+   "控制/集成"
+  ],
+  "title": "富国岛机场 T2：Sun Group 联手樟宜机场国际运营，T2 含 ICS 行李系统，服务 APEC 2027",
+  "status": "tracking",
+  "source_url": "https://sunairport.com/phuquoc/en/news/sun-group-and-changi-airports-international-sign-strategic-partnership-to-operate-phu-quoc-airport-pioneering-the-airport-destination-model-in-vietnam",
+  "published_at": "2026-03-21",
+  "details": {
+   "airport": "富国岛国际机场（PQC）",
+   "owner": "Sun Group（业主）；Changi Airports International（CAI）运营方",
+   "scope": "第二条跑道、新国际航站楼 T2、VIP 航站楼、机坪扩建；T2 集成 TAM、生物识别通关与 ICS 行李系统",
+   "follow_up_action": "跟踪 T2 ICS/BHS 包的分包与设备招标；CAI 作为运营方将影响技术标准",
+   "amount_scope": "未公开",
+   "scope_grade": "explicit",
+   "note": "Sun Group 官方新闻：扩建后 2,400 万人次、远期 5,000 万；目标服务 APEC 2027。设计方 CPG Consultants（新加坡）与 Artelia Airport（法国）。",
+   "evidence_urls": [
+    "https://sunairport.com/phuquoc/en/news/sun-group-and-changi-airports-international-sign-strategic-partnership-to-operate-phu-quoc-airport-pioneering-the-airport-destination-model-in-vietnam"
+   ]
+  },
+  "cover": {
+   "code": "PQC · T2",
+   "line1": "PHU QUOC T2 + ICS",
+   "line2": "CAI OPERATOR · APEC 2027"
+  }
+ },
+ {
+  "kind": "lead_opportunity",
+  "item_key": "sea-th-bkk-ground-handling-2026",
+  "country": "泰国",
+  "track": "bhs",
+  "subtype": "地面服务 · 行李时效",
+  "parts": [
+   "值机托运/自助托运",
+   "行李输送",
+   "控制/集成"
+  ],
+  "title": "素万那普机场：AOT 签 25 年地面服务协议（673 亿泰铢），合同含行李交付时效罚则",
+  "status": "awarded",
+  "source_url": "https://www.aviationpros.com/ground-support-worldwide/ground-handling/news/55417766/thailand-signs-long-term-ground-handling-agreements-at-suvarnabhumi-airport",
+  "published_at": "2026-11-10",
+  "details": {
+   "airport": "素万那普国际机场（BKK）",
+   "owner": "Airports of Thailand（AOT）",
+   "scope": "地面服务与行李服务扩容，AOT Ground Aviation Services（AOTGA）自 2027 年初开始运营；合同设行李交付时效指标与罚则",
+   "follow_up_action": "跟踪 AOTGA 在 BHS 设备与自动化上的后续采购；25 年期限意味着长期运维与备件需求",
+   "amount_scope": "673 亿泰铢（约 21 亿美元）",
+   "scope_grade": "explicit",
+   "note": "Aviation Pros 报道 AOT 官方签约；协议针对行李延误与可靠性，服务商未达标将面临财务处罚。",
+   "evidence_urls": [
+    "https://www.aviationpros.com/ground-support-worldwide/ground-handling/news/55417766/thailand-signs-long-term-ground-handling-agreements-at-suvarnabhumi-airport"
+   ]
+  },
+  "cover": {
+   "code": "BKK · AOTGA",
+   "line1": "25-YEAR GROUND HANDLING",
+   "line2": "THB 67.3BN · 2027 START"
+  }
+ },
+ {
+  "kind": "lead_opportunity",
+  "item_key": "sea-my-kul-t1-delay-2026",
+  "country": "马来西亚",
+  "track": "bhs",
+  "subtype": "在建 · 升级延期",
+  "parts": [
+   "行李输送",
+   "分拣/转运",
+   "控制/集成"
+  ],
+  "title": "KLIA T1 行李系统升级延期至 2028 四季度：不停航施工是主因",
+  "status": "tracking",
+  "source_url": "https://theedgemalaysia.com/node/790585",
+  "published_at": "2026-01-26",
+  "details": {
+   "airport": "吉隆坡国际机场（KUL）T1",
+   "owner": "Malaysia Airports (Sepang) Sdn Bhd",
+   "scope": "T1 BHS 整体升级，VL T7 联合体（T7 Kemuncak + Vanderlande）执行",
+   "follow_up_action": "延期后分包与备件采购窗口延长；关注 MAHB 私有化后的资本开支节奏",
+   "amount_scope": "未公开",
+   "scope_grade": "explicit",
+   "note": "The Edge 引述 T7 Global 马交所公告：补充协议将完工日改为 2028 年四季度，原因为运营中机场的施工条件。",
+   "evidence_urls": [
+    "https://theedgemalaysia.com/node/790585"
+   ]
+  },
+  "cover": {
+   "code": "KUL · T1",
+   "line1": "KLIA T1 SLIPS TO 4Q2028",
+   "line2": "LIVE-TERMINAL WORK"
+  }
+ },
+ {
+  "kind": "lead_opportunity",
+  "item_key": "sea-th-aot-terminal-program-2026",
+  "country": "泰国",
+  "track": "bhs",
+  "subtype": "航站楼扩建计划 · 长周期",
+  "parts": [
+   "值机托运/自助托运",
+   "行李输送",
+   "分拣/转运",
+   "控制/集成",
+   "到达提取"
+  ],
+  "title": "AOT 六机场 2034 年前扩至 1.6 亿人次：素万那普东扩/南航站楼、廊曼 T3、清迈新国际楼",
+  "status": "tracking",
+  "source_url": "https://www.airportthai.co.th/en/aot-marks-47-years-of-operations-advancing-thailands-airports-toward-a-world-class-aviation-hub-through-service-excellence-and-international-safety-standards/",
+  "published_at": "2026-06-25",
+  "details": {
+   "airport": "素万那普（BKK）、廊曼（DMK）、清迈（CNX）、普吉（HKT）、合艾（HDY）",
+   "owner": "Airports of Thailand（AOT）",
+   "scope": "素万那普东扩（8.1 万平方米，2031 投运，容量至 7,000 万）；南航站楼开发（75 万平方米，2029 开工，一期 2033 投运）；廊曼新建 T3 并翻新 T1/T2（2034）；清迈南侧新建国际航站楼（2034）；普吉国际航站楼与近机位扩建（2031）",
+   "follow_up_action": "每个新航站楼都会派生 BHS 与旅检包；优先锁定设计阶段的素万那普南航站楼与廊曼 T3，跟进设计总包与技术规格书发布",
+   "amount_scope": "未公开（东扩单项此前披露约 120 亿泰铢）",
+   "scope_grade": "explicit",
+   "note": "AOT 官方 47 周年新闻稿披露全量时间表。AOT 明确取消 SAT-2 卫星厅方案，理由是行李处理与中转复杂，改以南航站楼替代，说明其 BHS 中转设计是决策变量。",
+   "evidence_urls": [
+    "https://www.airportthai.co.th/en/aot-marks-47-years-of-operations-advancing-thailands-airports-toward-a-world-class-aviation-hub-through-service-excellence-and-international-safety-standards/",
+    "https://thaitimes.com/suvarnabhumi-airport-expansion-plans-set-to-accommodate-150-million-passengers-by-2033"
+   ]
+  },
+  "cover": {
+   "code": "AOT · 6 AIRPORTS",
+   "line1": "160M PAX BY 2034",
+   "line2": "SOUTH TERMINAL 2029-2033"
+  }
+ },
+ {
+  "kind": "lead_opportunity",
+  "item_key": "sea-ph-naia-modernization-2026",
+  "country": "菲律宾",
+  "track": "bhs",
+  "subtype": "PPP 改造 · 系统升级",
+  "parts": [
+   "值机托运/自助托运",
+   "行李输送",
+   "分拣/转运",
+   "控制/集成"
+  ],
+  "title": "马尼拉 NAIA：NNIC 已投 68 亿比索升级，行李系统与动力设施改造在建",
+  "status": "tracking",
+  "source_url": "https://www.newnaia.com.ph/about-us/news/naia-intl-traffic-grows-amid-middle-east-conflict-airlines-expand-routes",
+  "published_at": "2026-10-23",
+  "details": {
+   "airport": "尼诺伊·阿基诺国际机场（MNL）T1/T2/T3",
+   "owner": "New NAIA Infra Corp.（NNIC，San Miguel 系）",
+   "scope": "在建项目含行李处理系统升级、动力基础设施、塔台与系统升级；已完成 78 台自助入境闸机、517 台生物识别终端、自助值机与自助行李托运",
+   "follow_up_action": "跟进 NNIC 行李系统升级的设备采购与分标；注意 Collins Aerospace 人脸识别已进场，BHS 与生物识别在值机岛存在集成接口",
+   "amount_scope": "已投 68 亿比索（约 1.2 亿美元）",
+   "scope_grade": "explicit",
+   "note": "NNIC 官方新闻稿；2025 年处理 5,130 万件行李。2024 年 11 月披露曾因下舱装载机故障导致行李延误，反映地面设备缺口。",
+   "evidence_urls": [
+    "https://www.newnaia.com.ph/about-us/news/naia-intl-traffic-grows-amid-middle-east-conflict-airlines-expand-routes",
+    "https://www.newnaia.com.ph/about-us/news/nnic-remittances-to-government-reach-p78b-p68b-spent-on-naia-upgrades",
+    "https://newnaia.com.ph/news/naia-marks-first-year-under-nnic-with-growth"
+   ]
+  },
+  "cover": {
+   "code": "MNL · NAIA",
+   "line1": "NAIA BHS UPGRADE",
+   "line2": "PHP 6.8BN SPENT · 3 TERMINALS"
+  }
+ },
+ {
+  "kind": "lead_opportunity",
+  "item_key": "sea-id-cgk-t1a-2026",
+  "country": "印度尼西亚",
+  "track": "bhs",
+  "subtype": "在运营航站楼改造 · BHS 扩容",
+  "parts": [
+   "值机托运/自助托运",
+   "行李输送",
+   "分拣/转运",
+   "到达提取"
+  ],
+  "title": "雅加达苏加诺-哈达 T1A 推倒重建：行李转盘 5 增至 7 条、日处理 3,500 件",
+  "status": "tracking",
+  "source_url": "https://m.bidcenter.com.cn/news-1-431062235.html",
+  "published_at": "2026-04-29",
+  "details": {
+   "airport": "苏加诺-哈达国际机场（CGK）T1A",
+   "owner": "PT Angkasa Pura Indonesia（InJourney Airports）",
+   "scope": "T1A 全面重建：值机柜台 25 增至 36，行李转盘 5 增至 7 条（日处理 3,500 件），商业面积 4,400 增至 6,300 平方米；不停航施工",
+   "follow_up_action": "核实总包中标方（PT PP、WIKA、Adhi Karya、Hutama Karya 为候选）后跟踪 BHS 分包；关注 T1B/T1C 与巴厘岛、巴东、邦加槟港后续改造",
+   "amount_scope": "参照 T1C 约 6 亿人民币量级",
+   "scope_grade": "explicit",
+   "note": "采招网深度稿引 Tenderspedia 公告编号 PEN.ATP.0015/PL.02/2026（发布 2026-04-29，截止日期早于发布日，判断为邀请招标）。T1C 由 PT PP 于 2025-04 完成改造。来源为聚合深度稿，招标编号与转盘数量待官方回查。",
+   "evidence_urls": [
+    "https://m.bidcenter.com.cn/news-1-431062235.html"
+   ]
+  },
+  "cover": {
+   "code": "CGK · T1A",
+   "line1": "T1A REBUILD · 7 CAROUSELS",
+   "line2": "3,500 BAGS/DAY · LIVE TERMINAL"
+  }
+ },
+ {
+  "kind": "lead_opportunity",
+  "item_key": "sea-mm-rgn-t2-2026",
+  "country": "缅甸",
+  "track": "bhs",
+  "subtype": "新航站楼规划",
+  "parts": [
+   "值机托运/自助托运",
+   "行李输送",
+   "分拣/转运"
+  ],
+  "title": "仰光国际机场：T2 建成后容量升至 2,000 万人次，现处翻新与现代化阶段",
+  "status": "monitor",
+  "source_url": "https://yangonairport.aero/index.php/en/about-the-airport",
+  "published_at": "2026-08-05",
+  "details": {
+   "airport": "仰光国际机场（RGN）",
+   "owner": "Yangon Aerodrome Co.（YAC，Asia World 系）",
+   "scope": "T1（2016 开航）与 T3（国内）已运营，T2 建成后总容量达 2,000 万人次；现对 T2 做与 T1/T3 同步的翻新",
+   "follow_up_action": "制裁与外汇环境限制融资，短期以改造与备件为主；BHS 供应商未见公开披露，需现场或代理渠道核实",
+   "amount_scope": "未公开",
+   "scope_grade": "vague",
+   "note": "机场官网 About the Airport 页；仰光 2023 年 325 万人次、2019 年峰值 650 万。T2 产能目标未见时间表，判定为长期监控项。",
+   "evidence_urls": [
+    "https://yangonairport.aero/index.php/en/about-the-airport"
+   ]
+  },
+  "cover": {
+   "code": "RGN · T2",
+   "line1": "YANGON T2 TO 20M",
+   "line2": "TIMELINE NOT PUBLIC"
+  }
+ },
+ {
+  "kind": "lead_opportunity",
+  "item_key": "sea-la-vte-terminal-2026",
+  "country": "老挝",
+  "track": "bhs",
+  "subtype": "航站楼改扩建 · 日本无偿援助/JICA",
+  "parts": [
+   "值机托运/自助托运",
+   "行李输送",
+   "到达提取",
+   "控制/集成"
+  ],
+  "title": "万象瓦岱国际机场改扩建：2026-05-22 开工，含国际航站楼扩容与现代化",
+  "status": "awarded",
+  "source_url": "https://kpl.gov.la/en/Detail.aspx?id=101306",
+  "published_at": "2026-05-25",
+  "details": {
+   "airport": "瓦岱国际机场（VTE，万象）",
+   "owner": "Lao Airports（老挝机场公司）／公共工程与运输部民航局",
+   "scope": "跑道与滑行道改造、机坪扩建、客运航站楼现代化、航空安全设备、空管系统升级、人才培训；由 JICA 总体规划，日本无偿援助 38.63 亿日元（约 2,650 万美元，含 2026-08 追加 10.27 亿）",
+   "follow_up_action": "航站楼现代化将派生行李系统与安检设备包；关注日本无偿援助采购通道（JICA 一般无偿援助通常限定日本企业投标），评估分包与设备供货位置",
+   "amount_scope": "日本无偿援助 38.63 亿日元（约 2,650 万美元）",
+   "scope_grade": "explicit",
+   "note": "老挝国家通讯社 KPL 报道：2026-05-22 开工仪式，由公共工程与运输部长与日本大使共同主持；2026-08-20 追加援助签署。援助采购通常限定日本承包商，Pteris 需评估分包/合资路径。",
+   "evidence_urls": [
+    "https://kpl.gov.la/en/Detail.aspx?id=101306",
+    "https://kpl.gov.la/asean2024/detail.aspx?id=105925",
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/21/additional-funds-to-enhance-capacity-safety-and-passenger-experience-at-wattay-international-airport"
+   ]
+  },
+  "cover": {
+   "code": "VTE · WATTAY",
+   "line1": "WATTAY UPGRADE",
+   "line2": "JICA GRANT · BROKE GROUND MAY 2026"
+  }
+ },
+ {
+  "kind": "lead_opportunity",
+  "item_key": "sea-tl-dil-terminal-2026",
+  "country": "东帝汶",
+  "track": "bhs",
+  "subtype": "新航站楼 · ADB 融资",
+  "parts": [
+   "值机托运/自助托运",
+   "行李输送",
+   "分拣/转运",
+   "到达提取"
+  ],
+  "title": "帝力尼古劳·洛巴托总统国际机场：新航站楼 2026-09-14 开工，目标 2028-05-20 完工",
+  "status": "tracking",
+  "source_url": "https://timor-leste.gov.tl/?p=51763&print=1",
+  "published_at": "2026-12-18",
+  "details": {
+   "airport": "尼古劳·洛巴托总统国际机场（DIL，帝力）",
+   "owner": "东帝汶政府／ANATL（机场与航管公司）",
+   "scope": "新客运航站楼（TOA Corporation，日本，2026-02-20 签约）；跑道与机坪扩建由印尼 Waskita Karya 承建（约 7,250 万美元，ADB 融资）；项目总投资约 1.65 亿美元（ADB 融资 1.35 亿）",
+   "follow_up_action": "新航站楼行李系统与安检设备大概率仍待采购；承建商为日本 TOA，优先通过 TOA/日本供应链切入分包，同时跟踪 ANATL 的设备招标",
+   "amount_scope": "整体约 1.65 亿美元；跑道与机坪合同约 7,250 万美元",
+   "scope_grade": "explicit",
+   "note": "东帝汶政府官网（葡语）两篇新闻：2026-09-14 新航站楼开工，2026-12-18 说明与印尼 Danantara 协调加速。政府目标 2028-05-20 前完工，为 2029 年东帝汶担任东盟轮值主席做准备。",
+   "evidence_urls": [
+    "https://timor-leste.gov.tl/?p=51763&print=1",
+    "https://timor-leste.gov.tl/?p=53075&print=1",
+    "https://www.adb.org/sites/default/files/linked-documents/52320-002-cca.pdf"
+   ]
+  },
+  "cover": {
+   "code": "DIL · DILI",
+   "line1": "DILI NEW TERMINAL",
+   "line2": "TOA · TARGET 20 MAY 2028"
+  }
+ },
+ {
+  "kind": "lead_opportunity",
+  "item_key": "sea-my-miri-terminal-2026",
+  "country": "马来西亚",
+  "track": "bhs",
+  "subtype": "航站楼扩建 · 州政府批准",
+  "parts": [
+   "值机托运/自助托运",
+   "行李输送",
+   "到达提取"
+  ],
+  "title": "美里机场航站楼扩建获批 4.45 亿林吉特，砂拉越北部门户扩容",
+  "status": "planning",
+  "source_url": "https://ukas.sarawak.gov.my/web/subpage/news_view/41981",
+  "published_at": "2026-06-03",
+  "details": {
+   "airport": "美里机场（MYY，砂拉越）",
+   "owner": "马来西亚机场控股（MAHB）／砂拉越州政府推动",
+   "scope": "航站楼扩建 4.45 亿林吉特（约 1.05 亿美元），提升美里作为砂拉越北部旅游门户的接待能力",
+   "follow_up_action": "扩建含值机与到达区改造，行李转盘与输送线需扩容；MAHB 私有化后资本开支节奏是观察点",
+   "amount_scope": "4.45 亿林吉特（约 1.05 亿美元）",
+   "scope_grade": "explicit",
+   "note": "砂拉越州政府 UKAS 官方新闻：交通部长 Lee Kim Shin 宣布项目获批，金额 RM445 juta。此为州级公告，MAHB 侧招标时间表待核。",
+   "evidence_urls": [
+    "https://ukas.sarawak.gov.my/web/subpage/news_view/41981"
+   ]
+  },
+  "cover": {
+   "code": "MYY · MIRI",
+   "line1": "MIRI EXPANSION RM445M",
+   "line2": "SARAWAK GATEWAY"
+  }
+ }
+]

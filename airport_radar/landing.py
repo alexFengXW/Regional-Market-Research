@@ -40,6 +40,27 @@ def africa_banner_html():
 <a class="africa-open" href="africa/index.html">进入非洲平台 <span aria-hidden="true">→</span></a></div>'''
 
 
+
+def sea_banner_html():
+    """A visual bridge from the ME landing to the standalone Southeast-Asia edition."""
+    cur = {}
+    open_n = countries = curated_n = resources_n = 0
+    try:
+        cur = json.loads((REPO / 'sea' / 'snapshot.json').read_text(encoding='utf-8'))
+        countries = len(cur.get('countries') or [])
+        curated_n = len(cur.get('curated') or [])
+        resources_n = sum(1 for r in cur.get('resources') or [] if r.get('is_active'))
+        open_n = sum(1 for x in cur.get('curated') or [] if x.get('kind') == 'tender_notice' and x.get('status') == 'open')
+    except Exception:
+        pass
+    return f'''<div class="africa-banner sea-banner">
+<img class="africa-badge" src="sea/assets/region-sea.svg" alt="东南亚 11 国区域标识">
+<div class="africa-copy"><div class="eyebrow">SOUTHEAST ASIA EDITION · 2026-12-25</div>
+<h2>新增东南亚 11 国平台 <span>深海蓝 × 孔雀绿 × 暖沙</span></h2>
+<p>独立的五页结构、11 张国别页与 38 座重点机场。越南新山一 T3 与隆城（Vanderlande）、马来西亚 KLIA T1 升级（VL T7 联合体）、柬埔寨德崇机场（SITA 追踪）、菲律宾伊洛伊洛 BHS 维保授标，以及泰国 AOT 的 HBS 改造与毫米波安检门中标，均按与中东、非洲平台相同的证据链整理。</p>
+<div class="africa-chips"><span>首发 {countries} 国</span><span>{resources_n} 个来源与入口</span><span>{curated_n} 条证据</span><span>{open_n} 条开放 BHS/旅检标</span></div></div>
+<a class="africa-open sea-open" href="sea/index.html">进入东南亚平台 <span aria-hidden="true">→</span></a></div>'''
+
 KIND_NAMES = {
     'lead_opportunity': '项目线索',
     'tender_notice': '招标公告',
@@ -126,6 +147,7 @@ def build(state=None):
         '__COUNTRY_CARDS__': ''.join(country_cards),
         '__INVENTORY__': ''.join(inventory),
         '__AFRICA_BANNER__': africa_banner_html(),
+        '__SEA_BANNER__': sea_banner_html(),
         '__BUILT_AT__': _e(built_at),
         '__SERVER_DATE__': server_date,
     }
@@ -166,6 +188,7 @@ TEMPLATE = r'''<!doctype html>
 .hero .lead{font-size:16px;line-height:1.85;color:#d3e5e5;max-width:760px;margin:0}
 .hero .lead b{color:#fff;font-weight:750}
 .btn.africa{background:#0b3b2e;color:#ffe3a5;border-color:#eab851}
+.btn.sea{background:#0a2e4a;color:#f2d79c;border-color:#e8c27a}
 .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}
 .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;border-radius:9px;padding:11px 17px;font-weight:800;font-size:13px;border:1px solid #ffffff2b}
 .btn.primary{background:var(--yellow);color:#152d32;border-color:var(--yellow)}
@@ -218,6 +241,13 @@ main{padding:40px 0 60px}
 .africa-open:hover{background:#f5d074;transform:translateY(-1px)}
 @media(max-width:1100px){.africa-banner{grid-template-columns:auto 1fr}.africa-open{grid-column:1/-1;justify-self:start}}
 @media(max-width:760px){.africa-banner{grid-template-columns:1fr;padding:17px}.africa-badge{width:112px;height:112px}.africa-banner h2{font-size:22px}.africa-open{grid-column:auto}}
+.sea-banner{background:linear-gradient(108deg,#041c2c,#0a2e4a 48%,#0d4f63);border-color:#d8b98a;box-shadow:0 18px 44px #0a2e4a24}
+.sea-banner .eyebrow{color:#e8c27a}
+.sea-banner h2 span{border-color:#e8c27a80;color:#f6e2b8}
+.sea-banner p{color:#c6dae6}
+.sea-banner .africa-chips span{color:#d8e7ef}
+.sea-open{background:#e8c27a;color:#0a2e4a}
+.sea-open:hover{background:#f2d79c}
 .how{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .how .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
 .how .num{font-size:11px;font-weight:850;letter-spacing:.14em;color:var(--clay)}
@@ -250,8 +280,8 @@ main{padding:40px 0 60px}
 <section class="hero"><div class="shell">
 <div class="kicker">下载即用 · 本地总览</div>
 <h1>德利 BHS 资源雷达</h1>
-<p class="lead">中东 12 国机场<b>行李处理系统（BHS）</b>与<b>旅客安检</b>的项目台账。下载仓库后，直接双击根目录的 <b>index.html</b> 就能浏览全部页面，不需要安装 Python，也不需要启动服务器。2026-12-25 新增独立的 <b>非洲 12 国平台</b>，采用雨林绿 × 赤金主题。</p>
-<div class="cta"><a class="btn primary" href="#start">选择入口 →</a><a class="btn africa" href="africa/index.html">进入非洲平台 →</a><a class="btn ghost" href="#use">下载后怎么用</a></div>
+<p class="lead">中东 12 国机场<b>行李处理系统（BHS）</b>与<b>旅客安检</b>的项目台账。下载仓库后，直接双击根目录的 <b>index.html</b> 就能浏览全部页面，不需要安装 Python，也不需要启动服务器。2026-12-25 新增独立的 <b>非洲 12 国平台</b>（雨林绿 × 赤金）与 <b>东南亚 11 国平台</b>（深海蓝 × 孔雀绿 × 暖沙）。</p>
+<div class="cta"><a class="btn primary" href="#start">选择入口 →</a><a class="btn africa" href="africa/index.html">进入非洲平台 →</a><a class="btn sea" href="sea/index.html">进入东南亚平台 →</a><a class="btn ghost" href="#use">下载后怎么用</a></div>
 <div class="hero-stats">
 <div class="hero-stat"><b>__ACTIVE_SOURCES__</b><small>启用监测来源 / 共 __TOTAL_SOURCES__</small></div>
 <div class="hero-stat"><b>__CURATED__</b><small>证据条目</small></div>
@@ -275,6 +305,10 @@ main{padding:40px 0 60px}
 
 <section class="section" id="africa">
 __AFRICA_BANNER__
+</section>
+
+<section class="section" id="sea">
+__SEA_BANNER__
 </section>
 
 <section class="section" id="ledger">

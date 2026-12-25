@@ -1,0 +1,569 @@
+{
+ "portals": [
+  {
+   "country": "印度尼西亚",
+   "title": "印尼 LPSE 电子采购系统（全国）",
+   "url": "http://lpse.lkpp.go.id/",
+   "source_type": "政府门户",
+   "priority": "A",
+   "purpose": "全国政府采购公告与招标文件",
+   "summary": "2026-12-25 首轮 HTTP 探测：返回 502（服务端错误），本轮无法读取列表。印尼招标分散在各国企与部委自有 LPSE 实例，宜改用业主端口。",
+   "probe": {
+    "status": "blocked",
+    "note": "HTTP 502，首轮不可读；建议经 InJourney Airports 采购页或各国企 LPSE 实例回查。"
+   }
+  },
+  {
+   "country": "印度尼西亚",
+   "title": "InJourney Airports（PT Angkasa Pura Indonesia）",
+   "url": "https://injourneyairports.id/",
+   "source_type": "机场业主",
+   "priority": "A",
+   "purpose": "37 座机场的运营与项目动态",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 2.8 KB），首页可读但项目信息需进入业务栏目。InJourney 管理 37 座机场，苏加诺-哈达 T1A 改造为其 2026 年重点。",
+   "probe": {
+    "status": "partial",
+    "note": "首页可读；采购与招标分包栏目未逐页核。"
+   }
+  },
+  {
+   "country": "泰国",
+   "title": "泰国 eGP 政府采购系统",
+   "url": "https://process3.gprocurement.go.th/",
+   "source_type": "政府门户",
+   "priority": "A",
+   "purpose": "公告检索（announcetype=2 为招标公告）",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200 但仅 422 字节，为 JS 驱动首页；可用 procsearch.sch 检索页按公告编号直取（武里南 67129516032 即出自该系统）。",
+   "probe": {
+    "status": "partial",
+    "note": "入口为 JS 页，需构造 procsearch.sch 参数；本轮未做检索实测。"
+   }
+  },
+  {
+   "country": "泰国",
+   "title": "泰国机场公司 AOT",
+   "url": "https://www.airportthai.com/en/",
+   "source_type": "机场业主",
+   "priority": "A",
+   "purpose": "六机场扩建计划与采购公告",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（114 字节，跳转壳页）。AOT 官方新闻稿是扩建时间表的第一来源（2031/2033/2034 各节点）；采购公告页 https://www.airportthai.co.th/en/corporate/procurement/ 返回 403。",
+   "probe": {
+    "status": "partial",
+    "note": "新闻稿可读；采购栏目 403，需浏览器会话。"
+   }
+  },
+  {
+   "country": "越南",
+   "title": "越南 muasamcong 国家招标网",
+   "url": "https://muasamcong.mpi.gov.vn/",
+   "source_type": "政府门户",
+   "priority": "A",
+   "purpose": "全国招标公告与结果",
+   "summary": "2026-12-25 首轮 HTTP 探测：TLS 握手失败（SSLError），本轮不可读。越南两大机场 BHS 由总包（CC1、IC Ictas）发包，宜走总包与业主 ACV 渠道。",
+   "probe": {
+    "status": "blocked",
+    "note": "SSL 握手失败；本地网络对该站不可达，未取到公告。"
+   }
+  },
+  {
+   "country": "越南",
+   "title": "越南民航局 CAAV",
+   "url": "https://caa.gov.vn/",
+   "source_type": "民航主管",
+   "priority": "B",
+   "purpose": "机场规划、投资政策与行业公告",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 77 KB），列表可读。CAAV 发布机场规划与投资政策，是判断隆城、新山一扩建节奏的官方口径来源。",
+   "probe": {
+    "status": "list",
+    "note": "首页列表可读。"
+   }
+  },
+  {
+   "country": "菲律宾",
+   "title": "菲律宾 PhilGEPS 电子采购系统",
+   "url": "https://philgeps.gov.ph/",
+   "source_type": "政府门户",
+   "priority": "A",
+   "purpose": "招标公告、授标公告与流标记录",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 27.8 KB）。已在该站核到伊洛伊洛机场 BHS 维保授标（PHP 8.63M）与比科尔机场 BHS 半年检（2026-06 流标），是本平台上证据质量最高的东南亚招标源。",
+   "probe": {
+    "status": "list",
+    "note": "公告列表与详情页可读；授标公告 viewAmpAwardNotice 路径有效。"
+   }
+  },
+  {
+   "country": "马来西亚",
+   "title": "马来西亚 ePerolehan 政府采购门户",
+   "url": "https://www.eperolehan.gov.my/",
+   "source_type": "政府门户",
+   "priority": "A",
+   "purpose": "联邦政府采购公告与供应商注册",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 209 KB），门户可读；多数标书需注册供应商账号方可下载。MAHB 作为上市公司，其重大项目另见马交所公告。",
+   "probe": {
+    "status": "partial",
+    "note": "门户可读；标书下载需登录，未做账号内检索。"
+   }
+  },
+  {
+   "country": "新加坡",
+   "title": "新加坡 GeBIZ 政府采购门户",
+   "url": "https://www.gebiz.gov.sg/",
+   "source_type": "政府门户",
+   "priority": "A",
+   "purpose": "樟宜机场集团等法定机构招标",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 99 KB）。CAG 作为法定机构通过 GeBIZ 发布招标，T5 Intra-BHS 的官方公告编号应在此回查（本轮仅有聚合站记录）。",
+   "probe": {
+    "status": "list",
+    "note": "门户可读；按「baggage」关键词检索需交互式会话，未做实测。"
+   }
+  },
+  {
+   "country": "缅甸",
+   "title": "缅甸民航局 DCA",
+   "url": "https://www.dca.gov.mm/",
+   "source_type": "民航主管",
+   "priority": "B",
+   "purpose": "机场与航空业公告",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（431 字节，轻量页）。内容极少，缅甸招标信息主要通过纸质与行业渠道，公开可核性低。",
+   "probe": {
+    "status": "partial",
+    "note": "页面可读但无公告列表。"
+   }
+  },
+  {
+   "country": "柬埔寨",
+   "title": "柬埔寨民航国务秘书处 SSCA",
+   "url": "http://ssca.gov.kh/",
+   "source_type": "民航主管",
+   "priority": "B",
+   "purpose": "机场规划与航空政策",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（610 字节，JS 壳页）。德崇机场由 CAIC 与 SSCA 合资开发，采购决策在 CAIC 与总包中国建筑一侧。",
+   "probe": {
+    "status": "partial",
+    "note": "壳页可读，无公告列表。"
+   }
+  },
+  {
+   "country": "老挝",
+   "title": "老挝国家通讯社 KPL",
+   "url": "https://kpl.gov.la/",
+   "source_type": "官方媒体",
+   "priority": "A",
+   "purpose": "政府项目与援助协议的一手报道",
+   "summary": "2026-12-25 首轮 HTTP 探测：KPL 文章页可读（瓦岱改扩建开工、日本追加援助两篇均取自该站）。老挝公共工程与运输部与 Lao Airports 官网 TLS 握手失败，KPL 是当前最可靠的可核来源。",
+   "probe": {
+    "status": "list",
+    "note": "文章页可读；站点检索功能未实测。"
+   }
+  },
+  {
+   "country": "文莱",
+   "title": "文莱民航局 DCA",
+   "url": "https://www.dca.gov.bn/",
+   "source_type": "民航主管",
+   "priority": "B",
+   "purpose": "机场与航空规章",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 157 KB）。文莱国际机场（BWN）由 DCA 管理，Phase 2 新航站楼（800 万人次）仍处规划口径。",
+   "probe": {
+    "status": "list",
+    "note": "首页可读。"
+   }
+  },
+  {
+   "country": "东帝汶",
+   "title": "东帝汶财政部政府采购",
+   "url": "https://www.mof.gov.tl/",
+   "source_type": "政府门户",
+   "priority": "A",
+   "purpose": "政府采购公告与预算文件",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 2.6 KB）。帝力机场项目由 ADB 与 JICA 分别融资，采购多走多边银行规则（ADB CSRN/JICA），财政部门户主要提供预算与合同公示。",
+   "probe": {
+    "status": "partial",
+    "note": "首页可读；采购子站未逐页核。"
+   }
+  }
+ ],
+ "specialists": [
+  {
+   "country": "跨区域",
+   "title": "Vanderlande 机场行李系统",
+   "url": "https://www.vanderlande.com/airports/",
+   "source_type": "专业厂商",
+   "priority": "A",
+   "purpose": "东南亚在位供应商：越南 SGN T3、隆城、马来西亚 KLIA T1",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 255 KB）。Vanderlande 在东南亚的核心装机：胡志明市新山一 T3（CC1 总包）、隆城（IC Ictas 总包）、吉隆坡 KLIA T1 升级（VL T7 联合体，延期至 2028Q4）。",
+   "bhs_components": [
+    "值机托运/自助托运",
+    "行李输送",
+    "分拣/转运",
+    "控制/集成"
+   ],
+   "bhs_note": "在位供应商，用于判断竞争格局与备件/改造机会，不构成新项目证据。"
+  },
+  {
+   "country": "跨区域",
+   "title": "BEUMER Group 机场行李系统",
+   "url": "https://www.beumergroup.com/industry/airport/",
+   "source_type": "专业厂商",
+   "priority": "B",
+   "purpose": "ICS/tote 与高速分拣方案",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 232 KB）。BEUMER 以 CrisBag（tote ICS）、CrisStore（早到存储）与倾翻式分拣为主，东南亚公开装机证据本轮未核到具体机场。",
+   "bhs_components": [
+    "值机托运/自助托运",
+    "分拣/转运",
+    "早到存储/EBS"
+   ],
+   "bhs_note": "产品线参照；东南亚具体装机待核。"
+  },
+  {
+   "country": "跨区域",
+   "title": "Daifuku 机场行李系统",
+   "url": "https://www.daifuku.com/",
+   "source_type": "专业厂商",
+   "priority": "B",
+   "purpose": "行李托盘系统（600 m/min）与早到存储",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200。Daifuku 的 Baggage Tray System（2011 起）用于高速与跨航站楼运输，公开案例以羽田为代表；东南亚装机尚未核到。",
+   "bhs_components": [
+    "行李输送",
+    "分拣/转运",
+    "早到存储/EBS"
+   ],
+   "bhs_note": "产品线参照；区域装机待核。"
+  },
+  {
+   "country": "跨区域",
+   "title": "Alstef Group",
+   "url": "https://www.alstef.com/",
+   "source_type": "专业厂商",
+   "priority": "C",
+   "purpose": "中小机场 BHS 与改造",
+   "summary": "2026-12-25 首轮 HTTP 探测：TLS 握手失败（SSLError），本轮不可读。Alstef 在东南亚以中小机场改造为主，需经代理渠道核实。",
+   "bhs_components": [
+    "行李输送",
+    "到达提取"
+   ],
+   "bhs_note": "站点不可达，未核到区域装机。"
+  },
+  {
+   "country": "跨区域",
+   "title": "Glidepath（新西兰）",
+   "url": "https://www.glidepath.com/",
+   "source_type": "专业厂商",
+   "priority": "B",
+   "purpose": "中小型 BHS 与自助托运",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 189 KB）。Glidepath 主攻中小机场与模块化 BHS，适合东南亚二线机场改造场景。",
+   "bhs_components": [
+    "值机托运/自助托运",
+    "行李输送"
+   ],
+   "bhs_note": "产品线参照；区域装机待核。"
+  },
+  {
+   "country": "跨区域",
+   "title": "Rohde & Schwarz 毫米波安检",
+   "url": "https://www.rohde-schwarz.com/",
+   "source_type": "专业厂商",
+   "priority": "A",
+   "purpose": "QPS201 人体安检门，AOT 五机场中标",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200。R&S 于 2026-08 公布中标 AOT 五座机场的 QPS201 毫米波安检门，是本区域旅检侧最明确的一笔授标。",
+   "bhs_components": [
+    "旅客安检/人身检查",
+    "AI 判图"
+   ],
+   "bhs_note": "已核实授标：AOT 5 座机场（含素万那普）。"
+  },
+  {
+   "country": "跨区域",
+   "title": "Smiths Detection",
+   "url": "https://www.smithsdetection.com/",
+   "source_type": "专业厂商",
+   "priority": "A",
+   "purpose": "CT 与 HBS 爆炸物探测",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 123 KB）。Smiths 与 SureScan、Leidos、Rapiscan 同列英国 DfT 批准的 EDSCB 名单，是素万那普 CT 换装的潜在竞标方。",
+   "bhs_components": [
+    "托运行李安检/HBS",
+    "CT/爆炸物探测",
+    "旅客安检/人身检查"
+   ],
+   "bhs_note": "产品线参照；东南亚具体授标以 AOT 与各国民航公告为准。"
+  },
+  {
+   "country": "跨区域",
+   "title": "SureScan Corporation",
+   "url": "https://www.surescaneds.com/",
+   "source_type": "专业厂商",
+   "priority": "A",
+   "purpose": "CT 安检，2026-05 获 AOT 素万那普 HBS 改造标",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 189 KB）。SureScan 于 2026-05-01 公布获 AOT 合同，支持素万那普 HBS 系统部分改造。",
+   "bhs_components": [
+    "托运行李安检/HBS",
+    "CT/爆炸物探测"
+   ],
+   "bhs_note": "已核实授标（AOT，2026-05-01）；范围与金额未披露。"
+  },
+  {
+   "country": "跨区域",
+   "title": "Pteris Global（德利）",
+   "url": "https://www.pteris.com/",
+   "source_type": "我方品牌",
+   "priority": "A",
+   "purpose": "自有产品线与区域参考案例",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（417 字节，重定向壳页）。德利自有 BHS/ICS 与旅检集成能力；本平台不将 Pteris 列为竞品，仅在国别页作为方案对照。",
+   "bhs_components": [
+    "值机托运/自助托运",
+    "行李输送",
+    "分拣/转运",
+    "控制/集成"
+   ],
+   "bhs_note": "我方品牌，不作竞品统计。"
+  }
+ ],
+ "monitors": [
+  {
+   "country": "新加坡",
+   "title": "樟宜机场集团 CAG",
+   "url": "https://www.changiairport.com/",
+   "source_type": "机场业主",
+   "priority": "A",
+   "purpose": "T5 与 T1-T4 改造动态",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 252 KB）。CAG 官网发布 T5 建设进展；T5 首期预计 2030 年代中期投运，Intra-BHS 招标 2026-01-16 已截标。",
+   "bhs_components": [
+    "行李输送",
+    "分拣/转运",
+    "早到存储/EBS"
+   ]
+  },
+  {
+   "country": "马来西亚",
+   "title": "马来西亚机场控股 MAHB",
+   "url": "https://www.malaysiaairports.com.my/",
+   "source_type": "机场业主",
+   "priority": "A",
+   "purpose": "KLIA 与国内机场扩建、私有化后资本开支",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 312 KB，跳转 KLIA1 页）。KLIA T1 BHS 升级（VL T7 联合体）延期至 2028Q4；美里机场扩建已获州政府批准 RM445m。",
+   "bhs_components": [
+    "行李输送",
+    "分拣/转运",
+    "控制/集成"
+   ]
+  },
+  {
+   "country": "泰国",
+   "title": "泰国机场公司 AOT",
+   "url": "https://www.airportthai.com/en/",
+   "source_type": "机场业主",
+   "priority": "A",
+   "purpose": "六机场扩建时间表与运营数据",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（壳页）。AOT 六机场 2034 年前目标 1.6 亿人次；素万那普东扩 2031、南航站楼一期 2033、廊曼 T3 与清迈新国际楼 2034。",
+   "bhs_components": [
+    "行李输送",
+    "分拣/转运",
+    "到达提取"
+   ]
+  },
+  {
+   "country": "菲律宾",
+   "title": "菲律宾民航局 CAAP",
+   "url": "https://caap.gov.ph/",
+   "source_type": "民航主管",
+   "priority": "A",
+   "purpose": "机场招标与授标公告发布方",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 403（Cloudflare 类拦截）。CAAP 是伊洛伊洛、比科尔等机场 BHS 采购的发包方，其公告在 PhilGEPS 有镜像，建议以 PhilGEPS 为主入口。",
+   "bhs_components": [
+    "待核"
+   ]
+  },
+  {
+   "country": "印度尼西亚",
+   "title": "InJourney Airports",
+   "url": "https://injourneyairports.id/",
+   "source_type": "机场业主",
+   "priority": "A",
+   "purpose": "37 座机场运营与改造",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 2.8 KB）。苏加诺-哈达 T1A 重建（转盘 5→7）、巴厘岛扩容、巴东与邦加槟港航站楼为 2026-2027 重点。",
+   "bhs_components": [
+    "行李输送",
+    "到达提取"
+   ]
+  },
+  {
+   "country": "越南",
+   "title": "越南民航局 CAAV",
+   "url": "https://caa.gov.vn/",
+   "source_type": "民航主管",
+   "priority": "B",
+   "purpose": "机场规划与投资政策",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 77 KB）。隆城机场 2026 投运、新山一 T3 为在建重点。",
+   "bhs_components": [
+    "待核"
+   ]
+  },
+  {
+   "country": "缅甸",
+   "title": "仰光国际机场 YIA",
+   "url": "https://yangonairport.aero/",
+   "source_type": "机场业主",
+   "priority": "B",
+   "purpose": "T1/T2/T3 容量与改造",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 183 KB）。T2 建成后容量目标 2,000 万人次，时间表未公开。",
+   "bhs_components": [
+    "待核"
+   ]
+  },
+  {
+   "country": "柬埔寨",
+   "title": "德崇国际机场（CAIC / VINCI Airports）",
+   "url": "https://www.techoairport.com.kh/",
+   "source_type": "机场业主",
+   "priority": "A",
+   "purpose": "德崇机场运营与设施",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 564 KB）。德崇机场 2025-09-09 开航，行李服务页确认早到行李与自助托运；BHS 机械段供应商未公开。",
+   "bhs_components": [
+    "值机托运/自助托运",
+    "早到存储/EBS"
+   ]
+  },
+  {
+   "country": "文莱",
+   "title": "文莱民航局 DCA",
+   "url": "https://www.dca.gov.bn/",
+   "source_type": "民航主管",
+   "priority": "B",
+   "purpose": "BWN 运营与规章",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 157 KB）。BWN 现容量 300 万人次，Phase 2 新航站楼（800 万）仍处规划口径。",
+   "bhs_components": [
+    "待核"
+   ]
+  },
+  {
+   "country": "老挝",
+   "title": "Lao Airports（老挝机场公司）",
+   "url": "https://www.laoairports.com/",
+   "source_type": "机场业主",
+   "priority": "B",
+   "purpose": "瓦岱等机场运营与项目",
+   "summary": "2026-12-25 首轮 HTTP 探测：TLS 握手失败，本轮不可读。瓦岱改扩建信息以 KPL 官方报道为准。",
+   "bhs_components": [
+    "待核"
+   ]
+  },
+  {
+   "country": "东帝汶",
+   "title": "东帝汶政府新闻门户",
+   "url": "https://timor-leste.gov.tl/",
+   "source_type": "政府门户",
+   "priority": "A",
+   "purpose": "帝力机场扩建官方进度",
+   "summary": "2026-12-25 首轮 HTTP 探测：政府新闻页可读（葡语）。2026-09-14 新航站楼开工，TOA 承建，政府目标 2028-05-20 完工。",
+   "bhs_components": [
+    "待核"
+   ]
+  }
+ ],
+ "economy_extra": [
+  {
+   "country": "东帝汶",
+   "category": "战略",
+   "title": "ADB 帝力机场扩建项目（52320-002）",
+   "url": "https://www.adb.org/projects/52320-002/main",
+   "purpose": "融资结构、项目范围与采购规则",
+   "source_type": "国际机构",
+   "priority": "A",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 403（ADB 拦截自动化访问），页面在浏览器可读。项目总额 1.65 亿美元，ADB 融资 1.35 亿；采购按 ADB 规则公开招标。",
+   "bhs_components": [
+    "待核"
+   ],
+   "bhs_note": "多边银行项目：设备包通常按 ADB 采购指南公开招标，可作为切入路径。"
+  },
+  {
+   "country": "跨区域",
+   "category": "战略",
+   "title": "ADB 交通部门（含航空）",
+   "url": "https://www.adb.org/sectors/transport",
+   "purpose": "东南亚航空项目融资管线",
+   "source_type": "国际机构",
+   "priority": "B",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 403（自动化访问受限）。ADB 在东南亚的机场项目多以「跑道+航站楼」组合融资，行李系统常作为航站楼子包。",
+   "bhs_components": [
+    "待核"
+   ],
+   "bhs_note": "融资管线入口；具体包件须回查项目文件。"
+  },
+  {
+   "country": "跨区域",
+   "category": "经济",
+   "title": "世界银行东亚太平洋区域",
+   "url": "https://www.worldbank.org/en/region/eap",
+   "purpose": "区域宏观与国别报告",
+   "source_type": "国际机构",
+   "priority": "C",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 45 KB）。用于区域增长与风险对照。",
+   "bhs_components": [],
+   "bhs_note": "宏观背景，不构成项目证据。"
+  },
+  {
+   "country": "跨区域",
+   "category": "行业",
+   "title": "ICAO 亚太办事处",
+   "url": "https://www.icao.int/APAC",
+   "purpose": "区域航空规划与安全标准",
+   "source_type": "国际机构",
+   "priority": "B",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 403（自动化访问受限）。ICAO APAC 发布区域航空规划与安全附件执行情况。",
+   "bhs_components": [
+    "待核"
+   ],
+   "bhs_note": "标准与规划背景。"
+  },
+  {
+   "country": "跨区域",
+   "category": "行业",
+   "title": "IATA 新闻室",
+   "url": "https://www.iata.org/en/pressroom/",
+   "purpose": "区域客流预测与行业口径",
+   "source_type": "国际机构",
+   "priority": "B",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 200（约 132 KB）。IATA 的亚太客流预测用于判断各国容量缺口。",
+   "bhs_components": [],
+   "bhs_note": "需求侧背景。"
+  },
+  {
+   "country": "跨区域",
+   "category": "战略",
+   "title": "东盟交通互联互通",
+   "url": "https://asean.org/our-communities/economic-community/transport/",
+   "purpose": "东盟航空一体化与互联互通议程",
+   "source_type": "国际机构",
+   "priority": "B",
+   "summary": "2026-12-25 首轮 HTTP 探测：HTTP 307（重定向）。东盟单一航空市场（ASAM）与互联互通规划影响区域机场扩容节奏。",
+   "bhs_components": [],
+   "bhs_note": "政策背景。"
+  },
+  {
+   "country": "泰国",
+   "category": "战略",
+   "title": "泰国东部经济走廊 EEC",
+   "url": "https://www.eeco.or.th/",
+   "purpose": "EEC 与乌塔堡机场扩建背景",
+   "source_type": "机构/业主",
+   "priority": "C",
+   "summary": "2026-12-25 首轮 HTTP 探测：站点可读。EEC 涵盖乌塔堡机场与高铁联通，是泰国除 AOT 六场外的另一条机场投资线。",
+   "bhs_components": [
+    "待核"
+   ],
+   "bhs_note": "战略背景；乌塔堡 BHS 包件未公开。"
+  },
+  {
+   "country": "印度尼西亚",
+   "category": "战略",
+   "title": "印尼国家投资管理机构 Danantara",
+   "url": "https://danantara.id/",
+   "purpose": "国企投资与基建融资口径",
+   "source_type": "机构/业主",
+   "priority": "C",
+   "summary": "2026-12-25 首轮 HTTP 探测：站点可读。Danantara 统筹印尼国企股权（含 Waskita Karya、InJourney 体系），是印尼机场投资节奏的上游变量。",
+   "bhs_components": [],
+   "bhs_note": "资本侧背景。"
+  }
+ ]
+}

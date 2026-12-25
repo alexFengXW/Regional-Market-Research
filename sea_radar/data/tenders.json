@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "tender_notice",
+  "item_key": "sea-sg-t5-intra-bhs-2025",
+  "country": "新加坡",
+  "track": "bhs",
+  "subtype": "新建 · 跨航站楼行李系统",
+  "parts": [
+   "行李输送",
+   "分拣/转运",
+   "控制/集成",
+   "早到存储/EBS"
+  ],
+  "title": "樟宜机场 T5：跨航站楼行李处理系统（Intra-BHS）招标，2026-01-16 截标",
+  "status": "closed",
+  "source_url": "https://www.globaltenders.com/tender-detail/proposed-intra-baggage-handling-system-for-t-115730296",
+  "published_at": "2025-08-15",
+  "details": {
+   "buyer": "Changi Airport Group（CAG）",
+   "reference": "GT Ref 115730296",
+   "deadline": "2026-01-16",
+   "official_notice_url": "https://www.globaltenders.com/tender-detail/proposed-intra-baggage-handling-system-for-t-115730296",
+   "scope": "T5 跨航站楼行李处理系统（Intra-Baggage Handling System）设计与实施",
+   "note": "聚合站条目：标题、发布日 2025-08-15、截止日 2026-01-16 可核实；CAG 官方 GeBIZ 公告编号未取到，待回查原站。",
+   "evidence_urls": [
+    "https://www.globaltenders.com/tender-detail/proposed-intra-baggage-handling-system-for-t-115730296"
+   ],
+   "scope_grade": "explicit"
+  },
+  "cover": {
+   "code": "SIN · T5",
+   "line1": "CHANGI T5 INTRA-BHS",
+   "line2": "CLOSED 16 JAN 2026"
+  }
+ },
+ {
+  "kind": "tender_notice",
+  "item_key": "sea-th-bfv-inbound-conveyor-2025",
+  "country": "泰国",
+  "track": "bhs",
+  "subtype": "设备采购 · 到达输送",
+  "parts": [
+   "行李输送",
+   "到达提取"
+  ],
+  "title": "武里南机场：采购到达行李输送系统 2 套（预算 2,100 万泰铢），2025-01-31 截标",
+  "status": "closed",
+  "source_url": "https://www.tenderdetail.com/Global-Tenders/TenderNotice/91217864/5839F7C9-F495-4737-83EA-9F3CB642844C",
+  "published_at": "2025-01-01",
+  "details": {
+   "buyer": "泰国机场厅（DOA）/ 武里南机场",
+   "reference": "67129516032",
+   "deadline": "2025-01-31",
+   "official_notice_url": "https://process3.gprocurement.go.th/egp2procmainweb/jsp/procsearch.sch?announcetype=2&proc_id=FPRO9965_1&mode=search&homeflag=A&project_id=67129516032",
+   "scope": "到达旅客行李输送系统含喂料皮带，共 2 套；预算 2,100 万泰铢，中间价 2,090.047 万泰铢，电子招标",
+   "note": "聚合站条目，原文指向泰国政府采购 eGP 系统（process3.gprocurement.go.th），公告编号 67129516032。",
+   "evidence_urls": [
+    "https://www.tenderdetail.com/Global-Tenders/TenderNotice/91217864/5839F7C9-F495-4737-83EA-9F3CB642844C"
+   ],
+   "scope_grade": "explicit"
+  },
+  "cover": {
+   "code": "BFV · BURIRAM",
+   "line1": "INBOUND CONVEYORS x2",
+   "line2": "THB 21M · CLOSED 31 JAN 2025"
+  }
+ },
+ {
+  "kind": "tender_notice",
+  "item_key": "sea-ph-drp-bhs-pms-2026",
+  "country": "菲律宾",
+  "track": "bhs",
+  "subtype": "维保 · 半年检",
+  "parts": [
+   "维保/升级",
+   "控制/集成"
+  ],
+  "title": "比科尔国际机场：BHS 半年检与维修采购（PHP 99.6 万），2026-06 流标",
+  "status": "closed",
+  "source_url": "https://philgeps.gov.ph/indexes/viewLiveTenderDetails/33161",
+  "published_at": "2026-06-03",
+  "details": {
+   "buyer": "CAAP – Region V / 比科尔国际机场",
+   "reference": "2026044（Notice Ref 33161）",
+   "deadline": "2026-06-08",
+   "official_notice_url": "https://philgeps.gov.ph/indexes/viewLiveTenderDetails/33161",
+   "scope": "BHS 半年度预防性维护与维修，1 Lot（UNSPSC 24101749 输送系统）",
+   "note": "PhilGEPS 页面状态显示 Failed（流标），预算 PHP 996,174.90，交付期 50 天。",
+   "evidence_urls": [
+    "https://philgeps.gov.ph/indexes/viewLiveTenderDetails/33161"
+   ],
+   "scope_grade": "explicit"
+  },
+  "cover": {
+   "code": "DRP · BICOL",
+   "line1": "BICOL BHS PMS",
+   "line2": "FAILED TENDER · JUN 2026"
+  }
+ }
+]

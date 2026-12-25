@@ -1,0 +1,317 @@
+[
+ {
+  "kind": "country_news",
+  "item_key": "news-id-injourney-ai-2026",
+  "country": "印度尼西亚",
+  "track": "general",
+  "subtype": "国别要闻",
+  "title": "InJourney Airports 建成四套 AI 运营系统，覆盖苏加诺-哈达与巴厘岛",
+  "status": "published",
+  "source_url": "https://m.antaranews.com/berita/5912767/injourney-bangun-ekosistem-ai-guna-tingkatkan-pelayanan-di-bandara",
+  "published_at": "2026-12-10",
+  "details": {
+   "publisher": "ANTARA News",
+   "cross_border": false,
+   "note": "InJourney Airports（原 Angkasa Pura I/II 合并后品牌）已上线 SEPHIA（客流预测与资源调度）、VORIAN（AI 代理管理）、MOT（航站楼实时监控）、PIONA（旅客数据校验）。总裁 Mohammad R. Pahlevi 称 AI 用于降本与提效。与行李系统直接相关的是 MOT 的航站楼实时监控，可作为 BHS 运行数据接口的对接点。",
+   "evidence_urls": [
+    "https://m.antaranews.com/berita/5912767/injourney-bangun-ekosistem-ai-guna-tingkatkan-pelayanan-di-bandara"
+   ]
+  },
+  "cover": {
+   "code": "CGK · DPS",
+   "line1": "INJOURNEY AI 运营栈",
+   "line2": "SEPHIA / VORIAN / MOT / PIONA 四套系统上线"
+  }
+ },
+ {
+  "kind": "country_news",
+  "item_key": "news-th-bkk-ct-2026",
+  "country": "泰国",
+  "track": "security",
+  "subtype": "国别要闻",
+  "title": "素万那普一年内替换约半数行李安检机为 CT 扫描器",
+  "status": "published",
+  "source_url": "https://thaitimes.com/aot-s-suvarnabhumi-climbing-world-s-top-50-airports-with-improved-services-and-expansion",
+  "published_at": "2026-08-08",
+  "details": {
+   "publisher": "Thai Times",
+   "cross_border": false,
+   "note": "AOT 计划一年内把素万那普约一半的行李 X 光机换成 CT 扫描器，使旅客可携带液体登机；同期加装 80 台自助入境闸机，安检平均耗时从 50 分钟降至 37 分钟。CT 替换是 HBS 改造的持续需求信号。",
+   "evidence_urls": [
+    "https://thaitimes.com/aot-s-suvarnabhumi-climbing-world-s-top-50-airports-with-improved-services-and-expansion"
+   ]
+  },
+  "cover": {
+   "code": "BKK · HBS",
+   "line1": "素万那普 CT 换装",
+   "line2": "一年内替换约半数行李安检机"
+  }
+ },
+ {
+  "kind": "country_news",
+  "item_key": "news-th-aot-160m-2026",
+  "country": "泰国",
+  "track": "general",
+  "subtype": "国别要闻",
+  "title": "AOT 六机场 2034 年前扩至 1.6 亿人次，取消 SAT-2 改推南航站楼",
+  "status": "published",
+  "source_url": "https://www.airportthai.co.th/en/aot-marks-47-years-of-operations-advancing-thailands-airports-toward-a-world-class-aviation-hub-through-service-excellence-and-international-safety-standards/",
+  "published_at": "2026-06-25",
+  "details": {
+   "publisher": "Airports of Thailand（官方）",
+   "cross_border": false,
+   "note": "AOT 47 周年新闻稿给出 2034 年前各机场时间表：素万那普东扩 2031 投运、容量升至 7,000 万；南航站楼 2029 开工、一期 2033 投运；廊曼 T3 与清迈新国际航站楼 2034；普吉 2031。AOT 明确以「南航站楼」替代 SAT-2 卫星厅，理由是卫星厅会加剧行李处理与中转复杂度。",
+   "evidence_urls": [
+    "https://www.airportthai.co.th/en/aot-marks-47-years-of-operations-advancing-thailands-airports-toward-a-world-class-aviation-hub-through-service-excellence-and-international-safety-standards/"
+   ]
+  },
+  "cover": {
+   "code": "BKK · DMK · CNX",
+   "line1": "AOT 2034 扩容路线",
+   "line2": "1.6 亿人次 · 南航站楼替代 SAT-2"
+  }
+ },
+ {
+  "kind": "country_news",
+  "item_key": "news-ph-naia-egate-2026",
+  "country": "菲律宾",
+  "track": "security",
+  "subtype": "国别要闻",
+  "title": "NAIA 自助入境闸机增至 78 台，覆盖 T1 与 T3",
+  "status": "published",
+  "source_url": "https://www.pna.gov.ph/article/marcos-expands-e-gate-access-to-more-filipino-travelers-hails-naia-upgrades",
+  "published_at": "2026-12-08",
+  "details": {
+   "publisher": "Philippine News Agency（官方）",
+   "cross_border": false,
+   "note": "总统马科斯视察 T3 后宣布：e-gate 从 2025-12 上线的 24 台增至 78 台（T1 18 台、T3 60 台），配套 113 个核验台，合格旅客 20 秒通关；此前仅限海外菲劳，现扩至符合条件的一般菲律宾旅客。由移民局、交通部与 NNIC 联合推进。",
+   "evidence_urls": [
+    "https://www.pna.gov.ph/article/marcos-expands-e-gate-access-to-more-filipino-travelers-hails-naia-upgrades"
+   ]
+  },
+  "cover": {
+   "code": "MNL · T3",
+   "line1": "NAIA 78 台 e-gate",
+   "line2": "T1 18 台 · T3 60 台 · 20 秒通关"
+  }
+ },
+ {
+  "kind": "country_news",
+  "item_key": "news-ph-naia-bhs-upgrade-2026",
+  "country": "菲律宾",
+  "track": "bhs",
+  "subtype": "国别要闻",
+  "title": "NNIC 已投 68 亿比索，NAIA 行李处理系统升级在建",
+  "status": "published",
+  "source_url": "https://www.newnaia.com.ph/about-us/news/nnic-remittances-to-government-reach-p78b-p68b-spent-on-naia-upgrades",
+  "published_at": "2026-08-27",
+  "details": {
+   "publisher": "New NAIA Infra Corp.（官方）",
+   "cross_border": false,
+   "note": "NNIC 自 2024-09-14 接管以来向政府汇缴 780 亿比索，另投入 68 亿比索改造：含行李处理系统升级、动力与空调、电梯扶梯、2,500 台行李推车、517 台生物识别终端、78 台入境 e-gate。2025 年处理 5,130 万件行李。",
+   "evidence_urls": [
+    "https://www.newnaia.com.ph/about-us/news/nnic-remittances-to-government-reach-p78b-p68b-spent-on-naia-upgrades"
+   ]
+  },
+  "cover": {
+   "code": "MNL · BHS",
+   "line1": "NAIA 行李系统升级",
+   "line2": "68 亿比索投入 · 5,130 万件行李/年"
+  }
+ },
+ {
+  "kind": "country_news",
+  "item_key": "news-kh-kte-opening-2025",
+  "country": "柬埔寨",
+  "track": "general",
+  "subtype": "国别要闻",
+  "title": "德崇国际机场通航：中建总包，一期 1,300 万人次",
+  "status": "published",
+  "source_url": "https://www.chinadaily.com.cn/a/202510/20/WS68f626eda310f735438b5f83_2.html",
+  "published_at": "2025-10-20",
+  "details": {
+   "publisher": "China Daily",
+   "cross_border": false,
+   "note": "德崇机场 2025-09-09 开航，中国建筑承建；现运营 31 家航司、44 条直飞航线、日均 130 架次与约 1.35 万人次。分三期建设，容量 1,300 万／3,000 万／5,000 万人次。金边原机场关闭后，柬埔寨三座国际机场为德崇、暹粒吴哥、西哈努克。",
+   "evidence_urls": [
+    "https://www.chinadaily.com.cn/a/202510/20/WS68f626eda310f735438b5f83_2.html",
+    "https://news.cgtn.com/news/2025-09-12/Cambodian-capital-s-new-airport-starts-official-operations-1GBwhH2NFtu/p.html"
+   ]
+  },
+  "cover": {
+   "code": "KTI · PNH",
+   "line1": "德崇机场通航",
+   "line2": "中建总包 · 一期 1,300 万人次"
+  }
+ },
+ {
+  "kind": "country_news",
+  "item_key": "news-la-vte-groundbreaking-2026",
+  "country": "老挝",
+  "track": "general",
+  "subtype": "国别要闻",
+  "title": "瓦岱机场改扩建开工：日本无偿援助 38.63 亿日元",
+  "status": "published",
+  "source_url": "https://kpl.gov.la/en/Detail.aspx?id=101306",
+  "published_at": "2026-05-25",
+  "details": {
+   "publisher": "Lao News Agency（KPL，官方）",
+   "cross_border": false,
+   "note": "2026-05-22 开工，公共工程与运输部长 Leklay Sivilay 与日本大使 Koizumi Tsutomu 共同主持。范围含跑道滑行道、机坪、客运航站楼现代化、航空安全设备与空管升级；由 JICA 总体规划，日本无偿援助加 ODA 贷款支持，2026-08 追加至 38.63 亿日元（约 2,650 万美元）。",
+   "evidence_urls": [
+    "https://kpl.gov.la/en/Detail.aspx?id=101306",
+    "https://kpl.gov.la/asean2024/detail.aspx?id=105925"
+   ]
+  },
+  "cover": {
+   "code": "VTE · LAO",
+   "line1": "瓦岱改扩建开工",
+   "line2": "日本无偿援助 38.63 亿日元"
+  }
+ },
+ {
+  "kind": "country_news",
+  "item_key": "news-tl-dil-terminal-2026",
+  "country": "东帝汶",
+  "track": "general",
+  "subtype": "国别要闻",
+  "title": "帝力机场新航站楼开工，目标 2028-05-20 完工迎接东盟主席年",
+  "status": "published",
+  "source_url": "https://timor-leste.gov.tl/?p=51763&print=1",
+  "published_at": "2026-12-18",
+  "details": {
+   "publisher": "Government of Timor-Leste（官方，葡语）",
+   "cross_border": false,
+   "note": "2026-09-14 新航站楼开工，日本 TOA Corporation 承建，合同 2026-02-20 签署，合同工期至 2028 年底，政府目标 2028-05-20 前整体完工。跑道与机坪扩建由印尼 Waskita Karya 承建（约 7,250 万美元，ADB 融资）；整体项目约 1.65 亿美元。",
+   "evidence_urls": [
+    "https://timor-leste.gov.tl/?p=51763&print=1",
+    "https://timor-leste.gov.tl/?p=53075&print=1"
+   ]
+  },
+  "cover": {
+   "code": "DIL · TLS",
+   "line1": "帝力新航站楼",
+   "line2": "TOA 承建 · 2028-05-20 目标"
+  }
+ },
+ {
+  "kind": "country_news",
+  "item_key": "news-my-miri-2026",
+  "country": "马来西亚",
+  "track": "general",
+  "subtype": "国别要闻",
+  "title": "美里机场扩建获批 4.45 亿林吉特",
+  "status": "published",
+  "source_url": "https://ukas.sarawak.gov.my/web/subpage/news_view/41981",
+  "published_at": "2026-06-03",
+  "details": {
+   "publisher": "砂拉越州政府 UKAS（官方）",
+   "cross_border": false,
+   "note": "砂拉越交通部长 Lee Kim Shin 宣布美里机场航站楼扩建获批 RM445 juta（约 1.05 亿美元），定位为砂拉越北部旅游门户；同批提到 Miri 港深水化与 Sungai Tujoh 关卡车道完工。MAHB 侧招标时间表未公布。",
+   "evidence_urls": [
+    "https://ukas.sarawak.gov.my/web/subpage/news_view/41981"
+   ]
+  },
+  "cover": {
+   "code": "MYY · SARAWAK",
+   "line1": "美里机场扩建获批",
+   "line2": "RM445m · 砂拉越北部门户"
+  }
+ },
+ {
+  "kind": "country_news",
+  "item_key": "news-vn-sgn-lth-2025",
+  "country": "越南",
+  "track": "bhs",
+  "subtype": "国别要闻",
+  "title": "Vanderlande 一次拿下越南两座机场整包 BHS",
+  "status": "published",
+  "source_url": "https://www.vanderlande.com/news-insights/vanderlande-to-provide-baggage-handling-systems-at-two-vietnamese-airports/",
+  "published_at": "2025-04-07",
+  "details": {
+   "publisher": "Vanderlande（官方）",
+   "cross_border": false,
+   "note": "在荷兰贸易代表团访越期间签约：新山一机场 T3 由 CC1 总包、Vanderlande 供全流程 BHS；隆城机场由 IC Ictas 总包、Vanderlande 供端到端 BHS，机场 2026 年启用。越南两个最大在建项目同期落入同一家欧洲供应商。",
+   "evidence_urls": [
+    "https://www.vanderlande.com/news-insights/vanderlande-to-provide-baggage-handling-systems-at-two-vietnamese-airports/"
+   ]
+  },
+  "cover": {
+   "code": "SGN · LTH",
+   "line1": "越南两场整包 BHS",
+   "line2": "Vanderlande 供 SGN T3 与隆城"
+  }
+ },
+ {
+  "kind": "country_news",
+  "item_key": "news-sg-t5-bhs-2025",
+  "country": "新加坡",
+  "track": "bhs",
+  "subtype": "国别要闻",
+  "title": "樟宜 T5 跨航站楼行李系统招标，2026-01-16 截标",
+  "status": "published",
+  "source_url": "https://www.globaltenders.com/tender-detail/proposed-intra-baggage-handling-system-for-t-115730296",
+  "published_at": "2025-08-15",
+  "details": {
+   "publisher": "GlobalTenders（聚合站）",
+   "cross_border": false,
+   "note": "樟宜机场集团（CAG）就 T5 跨航站楼行李处理系统（Intra-BHS）招标，聚合站记录发布日 2025-08-15、截止 2026-01-16。CAG 官方 GeBIZ 公告编号待回查；T5 是东南亚单体最大的 BHS 机会。",
+   "evidence_urls": [
+    "https://www.globaltenders.com/tender-detail/proposed-intra-baggage-handling-system-for-t-115730296"
+   ]
+  },
+  "cover": {
+   "code": "SIN · T5",
+   "line1": "樟宜 T5 Intra-BHS",
+   "line2": "2026-01-16 截标 · 单体最大机会"
+  }
+ },
+ {
+  "kind": "country_news",
+  "item_key": "news-mm-rgn-t2-2025",
+  "country": "缅甸",
+  "track": "general",
+  "subtype": "国别要闻",
+  "title": "仰光机场 T2 建成后容量将达 2,000 万人次",
+  "status": "published",
+  "source_url": "https://yangonairport.aero/index.php/en/about-the-airport",
+  "published_at": "2026-08-05",
+  "details": {
+   "publisher": "Yangon International Airport（官方）",
+   "cross_border": false,
+   "note": "T1 于 2016-03-12 启用，T3 为国内航站楼，T2 翻新中；官方称 T2 建成后总容量达 2,000 万人次/年。2023 年客流 325 万，2019 峰值 650 万。T2 时间表与 BHS 供应商均未公开。",
+   "evidence_urls": [
+    "https://yangonairport.aero/index.php/en/about-the-airport"
+   ]
+  },
+  "cover": {
+   "code": "RGN · T2",
+   "line1": "仰光 T2 扩容",
+   "line2": "目标 2,000 万人次 · 时间表未公开"
+  }
+ },
+ {
+  "kind": "country_news",
+  "item_key": "news-bn-bwn-cargo-2026",
+  "country": "文莱",
+  "track": "general",
+  "subtype": "国别要闻",
+  "title": "文莱把物流列为国家优先，2030 年航空货运目标 3.8 万吨",
+  "status": "published",
+  "source_url": "https://news.cgtn.com/news/2026-09-30/Chinese-arrivals-rise-as-Shenzhen-Airlines-adds-Brunei-flights-1QRMGqSWvsI/p.html",
+  "published_at": "2026-09-30",
+  "details": {
+   "publisher": "CGTN",
+   "cross_border": false,
+   "note": "文莱交通与信息通讯部在 BIACC 货运中心博览会上称，按 MTIC 2030 愿景把物流列为国家优先，航空货运 2030 年目标 3.8 万吨；同期深圳航空开通深圳—斯里巴加湾直飞（每周 4 班），2026 年前 8 月中国航空入境 28,657 人次。客运增长对 BWN 现有 300 万人次容量构成压力。",
+   "evidence_urls": [
+    "https://news.cgtn.com/news/2026-09-30/Chinese-arrivals-rise-as-Shenzhen-Airlines-adds-Brunei-flights-1QRMGqSWvsI/p.html"
+   ]
+  },
+  "cover": {
+   "code": "BWN · BRUNEI",
+   "line1": "文莱物流优先",
+   "line2": "2030 航空货运 3.8 万吨目标"
+  }
+ }
+]

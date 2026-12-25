@@ -194,6 +194,7 @@ def region_bar_html():
         '<span class="region-chip">北非 2</span>'
         '<span class="region-chip">南部非洲 1</span>'
         '<a class="region-chip region-jump" href="../airport_radar/index.html">中东 12 国 ↗</a>'
+        '<a class="region-chip region-jump" href="../sea/index.html">东南亚 11 国 ↗</a>'
         '<span class="region-note">首版 12 个优先市场 · 雨林绿 / 赤金 · 非全非洲 54 国</span>'
     )
 
