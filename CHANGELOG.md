@@ -4,6 +4,10 @@
 
 本文件保存平台每次日更、改版与排障的执行记录，按日期倒序。README 只保留平台说明与运行方式。
 
+## 2026-12-25（更深夜）
+
+**国别页行政区划图例改为小字号自适应网格，全部显示不再裁切**。原 `.cp-leg-wrap` 是 15px 大字号 flex 居中流式排列（叙利亚 15 个省挤成 5 列 3 行、字大且末行被 `cp-sec{overflow:hidden}` + `cp-pair{height:680px}` 裁掉）。改为 `grid-template-columns:repeat(auto-fill,minmax(150px,1fr))`（compact 130px，窄屏 116px），字号 11.5px（compact 10.5px）、色块 10px（compact 9px）、允许长名换行（`overflow-wrap:anywhere`）；`.cp-leg-wrap.scroll` 的 `max-height:92px` 滚动裁切换成 `max-height:none;overflow:visible`。同时把 `.cp-pair` 的 680px 固定等高与 `.cp-sec` 的 `overflow:hidden` 去掉（中东站至此与非洲/东南亚一致），地图 `.cp-map-svg` 不再受 `calc(100% - 132px)` 限制。叙利亚 15 项、乌干达 112 区、泰国 77 府三页 fig 全项可见。三站测试全绿。
+
 ## 2026-12-25（深夜）
 
 **非洲 / 东南亚首页补上「国别专页」卡片区**。两站模板从 12-25 版中东站点派生时带上了 `#home-country-profiles` 容器与标题，但各自的 `site_africa.js` / `site_sea.js` 只有经济页用的 `renderCountryProfiles()`（首页直接 `hidden` + return），所以首页那块一直是空的。改法：把卡片 HTML 抽成 `countryCardsHTML()`（RISK 文案、GDP/人均/增速格式、国旗与「国别专页 →」页脚不变），经济页仍调 `renderCountryProfiles()`，新增 `renderHomeCountryProfiles()` 在 `page==='home'` 时填 `#home-country-cards`，并在 setup 末尾一并调用。两站首页现在分别出现「非洲 12 国 · 国别专页」（12 张）与「东南亚 11 国 · 国别专页」（11 张），样式与各自经济页一致。三站测试全绿。
