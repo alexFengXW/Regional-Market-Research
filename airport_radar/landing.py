@@ -172,15 +172,16 @@ a{color:var(--teal)}
 .shell{max-width:1240px;margin:auto;padding:0 32px}
 /* no top bar: logo owns the left column, title + copy live in the right column */
 .hero{padding:40px 0 34px;border-bottom:1px solid var(--line2)}
-.hero-grid{display:grid;grid-template-columns:minmax(200px,300px) minmax(0,1fr);gap:44px;align-items:start}
-.hero-left{padding-top:56px}
-.brand-logo{display:block;width:100%;max-width:300px;height:auto}
-.hero-right{position:relative;padding-right:160px}
-.doc-btn{position:absolute;right:0;top:0;display:inline-flex;align-items:center;gap:8px;
+.hero-grid{display:grid;grid-template-columns:minmax(280px,460px) minmax(0,1fr);gap:56px;align-items:start}
+.hero-left{padding-top:64px}
+.brand-logo{display:block;width:100%;max-width:460px;height:auto}
+.hero-right{padding-left:8px}
+.title-row{display:flex;align-items:center;justify-content:flex-end;gap:18px;margin:0 0 18px}
+.doc-btn{display:inline-flex;align-items:center;gap:8px;flex:none;
  background:var(--ink);color:#fff;border:0;cursor:pointer;
  font:inherit;font-size:13.5px;font-weight:750;padding:10px 16px;border-radius:9px}
 .doc-btn:hover{background:#1b3944}
-.hero h1{font-size:clamp(34px,4.2vw,58px);line-height:1.05;letter-spacing:-.02em;margin:0 0 18px;color:#0d222a;text-align:right}
+.hero h1{flex:0 0 auto;font-size:clamp(34px,4.2vw,58px);line-height:1.05;letter-spacing:-.02em;margin:0;color:#0d222a;text-align:right}
 .hero .lead{font-size:15.5px;line-height:1.85;color:#536a70;margin:0 0 0 auto;max-width:760px}
 .hero .lead b{color:var(--ink);font-weight:750}
 .totals{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px;margin-left:auto;max-width:760px}
@@ -236,9 +237,10 @@ dialog#doc-dialog::backdrop{background:#0b1f2a66;backdrop-filter:blur(3px)}
 .foot a:hover{color:var(--ink);border-color:var(--ink)}
 @media(max-width:1100px){.region-banner{grid-template-columns:auto 1fr}.region-open{grid-column:1/-1;justify-self:start;margin-left:174px}}
 @media(max-width:860px){.totals{grid-template-columns:1fr 1fr}.region-banner{grid-template-columns:1fr;padding:20px;gap:16px}.region-badge{width:118px;height:118px}.region-banner h2{font-size:23px}.region-open{grid-column:auto;margin-left:0;justify-self:start}
-.hero-grid{grid-template-columns:1fr;gap:16px}.hero-left{padding-top:0}.hero-right{padding-right:0}.hero .lead,.totals{margin-left:0}
-.doc-btn{position:static;margin-bottom:14px}.hero h1{text-align:left}}
-@media(max-width:760px){.shell{padding:0 18px}.brand-logo{width:210px}.hero{padding:34px 0 22px}.hero h1{font-size:34px}.hero .lead{font-size:14px}.list-head h2{font-size:19px}}
+.hero-grid{grid-template-columns:1fr;gap:16px}.hero-left{padding-top:0}.hero-right{padding-left:0}
+.title-row{flex-wrap:wrap;gap:12px}.hero h1{flex:1 1 100%}.hero .lead,.totals{margin-left:0}
+.doc-btn{order:-1}.hero h1{text-align:left}}
+@media(max-width:760px){.shell{padding:0 18px}.brand-logo{width:260px}.hero{padding:34px 0 22px}.hero h1{font-size:34px}.hero .lead{font-size:14px}.list-head h2{font-size:19px}}
 @media(max-width:480px){.totals{grid-template-columns:1fr 1fr}.region-banner p{font-size:12.2px}}
 </style>
 </head>
@@ -249,8 +251,10 @@ dialog#doc-dialog::backdrop{background:#0b1f2a66;backdrop-filter:blur(3px)}
 <img class="brand-logo" src="__LOGO__" alt="CIMC Pteris">
 </div>
 <div class="hero-right">
+<div class="title-row">
 <button class="doc-btn" type="button" onclick="document.getElementById('doc-dialog').showModal()">说明文档</button>
 <h1>德利 BHS 资源雷达</h1>
+</div>
 <p class="lead">同一套证据链，<b>三个区域</b>并行维护：中东 12 国、非洲 12 国、东南亚 11 国。每个区域是独立平台，同样五页结构、同样来源与核实口径，可直接离线打开；选择下方区域进入。</p>
 <div class="totals">
 <div><b>3</b><span>区域独立平台</span></div>
