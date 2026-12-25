@@ -170,21 +170,20 @@ TEMPLATE = r'''<!doctype html>
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--teal)}
 .shell{max-width:1240px;margin:auto;padding:0 32px}
-.top{position:sticky;top:0;z-index:20;background:#fffffff2;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
-.top .shell{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px}
-.brand{display:flex;align-items:center;text-decoration:none;color:var(--ink)}
-.brand img{width:190px;height:50px;object-fit:contain;display:block}
-.nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.nav a{color:#3d565e;text-decoration:none;font-size:13px;font-weight:650;padding:8px 12px;border-radius:8px;border:1px solid transparent}
-.nav a:hover{background:var(--soft);border-color:var(--line);color:var(--ink)}
-.nav a.download{background:var(--ink);color:#fff;border-color:var(--ink)}
-.nav a.download:hover{background:#1b3944;color:#fff}
-.hero{padding:64px 0 26px;border-bottom:1px solid var(--line2)}
-.kicker{font-size:11px;letter-spacing:.2em;font-weight:850;color:var(--gold)}
-.hero h1{font-size:clamp(38px,4.6vw,62px);line-height:1.05;letter-spacing:-.02em;margin:14px 0 16px;max-width:900px;color:#0d222a}
-.hero .lead{font-size:16px;line-height:1.85;color:#536a70;max-width:780px;margin:0}
+/* no top bar: the logo sits where the title used to be, the title moves right */
+.hero{padding:42px 0 30px;border-bottom:1px solid var(--line2)}
+.hero-top{display:flex;align-items:center;gap:18px}
+.brand-logo{display:block;width:300px;max-width:52vw;height:auto}
+.doc-btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border:0;cursor:pointer;
+ font:inherit;font-size:13.5px;font-weight:750;padding:10px 16px;border-radius:9px}
+.doc-btn:hover{background:#1b3944}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start;margin-top:26px}
+.hero-right{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;align-self:stretch;gap:8px;text-align:right}
+.kicker{font-size:11px;letter-spacing:.2em;font-weight:850;color:var(--gold);text-align:right}
+.hero h1{font-size:clamp(36px,4.5vw,62px);line-height:1.04;letter-spacing:-.02em;margin:0;color:#0d222a}
+.hero .lead{font-size:15.5px;line-height:1.85;color:#536a70;margin:0}
 .hero .lead b{color:var(--ink);font-weight:750}
-.totals{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:34px;max-width:880px}
+.totals{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:26px}
 .totals div{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 17px}
 .totals b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.02em}
 .totals span{display:block;font-size:11.5px;color:var(--muted);margin-top:3px}
@@ -214,31 +213,54 @@ main{padding:34px 0 52px}
 .region-banner.af{--rb-bg:linear-gradient(108deg,#06261d,#0b3b2e 48%,#125c46);--rb-edge:#d0ac5c59;--rb-ring:#eab8513d;--rb-accent:#eab851;--rb-desc:#d8ebe1;--rb-chip:#e2f1e8;--rb-btn:#eab851;--rb-btn-ink:#15382b}
 .region-banner.sea{--rb-bg:linear-gradient(108deg,#0e3e60,#1a5b86 48%,#2f83ad);--rb-edge:#d8b98a59;--rb-ring:#e8c27a3d;--rb-accent:#e8c27a;--rb-desc:#d3e3ec;--rb-chip:#e2edf3;--rb-btn:#e8c27a;--rb-btn-ink:#1a5b86}
 
+/* 说明文档弹窗 */
+dialog#doc-dialog{width:min(820px,92vw);max-height:86vh;overflow:auto;padding:0;border:1px solid var(--line);
+ border-radius:18px;background:#fff;color:var(--ink);box-shadow:0 30px 80px #0b223333}
+dialog#doc-dialog::backdrop{background:#0b1f2a66;backdrop-filter:blur(3px)}
+.doc-head{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:16px;
+ padding:20px 26px;border-bottom:1px solid var(--line2);background:#fff}
+.doc-head h3{font-size:18px;margin:0}
+.doc-close{background:var(--ink);color:#fff;border:0;border-radius:8px;font:inherit;font-size:12.5px;font-weight:700;padding:7px 13px;cursor:pointer}
+.doc-body{padding:22px 26px 26px}
+.doc-body h4{font-size:14px;margin:18px 0 6px;color:#0d222a}
+.doc-body h4:first-child{margin-top:0}
+.doc-body p,.doc-body li{font-size:13px;line-height:1.9;color:#526b70;margin:0}
+.doc-body ol{padding-left:20px;margin:6px 0 0}
+.doc-body code{background:var(--soft);border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:12px}
+.doc-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.doc-links a{font-size:12.5px;text-decoration:none;color:#0d222a;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:7px 11px}
+.doc-links a:hover{border-color:#b9b3a1}
 .foot{border-top:1px solid var(--line);padding:22px 0 30px;color:#7b8e88;font-size:11.5px}
 .foot .shell{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
 .foot a{color:#5c7480;text-decoration:none;border-bottom:1px solid #d8d3c4;padding-bottom:1px}
 .foot a:hover{color:var(--ink);border-color:var(--ink)}
 @media(max-width:1100px){.region-banner{grid-template-columns:auto 1fr}.region-open{grid-column:1/-1;justify-self:start;margin-left:174px}}
-@media(max-width:860px){.totals{grid-template-columns:1fr 1fr}.region-banner{grid-template-columns:1fr;padding:20px;gap:16px}.region-badge{width:118px;height:118px}.region-banner h2{font-size:23px}.region-open{grid-column:auto;margin-left:0;justify-self:start}}
-@media(max-width:760px){.shell{padding:0 18px}.brand img{width:150px;height:40px}.nav a:not(.download){display:none}.hero{padding:40px 0 22px}.hero h1{font-size:36px}.hero .lead{font-size:14px}.list-head h2{font-size:19px}}
+@media(max-width:860px){.totals{grid-template-columns:1fr 1fr}.region-banner{grid-template-columns:1fr;padding:20px;gap:16px}.region-badge{width:118px;height:118px}.region-banner h2{font-size:23px}.region-open{grid-column:auto;margin-left:0;justify-self:start}
+.hero-grid{grid-template-columns:1fr;gap:18px}.hero-right{align-items:flex-start;text-align:left}.kicker{text-align:left}}
+@media(max-width:760px){.shell{padding:0 18px}.brand-logo{width:210px}.hero{padding:34px 0 22px}.hero h1{font-size:34px}.hero .lead{font-size:14px}.list-head h2{font-size:19px}}
 @media(max-width:480px){.totals{grid-template-columns:1fr 1fr}.region-banner p{font-size:12.2px}}
 </style>
 </head>
 <body>
-<header class="top"><div class="shell">
-<a class="brand" href="index.html"><img src="__LOGO__" alt="CIMC Pteris"></a>
-<nav class="nav"><a href="airport_radar/index.html">中东平台</a><a href="africa/index.html">非洲平台</a><a href="sea/index.html">东南亚平台</a><a class="download" href="README.md">说明文档</a></nav>
-</div></header>
-
 <section class="hero"><div class="shell">
-<div class="kicker">REGIONAL OVERVIEW</div>
-<h1>德利 BHS 资源雷达</h1>
+<div class="hero-top">
+<img class="brand-logo" src="__LOGO__" alt="CIMC Pteris">
+</div>
+<div class="hero-grid">
+<div class="hero-left">
 <p class="lead">同一套证据链，<b>三个区域</b>并行维护：中东 12 国、非洲 12 国、东南亚 11 国。每个区域是独立平台，同样五页结构、同样来源与核实口径，可直接离线打开；选择下方区域进入。</p>
 <div class="totals">
 <div><b>3</b><span>区域独立平台</span></div>
 <div><b>__MARKET_COUNT__</b><span>优先市场</span></div>
 <div><b>__EVIDENCE__</b><span>证据条目</span></div>
 <div><b>__RESOURCES__</b><span>来源与观察入口</span></div>
+</div>
+</div>
+<div class="hero-right">
+<button class="doc-btn" type="button" onclick="document.getElementById('doc-dialog').showModal()">说明文档</button>
+<div class="kicker">REGIONAL OVERVIEW</div>
+<h1>德利 BHS 资源雷达</h1>
+</div>
 </div>
 </div></section>
 
@@ -249,6 +271,36 @@ __REGION_CARDS__
 </div>
 </div></main>
 
+<dialog id="doc-dialog">
+<div class="doc-head"><h3>说明文档 · 德利 BHS 资源雷达</h3>
+<form method="dialog"><button class="doc-close">关闭</button></form></div>
+<div class="doc-body">
+<h4>这是什么</h4>
+<p>机场行李处理系统（BHS）与旅客安检（旅检）的区域项目智库。仓库并行维护三个独立平台——中东 12 国、非洲 12 国、东南亚 11 国，每个平台都是同样的五页结构（首页、线索、招标、过往项目、经济）加国别页，并把公开来源整理成可回溯的线索、公告、装机证据与要闻。</p>
+<h4>怎么打开</h4>
+<ol><li>下载或克隆仓库，解压到本地。</li>
+<li>双击根目录的 <code>index.html</code>，在本页选择区域进入。</li>
+<li>全部页面可离线浏览；外部来源、原始公告与视频需要联网。</li></ol>
+<h4>更新与复建</h4>
+<p>只重建静态页（需要 Python 3.10+）：</p>
+<ol><li>中东：<code>python -c "import sys; sys.path.insert(0,'airport_radar'); import app; app.build_static()"</code></li>
+<li>非洲：<code>python africa_radar/build.py</code></li>
+<li>东南亚：<code>python sea_radar/build.py</code></li>
+<li>本地后台（仅中东）：<code>python airport_radar/app.py serve --port 8765</code></li></ol>
+<h4>口径</h4>
+<p>线索先记为 candidate，回查公告原文后才转 open；招标只收 BHS 与旅检，聚合站一条公告一条线索；金额按三类分开，不加总；未能核实的字段写「未披露」或「待核实」，不做推测性填充。</p>
+<div class="doc-links">
+<a href="README.md">平台总说明</a><a href="CHANGELOG.md">更新日志</a>
+<a href="airport_radar/README.md">中东：数据与字段</a>
+<a href="africa_radar/README.md">非洲平台说明</a>
+<a href="sea_radar/README.md">东南亚平台说明</a>
+</div>
+</div>
+</dialog>
+<script>
+(function(){var d=document.getElementById('doc-dialog');
+d.addEventListener('click',function(e){if(e.target===d)d.close();});})();
+</script>
 <footer class="foot"><div class="shell"><span>数据截至 __SERVER_DATE__ · 页面生成于 __BUILT_AT__ · 公开来源与证据链，未核实项标注「待核实」</span><span><a href="README.md">平台说明</a> · <a href="CHANGELOG.md">更新日志</a></span></div></footer>
 </body></html>
 '''
