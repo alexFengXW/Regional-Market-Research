@@ -178,15 +178,26 @@ function renderArchive(){
  if(!box||!list) return;
  if(page==='tenders'){box.hidden=true;list.innerHTML='';return}
  box.hidden=false;
- if(!groups.length){$('archive-subtitle').textContent='暂无往日更新：昨天及更早新进库的条目会沉到这里，按日期分组。';list.innerHTML='';return}
  const total=groups.reduce((n,g)=>n+g.count,0);
- $('archive-subtitle').textContent=`昨日及更早新进库 ${total} 条 · 分 ${groups.length} 天 · 只做留档，不再占今日更新`;
+ const cnt=$('archive-count'); if(cnt) cnt.textContent=total;
+ const sub=$('archive-subtitle');
+ if(!groups.length){if(sub)sub.textContent='暂无往日更新：昨天及更早新进库的条目会沉到这里，按日期分组。';list.innerHTML='';return}
+ if(sub)sub.textContent=`昨日及更早新进库 ${total} 条 · 分 ${groups.length} 天 · 只做留档，不再占今日更新`;
  list.innerHTML=groups.map(g=>{
   const rows=g.items.map(f=>`<div class="arch-row"><span class="cty">${esc(f.country)}</span>`
    +`<span class="ttl">${esc(f.title)}<em>${esc(f.label||'')}</em></span>`
    +`${f.url?`<a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.cta||'查看')} ↗</a>`:'<span></span>'}</div>`).join('');
   return `<div class="arch-day"><div class="arch-head"><b>${esc(g.date)}</b><span>${g.count} 条</span></div>${rows}</div>`;
  }).join('');
+ const dlg=$('archive-dialog');
+ if(dlg&&!dlg.dataset.bound){
+  dlg.dataset.bound='1';
+  $('archive-close').onclick=()=>dlg.close();
+  dlg.addEventListener('click',e=>{const r=dlg.getBoundingClientRect();
+   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close();});
+ }
+ const btn=$('archive-open');
+ if(btn)btn.onclick=()=>{if(groups.length)dlg.showModal();};
 }
 function pageRows(){return data.resources.filter(r=>r.section===({leads:'lead',tenders:'tender',economy:'economy'}[page]))}
 function renderCountries(){
