@@ -1,17 +1,18 @@
 """Region dimension for the radar.
 
-The platform currently covers the Middle East 12 only. Every resource carries a
+The platform covers the Middle East 13: Egypt and Türkiye joined on 2026-12-25 and
+Cyprus left the scope in the same revision. Every resource carries a
 `region` value; the other regions are deliberately declared here with no sources
 yet, so expanding later is a data-fill (add URLs with region='africa') rather than
 a schema change or a new code path.
 """
 
-ME12 = ('阿联酋', '沙特阿拉伯', '阿曼', '约旦', '叙利亚', '巴林',
-        '卡塔尔', '塞浦路斯', '科威特', '黎巴嫩', '也门', '伊拉克')
+ME13 = ('阿联酋', '沙特阿拉伯', '阿曼', '约旦', '叙利亚', '巴林',
+        '卡塔尔', '科威特', '黎巴嫩', '也门', '伊拉克', '埃及', '土耳其')
 
 # code, display name, in scope today
 REGIONS = (
-    ('me12', '中东 12 国', True),
+    ('me13', '中东 13 国', True),
     ('africa', '非洲', False),
     ('europe', '欧洲', False),
     ('apac', '亚太', False),
@@ -20,14 +21,14 @@ REGIONS = (
 )
 
 REGION_NAME = {code: name for code, name, _ in REGIONS}
-ACTIVE_REGION = 'me12'
+ACTIVE_REGION = 'me13'
 
-COUNTRY_REGION = {c: 'me12' for c in ME12}
-COUNTRY_REGION['跨区域'] = 'me12'   # aggregators that only ever serve the Middle East
+COUNTRY_REGION = {c: 'me13' for c in ME13}
+COUNTRY_REGION['跨区域'] = 'me13'   # aggregators that only ever serve the Middle East
 
 
 def region_of(country):
-    return COUNTRY_REGION.get(country, 'me12')
+    return COUNTRY_REGION.get(country, 'me13')
 
 
 def placeholder_summary(counts=None):

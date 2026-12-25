@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parent
 OUT = REPO / 'index.html'
 
-COUNTRY_ORDER = ('sa', 'ae', 'qa', 'kw', 'bh', 'om', 'iq', 'jo', 'lb', 'sy', 'ye', 'cy')
+COUNTRY_ORDER = ('sa', 'ae', 'qa', 'kw', 'bh', 'om', 'iq', 'jo', 'lb', 'sy', 'ye', 'eg', 'tr')
 KIND_NAMES = {
     'lead_opportunity': '项目线索',
     'tender_notice': '招标公告',
@@ -202,14 +202,14 @@ main{padding:40px 0 60px}
 </head>
 <body>
 <header class="top"><div class="shell">
-<a class="brand" href="index.html"><img src="__LOGO__" alt="CIMC Pteris"><span>中东 12 国<br>BHS / 旅客安检</span></a>
-<nav class="nav"><a href="#start">功能入口</a><a href="#ledger">台账</a><a href="#countries">12 国</a><a href="#how">运行方式</a><a class="download" href="README.md">说明文档</a></nav>
+<a class="brand" href="index.html"><img src="__LOGO__" alt="CIMC Pteris"><span>中东 13 国<br>BHS / 旅客安检</span></a>
+<nav class="nav"><a href="#start">功能入口</a><a href="#ledger">台账</a><a href="#countries">13 国</a><a href="#how">运行方式</a><a class="download" href="README.md">说明文档</a></nav>
 </div></header>
 
 <section class="hero"><div class="shell">
 <div class="kicker">下载即用 · 本地总览</div>
 <h1>德利 BHS 资源雷达</h1>
-<p class="lead">中东 12 国机场<b>行李处理系统（BHS）</b>与<b>旅客安检</b>的项目台账。下载仓库后，直接双击根目录的 <b>index.html</b> 就能浏览全部页面，不需要安装 Python，也不需要启动服务器。</p>
+<p class="lead">中东 13 国机场<b>行李处理系统（BHS）</b>与<b>旅客安检</b>的项目台账。下载仓库后，直接双击根目录的 <b>index.html</b> 就能浏览全部页面，不需要安装 Python，也不需要启动服务器。</p>
 <div class="cta"><a class="btn primary" href="#start">选择入口 →</a><a class="btn ghost" href="#use">下载后怎么用</a></div>
 <div class="hero-stats">
 <div class="hero-stat"><b>__ACTIVE_SOURCES__</b><small>启用监测来源 / 共 __TOTAL_SOURCES__</small></div>
@@ -227,7 +227,7 @@ main{padding:40px 0 60px}
 <a class="entry primary" href="airport_radar/index.html"><span class="n">01</span><h3>总览首页</h3><p>今日更新、四类工作入口、值得打开的原始来源。</p><span class="go">打开首页 →</span></a>
 <a class="entry" href="airport_radar/leads.html"><span class="n">02</span><h3>项目线索</h3><p>按 BHS / 旅检、项目阶段、业主与总包筛选。</p><span class="go">看线索 →</span></a>
 <a class="entry" href="airport_radar/tenders.html"><span class="n">03</span><h3>招标</h3><p>有编号的具体公告、招标入口目录、访问状态。</p><span class="go">看招标 →</span></a>
-<a class="entry" href="airport_radar/history.html"><span class="n">04</span><h3>过往项目</h3><p>12 国装机矩阵、供应商、部件与合同信息。</p><span class="go">看装机 →</span></a>
+<a class="entry" href="airport_radar/history.html"><span class="n">04</span><h3>过往项目</h3><p>13 国装机矩阵、供应商、部件与合同信息。</p><span class="go">看装机 →</span></a>
 <a class="entry" href="airport_radar/economy.html"><span class="n">05</span><h3>国别窗口</h3><p>经济、局势、机场统计与该国相关线索。</p><span class="go">看国家 →</span></a>
 </div>
 </section>
@@ -244,7 +244,7 @@ main{padding:40px 0 60px}
 </section>
 
 <section class="section" id="countries">
-<div class="section-head"><div><div class="eyebrow">COUNTRY VIEWS</div><h2>12 国入口</h2><p>每国一页：机场统计、经济与局势、相关线索与公告、来源与核实状态。</p></div></div>
+<div class="section-head"><div><div class="eyebrow">COUNTRY VIEWS</div><h2>13 国入口</h2><p>每国一页：机场统计、经济与局势、相关线索与公告、来源与核实状态。</p></div></div>
 <div class="countries">__COUNTRY_CARDS__</div>
 </section>
 
@@ -260,7 +260,7 @@ main{padding:40px 0 60px}
 <section class="section" id="use">
 <div class="section-head"><div><div class="eyebrow">GET STARTED</div><h2>下载后怎么用</h2><p>只看内容不需要安装；要更新数据或使用后台，再起本地服务。</p></div></div>
 <div class="use">
-<div class="usebox"><h3>直接浏览</h3><ol><li>下载或克隆仓库，解压到本地。</li><li>双击根目录的 <b>index.html</b>。</li><li>从五个入口或 12 国卡片进入；页面之间可直接跳转。</li></ol><p>总览、五页、国别页和筛选都能离线打开；外部来源、视频和原始公告需要联网。</p></div>
+<div class="usebox"><h3>直接浏览</h3><ol><li>下载或克隆仓库，解压到本地。</li><li>双击根目录的 <b>index.html</b>。</li><li>从五个入口或 13 国卡片进入；页面之间可直接跳转。</li></ol><p>总览、五页、国别页和筛选都能离线打开；外部来源、视频和原始公告需要联网。</p></div>
 <div class="usebox"><h3>更新数据与后台</h3><p>需要 Python 3.10+。在仓库根目录执行：</p><div class="code">cd airport_radar<br><span>python app.py serve --port 8765</span></div><p>浏览 <b>http://127.0.0.1:8765/</b>；后台在 <b>/admin.html</b>。只重建静态页可执行 <b>python app.py rebuild</b>。</p><div class="docs"><a href="README.md">平台说明</a><a href="CHANGELOG.md">更新日志</a><a href="airport_radar/README.md">数据与字段</a><a href="airport_radar/DAILY_RUNBOOK.md">每日运行手册</a></div></div>
 </div>
 </section>

@@ -8,7 +8,7 @@
 | --- | --- |
 | 本地仓库 | 见定时任务提示词中的仓库路径，分支 `main` |
 | 数据库 | `airport_radar/radar.sqlite3`（唯一现状基准，禁止用 `seed.json` 覆盖） |
-| 区域 | 当前仅 `region='me12'`（中东 12 国）；非洲/欧洲/亚太/中亚/美洲为占位，新增来源时写对应 region 即可 |
+| 区域 | 当前仅 `region='me12'`（中东 13 国）；非洲/欧洲/亚太/中亚/美洲为占位，新增来源时写对应 region 即可 |
 | 远端 | `https://github.com/alexFengXW/Regional-Market-Research.git` |
 | 推送令牌 | 读取 `~/.wpscomate/agent/secrets/github_token`（纯文本，仅令牌本体），**禁止**写入仓库任何文件 |
 | 工作日历 | Asia/Shanghai，`date +%F` 为当日日期 |

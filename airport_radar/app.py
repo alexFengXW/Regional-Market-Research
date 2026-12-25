@@ -1,4 +1,4 @@
-"""Local web server for the 12-country source radar. Python 3.10+, stdlib only."""
+"""Local web server for the 13-country source radar. Python 3.10+, stdlib only."""
 import argparse
 import hmac
 import json
@@ -23,12 +23,12 @@ STATIC={path:(name,'text/html; charset=utf-8') for path,name in {
     '/admin.html':'admin.html'}.items()}
 STATIC['/logo.png']=('logo.png','image/png')
 # 国别页与配图在静态托管下直接可访问；本地预览也要能点开，否则经济页点进去是 404
-for _iso in ('sy','lb','cy','iq','jo','kw','sa','bh','qa','ae','om','ye'):
+for _iso in ('sy','lb','eg','iq','jo','kw','sa','bh','qa','ae','om','ye','tr'):
     STATIC[f'/country-{_iso}.html']=(f'country-{_iso}.html','text/html; charset=utf-8')
 _MIME={'.jpg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.json':'application/json'}
 ASSET_DIRS=('thumbs','assets')
 PAGES={
-    'home':('index.html','中东 12 国机场项目雷达','BHS + PASSENGER SCREENING',
+    'home':('index.html','中东 13 国机场项目雷达','BHS + PASSENGER SCREENING',
             ''),
     'leads':('leads.html','项目线索 / 持续跟踪','PROJECT WATCH',
              ''),
@@ -61,7 +61,7 @@ def region_bar_html():
         cls = 'region-chip active' if chip['active'] else 'region-chip soon'
         title = '' if chip['active'] else ' title="占位：该区域尚未接入来源"'
         out.append(f'<span class="{cls}"{title}>{chip["name"]} <b>{chip["count"]}</b></span>')
-    out.append('<span class="region-note">当前只收录中东 12 国资源；其他区域为占位，'
+    out.append('<span class="region-note">当前只收录中东 13 国资源；其他区域为占位，'
                '按 resources.region 字段填充后自动计入</span>')
     return ''.join(out)
 

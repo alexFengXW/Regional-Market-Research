@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent
 DB = ROOT / 'radar.sqlite3'
 TZ = ZoneInfo('Asia/Shanghai')
-COUNTRIES = ('叙利亚','黎巴嫩','塞浦路斯','伊拉克','约旦','科威特','沙特阿拉伯','巴林','卡塔尔','阿联酋','阿曼','也门','跨区域')
+COUNTRIES = ('叙利亚','黎巴嫩','伊拉克','约旦','科威特','沙特阿拉伯','巴林','卡塔尔','阿联酋','阿曼','也门','埃及','土耳其','跨区域')
 CATEGORIES = ('招标','项目','战略','局势','经济','行业','概况','历史')
 EDITABLE = ('country','category','title','url','purpose','access','frequency','priority','summary','summary_status','source_published_at','evidence_url','source_type','is_active','bhs_scope','bhs_components','bhs_note','section','stage')
 
@@ -47,7 +47,7 @@ def init():
           bhs_note TEXT NOT NULL DEFAULT '',
           section TEXT NOT NULL DEFAULT 'unclassified',
           stage TEXT NOT NULL DEFAULT 'unknown',
-          region TEXT NOT NULL DEFAULT 'me12',
+          region TEXT NOT NULL DEFAULT 'me13',
           created_at TEXT NOT NULL, updated_at TEXT NOT NULL, added_at TEXT NOT NULL
         );
         CREATE TABLE IF NOT EXISTS events (
@@ -177,7 +177,7 @@ def init():
         # every existing row carries an explicit region instead of an implicit one.
         cols={r[1] for r in con.execute('PRAGMA table_info(resources)')}
         if 'region' not in cols:
-            con.execute("ALTER TABLE resources ADD COLUMN region TEXT NOT NULL DEFAULT 'me12'")
+            con.execute("ALTER TABLE resources ADD COLUMN region TEXT NOT NULL DEFAULT 'me13'")
         for row in con.execute("SELECT id,country,region FROM resources WHERE region='' OR region IS NULL"):
             con.execute('UPDATE resources SET region=? WHERE id=?',(regions.region_of(row['country']),row['id']))
         sync_source_links(con)
@@ -702,9 +702,10 @@ def append_evidence(item_key, url, note=''):
                     (json.dumps(d, ensure_ascii=False), item_key))
         return True
 
-COUNTRY_ISO = {'叙利亚': 'sy', '黎巴嫩': 'lb', '塞浦路斯': 'cy', '伊拉克': 'iq',
+COUNTRY_ISO = {'叙利亚': 'sy', '黎巴嫩': 'lb', '伊拉克': 'iq',
                '约旦': 'jo', '科威特': 'kw', '沙特阿拉伯': 'sa', '巴林': 'bh',
-               '卡塔尔': 'qa', '阿联酋': 'ae', '阿曼': 'om', '也门': 'ye'}
+               '卡塔尔': 'qa', '阿联酋': 'ae', '阿曼': 'om', '也门': 'ye',
+               '埃及': 'eg', '土耳其': 'tr'}
 
 
 def upsert_country(profile):
