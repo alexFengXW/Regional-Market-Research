@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="370" viewBox="0 0 780 370"><defs>
+<linearGradient id="g1" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#DCC79E" stop-opacity=".5"/><stop offset=".45" stop-color="#0A3644" stop-opacity=".22"/><stop offset=".8" stop-color="#0A3644" stop-opacity="0"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#DCE01F" stop-opacity=".5"/><stop offset=".5" stop-color="#087F94" stop-opacity=".24"/><stop offset="1" stop-color="#087F94" stop-opacity="0"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FBF8EE" stop-opacity=".95"/><stop offset="1" stop-color="#FBF8EE" stop-opacity=".62"/></linearGradient>
+</defs>
+<rect width="780" height="370" fill="none"/>
+<path d="M0 268 Q 210 236 380 262 T 780 246" stroke="url(#g1)" stroke-width="2.2" fill="none"/>
+<path d="M0 300 Q 240 274 430 296 T 780 282" stroke="url(#g2)" stroke-width="1.6" fill="none" stroke-dasharray="8 9"/>
+<g opacity=".9">
+<rect x="58" y="86" width="150" height="44" rx="10" fill="url(#card)" stroke="#DCC79E" stroke-width="1"/>
+<rect x="58" y="86" width="6" height="44" rx="3" fill="#0A3644"/>
+<rect x="76" y="99" width="66" height="7" rx="3.5" fill="#0A3644" opacity=".72"/>
+<rect x="76" y="112" width="104" height="5" rx="2.5" fill="#0A3644" opacity=".28"/>
+<rect x="228" y="86" width="150" height="44" rx="10" fill="url(#card)" stroke="#DCC79E" stroke-width="1"/>
+<rect x="228" y="86" width="6" height="44" rx="3" fill="#087F94"/>
+<rect x="246" y="99" width="52" height="7" rx="3.5" fill="#087F94" opacity=".7"/>
+<rect x="246" y="112" width="96" height="5" rx="2.5" fill="#087F94" opacity=".26"/>
+<rect x="398" y="86" width="150" height="44" rx="10" fill="url(#card)" stroke="#DCC79E" stroke-width="1"/>
+<rect x="398" y="86" width="6" height="44" rx="3" fill="#C1703A"/>
+<rect x="416" y="99" width="72" height="7" rx="3.5" fill="#C1703A" opacity=".66"/>
+<rect x="416" y="112" width="88" height="5" rx="2.5" fill="#C1703A" opacity=".24"/>
+</g>
+<g opacity=".55" stroke="#0A3644" stroke-width="1" fill="none">
+<path d="M133 130 V 196 H 303"/><path d="M303 130 V 214 H 473"/><path d="M473 130 V 200 H 640"/>
+</g>
+<g fill="#0A3644" opacity=".16">
+<circle cx="133" cy="196" r="3.4"/><circle cx="303" cy="214" r="3.4"/><circle cx="473" cy="200" r="3.4"/><circle cx="640" cy="200" r="3.4"/>
+</g>
+<rect x="606" y="242" width="118" height="34" rx="8" fill="#DCE01F" opacity=".35"/>
+<text x="622" y="264" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="800" fill="#0A3644" opacity=".62">131 AIRPORTS</text>
+</svg>

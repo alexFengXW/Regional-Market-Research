@@ -139,9 +139,57 @@ dialog#video-dialog{width:min(1340px,calc(100vw - 64px));max-width:1340px}
 dialog#archive-dialog{width:min(1220px,calc(100vw - 64px));max-width:1220px}
 dialog#video-dialog .video-grid{max-height:calc(92vh - 170px)}
 dialog#archive-dialog .archive-list{max-height:calc(92vh - 175px)}
+
+/* ===== 业主页 / owners ===== */
+#owners-section{display:block}
+.ow-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 12px}
+.ow-toolbar input[type=search]{flex:2 1 260px;height:42px;background:var(--card-soft);border:1px solid #c3d8da;border-radius:8px;padding:7px 11px;color:var(--ink);font:inherit}
+.ow-toolbar select{flex:1 1 150px;height:42px;background:var(--card-soft);border:1px solid #c3d8da;border-radius:8px;padding:7px 9px;color:var(--ink);font:inherit}
+.ow-dl{display:inline-flex;align-items:center;gap:7px;background:var(--navy);color:#fff;text-decoration:none;border-radius:9px;padding:0 16px;height:42px;font-size:13.5px;font-weight:750;white-space:nowrap}
+.ow-dl:hover{background:#12525f}
+.ow-dl span{background:#dce01f;color:#0a3644;border-radius:5px;font-size:11px;font-weight:800;padding:2px 6px}
+.ow-meta{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:12px;margin:4px 0 12px;flex-wrap:wrap}
+.ow-wrap{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ow-table{width:100%;border-collapse:collapse;font-size:13px}
+.ow-table thead th{background:#f0ece0;color:#3c5a61;text-align:left;font-size:11.5px;letter-spacing:.03em;font-weight:800;padding:11px 12px;border-bottom:1px solid #ddd8c4;white-space:nowrap;position:sticky;top:0;z-index:2}
+.ow-table td{padding:12px 11px;font-size:12.6px;border-bottom:1px solid #eceae0;vertical-align:top}
+.ow-table tr:last-child td{border-bottom:0}
+.ow-table tbody tr:hover{background:#f7f5ea}
+.ow-owner{display:flex;gap:11px;align-items:flex-start;min-width:230px}
+.ow-logo{width:46px;height:38px;flex:0 0 46px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #e6e1cf;border-radius:7px;overflow:hidden}
+.ow-logo img{max-width:100%;max-height:100%;object-fit:contain}
+.ow-name b{display:block;font-size:13.6px;color:var(--ink);line-height:1.35}
+.ow-name small{max-height:32px;overflow:hidden}
+.ow-name small{display:block;color:#7b8f8b;font-size:11.5px;line-height:1.4;margin-top:2px}
+.ow-type{display:inline-block;font-size:11px;background:#eaf3f2;color:#1f6b74;border-radius:99px;padding:2px 8px;font-weight:750;white-space:nowrap}
+.ow-type.group{background:#f2ecdc;color:#8a6a2f}
+.ow-type.reg{background:#eef0f4;color:#516374}
+.ow-apts{min-width:270px}
+.ow-codes{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.ow-code{font-size:10.5px;font-weight:750;background:#f1efe4;border:1px solid #e0dccb;color:#4c6067;border-radius:4px;padding:1px 5px;letter-spacing:.02em}
+.ow-code.more{background:#dce01f22;border-color:#d6da3255;color:#6b7016}
+.ow-count{font-weight:800;color:var(--navy);font-size:13px}
+.ow-touch{display:flex;flex-direction:column;gap:5px;min-width:250px;font-size:12.2px;line-height:1.45}
+.ow-touch a{color:#0a7b8c;text-decoration:none;font-weight:700;word-break:break-all}
+.ow-touch a:hover{text-decoration:underline}
+.ow-touch .lbl{color:#8a9d99;font-size:11px;font-weight:700;display:inline-block;min-width:52px}
+.ow-touch .mail{color:#165f52;font-weight:700;word-break:break-all}
+.ow-note{font-size:11.4px;color:#5c7376;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ow-none{font-size:11.5px;color:#9aa8a4}
+.ow-flag{width:18px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:5px;box-shadow:0 0 0 1px #d9d4c1}
+.ow-cards{display:none}
+@media(max-width:1080px){
+  .ow-wrap{display:none}
+  .ow-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .ow-card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:14px}
+  .ow-card h3{font-size:15px;margin:8px 0 2px}
+  .ow-card .sub{font-size:11.5px;color:#7b8f8b;margin:0 0 8px}
+}
+@media(max-width:640px){.ow-cards{grid-template-columns:1fr}}
+.ow-legend{margin-top:14px;font-size:11.5px;color:#8aa0a5;line-height:1.7}
 </style></head>
 <body data-page="__PAGE_KIND__">
-<header class="topbar"><div class="shell"><a class="brand" href="index.html"><img src="__LOGO_DATA__" alt="CIMC Pteris"><span>德利BHS资源雷达</span></a><nav class="topnav" aria-label="主导航"><a href="index.html" data-nav="home">首页</a><a href="leads.html" data-nav="leads">线索</a><a href="tenders.html" data-nav="tenders">招标</a><a href="history.html" data-nav="history">过往项目</a><a href="economy.html" data-nav="economy">经济</a><a href="admin.html" class="admin-link">维护后台</a></nav></div></header><div class="regionbar"><div class="shell"><span class="lead">区域</span>__REGION_BAR__</div></div>
+<header class="topbar"><div class="shell"><a class="brand" href="index.html"><img src="__LOGO_DATA__" alt="CIMC Pteris"><span>德利BHS资源雷达</span></a><nav class="topnav" aria-label="主导航"><a href="index.html" data-nav="home">首页</a><a href="leads.html" data-nav="leads">线索</a><a href="tenders.html" data-nav="tenders">招标</a><a href="history.html" data-nav="history">过往项目</a><a href="owners.html" data-nav="owners">业主</a><a href="economy.html" data-nav="economy">经济</a><a href="admin.html" class="admin-link">维护后台</a></nav></div></header><div class="regionbar"><div class="shell"><span class="lead">区域</span>__REGION_BAR__</div></div>
 <section class="hero __PAGE_KIND__"><img class="hero-map-wide" src="assets/region-map-me-wide.svg" alt=""><div class="hero-map-wrap only-home" aria-hidden="true"><img class="hero-map" src="assets/region-map-me.svg" alt=""><div class="hero-labels"><span class="hl" style="--x:31%;--y:12%"><img src="thumbs/flags/tr.png" alt="" loading="lazy"><b>土耳其</b></span><span class="hl" style="--x:36%;--y:23%"><img src="thumbs/flags/sy.png" alt="" loading="lazy"><b>叙利亚</b></span><span class="hl" style="--x:23%;--y:30%"><img src="thumbs/flags/lb.png" alt="" loading="lazy"><b>黎巴嫩</b></span><span class="hl" style="--x:32%;--y:42%"><img src="thumbs/flags/jo.png" alt="" loading="lazy"><b>约旦</b></span><span class="hl" style="--x:56%;--y:30%"><img src="thumbs/flags/iq.png" alt="" loading="lazy"><b>伊拉克</b></span><span class="hl" style="--x:62%;--y:42%"><img src="thumbs/flags/kw.png" alt="" loading="lazy"><b>科威特</b></span><span class="hl" style="--x:79%;--y:44%"><img src="thumbs/flags/bh.png" alt="" loading="lazy"><b>巴林</b></span><span class="hl" style="--x:70%;--y:53%"><img src="thumbs/flags/qa.png" alt="" loading="lazy"><b>卡塔尔</b></span><span class="hl" style="--x:50%;--y:63%"><img src="thumbs/flags/sa.png" alt="" loading="lazy"><b>沙特阿拉伯</b></span><span class="hl" style="--x:86%;--y:56%"><img src="thumbs/flags/ae.png" alt="" loading="lazy"><b>阿联酋</b></span><span class="hl" style="--x:90%;--y:71%"><img src="thumbs/flags/om.png" alt="" loading="lazy"><b>阿曼</b></span><span class="hl" style="--x:61%;--y:86%"><img src="thumbs/flags/ye.png" alt="" loading="lazy"><b>也门</b></span></div></div><div class="shell"><span class="eyebrow">__PAGE_EYEBROW__</span><h1>__PAGE_TITLE__</h1>__PAGE_DESC__<p class="countries-subtitle only-other"><b>覆盖 12 国</b>叙利亚 · 黎巴嫩 · 伊拉克 · 约旦 · 科威特 · 沙特阿拉伯 · 巴林 · 卡塔尔 · 阿联酋 · 阿曼 · 也门 · 土耳其</p><div class="hero-meta only-other" id="asof"></div></div></section>
 <main class="shell">
 
@@ -152,6 +200,23 @@ dialog#archive-dialog .archive-list{max-height:calc(92vh - 175px)}
 <dialog id="video-dialog" class="dialog video-dialog"><button class="close" id="video-close" type="button">关闭</button><h2>旅检 · 视频线索</h2><p class="video-lead">点击缩略图跳转原平台；区分已落地展示、项目访谈与设备演示。日后新搜集的旅检视频会自动进入本列表。</p><div id="video-cards" class="video-grid"></div></dialog>
 <dialog id="archive-dialog" class="dialog archive-dialog"><button class="close" id="archive-close" type="button">关闭</button><h2>往日更新 · 按日归档</h2><p class="video-lead" id="archive-subtitle"></p><div id="archive-list" class="archive-list"></div></dialog>
 <section id="workbench" hidden><div class="page-head"><div><h2 id="work-title"></h2><p id="work-subtitle"></p></div></div><div id="country-grid" class="country-grid" hidden></div><div id="track-tabs" class="track-tabs" hidden></div><div id="view-tabs" class="tabs"></div><div id="components" class="components" hidden></div><div class="filters"><input id="search" type="search" aria-label="关键词" placeholder="关键词、机场、采购人"><select id="country" aria-label="国家"></select><select id="entry-filter" aria-label="入口类型" hidden></select><select id="stage-filter" aria-label="阶段"></select><select id="source-filter" aria-label="来源"></select><select id="date-filter" aria-label="日期范围"><option value="2y">近两年（默认）</option><option value="all">全部日期</option></select><select id="sort" aria-label="排序"><option value="priority">推荐顺序</option><option value="published">原站发布日期</option><option value="checked">最近核查</option></select></div><div class="list-meta"><span id="results"></span><span id="list-hint"></span></div><div id="cards" class="cards"></div><div id="history-cards" class="history-grid" hidden></div></section>
-<section id="archive" hidden><button class="video-open" id="archive-open" type="button"><span class="vo-ico arch-ico" aria-hidden="true">▤</span><span class="vo-label">往日更新 · 按日归档</span><b id="archive-count">0</b><span class="vo-unit">条</span><i class="vo-go">查看 <span aria-hidden="true">→</span></i></button></section><section id="home-country-profiles"><div class="section-title"><div><h2>国别专页</h2><p>每国一页：经济、局势、行政区划、执政格局与机场线索</p></div><a class="link-more" href="economy.html">国别窗口 →</a></div><div id="home-country-cards" class="country-cards"></div></section></main><footer class="foot"><div class="shell">站内记录分清原站日期、观察日期与核查日期。第三方转载、报价和宣传视频不等于官方开放招标或合同金额。</div></footer>
+<section id="archive" hidden><button class="video-open" id="archive-open" type="button"><span class="vo-ico arch-ico" aria-hidden="true">▤</span><span class="vo-label">往日更新 · 按日归档</span><b id="archive-count">0</b><span class="vo-unit">条</span><i class="vo-go">查看 <span aria-hidden="true">→</span></i></button></section><section id="owners-section" hidden>
+<div class="page-head"><div><h2>机场业主与触达通道</h2><p>按业主聚合：旗下机场、官网、采购入口、公开邮箱与电话。每行一个业主，可导出 Excel。</p></div></div>
+<div class="ow-toolbar">
+<input id="ow-search" type="search" placeholder="搜索业主、机场代码、城市、邮箱">
+<select id="ow-country" aria-label="国家"></select>
+<select id="ow-type" aria-label="类型"></select>
+<select id="ow-sort" aria-label="排序"><option value="apts">旗下机场数</option><option value="name">业主名称</option><option value="country">国家</option></select>
+<a class="ow-dl" href="assets/中东12国机场业主.xlsx" download>导出 Excel <span>XLSX</span></a>
+</div>
+<div class="ow-meta"><span id="ow-count"></span><span>数据 2026-12-27 核实 · 未公开的邮箱/电话留空，不填推测值</span></div>
+<div class="ow-wrap"><table class="ow-table"><thead><tr>
+<th style="width:22%">业主</th><th style="width:7%">国家</th><th style="width:8%">类型</th>
+<th style="width:26%">旗下机场</th><th style="width:22%">触及方式</th><th style="width:11%">备注</th>
+</tr></thead><tbody id="ow-body"></tbody></table></div>
+<div id="ow-cards" class="ow-cards"></div>
+<div class="ow-legend">logo 来源：official = 官网取图；favicon = 仅取到站点图标；monogram = 官方站拦截或无可取图，暂用首字母字标。邮箱与电话均为官网公开信息，未披露的留空。</div>
+</section>
+<section id="home-country-profiles"><div class="section-title"><div><h2>国别专页</h2><p>每国一页：经济、局势、行政区划、执政格局与机场线索</p></div><a class="link-more" href="economy.html">国别窗口 →</a></div><div id="home-country-cards" class="country-cards"></div></section></main><footer class="foot"><div class="shell">站内记录分清原站日期、观察日期与核查日期。第三方转载、报价和宣传视频不等于官方开放招标或合同金额。</div></footer>
 <dialog id="detail" class="dialog"><button id="close-detail" class="close" aria-label="关闭">关闭</button><div id="detail-content"></div></dialog>
-<dialog id="report-dialog"><form id="report-form"><h3>报告链接问题</h3><p class="rep-url" id="report-url"></p><label>问题类型<select id="report-reason"><option value="dead">打不开 / 404</option><option value="denied">访问被拒绝 / 403</option><option value="login">需要登录或验证</option><option value="moved">跳到无关页面</option><option value="stale">内容过期 / 与描述不符</option></select></label><label>补充说明（可选）<textarea id="report-note" rows="3" maxlength="500" placeholder="例如：点开后提示 403，或已经变成首页"></textarea></label><div class="rep-actions"><button type="button" id="report-cancel">取消</button><button type="submit" id="report-submit">提交</button></div></form></dialog><div id="toast" role="status" aria-live="polite"></div><script>window.__SNAPSHOT__=__STATE_JSON__;window.__BHS_KEYWORDS__=__KEYWORDS_JSON__;</script><script>__PAGE_SCRIPT__</script></body></html>
+<dialog id="report-dialog"><form id="report-form"><h3>报告链接问题</h3><p class="rep-url" id="report-url"></p><label>问题类型<select id="report-reason"><option value="dead">打不开 / 404</option><option value="denied">访问被拒绝 / 403</option><option value="login">需要登录或验证</option><option value="moved">跳到无关页面</option><option value="stale">内容过期 / 与描述不符</option></select></label><label>补充说明（可选）<textarea id="report-note" rows="3" maxlength="500" placeholder="例如：点开后提示 403，或已经变成首页"></textarea></label><div class="rep-actions"><button type="button" id="report-cancel">取消</button><button type="submit" id="report-submit">提交</button></div></form></dialog><div id="toast" role="status" aria-live="polite"></div><script>window.__SNAPSHOT__=__STATE_JSON__;window.__BHS_KEYWORDS__=__KEYWORDS_JSON__;window.__OWNERS__=__OWNERS_JSON__;</script><script>__PAGE_SCRIPT__</script></body></html>

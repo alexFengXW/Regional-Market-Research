@@ -22,7 +22,7 @@ TOKEN_FILE=ROOT/'.admin_token'
 STATIC={path:(name,'text/html; charset=utf-8') for path,name in {
     '/':'index.html','/index.html':'index.html','/leads.html':'leads.html',
     '/tenders.html':'tenders.html','/economy.html':'economy.html',
-    '/history.html':'history.html',
+    '/history.html':'history.html','/owners.html':'owners.html',
     '/admin.html':'admin.html'}.items()}
 STATIC['/logo.png']=('logo.png','image/png')
 # 国别页与配图在静态托管下直接可访问；本地预览也要能点开，否则经济页点进去是 404
@@ -41,6 +41,8 @@ PAGES={
                ''),
     'history':('history.html','过往项目 / 装机地图','INSTALLED BASE',
                ''),
+    'owners':('owners.html','机场业主 / 触达通道','AIRPORT OWNERS',
+              '30 个业主实体、131 座机场的归属与触达路径：官网、采购入口、公开邮箱与电话。'),
 }
 
 def token():
@@ -109,6 +111,8 @@ def build_static():
     snapshot=json.dumps(_me_only(state),ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     terms=json.dumps({'components':bhs.COMPONENTS,'terms':bhs.SEARCH_TERMS,'general':bhs.GENERAL_BHS},ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     logo=base64.b64encode((ROOT/'logo.png').read_bytes()).decode('ascii')
+    _own=(ROOT/'data'/'owners.json')
+    owners_json=_own.read_text(encoding='utf-8').replace('</','<\\/') if _own.exists() else '[]'
     template=(ROOT/'site.template.html').read_text(encoding='utf-8')
     script=(ROOT/'site.js').read_text(encoding='utf-8').replace('</','<\\/')
     for kind,(filename,title,eyebrow,description) in PAGES.items():
@@ -122,6 +126,7 @@ def build_static():
             '__PAGE_EYEBROW__':eyebrow,'__PAGE_DESC__':f'<p class="hero-desc">{description}</p>' if description else '',
             '__PAGE_SCRIPT__':script,
             '__REGION_BAR__':region_bar_html(),
+            '__OWNERS_JSON__':owners_json,
         }.items(): html=html.replace(token,value)
         (ROOT/filename).write_text(html,encoding='utf-8')
     try:

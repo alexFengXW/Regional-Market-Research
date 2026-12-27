@@ -436,12 +436,84 @@ function renderHomeCountryProfiles(){
  const grid=$('home-country-cards');
  if(grid&&!grid.innerHTML) grid.innerHTML=countryCardsHTML();
 }
+
+/* ===== 业主表 / owners ===== */
+const OW = (window.__OWNERS__||[]);
+const FLAG = {sa:'sa',ae:'ae',qa:'qa',kw:'kw',bh:'bh',om:'om',jo:'jo',lb:'lb',sy:'sy',iq:'iq',ye:'ye',tr:'tr'};
+const TYPE = {centre:'协'};
+function owFlag(iso){ return `<img class="ow-flag" src="thumbs/flags/${FLAG[iso]||iso}.png" alt="">`; }
+function owTypeCls(t){
+  if(t.indexOf('控股')>=0) return 'group';
+  if(t.indexOf('监管')>=0) return 'reg';
+  return '';
+}
+function owRow(o){
+  const codes = (o.airports||[]);
+  const shown = codes.slice(0,14).map(c=>`<span class="ow-code">${esc(c)}</span>`).join('');
+  const more = codes.length>14?`<span class="ow-code more">+${codes.length-14}</span>`:'';
+  const logo = o.logo? `<img src="${esc(o.logo)}" alt="${esc(o.name_zh)}">` : '<span class="ow-none">无图</span>';
+  const mails = (o.emails||[]).map(m=>`<div><span class="lbl">邮箱</span><a class="mail" href="mailto:${esc(m)}">${esc(m)}</a></div>`).join('');
+  const phones = (o.phones||[]).map(t=>`<div><span class="lbl">电话</span><a href="tel:${esc(t)}">${esc(t)}</a></div>`).join('');
+  const proc = o.procurement? `<div><span class="lbl">采购</span><a href="${esc(o.procurement)}" target="_blank" rel="noopener">${esc(o.procurement.replace(/^https?:\/\//,'').slice(0,42))}</a></div>`:'';
+  return `<tr>
+<td><div class="ow-owner"><div class="ow-logo">${logo}</div><div class="ow-name"><b>${esc(o.name_zh)}</b><small>${esc(o.name_en)}</small></div></div></td>
+<td>${owFlag(o.iso)}${esc(o.country)}</td>
+<td><span class="ow-type ${owTypeCls(o.type)}">${esc(o.type)}</span></td>
+<td class="ow-apts"><span class="ow-count">${o.airport_count||0}</span>${o.airport_count?` 座<div class="ow-codes">${shown}${more}</div>`:'<div class="ow-none">不直接持有机场</div>'}</td>
+<td><div class="ow-touch"><div><span class="lbl">官网</span><a href="${esc(o.site)}" target="_blank" rel="noopener">${esc(o.site.replace(/^https?:\/\//,'').replace(/\/$/,'').slice(0,40))}</a></div>${proc}${mails}${phones}${(!mails&&!phones&&!proc)?'<div class="ow-none">无公开邮箱/电话 · 走官网联系表单</div>':''}</div></td>
+<td><div class="ow-note" title="${esc(o.note||'')}">${esc(o.note||'')}</div></td></tr>`;
+}
+function owCard(o){
+  const logo=o.logo?`<div class="ow-logo"><img src="${esc(o.logo)}" alt=""></div>`:'';
+  const codes=(o.airports||[]).slice(0,18).map(c=>`<span class="ow-code">${esc(c)}</span>`).join('');
+  const mails=(o.emails||[]).map(m=>`<a class="mail" href="mailto:${esc(m)}">${esc(m)}</a>`).join('<br>');
+  return `<article class="ow-card">${logo}<h3>${esc(o.name_zh)}</h3><p class="sub">${esc(o.name_en)}</p>
+  <div class="ow-touch"><div>${owFlag(o.iso)}${esc(o.country)} · <span class="ow-count">${o.airport_count||0}</span> 座</div>
+  <div class="ow-codes">${codes}</div>
+  <div><a href="${esc(o.site)}" target="_blank" rel="noopener">官网 ↗</a></div>${mails}</div></article>`;
+}
+function owFilter(){
+  const q=($('ow-search').value||'').trim().toLowerCase();
+  const c=$('ow-country').value, t=$('ow-type').value, srt=$('ow-sort').value;
+  let rows=OW.filter(o=>{
+    if(c && o.country!==c) return false;
+    if(t && o.type!==t) return false;
+    if(!q) return true;
+    const hay=[o.name_zh,o.name_en,o.country,o.type,(o.airports||[]).join(' '),o.airport_list.join(' '),(o.emails||[]).join(' '),o.site].join(' ').toLowerCase();
+    return hay.indexOf(q)>=0;
+  });
+  if(srt==='name') rows.sort((a,b)=>a.name_zh.localeCompare(b.name_zh,'zh'));
+  else if(srt==='country') rows.sort((a,b)=>a.country.localeCompare(b.country,'zh')||b.airport_count-a.airport_count);
+  else rows.sort((a,b)=>(b.airport_count-a.airport_count)||a.name_zh.localeCompare(b.name_zh,'zh'));
+  const tb=$('ow-body'); if(tb) tb.innerHTML=rows.map(owRow).join('')||'<tr><td colspan="6" class="ow-none">没有匹配的业主</td></tr>';
+  const cd=$('ow-cards'); if(cd) cd.innerHTML=rows.map(owCard).join('');
+  const total=rows.reduce((n,o)=>n+(o.airport_count||0),0);
+  const cnt=$('ow-count'); if(cnt) cnt.textContent=`${rows.length} 个业主 · 覆盖 ${total} 座机场`;
+}
+function renderOwners(){
+  const box=$('owners-section'); if(!box) return;
+  if(page!=='owners'){box.hidden=true;return;}
+  box.hidden=false;
+  ['spotlight','video-section','archive','home-country-profiles','country-profiles','tracking','econ-band','airport-download'].forEach(id=>{const n=$(id); if(n) n.hidden=true;});
+  if(!box.dataset.init){
+    const cs=[...new Set(OW.map(o=>o.country))];
+    $('ow-country').innerHTML='<option value="">全部国家</option>'+cs.map(c=>`<option>${esc(c)}</option>`).join('');
+    const ts=[...new Set(OW.map(o=>o.type))];
+    $('ow-type').innerHTML='<option value="">全部类型</option>'+ts.map(t=>`<option>${esc(t)}</option>`).join('');
+    ['ow-search','ow-country','ow-type','ow-sort'].forEach(id=>$(id).addEventListener(id==='ow-search'?'input':'change',owFilter));
+    box.dataset.init='1';
+  }
+  owFilter();
+}
+
 function renderBody(){renderTracks();renderTabs();renderSubtypes();renderFilters();renderCountries();renderVideo();renderCards();renderTracking()}
 function setup(){
  document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===page)a.classList.add('current')});
  const asof=$('asof'); if(asof) asof.textContent=`快照 ${date(data.generated_at)} · 北京时间`;
- $('workbench').hidden=page==='home';
- if(page!=='home'){
+ const ownPage = page==='owners';
+ $('workbench').hidden=page==='home'||ownPage;
+ if(ownPage){ ['spotlight','video-section','archive','home-country-profiles','country-profiles','tracking','econ-band','airport-download'].forEach(id=>{const n=$(id); if(n) n.hidden=true;}); }
+ if(page!=='home'&&!ownPage){
   options($('country'),[['','全部国家'],...COUNTRIES.map(c=>[c,c]),['跨区域','跨区域']]);
   ['search','country','stage-filter','source-filter','date-filter','sort'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',()=>{if(id==='country')renderCountries();renderCards()}));
   if(page==='tenders'){
@@ -451,7 +523,7 @@ function setup(){
  }
  $('close-detail').onclick=()=>$('detail').close();$('detail').onclick=e=>{if(e.target===$('detail'))$('detail').close()};
  renderMetrics();renderNotice();renderEconBand();renderAirportDownload();renderSpotlight();renderCountryProfiles();renderHomeCountryProfiles();if(page==='home')renderVideo();
- renderArchive();if(page!=='home')renderBody();
+ renderArchive();if(page!=='home'&&page!=='owners')renderBody();renderOwners();
 }
 setup();
 if(location.protocol!=='file:')fetch('/api/state',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(x=>{if(!x)return;Object.assign(data,x);setup()}).catch(()=>{});

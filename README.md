@@ -200,9 +200,30 @@ python -m unittest discover -s . -p 'test_*.py' -v
 
 仓库公开，不得提交口令或受限资料；公司内网部署需接入企业认证、TLS、权限和备份。
 
+
+## 业主页（2026-12-27 新增）
+
+`airport_radar/owners.html` 按业主聚合中东 12 国的机场与触达路径，是招标页之外的第二条线索入口：**国家招标平台常常查不到 BHS 包件，业主门户才是真正的发包方**。
+
+- 覆盖面：**30 个业主实体 / 131 座机场**，机场与业主按 IATA 代码一一绑定，一座机场只归一个业主。
+- 每个业主一行：中文名 + 英文名 + logo、国别（带旗）、类型（机场公司 / 特许运营商 / 控股集团 / 监管机构）、旗下机场数与 IATA 列表、官网、采购与供应商入口、公开邮箱、公开电话、备注。
+- 联系方式只收官网公开信息，未披露留空并标注「走官网联系表单」，不做推测；logo 标注来源（official / favicon / monogram）。
+- 页面右上「导出 Excel」下载 `assets/中东12国机场业主.xlsx`（含「口径」sheet）。
+
+数据与重建：
+
+```bash
+python airport_radar/build_owners.py        # 抓官网 logo 与公开联系方式 → data/owners.json
+python airport_radar/build_owners_xlsx.py   # 生成 assets/中东12国机场业主.xlsx
+python -c "import sys; sys.path.insert(0,'airport_radar'); import app; app.build_static()"
+```
+
+沙特的口径要点：**Cluster2（第二机场集群公司）管 22 座中小机场**，是区域与旅游机场的最主要业主；RUH / JED / DMM / MED 各有独立公司（RAC / JEDCO / DACO / Tibah）；Matarat 为控股母公司不直接持机场，单列但不计机场数。
+
 ## 相关文档
 
 - [区域总览](index.html)：下载后双击打开，白色门户，按中东 / 非洲 / 东南亚三个区域进入
+- [业主页](airport_radar/owners.html)：30 个业主 / 131 座机场的归属与触达通道，可导出 Excel
 - [更新日志](CHANGELOG.md)：按日期倒序的日更、改版与排障记录
 - [项目说明](airport_radar/README.md)：数据库字段、导入格式与判定细节
 - [每日运行手册](airport_radar/DAILY_RUNBOOK.md)：命令级操作步骤

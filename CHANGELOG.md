@@ -1,3 +1,10 @@
+## 2026-12-27 · 中东站新增「业主」页
+
+- 新建 `airport_radar/owners.html`：30 个业主实体、131 座机场一一绑定，含 logo、官网、采购入口、公开邮箱与电话。
+- 数据落 `airport_radar/data/owners.json`，抓取脚本 `build_owners.py`（官网取 logo、联系页取邮箱电话），Excel 由 `build_owners_xlsx.py` 生成 `assets/中东12国机场业主.xlsx`。
+- 导航在「过往项目」后加「业主」；六页统一重建。
+- 口径：沙特 Cluster2 管 22 座中小机场；Matarat 为控股母公司不直接持机场；DAEP 为迪拜工程发包主体，两者机场数为 0。
+
 **逐项来源核验版（2026-12-17）**：新增《中东12国机场详情_逐项来源核验.xlsx》，把 79 座机场的每个非空字段拆成可审计证据行：Evidence 1,893 行、Gaps 600 行、Proposed Fills 7 条；字段级 698 个非空单元格中 verified 10、search_entry 3、partial 505、internal 24、estimate 90、unreachable 66。Wikipedia 降为检索入口：抓取其 1,433 条被引 URL，逐条回查原文；Wikipedia 本身不再计为 verified，Source 列只保留 3 条 `[search_entry]` 说明“值来自百科、引用原文未命中”。强证据从 214 降到 10，原因是原表多数数字在引用原文中并未直接出现，或引用页 403/超时；这不是抓取失败，而是原表可追溯性不足。Source 列逐字段列出实际 URL 与状态，主表不再出现 `airport-list.xlsx`；KIB/XNH 补 Gulf News、People's Daily/Xinhua、CSCEC 来源并写入设计容量备注。审计 0 警告、30 项测试通过。
 
 # 更新日志
