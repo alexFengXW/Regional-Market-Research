@@ -148,9 +148,13 @@ body{background:var(--bg);color:var(--ink)}
 /* 54-country hero: unlabelled states stay as dots so nothing collides */
 .hero-labels .hl{font-size:10.3px;gap:2px}
 .hero-labels .hl img{width:21px;height:14px;border-radius:2px}
-.hero-labels .hp{position:absolute;left:var(--x);top:var(--y);width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:#f0c869;box-shadow:0 0 0 2px #0b3b2eaa,0 1px 4px #071c1380}
-.hero-labels .hp:hover{background:#fff3d0}
-@media(max-width:900px){.hero-labels .hp{width:7px;height:7px;margin:-3.5px 0 0 -3.5px}}
+.hero-labels .hero-links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.hero-labels .hero-links line{stroke:#fffdf6;stroke-opacity:.62;stroke-width:1.2;vector-effect:non-scaling-stroke}
+.hero-labels .hf{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);line-height:0;z-index:1}
+.hero-labels .hf img{width:15.5px;height:10.5px;object-fit:cover;border-radius:2px;box-shadow:0 0 0 1.4px #fffdf6d8,0 1px 4px #05160f99}
+.hero-labels .hf:hover{z-index:3}
+.hero-labels .hf:hover img{width:22px;height:15px}
+@media(max-width:900px){.hero-labels .hf img{width:12px;height:8px}}
 .brand{color:#123b2c}
 .topnav a{color:#2d5847}
 .topnav a.current,.topnav a:hover{background:var(--card);box-shadow:inset 0 -3px var(--teal)}

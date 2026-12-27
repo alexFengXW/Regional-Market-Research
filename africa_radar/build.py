@@ -154,9 +154,13 @@ body{background:var(--bg);color:var(--ink)}
 /* 54-country hero: unlabelled states stay as dots so nothing collides */
 .hero-labels .hl{font-size:10.3px;gap:2px}
 .hero-labels .hl img{width:21px;height:14px;border-radius:2px}
-.hero-labels .hp{position:absolute;left:var(--x);top:var(--y);width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:#f0c869;box-shadow:0 0 0 2px #0b3b2eaa,0 1px 4px #071c1380}
-.hero-labels .hp:hover{background:#fff3d0}
-@media(max-width:900px){.hero-labels .hp{width:7px;height:7px;margin:-3.5px 0 0 -3.5px}}
+.hero-labels .hero-links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.hero-labels .hero-links line{stroke:#fffdf6;stroke-opacity:.62;stroke-width:1.2;vector-effect:non-scaling-stroke}
+.hero-labels .hf{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);line-height:0;z-index:1}
+.hero-labels .hf img{width:15.5px;height:10.5px;object-fit:cover;border-radius:2px;box-shadow:0 0 0 1.4px #fffdf6d8,0 1px 4px #05160f99}
+.hero-labels .hf:hover{z-index:3}
+.hero-labels .hf:hover img{width:22px;height:15px}
+@media(max-width:900px){.hero-labels .hf img{width:12px;height:8px}}
 .brand{color:#123b2c}
 .topnav a{color:#2d5847}
 .topnav a.current,.topnav a:hover{background:var(--card);box-shadow:inset 0 -3px var(--teal)}
@@ -218,62 +222,71 @@ COUNTRIES_LINE = (
 # from the Middle-East map). Some crowded West/East Africa labels are nudged
 # a little from the geographic centroid so flags and names never overlap.
 HERO_LABELS = [
-    ("dz", "阿尔及利亚", 27.5, 13.5, "A"),
-    ("eg", "埃及", 67.3, 16.3, "A"),
-    ("ly", "利比亚", 50.5, 16.4, "B"),
-    ("ma", "摩洛哥", 16.1, 11.8, "A"),
-    ("sd", "苏丹", 65.5, 30.0, "A"),
-    ("ci", "科特迪瓦", 19.9, 41.5, "B"),
-    ("gh", "加纳", 25.7, 41.1, "B"),
-    ("ml", "马里", 26.4, 28.2, "B"),
-    ("ne", "尼日尔", 40.6, 28.0, "B"),
-    ("ng", "尼日利亚", 38.2, 38.9, "A"),
-    ("sn", "塞内加尔", 8.0, 32.5, "A"),
-    ("ao", "安哥拉", 51.0, 67.5, "A"),
-    ("td", "乍得", 52.1, 31.1, "B"),
-    ("cd", "刚果（金）", 57.4, 57.1, "B"),
-    ("et", "埃塞俄比亚", 80.3, 38.5, "A"),
-    ("ke", "肯尼亚", 78.5, 52.5, "A"),
-    ("mg", "马达加斯加", 84.0, 79.0, "A"),
-    ("mz", "莫桑比克", 73.7, 76.6, "B"),
-    ("rw", "卢旺达", 66.5, 56.5, "B"),
-    ("so", "索马里", 90.0, 44.6, "B"),
-    ("tz", "坦桑尼亚", 74.5, 62.5, "A"),
-    ("ug", "乌干达", 69.5, 49.0, "B"),
-    ("na", "纳米比亚", 50.4, 82.4, "B"),
-    ("za", "南非", 60.9, 90.5, "A"),
-    ("tn", "突尼斯", 39.2, 6.6, "B"),
-    ("bj", "贝宁", 30.4, 39.3, "B"),
-    ("bf", "布基纳法索", 25.8, 35.3, "B"),
-    ("cv", "佛得角", 2.5, 28.9, "B"),
-    ("gm", "冈比亚", 8.2, 33.7, "B"),
-    ("gn", "几内亚", 14.4, 38.4, "B"),
-    ("gw", "几内亚比绍", 7.9, 35.9, "B"),
-    ("lr", "利比里亚", 14.5, 43.1, "B"),
-    ("mr", "毛里塔尼亚", 12.0, 23.6, "B"),
-    ("sl", "塞拉利昂", 11.5, 40.4, "B"),
-    ("tg", "多哥", 28.7, 40.2, "B"),
-    ("cm", "喀麦隆", 45.6, 41.8, "B"),
-    ("cf", "中非共和国", 54.9, 42.9, "B"),
-    ("cg", "刚果（布）", 48.8, 52.6, "B"),
-    ("gq", "赤道几内亚", 41.4, 49.5, "B"),
-    ("ga", "加蓬", 42.9, 52.9, "B"),
-    ("st", "圣多美和普林西比", 36.2, 51.5, "B"),
-    ("bi", "布隆迪", 67.4, 56.2, "B"),
-    ("dj", "吉布提", 84.0, 36.0, "B"),
-    ("er", "厄立特里亚", 78.3, 31.4, "B"),
-    ("km", "科摩罗", 86.7, 68.0, "B"),
-    ("mw", "马拉维", 72.5, 69.5, "B"),
-    ("mu", "毛里求斯", 104.2, 78.7, "B"),
-    ("sc", "塞舌尔", 97.5, 57.9, "B"),
-    ("ss", "南苏丹", 66.3, 41.2, "B"),
-    ("zm", "赞比亚", 61.3, 69.2, "B"),
-    ("zw", "津巴布韦", 66.6, 77.1, "B"),
-    ("bw", "博茨瓦纳", 60.1, 81.6, "B"),
-    ("ls", "莱索托", 65.0, 91.3, "B"),
-    ("sz", "埃斯瓦蒂尼", 69.4, 87.2, "B"),
+    ("dz", "阿尔及利亚", 31.4, 19.5, "A"),
+    ("eg", "埃及", 64.4, 20.8, "A"),
+    ("ly", "利比亚", 50.5, 21.3, "B"),
+    ("ma", "摩洛哥", 19.4, 18.7, "A"),
+    ("sd", "苏丹", 64.8, 33.8, "A"),
+    ("tn", "突尼斯", 40.9, 12.8, "B"),
+    ("bj", "贝宁", 34.4, 40.8, "B"),
+    ("bf", "布基纳法索", 29.4, 37.5, "B"),
+    ("cv", "佛得角", 2.0, 32.0, "B"),
+    ("ci", "科特迪瓦", 24.3, 42.9, "B"),
+    ("gm", "冈比亚", 15.6, 36.1, "B"),
+    ("gh", "加纳", 29.5, 42.3, "B"),
+    ("gn", "几内亚", 19.7, 40.1, "B"),
+    ("gw", "几内亚比绍", 13.3, 38.0, "B"),
+    ("lr", "利比里亚", 19.8, 44.1, "B"),
+    ("ml", "马里", 29.9, 31.4, "B"),
+    ("mr", "毛里塔尼亚", 17.6, 27.4, "B"),
+    ("ne", "尼日尔", 42.1, 31.2, "B"),
+    ("ng", "尼日利亚", 39.8, 41.1, "A"),
+    ("sn", "塞内加尔", 14.0, 34.9, "A"),
+    ("sl", "塞拉利昂", 17.2, 41.8, "B"),
+    ("tg", "多哥", 32.8, 42.4, "B"),
+    ("ao", "安哥拉", 52.3, 65.1, "A"),
+    ("cm", "喀麦隆", 46.3, 43.0, "B"),
+    ("cf", "中非共和国", 54.3, 43.9, "B"),
+    ("td", "乍得", 52.0, 33.9, "B"),
+    ("cg", "刚果（布）", 49.1, 52.3, "B"),
+    ("cd", "刚果（金）", 56.4, 56.1, "B"),
+    ("gq", "赤道几内亚", 42.8, 49.5, "B"),
+    ("ga", "加蓬", 44.1, 52.4, "B"),
+    ("st", "圣多美和普林西比", 38.3, 51.3, "B"),
+    ("bi", "布隆迪", 65.5, 54.7, "B"),
+    ("dj", "吉布提", 79.2, 38.0, "B"),
+    ("er", "厄立特里亚", 74.3, 34.1, "B"),
+    ("et", "埃塞俄比亚", 75.3, 41.0, "A"),
+    ("ke", "肯尼亚", 73.7, 51.0, "A"),
+    ("km", "科摩罗", 81.5, 65.4, "B"),
+    ("mg", "马达加斯加", 84.2, 73.0, "A"),
+    ("mw", "马拉维", 69.7, 66.7, "B"),
+    ("mu", "毛里求斯", 96.5, 74.5, "B"),
+    ("mz", "莫桑比克", 70.4, 72.8, "B"),
+    ("rw", "卢旺达", 64.2, 53.6, "B"),
+    ("sc", "塞舌尔", 94.1, 56.7, "B"),
+    ("so", "索马里", 84.4, 45.4, "B"),
+    ("ss", "南苏丹", 64.0, 42.5, "B"),
+    ("tz", "坦桑尼亚", 69.9, 58.7, "A"),
+    ("ug", "乌干达", 68.1, 49.9, "B"),
+    ("zm", "赞比亚", 59.8, 66.4, "B"),
+    ("zw", "津巴布韦", 64.3, 73.2, "B"),
+    ("bw", "博茨瓦纳", 58.7, 77.0, "B"),
+    ("ls", "莱索托", 63.6, 85.7, "B"),
+    ("na", "纳米比亚", 50.4, 77.7, "B"),
+    ("sz", "埃斯瓦蒂尼", 67.5, 82.0, "B"),
+    ("za", "南非", 60.6, 84.0, "A"),
 ]
 
+
+LEAD = {
+    # label flags for the crowded West-African / Great-Lakes states are pulled
+    # into open water or empty land and tied back with a hairline
+    "gm": (5.4, 38.6), "gw": (5.4, 41.4), "gn": (5.4, 44.2),
+    "sl": (5.4, 47.0), "lr": (5.4, 49.8),
+    "tg": (40.0, 45.6), "bj": (44.4, 48.0),
+    "rw": (66.4, 57.6), "bi": (66.4, 61.4),
+}
 
 def _hero_stat(c):
     """地图标签的悬停统计（不占版面，避免密集国家标签互相压盖）。"""
@@ -368,7 +381,7 @@ def hero_map_wrap_html(countries=None):
     bare dots (with the full stat in the tooltip) for the other 30 — 54 labels
     with text would collide across West Africa and the Great Lakes."""
     idx = {c["iso"]: c for c in (countries or [])}
-    parts = []
+    parts, links = [], []
     for iso, name, x, y, tier in HERO_LABELS:
         stat = _hero_stat(idx.get(iso))
         tip = f"{name}｜{stat}" if stat else name
@@ -376,9 +389,16 @@ def hero_map_wrap_html(countries=None):
             parts.append(
                 f'<span class="hl" style="--x:{x}%;--y:{y}%" title="{tip}">'
                 f'<img src="thumbs/flags/{iso}.png" alt="" loading="lazy"><b>{name}</b></span>')
-        else:
-            parts.append(f'<span class="hp" style="--x:{x}%;--y:{y}%" title="{tip}"></span>')
-    labels = "".join(parts)
+            continue
+        tx, ty = LEAD.get(iso, (x, y))
+        if iso in LEAD:
+            links.append(f'<line x1="{x}" y1="{y}" x2="{tx}" y2="{ty}"/>')
+        parts.append(
+            f'<span class="hf" style="--x:{tx}%;--y:{ty}%" title="{tip}">'
+            f'<img src="thumbs/flags/{iso}.png" alt="" loading="lazy"></span>')
+    labels = ("".join(links) and
+              '<svg class="hero-links" viewBox="0 0 100 100" preserveAspectRatio="none" '
+              'aria-hidden="true">' + "".join(links) + "</svg>") + "".join(parts)
     return (
         '<div class="hero-map-wrap only-home" aria-hidden="true">'
         '<img class="hero-map" src="assets/region-map-africa.svg" alt="">'
