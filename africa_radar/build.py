@@ -152,8 +152,8 @@ AFRICA_OVERRIDES = r"""
 body{background:var(--bg);color:var(--ink)}
 .topbar{background:#e9f0e5;border-bottom:2px solid #b9cdbd}
 /* 54-country hero: unlabelled states stay as dots so nothing collides */
-.hero-labels .hl{font-size:10.3px;gap:2px}
-.hero-labels .hl img{width:21px;height:14px;border-radius:2px}
+.hero-labels .hl{font-size:10.6px;gap:1.5px;line-height:1.12}
+.hero-labels .hl img{width:17px;height:11.5px;border-radius:2px;box-shadow:0 0 0 1.3px #fffdf6cc,0 1px 3px #05160f99}
 .hero-labels .hero-links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
 .hero-labels .hero-links line{stroke:#fffdf6;stroke-opacity:.62;stroke-width:1.2;vector-effect:non-scaling-stroke}
 .hero-labels .hf{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);line-height:0;z-index:1}
@@ -214,7 +214,7 @@ def region_bar_html():
 
 COUNTRIES_LINE = (
     f"<b>全非洲 {N_CN} 国</b>北非 6 · 西非 16 · 中非 9 · 东非 18 · 南部非洲 5"
-    "（UN M49 口径；埃及归非洲）· <i>金色为已逐项复核的 12 国</i>"
+    "（UN M49 口径；埃及归非洲）· 12 国人工复核，其余宏观与机场自动核"
 )
 
 
@@ -222,60 +222,60 @@ COUNTRIES_LINE = (
 # from the Middle-East map). Some crowded West/East Africa labels are nudged
 # a little from the geographic centroid so flags and names never overlap.
 HERO_LABELS = [
-    ("dz", "阿尔及利亚", 31.4, 19.5, "A"),
-    ("eg", "埃及", 64.4, 20.8, "A"),
-    ("ly", "利比亚", 50.5, 21.3, "B"),
-    ("ma", "摩洛哥", 19.4, 18.7, "A"),
-    ("sd", "苏丹", 64.8, 33.8, "A"),
-    ("tn", "突尼斯", 40.9, 12.8, "B"),
-    ("bj", "贝宁", 34.4, 40.8, "B"),
-    ("bf", "布基纳法索", 29.4, 37.5, "B"),
-    ("cv", "佛得角", 2.0, 32.0, "B"),
-    ("ci", "科特迪瓦", 24.3, 42.9, "B"),
-    ("gm", "冈比亚", 15.6, 36.1, "B"),
-    ("gh", "加纳", 29.5, 42.3, "B"),
-    ("gn", "几内亚", 19.7, 40.1, "B"),
-    ("gw", "几内亚比绍", 13.3, 38.0, "B"),
-    ("lr", "利比里亚", 19.8, 44.1, "B"),
-    ("ml", "马里", 29.9, 31.4, "B"),
-    ("mr", "毛里塔尼亚", 17.6, 27.4, "B"),
-    ("ne", "尼日尔", 42.1, 31.2, "B"),
-    ("ng", "尼日利亚", 39.8, 41.1, "A"),
-    ("sn", "塞内加尔", 14.0, 34.9, "A"),
-    ("sl", "塞拉利昂", 17.2, 41.8, "B"),
-    ("tg", "多哥", 32.8, 42.4, "B"),
-    ("ao", "安哥拉", 52.3, 65.1, "A"),
-    ("cm", "喀麦隆", 46.3, 43.0, "B"),
-    ("cf", "中非共和国", 54.3, 43.9, "B"),
-    ("td", "乍得", 52.0, 33.9, "B"),
-    ("cg", "刚果（布）", 49.1, 52.3, "B"),
-    ("cd", "刚果（金）", 56.4, 56.1, "B"),
-    ("gq", "赤道几内亚", 42.8, 49.5, "B"),
-    ("ga", "加蓬", 44.1, 52.4, "B"),
-    ("st", "圣多美和普林西比", 38.3, 51.3, "B"),
-    ("bi", "布隆迪", 65.5, 54.7, "B"),
-    ("dj", "吉布提", 79.2, 38.0, "B"),
-    ("er", "厄立特里亚", 74.3, 34.1, "B"),
-    ("et", "埃塞俄比亚", 75.3, 41.0, "A"),
-    ("ke", "肯尼亚", 73.7, 51.0, "A"),
-    ("km", "科摩罗", 81.5, 65.4, "B"),
-    ("mg", "马达加斯加", 84.2, 73.0, "A"),
-    ("mw", "马拉维", 69.7, 66.7, "B"),
-    ("mu", "毛里求斯", 96.5, 74.5, "B"),
-    ("mz", "莫桑比克", 70.4, 72.8, "B"),
-    ("rw", "卢旺达", 64.2, 53.6, "B"),
-    ("sc", "塞舌尔", 94.1, 56.7, "B"),
-    ("so", "索马里", 84.4, 45.4, "B"),
-    ("ss", "南苏丹", 64.0, 42.5, "B"),
-    ("tz", "坦桑尼亚", 69.9, 58.7, "A"),
-    ("ug", "乌干达", 68.1, 49.9, "B"),
-    ("zm", "赞比亚", 59.8, 66.4, "B"),
-    ("zw", "津巴布韦", 64.3, 73.2, "B"),
-    ("bw", "博茨瓦纳", 58.7, 77.0, "B"),
-    ("ls", "莱索托", 63.6, 85.7, "B"),
-    ("na", "纳米比亚", 50.4, 77.7, "B"),
-    ("sz", "埃斯瓦蒂尼", 67.5, 82.0, "B"),
-    ("za", "南非", 60.6, 84.0, "A"),
+    ("dz", "阿尔及利亚", 31.4, 19.5, "in"),
+    ("eg", "埃及", 64.4, 20.8, "in"),
+    ("ly", "利比亚", 50.5, 21.3, "in"),
+    ("ma", "摩洛哥", 19.4, 18.7, "in"),
+    ("sd", "苏丹", 64.8, 33.8, "in"),
+    ("tn", "突尼斯", 40.9, 12.8, "in"),
+    ("bj", "贝宁", 40.0, 46.5, "out"),
+    ("bf", "布基纳法索", 29.4, 37.5, "in"),
+    ("cv", "佛得角", 6.2, 27.0, "out"),
+    ("ci", "科特迪瓦", 22.0, 47.5, "out"),
+    ("gm", "冈比亚", 6.2, 35.0, "out"),
+    ("gh", "加纳", 28.5, 47.5, "out"),
+    ("gn", "几内亚", 6.2, 43.0, "out"),
+    ("gw", "几内亚比绍", 6.2, 39.0, "out"),
+    ("lr", "利比里亚", 6.2, 51.0, "out"),
+    ("ml", "马里", 29.9, 31.4, "in"),
+    ("mr", "毛里塔尼亚", 18.6, 25.2, "in"),
+    ("ne", "尼日尔", 42.1, 31.2, "in"),
+    ("ng", "尼日利亚", 39.8, 41.1, "in"),
+    ("sn", "塞内加尔", 6.2, 31.0, "out"),
+    ("sl", "塞拉利昂", 6.2, 47.0, "out"),
+    ("tg", "多哥", 34.5, 47.0, "out"),
+    ("ao", "安哥拉", 52.3, 65.1, "in"),
+    ("cm", "喀麦隆", 46.3, 43.0, "in"),
+    ("cf", "中非", 54.3, 43.9, "in"),
+    ("td", "乍得", 52.0, 33.9, "in"),
+    ("cg", "刚果布", 52.5, 57.0, "in"),
+    ("cd", "刚果金", 56.4, 56.1, "in"),
+    ("gq", "赤道几内亚", 37.5, 53.5, "out"),
+    ("ga", "加蓬", 46.5, 56.5, "in"),
+    ("st", "圣多美", 6.2, 55.0, "out"),
+    ("bi", "布隆迪", 93.5, 55.0, "out"),
+    ("dj", "吉布提", 93.5, 42.5, "out"),
+    ("er", "厄立特里亚", 74.3, 34.1, "in"),
+    ("et", "埃塞俄比亚", 75.6, 40.4, "in"),
+    ("ke", "肯尼亚", 73.5, 52.2, "in"),
+    ("km", "科摩罗", 93.5, 40.0, "out"),
+    ("mg", "马达加斯加", 85.5, 73.0, "in"),
+    ("mw", "马拉维", 69.3, 66.7, "in"),
+    ("mu", "毛里求斯", 93.5, 35.0, "out"),
+    ("mz", "莫桑比克", 77.5, 75.5, "in"),
+    ("rw", "卢旺达", 93.5, 50.0, "out"),
+    ("sc", "塞舌尔", 93.5, 30.0, "out"),
+    ("so", "索马里", 90.5, 47.5, "in"),
+    ("ss", "南苏丹", 68.0, 44.5, "in"),
+    ("tz", "坦桑尼亚", 69.9, 58.7, "in"),
+    ("ug", "乌干达", 74.5, 48.0, "in"),
+    ("zm", "赞比亚", 59.8, 66.4, "in"),
+    ("zw", "津巴布韦", 71.5, 77.0, "in"),
+    ("bw", "博茨瓦纳", 65.0, 81.5, "in"),
+    ("ls", "莱索托", 58.0, 96.0, "out"),
+    ("na", "纳米比亚", 50.4, 77.7, "in"),
+    ("sz", "埃斯瓦蒂尼", 66.0, 96.0, "out"),
+    ("za", "南非", 60.0, 85.5, "in"),
 ]
 
 
@@ -287,6 +287,8 @@ LEAD = {
     "tg": (40.0, 45.6), "bj": (44.4, 48.0),
     "rw": (66.4, 57.6), "bi": (66.4, 61.4),
 }
+
+_HERO_REAL = {"zw": [64.3, 73.2], "zm": [59.8, 66.4], "ug": [68.1, 49.9], "tn": [40.9, 12.8], "tg": [31.9, 41.6], "tz": [69.9, 58.7], "sz": [66.7, 81.8], "ss": [64.0, 42.5], "sd": [64.8, 33.8], "za": [60.6, 84.0], "so": [84.4, 45.4], "sl": [17.2, 41.8], "sn": [14.0, 34.9], "st": [38.3, 51.3], "rw": [65.0, 53.6], "ng": [39.8, 41.1], "ne": [42.1, 31.2], "na": [50.4, 77.7], "mz": [70.4, 72.8], "ma": [19.4, 18.7], "eh": [16.4, 23.8], "mr": [17.6, 27.4], "ml": [29.9, 31.4], "mw": [69.3, 66.7], "mg": [84.2, 73.0], "ly": [50.5, 21.3], "lr": [19.8, 44.1], "ls": [63.0, 85.3], "ke": [73.7, 51.0], "gw": [14.1, 38.0], "gn": [19.7, 40.1], "gh": [29.5, 42.3], "gm": [14.4, 36.1], "ga": [44.1, 52.4], "et": [75.3, 41.0], "er": [74.3, 34.1], "gq": [42.8, 49.5], "eg": [64.4, 20.8], "dj": [79.2, 38.0], "ci": [24.3, 42.9], "cd": [56.4, 56.1], "cg": [49.1, 52.3], "km": [81.5, 65.4], "td": [52.0, 33.9], "cf": [54.3, 43.9], "cv": [2.0, 32.0], "cm": [46.3, 43.0], "bi": [65.0, 55.3], "bf": [29.4, 37.5], "bw": [58.7, 77.0], "bj": [33.4, 40.8], "ao": [52.3, 65.1], "dz": [31.4, 19.5], "mu": [96.5, 74.5], "sc": [94.1, 56.7]}
 
 def _hero_stat(c):
     """地图标签的悬停统计（不占版面，避免密集国家标签互相压盖）。"""
@@ -382,22 +384,16 @@ def hero_map_wrap_html(countries=None):
     with text would collide across West Africa and the Great Lakes."""
     idx = {c["iso"]: c for c in (countries or [])}
     parts, links = [], []
-    for iso, name, x, y, tier in HERO_LABELS:
+    for iso, name, x, y, kind in HERO_LABELS:
         stat = _hero_stat(idx.get(iso))
         tip = f"{name}｜{stat}" if stat else name
-        if tier == "A":
-            parts.append(
-                f'<span class="hl" style="--x:{x}%;--y:{y}%" title="{tip}">'
-                f'<img src="thumbs/flags/{iso}.png" alt="" loading="lazy"><b>{name}</b></span>')
-            continue
-        tx, ty = LEAD.get(iso, (x, y))
-        if iso in LEAD:
-            links.append(f'<line x1="{x}" y1="{y}" x2="{tx}" y2="{ty}"/>')
+        real = _HERO_REAL.get(iso, (x, y))
+        if kind == "out":
+            links.append(f'<line x1="{real[0]}" y1="{real[1]}" x2="{x}" y2="{y}"/>')
         parts.append(
-            f'<span class="hf" style="--x:{tx}%;--y:{ty}%" title="{tip}">'
-            f'<img src="thumbs/flags/{iso}.png" alt="" loading="lazy"></span>')
-    labels = ("".join(links) and
-              '<svg class="hero-links" viewBox="0 0 100 100" preserveAspectRatio="none" '
+            f'<span class="hl" style="--x:{x}%;--y:{y}%" title="{tip}">'
+            f'<img src="thumbs/flags/{iso}.png" alt="" loading="lazy"><b>{name}</b></span>')
+    labels = ('<svg class="hero-links" viewBox="0 0 100 100" preserveAspectRatio="none" '
               'aria-hidden="true">' + "".join(links) + "</svg>") + "".join(parts)
     return (
         '<div class="hero-map-wrap only-home" aria-hidden="true">'
