@@ -8,7 +8,7 @@ from openpyxl.utils import get_column_letter
 sys.stdout.reconfigure(encoding='utf-8')
 ROOT=Path(__file__).resolve().parent
 rows=json.loads((ROOT/'data'/'owners.json').read_text(encoding='utf-8'))
-rows.sort(key=lambda r:(r['country'], -r['airport_count'], r['name_zh']))
+rows.sort(key=lambda r:(-r['airport_count'], r['country'], r['name_zh']))
 
 wb=Workbook(); ws=wb.active; ws.title='Owners'
 NAVY='FF0A3644'; TEAL='FF087F94'; LINE='FFE0DCC9'; ALT='FFF6F1E2'
