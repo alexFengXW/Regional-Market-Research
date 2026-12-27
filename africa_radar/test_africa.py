@@ -107,7 +107,7 @@ class AfricaData(unittest.TestCase):
             self.assertTrue((OUT / name).is_file(), name)
         for c in self.countries:
             self.assertTrue((OUT / f"country-{c['iso']}.html").is_file(), c["iso"])
-        self.assertTrue((OUT / "assets" / "非洲12国重点机场.xlsx").is_file())
+        self.assertTrue((OUT / "assets" / "非洲54国重点机场.xlsx").is_file())
         self.assertTrue((OUT / "assets" / "region-map-africa.svg").is_file())
         self.assertTrue((OUT / "assets" / "region-map-africa-wide.svg").is_file())
 
