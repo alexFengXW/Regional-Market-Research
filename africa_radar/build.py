@@ -224,9 +224,97 @@ HERO_LABELS = [
 ]
 
 
-def hero_map_wrap_html():
+def _hero_stat(c):
+    """地图标签的悬停统计（不占版面，避免密集国家标签互相压盖）。"""
+    if not c:
+        return ""
+    m = c.get("metrics") or {}
+    bits = []
+    if m.get("gdp_bn"):
+        bits.append(f"GDP {m['gdp_bn'] * 10:,.0f} 亿美元（{m.get('year','2025')}，世行）")
+    if m.get("gdp_pc"):
+        bits.append(f"人均 {m['gdp_pc']:,.0f} 美元")
+    if m.get("growth") is not None:
+        bits.append(f"增速 {m['growth']:+.1f}%")
+    if m.get("pop"):
+        bits.append(f"人口 {m['pop'] / 1e4:,.0f} 万")
+    if m.get("airports"):
+        bits.append(f"重点机场 {m['airports']} 座")
+    if m.get("leads") or m.get("tenders"):
+        bits.append(f"线索 {m.get('leads', 0)} · 招标 {m.get('tenders', 0)}")
+    return "｜".join(bits)
+
+
+MATRIX_CSS = """
+<style>
+.mtable-wrap{margin:14px 0 4px;max-width:100%;box-sizing:border-box}
+.mtable-head{display:flex;align-items:baseline;gap:10px;margin:0 0 8px}
+.mtable-head h3{font-size:15px;margin:0}
+.mtable-head p{margin:0;font-size:11.5px;color:var(--muted)}
+.mtable-scroll{overflow-x:auto;max-width:100%;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table.mtable{width:100%;border-collapse:collapse;font-size:11.5px;min-width:0}
+table.mtable th,table.mtable td{padding:7px 9px;border-bottom:1px solid #e6eee7;text-align:right;white-space:nowrap}
+table.mtable th:first-child,table.mtable td:first-child,
+table.mtable th:nth-child(2),table.mtable td:nth-child(2){text-align:left}
+table.mtable thead th{background:#f2f7f1;color:#3d5b64;font-weight:800;font-size:11px;position:sticky;top:0}
+table.mtable tbody tr:nth-child(even){background:#fbfdfa}
+table.mtable tbody tr:hover{background:#eff7f0}
+table.mtable td b{font-weight:800;color:#173f34}
+table.mtable .rk{color:var(--muted);font-size:10px;margin-left:3px}
+table.mtable .risk-high{color:#b4372a;font-weight:800}
+table.mtable .risk-mid{color:#a06a12;font-weight:800}
+table.mtable .risk-low{color:#1c7a4a;font-weight:800}
+table.mtable tfoot td{background:#f7faf6;font-weight:800;color:#2b4b55;border-top:2px solid #dfe9df}
+@media(max-width:760px){table.mtable{font-size:11px}}
+</style>
+"""
+
+
+def _country_matrix_html(countries):
+    """12 国口径总表：宏观 + 机场 + 证据，一屏横向对比。"""
+    def num(v, d=0):
+        return "–" if v in (None, "") else f"{v:,.{d}f}"
+
+    rows = []
+    for c in sorted(countries, key=lambda c: -(c["metrics"].get("gdp_bn") or 0)):
+        m = c["metrics"]
+        risk = {"high": "高风险", "mid": "局部风险", "low": "总体稳定"}.get(c.get("risk"), "待核实")
+        rk = {"high": "risk-high", "mid": "risk-mid", "low": "risk-low"}.get(c.get("risk"), "")
+        rows.append(
+            f'<tr><td><b>{_e(c["name_zh"])}</b></td><td>{_e(c.get("subregion") or "–")}</td>'
+            f'<td><b>{num((m.get("gdp_bn") or 0) * 10)}</b><span class="rk">#{m.get("gdp_rank","–")}</span></td>'
+            f'<td>{num(m.get("gdp_pc"))}<span class="rk">#{m.get("pc_rank","–")}</span></td>'
+            f'<td>{"–" if m.get("growth") is None else f"{m[chr(103)+chr(114)+chr(111)+chr(119)+chr(116)+chr(104)]:+.1f}%"}</td>'
+            f'<td>{num((m.get("pop") or 0) / 1e4)} 万</td>'
+            f'<td>{num(m.get("area"))}</td>'
+            f'<td>{num(m.get("density"), 1)}</td>'
+            f'<td>{num(m.get("airports"))}</td>'
+            f'<td>{num(m.get("leads"))}</td>'
+            f'<td>{num(m.get("tenders"))}<span class="rk">{num(m.get("open"))}开</span></td>'
+            f'<td class="{rk}">{risk}</td></tr>'
+        )
+    tot_gdp = sum((c["metrics"].get("gdp_bn") or 0) for c in countries) * 10
+    tot_pop = sum((c["metrics"].get("pop") or 0) for c in countries) / 1e4
+    tot_ap = sum((c["metrics"].get("airports") or 0) for c in countries)
+    tot_ev = sum((c["metrics"].get("evidence") or 0) for c in countries)
+    return (
+        MATRIX_CSS
+        + '<div class="mtable-wrap"><div class="mtable-head"><h3>12 国统计口径总表</h3>'
+        + '<p>宏观为世界银行 2025 现价／人均／实际增速；机场为重点机场清单条数；线索与招标为站内已核条目。未披露以「–」表示，不做估算。</p></div>'
+        + '<div class="mtable-scroll"><table class="mtable"><thead><tr>'
+        + '<th>国家</th><th>次区域</th><th>GDP（亿美元）</th><th>人均（美元）</th><th>增速</th>'
+        + '<th>人口（万）</th><th>面积（km²）</th><th>密度</th><th>重点机场</th><th>线索</th><th>招标（开放）</th><th>风险</th>'
+        + '</tr></thead><tbody>' + "".join(rows) + '</tbody>'
+        + f'<tfoot><tr><td>合计 / 平均</td><td>12 国</td><td><b>{tot_gdp:,.0f}</b></td><td>–</td><td>–</td>'
+        + f'<td>{tot_pop:,.0f} 万</td><td>–</td><td>–</td><td>{tot_ap}</td><td>–</td><td>–</td>'
+        + f'<td>证据 {tot_ev} 条</td></tr></tfoot></table></div></div>'
+    )
+
+
+def hero_map_wrap_html(countries=None):
+    idx = {c["iso"]: c for c in (countries or [])}
     labels = "".join(
-        f'<span class="hl" style="--x:{x}%;--y:{y}%">'
+        f'<span class="hl" style="--x:{x}%;--y:{y}%" title="{_hero_stat(idx.get(iso))}">'
         f'<img src="thumbs/flags/{iso}.png" alt="" loading="lazy"><b>{name}</b></span>'
         for iso, name, x, y in HERO_LABELS
     )
@@ -388,6 +476,34 @@ def build_state():
         elif cover_map.get(x["item_key"]):
             x["thumb"] = cover_map[x["item_key"]]
         curated.append(x)
+    # per-country counters: evidence mix + airport seats (口径扩展 2026-12-25)
+    for c in countries:
+        rows = [x for x in curated if x.get("country") == c["name_zh"]]
+        aps = c.get("major_airports") or []
+        pop = (c.get("macro") or {}).get("pop") or 0
+        area = 0
+        try:
+            area = int(float(str(c.get("area_km2") or "0").replace(",", "").split("（")[0].strip() or 0))
+        except ValueError:
+            area = 0
+        c["metrics"].update({
+            "airports": len(aps),
+            "evidence": len(rows),
+            "leads": sum(1 for x in rows if x["kind"] == "lead_opportunity"),
+            "tenders": sum(1 for x in rows if x["kind"] == "tender_notice"),
+            "open": sum(1 for x in rows if x["kind"] == "tender_notice" and x["status"] == "open"),
+            "tracking": sum(1 for x in rows if x["kind"] == "tender_notice"
+                            and x["status"] in ("tracking", "planning")),
+            "pop": pop,
+            "area": area,
+            "density": round(pop / area, 1) if pop and area else None,
+            "bhs_leads": sum(1 for x in rows if x["kind"] == "lead_opportunity" and x.get("track") == "bhs"),
+        })
+    for i, c in enumerate(sorted(countries, key=lambda c: -(c["metrics"].get("gdp_bn") or 0)), 1):
+        c["metrics"]["gdp_rank"] = i
+    for i, c in enumerate(sorted(countries, key=lambda c: -(c["metrics"].get("gdp_pc") or 0)), 1):
+        c["metrics"]["pc_rank"] = i
+
     lookup = {x["item_key"]: x for x in curated}
     feeds = {}
     for page, keys in FEED_KEYS.items():
@@ -649,6 +765,34 @@ def build_country_pages(state, site_css):
     return written
 
 
+CARD_META_CSS = """
+.ccard-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 10px;font-size:10.5px;color:#6f8a80;margin-top:7px;padding-top:7px;border-top:1px dashed #dbe6da}
+.ccard-meta span{white-space:nowrap}
+.ccard-meta b{color:#0d7b58;font-weight:800}
+"""
+
+HERO_STATS_CSS = """
+.hero-stats{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.hero-stat{background:#ffffff12;border:1px solid #ffffff2b;border-radius:11px;padding:8px 13px 9px;min-width:104px}
+.hero-stat b{display:block;font-size:21px;line-height:1.15;font-weight:800;color:#EAB851;letter-spacing:-.01em}
+.hero-stat small{display:block;font-size:10.5px;color:#d5e7db;margin-top:3px;letter-spacing:.02em}
+@media(max-width:700px){.hero-stat{min-width:92px;padding:7px 10px 8px}.hero-stat b{font-size:18px}}
+"""
+
+def hero_stats_html(state, total_airports):
+    tender = [x for x in state["curated"] if x.get("kind") == "tender_notice"]
+    open_n = sum(1 for x in tender if x.get("status") == "open")
+    cells = [
+        (len(state["countries"]), "覆盖国家 · 非洲 12 国"),
+        (total_airports, "重点机场 · 12 国清单"),
+        (len(state["curated"]), "证据条目 · 线索/公告/装机/要闻"),
+        (len(state["resources"]), "公开来源与观察入口"),
+        (len(tender), f"招标公告 · 在售 {open_n} 条"),
+    ]
+    return ('<div class="hero-stats">'
+            + "".join(f'<div class="hero-stat"><b>{v}</b><small>{k}</small></div>' for v, k in cells)
+            + "</div>")
+
 def build_site(state):
     site_raw = (ME / "site.template.html").read_text(encoding="utf-8")
     script = (ROOT / "site_africa.js").read_text(encoding="utf-8").replace("</", "<\\/")
@@ -669,13 +813,42 @@ def build_site(state):
         # (matches the scoped design introduced upstream on 2026-12-25 11:13).
         doc = doc.replace('<img class="hero-map-wide" src="assets/region-map-me-wide.svg" alt="">',
                           '<img class="hero-map-wide" src="assets/region-map-africa-wide.svg" alt="">')
-        doc, nhero = re.subn(r'<div class="hero-map-wrap[^"]*".*?</div></div>(?=<div class="shell">)', lambda _m: hero_map_wrap_html(), doc, count=1, flags=re.S)
+        doc, nhero = re.subn(r'<div class="hero-map-wrap[^"]*".*?</div></div>(?=<div class="shell">)',
+                             lambda _m: hero_map_wrap_html(state["countries"]), doc, count=1, flags=re.S)
         if nhero != 1:
             raise SystemExit('ME hero-map wrapper not found — upstream template changed; update build.py hero handling')
         doc = re.sub(r'(<p class="countries-subtitle[^"]*">).*?</p>', lambda m: m.group(1) + COUNTRIES_LINE + "</p>", doc, count=1)
         # Regional copy and the Africa airport workbook.
         doc = doc.replace("<i>中东 12 国</i>", "<i>非洲 12 国</i>")
         doc = doc.replace("万亿美元 · 2024 现价", "万亿美元 · 2025 现价")
+        if kind == "economy":
+            extra = (
+                '<div class="ekpi"><span class="ico">'
+                '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7">'
+                '<path d="M2 16l6-4 4 3 5-6 5 4"/><path d="M13 9h5v5"/></svg></span>'
+                '<small>重点机场</small><b id="k-airports">–</b><i>座 · 12 国清单</i></div>'
+                '<div class="ekpi"><span class="ico">'
+                '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7">'
+                '<path d="M6 3h9l4 4v14H6z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span>'
+                '<small>证据条目</small><b id="k-items">–</b><i>线索 / 公告 / 装机 / 要闻</i></div>'
+                '<div class="ekpi"><span class="ico">'
+                '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7">'
+                '<path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18" cy="16" r="3"/></svg></span>'
+                '<small>开放招标</small><b id="k-open">–</b><i>在售标 · 可下标书</i></div>'
+                '<div class="ekpi"><span class="ico">'
+                '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7">'
+                '<path d="M3 17l5-5 4 3 6-7"/><path d="M3 21h18"/></svg></span>'
+                '<small>跟踪标的</small><b id="k-track">–</b><i>tracking / planning</i></div>'
+            )
+            _matrix = _country_matrix_html(state["countries"])
+            doc, _nmat = re.subn(r'(<section id="econ-band".*?</section>)',
+                                 lambda m: m.group(1) + _matrix, doc, count=1, flags=re.S)
+            if _nmat != 1:
+                raise SystemExit("econ-band anchor not found")
+            needle = '<i>非洲 12 国</i></div>'
+            if needle not in doc:
+                raise SystemExit("econ KPI anchor (非洲 12 国) not found")
+            doc = doc.replace(needle, needle + extra, 1)
         doc = doc.replace("高风险国家", "高风险关注国家")
         doc = doc.replace("中东 12 国机场与航站楼明细（131 座机场）", f"非洲 12 国重点机场与实证线索（{total_airports} 座机场）")
         doc = doc.replace("每座机场一行，含 12 国 131 座机场的 2025 客流、Terminal A–D 航站楼明细、Stand / PBB、CT Count、BPH、BHS 供应商与逐项来源链接。未披露字段留空。",
@@ -696,10 +869,11 @@ def build_site(state):
             "__PAGE_KIND__": kind,
             "__PAGE_TITLE__": title,
             "__PAGE_EYEBROW__": eyebrow,
-            "__PAGE_DESC__": "",
+            "__PAGE_DESC__": (hero_stats_html(state, total_airports) if kind == "home" else ""),
             "__PAGE_SCRIPT__": script,
             "__REGION_BAR__": region_bar_html(),
         }
+        doc = doc.replace("</style>", CARD_META_CSS + (HERO_STATS_CSS if kind == "home" else "") + "</style>", 1)
         for token, value in replacements.items():
             doc = doc.replace(token, value)
         allowed_globals = {"__SNAPSHOT__", "__BHS_KEYWORDS__"}

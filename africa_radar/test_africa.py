@@ -41,7 +41,7 @@ class AfricaData(unittest.TestCase):
         self.assertGreaterEqual(mix["lead_opportunity"], 16)
         self.assertGreaterEqual(mix["tender_notice"], 8)
         self.assertEqual(mix["historical_project"], 18)
-        self.assertEqual(mix["country_news"], 23)
+        self.assertGreaterEqual(mix["country_news"], 23)
         self.assertEqual(mix["video"], 6)
         tr = Counter(x["track"] for x in self.leads)
         self.assertGreaterEqual(tr["bhs"], 12)

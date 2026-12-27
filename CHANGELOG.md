@@ -4,6 +4,14 @@
 
 本文件保存平台每次日更、改版与排障的执行记录，按日期倒序。README 只保留平台说明与运行方式。
 
+## 2026-12-25（非洲统计口径补齐）
+
+**非洲 12 国统计口径从 5 项扩到 12 项，首页地图与经济页同步做全**。`build.py` 在 `metrics` 里新增派生口径：`airports`（重点机场条数）、`evidence`、`leads`、`tenders`、`open`、`tracking`、`pop`、`area`、`density`、`bhs_leads`，并给 12 国算 `gdp_rank` / `pc_rank`。经济页 KPI 由 6 项扩到 8 项（新增「开放招标 1」「跟踪标的 2」）；GDP 条形图下方新增「12 国统计口径总表」——12 列（国家、次区域、GDP、人均、增速、人口、面积、密度、重点机场、线索、招标（开放）、风险）+ 合计行，整宽显示，未披露一律「–」不做估算。国别卡保持 GDP/人均/增速三格，底部 meta 改 2×2 网格显示人口 / 机场 / 线索 / 招标，12 张卡不再错行。
+
+首页地图标签恢复单行「国旗+国名」——直接叠 GDP 小字会让加纳/科特迪瓦、卢旺达/乌干达/肯尼亚几处标签互相压盖；改为把 6 项统计写进 `title` 悬停提示（GDP / 人均 / 增速 / 人口 / 重点机场 / 线索·招标），版面不变、信息不丢。
+
+`africa_radar/test_africa.py` 的 news 断言同步放宽为下限（本工作日录已并入 14 条机场要闻，23 → 37）。
+
 ## 2026-12-25（非洲频道试跑）
 
 **非洲 12 国频道首日实战**。南非 eTenders 只有 `GET /Home/SearchByTenderName/?tenderName=` 可用（分页 500/405、Excel 导	export 404、AwardedTenders 仅 1KB 壳页）；14 个关键词扫出 38 条在售标，机场类 20 条、BHS 仅开普敦 1 条（已在库，官方 status=Published、closing 2027-01-15、强制说明会 2026-12-04 已过）。新增 3 条招标：摩洛哥 CMN 新航站区 BHS（ONDA 403，两聚合站日期冲突 10-16 / 09-15，按未授标记 `tracking`）、尼日利亚 MMIA T1 BHS 分包（中土 CCECC，`CCECC-ZBB2026-265-WG056`，2026-08-09 截止，记 `closed`）、肯尼亚 JKIA 新航站楼 BHS 分包窗口（CRBC 总包，记 `planning`）；另加 2 条线索（NCAA RFID 行李跟踪、FAAN 拉各斯行李流程整改）。`tenders.json` 8→11、`leads.json` 16→18，重建 `76 curated items`。

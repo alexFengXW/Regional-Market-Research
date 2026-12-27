@@ -379,6 +379,10 @@ function renderEconBand(){
  $('k-gdp').textContent=(gdp/1000).toFixed(2);
  $('k-growth').textContent=(gavg==null?'–':(gavg>0?'+':'')+gavg.toFixed(1)+'%');
  $('k-risk').textContent=risk;
+ const ap=$('k-airports');if(ap)ap.textContent=(data.countries||[]).reduce((a,c)=>a+((c.major_airports||[]).length),0);
+ const it=$('k-items');if(it)it.textContent=(data.curated||[]).length;
+ const op=$('k-open');if(op)op.textContent=(data.countries||[]).reduce((a,c)=>a+(((c.metrics||{}).open)||0),0);
+ const tk=$('k-track');if(tk)tk.textContent=(data.countries||[]).reduce((a,c)=>a+(((c.metrics||{}).tracking)||0),0);
  const max=Math.max(...cs.map(c=>c.metrics.gdp_bn||0),1);
  $('gdp-bars').innerHTML=cs.slice().sort((a,b)=>(b.metrics.gdp_bn||0)-(a.metrics.gdp_bn||0)).map(c=>{
   const v=c.metrics.gdp_bn||0;
@@ -403,6 +407,10 @@ function countryCardsHTML(){
    +'<div><small>人均</small><b>'+num(m.gdp_pc?m.gdp_pc/1000:null,1)+'</b><i>万美元</i></div>'
    +'<div><small>增速</small><b class="'+(g==null?'':g>=0?'up':'down')+'">'+(g==null?'–':(g>0?'+':'')+g.toFixed(1))+'</b><i>%</i></div>'
    +'</div>'
+   +'<div class="ccard-meta"><span>人口 <b>'+num(m.pop?m.pop/1e4:null,0)+'</b>万</span>'
+   +'<span>机场 <b>'+((c.major_airports||[]).length)+'</b></span>'
+   +'<span>线索 <b>'+((data.curated||[]).filter(x=>x.kind==='lead_opportunity'&&x.country===c.name_zh).length)+'</b></span>'
+   +'<span>招标 <b>'+((data.curated||[]).filter(x=>x.kind==='tender_notice'&&x.country===c.name_zh).length)+'</b></span></div>'
    +'<div class="ccard-foot"><span class="risk '+esc(m.risk||'')+'">'+esc(RISK[m.risk]||c.security_level||'待核实')+'</span><span>国别专页 →</span></div></a>';
  }).join('');
 }

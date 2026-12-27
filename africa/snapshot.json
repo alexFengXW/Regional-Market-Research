@@ -2019,39 +2019,41 @@
  "curated": [
   {
    "kind": "lead_opportunity",
-   "item_key": "af-ng-ncaa-rfid-baggage-2026",
-   "country": "尼日利亚",
-   "track": "bhs",
-   "subtype": "行李跟踪 · 系统集成",
+   "item_key": "af-za-acsa-screening-2026",
+   "country": "南非",
+   "track": "passenger",
+   "subtype": "安检区改造",
    "parts": [
-    "控制/集成",
-    "分拣/转运"
+    "安检区改造",
+    "随身行李 CT",
+    "安检机采购",
+    "安检系统集成"
    ],
-   "title": "尼日利亚 NCAA 全国机场部署 RFID 行李跟踪，承包商已定，年内启动",
-   "status": "monitor",
-   "source_url": "https://punchng.com/ncaa-deploys-rfid-technology-to-curb-baggage-mishandling/",
-   "published_at": "2026-08-12",
+   "title": "ACSA 九机场安检将换装 3D CT 与自动通道：EOI 已截止，等待 RFP",
+   "status": "tracking",
+   "source_url": "https://travelnews.co.za/article/acsa-targets-five-minute-security-queues/print",
+   "published_at": "2026-12-09",
    "details": {
-    "airport": "尼日利亚全国机场（首批含拉各斯 MMIA）",
-    "owner": "Nigeria Civil Aviation Authority（NCAA）／FAAN",
-    "supplier": "Aviation 360 Solutions（报道口径）",
-    "scope": "在行李分拣与装机环节布置多点扫描，形成每件行李的数字轨迹；与航司 PSS/DCS 对接，并考虑将行李自动化写入强制规定",
-    "follow_up_action": "跟踪 NCAA 与 FAAN 的集成采购、分拣线改造与法规落地；确认是否需要 BHS 侧改造配合",
-    "amount_scope": "未披露",
+    "airport": "南非九机场网络（含 JNB、CPT、DUR 等）",
+    "owner": "Airports Company South Africa（ACSA）",
+    "scope": "设计、供货、安装、集成、调试、支持、退役、容量测试、项目管理与维护的一体化航空安检方案",
+    "follow_up_action": "跟踪 ACSA 正式 RFP；确认投标资格、本地含量、认证和试验要求",
+    "amount_scope": "EOI 阶段，预算未披露",
     "scope_grade": "explicit",
-    "note": "2026-08-12 报道，NCAA 已与航司、地面代理与 FAAN 会商，项目当年内启动；技术本身不新，但对尼日利亚是首次，实施依赖机场既有行李分拣基础设施。",
-    "publisher": "Punch（尼日利亚）",
+    "note": "ACSA 的 COR10925/2026/EOI 于 2026-12-07 截止，拟以 3D CT 和自动安检通道替换九机场存量 X 光设备，生命周期约 10 年。官方尚未公布正式 RFP 时间表，适合提前准备技术方案与本地合作。",
     "evidence_urls": [
-     "https://punchng.com/ncaa-deploys-rfid-technology-to-curb-baggage-mishandling/",
-     "https://allafrica.com/stories/202608120111.html"
-    ]
+     "https://travelnews.co.za/article/acsa-targets-five-minute-security-queues/print",
+     "https://www.etenders.gov.za/Home/TenderDetails/177236"
+    ],
+    "publisher": "Travel News"
    },
    "id": 1,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
    "first_seen": "2026-12-25",
-   "effective_status": "monitor"
+   "effective_status": "tracking",
+   "thumb": "thumbs/cover-af-za-acsa-screening-2026.jpg"
   },
   {
    "kind": "lead_opportunity",
@@ -2089,48 +2091,87 @@
   },
   {
    "kind": "lead_opportunity",
-   "item_key": "af-za-acsa-screening-2026",
-   "country": "南非",
-   "track": "passenger",
-   "subtype": "安检区改造",
+   "item_key": "af-eg-cairo-t4-2026",
+   "country": "埃及",
+   "track": "bhs",
+   "subtype": "新航站楼 · 行李与安检系统",
    "parts": [
-    "安检区改造",
-    "随身行李 CT",
-    "安检机采购",
-    "安检系统集成"
+    "行李输送",
+    "分拣/转运",
+    "安检/HBS/EDS"
    ],
-   "title": "ACSA 九机场安检将换装 3D CT 与自动通道：EOI 已截止，等待 RFP",
-   "status": "tracking",
-   "source_url": "https://travelnews.co.za/article/acsa-targets-five-minute-security-queues/print",
-   "published_at": "2026-12-09",
+   "title": "开罗机场四号航站楼规划 4,000–5,000 万人次：总容量拟升至 7,000 万以上",
+   "status": "planning",
+   "source_url": "https://sis.gov.eg/en/media-center/news/pm-reviews-progress-on-cairo-airports-terminal-4-project/",
+   "published_at": "2026-11-30",
    "details": {
-    "airport": "南非九机场网络（含 JNB、CPT、DUR 等）",
-    "owner": "Airports Company South Africa（ACSA）",
-    "scope": "设计、供货、安装、集成、调试、支持、退役、容量测试、项目管理与维护的一体化航空安检方案",
-    "follow_up_action": "跟踪 ACSA 正式 RFP；确认投标资格、本地含量、认证和试验要求",
-    "amount_scope": "EOI 阶段，预算未披露",
+    "airport": "开罗国际机场（CAI）",
+    "owner": "埃及民航部 / 开罗机场公司",
+    "scope": "新建旅客航站楼，规划年容量 4,000–5,000 万人次，采用人工智能与数字化运营系统；配套零售与贵宾休息室；机场总容量由当前约 3,100 万提升至 7,000 万以上",
+    "follow_up_action": "跟踪 T4 设计顾问与施工总包招标、行李处理系统（BHS）包件拆分的公开信息；关注 2041 年 1.1 亿人次总规分期",
+    "amount_scope": "未披露（公开报道未见投资额）",
     "scope_grade": "explicit",
-    "note": "ACSA 的 COR10925/2026/EOI 于 2026-12-07 截止，拟以 3D CT 和自动安检通道替换九机场存量 X 光设备，生命周期约 10 年。官方尚未公布正式 RFP 时间表，适合提前准备技术方案与本地合作。",
+    "note": "埃及总统府 2026-08-31 会见记录、总理 2026-07-12 进度会、民航部长 2026-11-30 Forbes 峰会发言三处口径一致：T4 容量 4,000 万（总统府）至 4,000–5,000 万（部长），总容量 7,000 万以上，2041 年目标 1.1 亿。BHS/安检包件尚未公开，设计强调 AI 与数字化。同期规划机场含阿拉曼、狮身人面、新行政首都与 Ras El Hekma。",
     "evidence_urls": [
-     "https://travelnews.co.za/article/acsa-targets-five-minute-security-queues/print",
-     "https://www.etenders.gov.za/Home/TenderDetails/177236"
+     "https://sis.gov.eg/en/media-center/news/pm-reviews-progress-on-cairo-airports-terminal-4-project/",
+     "https://sis.gov.eg/en/presidency/internal-affairs/meetings-with-officials/president-el-sisi-meets-pm-and-civil-aviation-minister/",
+     "https://sis.gov.eg/en/media-center/news/minister-of-civil-aviation-participates-in-inaugural-forbes-middle-east-building-the-future-egypt-summit/"
     ],
-    "publisher": "Travel News"
+    "publisher": "Egypt State Information Service（SIS）"
    },
    "id": 3,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
    "first_seen": "2026-12-25",
-   "effective_status": "tracking",
-   "thumb": "thumbs/cover-af-za-acsa-screening-2026.jpg"
+   "effective_status": "planning",
+   "thumb": "thumbs/cover-af-eg-cairo-t4-2026.jpg"
   },
   {
    "kind": "lead_opportunity",
-   "item_key": "af-ke-jkia-terminal-2026",
-   "country": "肯尼亚",
+   "item_key": "af-ug-kabalega-scanners-2026",
+   "country": "乌干达",
+   "track": "passenger",
+   "subtype": "安检机采购",
+   "parts": [
+    "安检机采购",
+    "随身行李 CT",
+    "安检区改造"
+   ],
+   "title": "霍伊马 Kabalega 机场冲刺 2027 年投运：安检扫描仪等设备仍缺 Shs300 亿",
+   "status": "planning",
+   "source_url": "https://allafrica.com/stories/202611110730.html",
+   "published_at": "2026-11-11",
+   "details": {
+    "airport": "卡巴莱加国际机场（Kabalega，Hoima）",
+    "owner": "Uganda Civil Aviation Authority（UCAA）",
+    "main_contractor": "SAMCO National Construction Company（航站楼）",
+    "scope": "安检扫描仪及航站楼配套设备（预算申请阶段）",
+    "amount_scope": "设备申请 Shs300 亿（约 727 万美元）；航站楼 Shs2320 亿（约 6,270 万美元）",
+    "follow_up_action": "跟踪 UCAA 2027 年预算执行与招标；可同步关注 SAMCO 航站楼分包",
+    "scope_grade": "explicit",
+    "note": "乌干达民航局向政府申请 Shs300 亿（约 727 万美元）采购安检扫描仪、三辆消防车等关键设备，以确保霍伊马 Kabalega 机场在 2027 年 1 月投入运营并服务 AFCON 2027。航站楼由埃及 SAMCO 于 2026-10-30 签约建设，预算 Shs2320 亿，目标 2027 年 5 月完工。",
+    "evidence_urls": [
+     "https://allafrica.com/stories/202611110730.html",
+     "https://newsaero.info/en/article/aeroports/uganda-shs150-billion-kabalega-jinja-airports",
+     "https://www.ecofinagency.com/news-infrastructures/1112-61776-uganda-faces-deadline-to-open-western-airport-fully-before-2027-africa-cup-of-nations"
+    ],
+    "publisher": "allAfrica / Ecofin Agency"
+   },
+   "id": 4,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "planning",
+   "thumb": "thumbs/cover-af-ug-kabalega-scanners-2026.jpg"
+  },
+  {
+   "kind": "lead_opportunity",
+   "item_key": "af-ng-lagos-t1-2026",
+   "country": "尼日利亚",
    "track": "bhs",
-   "subtype": "新航站楼 · 整包 BHS",
+   "subtype": "航站楼改造",
    "parts": [
     "值机托运/自助托运",
     "行李输送",
@@ -2138,65 +2179,25 @@
     "到达提取",
     "安检/HBS/EDS"
    ],
-   "title": "肯尼亚 JKIA 新航站楼签约 CRBC：容量由 750 万提升到 2,200 万人次",
-   "status": "awarded",
-   "source_url": "https://www.kaa.go.ke/jkia-modernisation-contract-signed/",
-   "published_at": "2026-06-24",
-   "details": {
-    "airport": "乔莫·肯雅塔国际机场（NBO）",
-    "owner": "Kenya Airports Authority（KAA）",
-    "main_contractor": "China Road and Bridge Corporation（CRBC）",
-    "scope": "新航站楼及配套、既有设施现代化，含值机、行李托运、行李提取与安检系统",
-    "amount_scope": "约 KSh1542 亿 / 12 亿美元（2026-06 合同）",
-    "follow_up_action": "通过 CRBC/KAA 追踪 BHS、值机与安检子系统包件；核对 40% 本地含量及当地合作要求",
-    "scope_grade": "explicit",
-    "note": "合同约 KSh1542 亿（约 12 亿美元），由中国路桥 CRBC 设计建造。新航站楼含 28 个值机位、56 个行李托运位、12 台自助值机、安检及行李提取系统，BHS 分包与设备采购是后续跟踪重点。",
-    "evidence_urls": [
-     "https://www.kaa.go.ke/jkia-modernisation-contract-signed/",
-     "https://constructionreviewonline.com/jkia-new-terminal-us1-19bn-project-advances-in-nairobi/",
-     "https://transport.go.ke/sites/default/files/2026-04/Minutes%20of%20Pre-Bid%20%20Site%20Visit%20on%20JKIA%20Modernization.pdf"
-    ],
-    "publisher": "Kenya Airports Authority"
-   },
-   "id": 4,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "awarded",
-   "thumb": "thumbs/cover-af-ke-jkia-terminal-2026.jpg"
-  },
-  {
-   "kind": "lead_opportunity",
-   "item_key": "af-et-bishoftu-2026",
-   "country": "埃塞俄比亚",
-   "track": "bhs",
-   "subtype": "新机场 · 整包 BHS",
-   "parts": [
-    "值机托运/自助托运",
-    "分拣/转运",
-    "安检/HBS/EDS",
-    "BRS/追踪"
-   ],
-   "title": "埃塞俄比亚比绍夫图新机场：BHS 规划明确，顾问与业主团队已就位",
+   "title": "拉各斯 T1 重建推进：N712bn 总包含行李处理与安检系统更新",
    "status": "tracking",
-   "source_url": "https://www.afdb.org/sites/default/files/final_esia_for_bia.pdf",
-   "published_at": "2026-01-17",
+   "source_url": "https://www.thisdaylive.com/2026/10/09/infrastructural-transformation-of-lagos-intl-airport/",
+   "published_at": "2026-10-09",
    "details": {
-    "airport": "比绍夫图国际机场（Bishoftu）",
-    "owner": "Ethiopian Airlines Group（EAG）",
-    "supplier": "BNP Associates（BHS 顾问）；Sidara 协调设计；BHS 承包商未定",
-    "scope": "首期约 6,000 万人次、远期 1.1 亿+；BHS 含早到存储、分拣、make-up、到港提取与安检",
-    "amount_scope": "项目总投资约 100–125 亿美元（媒体口径）；BHS 预算未披露",
-    "follow_up_action": "持续跟踪 EAG 采购与招聘、主承包商授标；在设计阶段进入 BHS 技术规格与合格供应商名单",
+    "airport": "穆尔塔拉·穆罕默德国际机场（LOS）",
+    "owner": "Federal Airports Authority of Nigeria（FAAN）",
+    "main_contractor": "China Civil Engineering Construction Corporation（CCECC）",
+    "scope": "T1 结构加固、暖通、机电、安检及行李处理系统升级、内部布局重构",
+    "amount_scope": "约 N7120 亿（媒体口径，约 5 亿美元）",
+    "follow_up_action": "跟踪 CCECC 的 BHS 分包/设备采购；评估 T1 现有系统改造兼容性",
     "scope_grade": "explicit",
-    "note": "新机场定位非洲最大航空枢纽之一，首期目标 6,000 万人次、远期 1.1 亿+。ESIA 列明早到行李存储、分拣、make-up 与安检；Sidara 协调、BNP Associates 负责 BHS 顾问，EAG 2026 年招聘 BHS Expert。主承包招标与 BHS 包件仍在推进。",
+    "note": "FAAN 推进拉各斯穆尔塔拉·穆罕默德国际机场 T1 航站楼重建，预算约 N7120 亿，由中土集团 CCECC 施工；工程包括结构加固、暖通、机电、安检及行李处理升级。2026 年 10 月部长视察称正在核对值机、行李和零售布局。",
     "evidence_urls": [
-     "https://www.afdb.org/sites/default/files/final_esia_for_bia.pdf",
-     "https://addisfortune.news/ethiopian-airlines-to-pick-lead-contractor-for-bishoftu-project-in-june",
-     "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/fact-sheet-bishoftu-international-airport-english-version-i.pdf"
+     "https://www.thisdaylive.com/2026/10/09/infrastructural-transformation-of-lagos-intl-airport/",
+     "https://punchng.com/reconstruction-of-terminal-1-murtala-muhammed-international-airport-lagos/",
+     "https://tribuneonlineng.com/why-were-spending-n712bn-to-renovate-lagos-airport-keyamo/"
     ],
-    "publisher": "African Development Bank / Addis Fortune"
+    "publisher": "ThisDay"
    },
    "id": 5,
    "linked_resource_id": null,
@@ -2204,49 +2205,46 @@
    "updated_at": "2026-12-25T10:30:00+08:00",
    "first_seen": "2026-12-25",
    "effective_status": "tracking",
-   "thumb": "thumbs/cover-af-et-bishoftu-2026.jpg"
+   "thumb": "thumbs/cover-af-ng-lagos-t1-2026.jpg"
   },
   {
    "kind": "lead_opportunity",
-   "item_key": "af-ma-casablanca-terminal-2026",
-   "country": "摩洛哥",
+   "item_key": "af-sn-aibd-expansion-2026",
+   "country": "塞内加尔",
    "track": "bhs",
-   "subtype": "新航站楼 · BHS 总包",
+   "subtype": "航站楼扩建",
    "parts": [
     "值机托运/自助托运",
     "行李输送",
     "分拣/转运",
     "到达提取"
    ],
-   "title": "卡萨布兰卡新航站楼 BHS 标已截止：在 7,200 件/小时存量基础上再扩",
-   "status": "tracking",
-   "source_url": "https://www.onda.ma/fr/Je-suis-Professionnel/Appels-d'offres/Appels-d'offres-Achats",
-   "published_at": "2026-08-19",
+   "title": "达喀尔 AIBD 迫近容量上限：扩建技术方案与融资计划启动",
+   "status": "planning",
+   "source_url": "https://www.rts.sn/actualite/detail/economie/aeroport-international-blaise-diagne-un-protocole-signe-pour-preparer-lextension-des-aerogares",
+   "published_at": "2026-10-01",
    "details": {
-    "airport": "穆罕默德五世国际机场（CMN）",
-    "owner": "Office National Des Aéroports（ONDA）",
-    "main_contractor": "SGTM–TGCC 联合体（新航站楼主施工，2026-01 授标）",
-    "scope": "新航站区行李处理系统供货、安装、调试与维护",
-    "reference": "153/26/CO/ONDA",
-    "deadline": "2026-09-15",
-    "amount_scope": "预算/中标金额未公开",
-    "follow_up_action": "向 ONDA 或主承包商确认 BHS 标结果；跟踪二次包件与运维合同",
-    "scope_grade": "explicit",
-    "note": "ONDA 于 2026-08-19 发布第 153/26/CO/ONDA 号国际招标，范围为新航站区 BHS 供货、安装、调试及维保，截止 2026-09-15 10:00（摩洛哥时间）。新航站楼由 SGTM–TGCC 于 2026 年 1 月获约 128 亿迪拉姆施工合同，RSHP/ALA 设计，首期目标 2029 年交付；BHS 中标结果尚未公开。",
+    "airport": "布莱斯·迪亚涅国际机场（DSS）",
+    "owner": "AIBD SA",
+    "scope": "客运和货运航站楼扩建；地下行李分拣设施（可研层面）",
+    "follow_up_action": "跟踪 AIBD/ADS 可行性研究结果与 EPC 招标，提前接触 ADS 及本地地服 2AS",
+    "amount_scope": "早期方案/融资阶段，投资额未披露",
+    "scope_grade": "monitor",
+    "note": "AIBD 2025 年旅客 293.9 万人次，已达初始 300 万设计能力的 98%。2026-09-30，AIBD SA、航空基础设施局与阿联酋 ADS 签协议，编制客运和货运航站楼扩建技术方案及融资方案。行业报道提到 14,000㎡ 地下行李分拣层，但 BHS 采购尚未启动。",
     "evidence_urls": [
-     "https://www.onda.ma/en/Je-suis-Professionnel/Appels-d'offres/Appels-d'offres-Achats/N%c2%b0-153-26-CO-ONDA-publi%c3%a9-le-19-08-2026-Construction-d%e2%80%99une-nouvelle-zone-Terminale-%c3%a0-l%e2%80%99A%c3%a9roport-Casablanca-Mohammed-V-Fourniture,-installation,-mise-en-service-et-maintenance-d%e2%80%99un-syst%c3%a8me-de-traitement-des-bagages",
-     "https://rshp.com/news/design-for-new-terminal-at-mohammed-v-airport-in-casablanca-revealed/"
+     "https://www.rts.sn/actualite/detail/economie/aeroport-international-blaise-diagne-un-protocole-signe-pour-preparer-lextension-des-aerogares",
+     "https://newsaero.info/en/article/aeroports/senegal-allocates-354-million-for-blaise-diagne-intl-airport-expansion",
+     "https://ilove-senegal.com/le-projet-dextension-de-laibd/"
     ],
-    "official_notice_url": "https://www.onda.ma/en/Je-suis-Professionnel/Appels-d'offres/Appels-d'offres-Achats/N%c2%b0-153-26-CO-ONDA-publi%c3%a9-le-19-08-2026-Construction-d%e2%80%99une-nouvelle-zone-Terminale-%c3%a0-l%e2%80%99A%c3%a9roport-Casablanca-Mohammed-V-Fourniture,-installation,-mise-en-service-et-maintenance-d%e2%80%99un-syst%c3%a8me-de-traitement-des-bagages",
-    "publisher": "ONDA / RSHP"
+    "publisher": "RTS1 Sénégal"
    },
    "id": 6,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
    "first_seen": "2026-12-25",
-   "effective_status": "tracking",
-   "thumb": "thumbs/cover-af-ma-casablanca-terminal-2026.jpg"
+   "effective_status": "planning",
+   "thumb": "thumbs/cover-af-sn-aibd-expansion-2026.jpg"
   },
   {
    "kind": "lead_opportunity",
@@ -2290,73 +2288,76 @@
   },
   {
    "kind": "lead_opportunity",
-   "item_key": "af-sn-aibd-expansion-2026",
-   "country": "塞内加尔",
+   "item_key": "af-tz-msalato-2026",
+   "country": "坦桑尼亚",
    "track": "bhs",
-   "subtype": "航站楼扩建",
+   "subtype": "新机场 · 行李安检",
    "parts": [
-    "值机托运/自助托运",
+    "安检/HBS/EDS",
     "行李输送",
-    "分拣/转运",
-    "到达提取"
+    "值机托运/自助托运"
    ],
-   "title": "达喀尔 AIBD 迫近容量上限：扩建技术方案与融资计划启动",
-   "status": "planning",
-   "source_url": "https://www.rts.sn/actualite/detail/economie/aeroport-international-blaise-diagne-un-protocole-signe-pour-preparer-lextension-des-aerogares",
-   "published_at": "2026-10-01",
+   "title": "多多马 Msalato 新机场进度 89%，航站楼行李安检设备进入安装",
+   "status": "tracking",
+   "source_url": "https://bongofive.com/en/msalato-international-airport-construction-reaches-8902-completion-muib8weh",
+   "published_at": "2026-09-26",
    "details": {
-    "airport": "布莱斯·迪亚涅国际机场（DSS）",
-    "owner": "AIBD SA",
-    "scope": "客运和货运航站楼扩建；地下行李分拣设施（可研层面）",
-    "follow_up_action": "跟踪 AIBD/ADS 可行性研究结果与 EPC 招标，提前接触 ADS 及本地地服 2AS",
-    "amount_scope": "早期方案/融资阶段，投资额未披露",
-    "scope_grade": "monitor",
-    "note": "AIBD 2025 年旅客 293.9 万人次，已达初始 300 万设计能力的 98%。2026-09-30，AIBD SA、航空基础设施局与阿联酋 ADS 签协议，编制客运和货运航站楼扩建技术方案及融资方案。行业报道提到 14,000㎡ 地下行李分拣层，但 BHS 采购尚未启动。",
+    "airport": "Msalato 国际机场（多多马）",
+    "owner": "坦桑尼亚政府 / TANROADS",
+    "scope": "新机场航站楼及地面设备安装、联调",
+    "follow_up_action": "核实行李处理系统与安检设备中标供应商（含中资总包分包口）；跟踪竣工联调与运维采购；经中国电建/国内采购通道确认设备包件窗口",
+    "amount_scope": "项目分期投资，BHS/安检合同额未披露",
+    "scope_grade": "explicit",
+    "note": "TANROADS 2026-09-24 通报 Msalato 国际机场总体进度 89.02%，航站楼 81%，建筑包件 78.37%。现场正进行机电、IT 通信、行李安检设备、登机桥与气象设备安装；建筑包件目标 2026-12-30 完成，后续系统联调与试运行决定投运时间。 AfDB 2026-11-27 督导报告：土建包 2026-09-30 永久工程 89%（计划 93%）、建筑包 79%（计划 92.6%），2027 年中完工可行。项目由中国电建参建（4E 级、设计年旅客 150 万人次）。中项网 2026-12 调研称项目面向国内采购设备、品类含行李处理系统/值机/安检/登机桥、预计 2027-03 完工，属中国供应链可用通道；该站当前直连 502／证书错误，信息来自检索快照，待复核。",
     "evidence_urls": [
-     "https://www.rts.sn/actualite/detail/economie/aeroport-international-blaise-diagne-un-protocole-signe-pour-preparer-lextension-des-aerogares",
-     "https://newsaero.info/en/article/aeroports/senegal-allocates-354-million-for-blaise-diagne-intl-airport-expansion",
-     "https://ilove-senegal.com/le-projet-dextension-de-laibd/"
+     "https://bongofive.com/en/msalato-international-airport-construction-reaches-8902-completion-muib8weh",
+     "https://dailynews.co.tz/msalato-airport-project-takes-shape-runway-hits-84pc/",
+     "https://www.afdb.org/en/documents/tanzania-msalato-international-airport-99219",
+     "https://www.powerchina-intl.com/show/9/4616.html"
     ],
-    "publisher": "RTS1 Sénégal"
+    "publisher": "BongoFive"
    },
    "id": 8,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
    "first_seen": "2026-12-25",
-   "effective_status": "planning",
-   "thumb": "thumbs/cover-af-sn-aibd-expansion-2026.jpg"
+   "effective_status": "tracking",
+   "thumb": "thumbs/cover-af-tz-msalato-2026.jpg"
   },
   {
    "kind": "lead_opportunity",
-   "item_key": "af-gh-new-concourse-2026",
-   "country": "加纳",
-   "track": "passenger",
-   "subtype": "安检区改造",
+   "item_key": "af-ma-casablanca-terminal-2026",
+   "country": "摩洛哥",
+   "track": "bhs",
+   "subtype": "新航站楼 · BHS 总包",
    "parts": [
-    "安检区改造",
-    "随身行李 CT",
-    "安检机采购",
-    "安检系统集成"
+    "值机托运/自助托运",
+    "行李输送",
+    "分拣/转运",
+    "到达提取"
    ],
-   "title": "阿克拉机场新连接指廊开工：7 台 3D CT Connect 扫描仪列入配套",
+   "title": "卡萨布兰卡新航站楼 BHS 标已截止：在 7,200 件/小时存量基础上再扩",
    "status": "tracking",
-   "source_url": "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-accra-airport-concourse-as-passenger-numbers-surge.html",
-   "published_at": "2026-04-27",
+   "source_url": "https://www.onda.ma/fr/Je-suis-Professionnel/Appels-d'offres/Appels-d'offres-Achats",
+   "published_at": "2026-08-19",
    "details": {
-    "airport": "科托卡国际机场（ACC）",
-    "owner": "Ghana Airports Company Limited（GACL）",
-    "scope": "新连接指廊、安检区扩容、3D CT 与自动回框等",
-    "follow_up_action": "跟踪 GACL 后续采购批次；确认系统集成商、本地代理与运维服务商",
-    "amount_scope": "未披露",
+    "airport": "穆罕默德五世国际机场（CMN）",
+    "owner": "Office National Des Aéroports（ONDA）",
+    "main_contractor": "SGTM–TGCC 联合体（新航站楼主施工，2026-01 授标）",
+    "scope": "新航站区行李处理系统供货、安装、调试与维护",
+    "reference": "153/26/CO/ONDA",
+    "deadline": "2026-09-15",
+    "amount_scope": "预算/中标金额未公开",
+    "follow_up_action": "向 ONDA 或主承包商确认 BHS 标结果；跟踪二次包件与运维合同",
     "scope_grade": "explicit",
-    "note": "加纳总统 2026 年 4 月为阿克拉机场 T2/T3 间新连接指廊破土，项目含候机区、安检区扩建，并宣布 7 台 3D CT Connect 增强型行李扫描仪与车辆扫描系统。7 月首批 3D 扫描与自动托盘回送已在 T2/T3 投用；后续批次与维保仍值得跟踪。",
+    "note": "ONDA 于 2026-08-19 发布第 153/26/CO/ONDA 号国际招标，范围为新航站区 BHS 供货、安装、调试及维保，截止 2026-09-15 10:00（摩洛哥时间）。新航站楼由 SGTM–TGCC 于 2026 年 1 月获约 128 亿迪拉姆施工合同，RSHP/ALA 设计，首期目标 2029 年交付；BHS 中标结果尚未公开。",
     "evidence_urls": [
-     "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-accra-airport-concourse-as-passenger-numbers-surge.html",
-     "https://www.mot.gov.gh/10/16/1/338/",
-     "https://centreforaviation.com/news/accra-airport-deploys-new-security-screening-equipment-at-t2-and-t3-1365821"
+     "https://www.onda.ma/en/Je-suis-Professionnel/Appels-d'offres/Appels-d'offres-Achats/N%c2%b0-153-26-CO-ONDA-publi%c3%a9-le-19-08-2026-Construction-d%e2%80%99une-nouvelle-zone-Terminale-%c3%a0-l%e2%80%99A%c3%a9roport-Casablanca-Mohammed-V-Fourniture,-installation,-mise-en-service-et-maintenance-d%e2%80%99un-syst%c3%a8me-de-traitement-des-bagages",
+     "https://rshp.com/news/design-for-new-terminal-at-mohammed-v-airport-in-casablanca-revealed/"
     ],
-    "publisher": "Graphic Online / Ministry of Transport"
+    "official_notice_url": "https://www.onda.ma/en/Je-suis-Professionnel/Appels-d'offres/Appels-d'offres-Achats/N%c2%b0-153-26-CO-ONDA-publi%c3%a9-le-19-08-2026-Construction-d%e2%80%99une-nouvelle-zone-Terminale-%c3%a0-l%e2%80%99A%c3%a9roport-Casablanca-Mohammed-V-Fourniture,-installation,-mise-en-service-et-maintenance-d%e2%80%99un-syst%c3%a8me-de-traitement-des-bagages",
+    "publisher": "ONDA / RSHP"
    },
    "id": 9,
    "linked_resource_id": null,
@@ -2364,124 +2365,43 @@
    "updated_at": "2026-12-25T10:30:00+08:00",
    "first_seen": "2026-12-25",
    "effective_status": "tracking",
-   "thumb": "thumbs/cover-af-gh-new-concourse-2026.jpg"
+   "thumb": "thumbs/cover-af-ma-casablanca-terminal-2026.jpg"
   },
   {
    "kind": "lead_opportunity",
-   "item_key": "af-ug-kabalega-scanners-2026",
-   "country": "乌干达",
-   "track": "passenger",
-   "subtype": "安检机采购",
+   "item_key": "af-ng-ncaa-rfid-baggage-2026",
+   "country": "尼日利亚",
+   "track": "bhs",
+   "subtype": "行李跟踪 · 系统集成",
    "parts": [
-    "安检机采购",
-    "随身行李 CT",
-    "安检区改造"
+    "控制/集成",
+    "分拣/转运"
    ],
-   "title": "霍伊马 Kabalega 机场冲刺 2027 年投运：安检扫描仪等设备仍缺 Shs300 亿",
-   "status": "planning",
-   "source_url": "https://allafrica.com/stories/202611110730.html",
-   "published_at": "2026-11-11",
+   "title": "尼日利亚 NCAA 全国机场部署 RFID 行李跟踪，承包商已定，年内启动",
+   "status": "monitor",
+   "source_url": "https://punchng.com/ncaa-deploys-rfid-technology-to-curb-baggage-mishandling/",
+   "published_at": "2026-08-12",
    "details": {
-    "airport": "卡巴莱加国际机场（Kabalega，Hoima）",
-    "owner": "Uganda Civil Aviation Authority（UCAA）",
-    "main_contractor": "SAMCO National Construction Company（航站楼）",
-    "scope": "安检扫描仪及航站楼配套设备（预算申请阶段）",
-    "amount_scope": "设备申请 Shs300 亿（约 727 万美元）；航站楼 Shs2320 亿（约 6,270 万美元）",
-    "follow_up_action": "跟踪 UCAA 2027 年预算执行与招标；可同步关注 SAMCO 航站楼分包",
+    "airport": "尼日利亚全国机场（首批含拉各斯 MMIA）",
+    "owner": "Nigeria Civil Aviation Authority（NCAA）／FAAN",
+    "supplier": "Aviation 360 Solutions（报道口径）",
+    "scope": "在行李分拣与装机环节布置多点扫描，形成每件行李的数字轨迹；与航司 PSS/DCS 对接，并考虑将行李自动化写入强制规定",
+    "follow_up_action": "跟踪 NCAA 与 FAAN 的集成采购、分拣线改造与法规落地；确认是否需要 BHS 侧改造配合",
+    "amount_scope": "未披露",
     "scope_grade": "explicit",
-    "note": "乌干达民航局向政府申请 Shs300 亿（约 727 万美元）采购安检扫描仪、三辆消防车等关键设备，以确保霍伊马 Kabalega 机场在 2027 年 1 月投入运营并服务 AFCON 2027。航站楼由埃及 SAMCO 于 2026-10-30 签约建设，预算 Shs2320 亿，目标 2027 年 5 月完工。",
+    "note": "2026-08-12 报道，NCAA 已与航司、地面代理与 FAAN 会商，项目当年内启动；技术本身不新，但对尼日利亚是首次，实施依赖机场既有行李分拣基础设施。",
+    "publisher": "Punch（尼日利亚）",
     "evidence_urls": [
-     "https://allafrica.com/stories/202611110730.html",
-     "https://newsaero.info/en/article/aeroports/uganda-shs150-billion-kabalega-jinja-airports",
-     "https://www.ecofinagency.com/news-infrastructures/1112-61776-uganda-faces-deadline-to-open-western-airport-fully-before-2027-africa-cup-of-nations"
-    ],
-    "publisher": "allAfrica / Ecofin Agency"
+     "https://punchng.com/ncaa-deploys-rfid-technology-to-curb-baggage-mishandling/",
+     "https://allafrica.com/stories/202608120111.html"
+    ]
    },
    "id": 10,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
    "first_seen": "2026-12-25",
-   "effective_status": "planning",
-   "thumb": "thumbs/cover-af-ug-kabalega-scanners-2026.jpg"
-  },
-  {
-   "kind": "lead_opportunity",
-   "item_key": "af-tz-scanners-2025",
-   "country": "坦桑尼亚",
-   "track": "passenger",
-   "subtype": "安检机采购",
-   "parts": [
-    "安检机采购",
-    "安检门 / 人身检查",
-    "随身行李 CT"
-   ],
-   "title": "坦桑尼亚 2025/26 财年拟采购 17 台行李扫描仪、5 台人体扫描仪",
-   "status": "planning",
-   "source_url": "https://tfadatabase.org/en/members/tanzania/technical-assistance-projects/article-7-4",
-   "published_at": "2025-03-28",
-   "details": {
-    "airport": "全国机场（JNIA、乞力马扎罗等，具体分配待核）",
-    "owner": "坦桑尼亚政府（采购主体待核）",
-    "scope": "5 台货运扫描仪、17 台行李扫描仪、5 台人体扫描仪",
-    "follow_up_action": "在 NeST 与 PPRA 门户按 Scanner/Baggage 关键词核查具体标段；核实采购主体",
-    "amount_scope": "未披露；通知称受预算限制",
-    "scope_grade": "explicit",
-    "note": "坦桑尼亚在 WTO《贸易便利化协定》第 7.4 条实施通知中列明：2025/26 财年正推进采购 5 台货运扫描仪、17 台行李扫描仪和 5 台人体扫描仪，并称受预算限制。未公开具体招标编号、机场分配和中标结果。",
-    "evidence_urls": [
-     "https://tfadatabase.org/en/members/tanzania/technical-assistance-projects/article-7-4",
-     "https://nest.go.tz/"
-    ],
-    "publisher": "WTO TFA Database"
-   },
-   "id": 11,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "planning",
-   "thumb": "thumbs/cover-af-tz-scanners-2025.jpg"
-  },
-  {
-   "kind": "lead_opportunity",
-   "item_key": "af-ng-lagos-t1-2026",
-   "country": "尼日利亚",
-   "track": "bhs",
-   "subtype": "航站楼改造",
-   "parts": [
-    "值机托运/自助托运",
-    "行李输送",
-    "分拣/转运",
-    "到达提取",
-    "安检/HBS/EDS"
-   ],
-   "title": "拉各斯 T1 重建推进：N712bn 总包含行李处理与安检系统更新",
-   "status": "tracking",
-   "source_url": "https://www.thisdaylive.com/2026/10/09/infrastructural-transformation-of-lagos-intl-airport/",
-   "published_at": "2026-10-09",
-   "details": {
-    "airport": "穆尔塔拉·穆罕默德国际机场（LOS）",
-    "owner": "Federal Airports Authority of Nigeria（FAAN）",
-    "main_contractor": "China Civil Engineering Construction Corporation（CCECC）",
-    "scope": "T1 结构加固、暖通、机电、安检及行李处理系统升级、内部布局重构",
-    "amount_scope": "约 N7120 亿（媒体口径，约 5 亿美元）",
-    "follow_up_action": "跟踪 CCECC 的 BHS 分包/设备采购；评估 T1 现有系统改造兼容性",
-    "scope_grade": "explicit",
-    "note": "FAAN 推进拉各斯穆尔塔拉·穆罕默德国际机场 T1 航站楼重建，预算约 N7120 亿，由中土集团 CCECC 施工；工程包括结构加固、暖通、机电、安检及行李处理升级。2026 年 10 月部长视察称正在核对值机、行李和零售布局。",
-    "evidence_urls": [
-     "https://www.thisdaylive.com/2026/10/09/infrastructural-transformation-of-lagos-intl-airport/",
-     "https://punchng.com/reconstruction-of-terminal-1-murtala-muhammed-international-airport-lagos/",
-     "https://tribuneonlineng.com/why-were-spending-n712bn-to-renovate-lagos-airport-keyamo/"
-    ],
-    "publisher": "ThisDay"
-   },
-   "id": 12,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "tracking",
-   "thumb": "thumbs/cover-af-ng-lagos-t1-2026.jpg"
+   "effective_status": "monitor"
   },
   {
    "kind": "lead_opportunity",
@@ -2512,7 +2432,7 @@
     ],
     "publisher": "NCAA / Punch"
    },
-   "id": 13,
+   "id": 11,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2551,13 +2471,241 @@
     ],
     "publisher": "Gouvernement de Côte d'Ivoire / Ivoire Matin"
    },
-   "id": 14,
+   "id": 12,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
    "first_seen": "2026-12-25",
    "effective_status": "tracking",
    "thumb": "thumbs/cover-af-ci-abidjan-expansion-2026.jpg"
+  },
+  {
+   "kind": "lead_opportunity",
+   "item_key": "af-za-acsa-rfid-tracking-2026",
+   "country": "南非",
+   "track": "bhs",
+   "subtype": "行李追踪 · 全链路数字化",
+   "parts": [
+    "行李输送",
+    "控制/集成"
+   ],
+   "title": "ACSA 表态追加监控与实时追踪投资：以端到端 RFID 补齐行李链条可见性",
+   "status": "monitor",
+   "source_url": "https://www.travelnews.co.za/article/acsa-flags-baggage-weak-links",
+   "published_at": "2026-07-06",
+   "details": {
+    "airport": "南非九大机场（O.R. Tambo、开普敦、德班等）",
+    "owner": "Airports Company South Africa（ACSA）",
+    "scope": "全链路数字行李追踪（RFID + 实时数据共享）、监控技术与运营监督投资；已上线实时行李追踪",
+    "follow_up_action": "跟踪 ACSA 是否就 RFID/追踪平台单独发布 RFP；与 3D CT 安检 EOI（af-za-acsa-screening-2026）是否为同一采购批次待核",
+    "amount_scope": "未披露",
+    "scope_grade": "explicit",
+    "note": "ACSA 发言人称南非 2025 年处理 1,840 万件行李、差错 42,996 件（差错率 0.00234），压力点在地面代理环节。属方向性表态，尚无招标文件或预算数字，故记 monitor。",
+    "evidence_urls": [
+     "https://www.travelnews.co.za/article/acsa-flags-baggage-weak-links"
+    ],
+    "publisher": "Travel News（南非）"
+   },
+   "id": 13,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "monitor",
+   "thumb": "thumbs/cover-af-za-acsa-rfid-tracking-2026.jpg"
+  },
+  {
+   "kind": "lead_opportunity",
+   "item_key": "af-ke-jkia-terminal-2026",
+   "country": "肯尼亚",
+   "track": "bhs",
+   "subtype": "新航站楼 · 整包 BHS",
+   "parts": [
+    "值机托运/自助托运",
+    "行李输送",
+    "分拣/转运",
+    "到达提取",
+    "安检/HBS/EDS"
+   ],
+   "title": "肯尼亚 JKIA 新航站楼签约 CRBC：容量由 750 万提升到 2,200 万人次",
+   "status": "awarded",
+   "source_url": "https://www.kaa.go.ke/jkia-modernisation-contract-signed/",
+   "published_at": "2026-06-24",
+   "details": {
+    "airport": "乔莫·肯雅塔国际机场（NBO）",
+    "owner": "Kenya Airports Authority（KAA）",
+    "main_contractor": "China Road and Bridge Corporation（CRBC）",
+    "scope": "新航站楼及配套、既有设施现代化，含值机、行李托运、行李提取与安检系统",
+    "amount_scope": "约 KSh1542 亿 / 12 亿美元（2026-06 合同）",
+    "follow_up_action": "通过 CRBC/KAA 追踪 BHS、值机与安检子系统包件；核对 40% 本地含量及当地合作要求",
+    "scope_grade": "explicit",
+    "note": "合同约 KSh1542 亿（约 12 亿美元），由中国路桥 CRBC 设计建造。新航站楼含 28 个值机位、56 个行李托运位、12 台自助值机、安检及行李提取系统，BHS 分包与设备采购是后续跟踪重点。",
+    "evidence_urls": [
+     "https://www.kaa.go.ke/jkia-modernisation-contract-signed/",
+     "https://constructionreviewonline.com/jkia-new-terminal-us1-19bn-project-advances-in-nairobi/",
+     "https://transport.go.ke/sites/default/files/2026-04/Minutes%20of%20Pre-Bid%20%20Site%20Visit%20on%20JKIA%20Modernization.pdf"
+    ],
+    "publisher": "Kenya Airports Authority"
+   },
+   "id": 14,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "awarded",
+   "thumb": "thumbs/cover-af-ke-jkia-terminal-2026.jpg"
+  },
+  {
+   "kind": "lead_opportunity",
+   "item_key": "af-gh-new-concourse-2026",
+   "country": "加纳",
+   "track": "passenger",
+   "subtype": "安检区改造",
+   "parts": [
+    "安检区改造",
+    "随身行李 CT",
+    "安检机采购",
+    "安检系统集成"
+   ],
+   "title": "阿克拉机场新连接指廊开工：7 台 3D CT Connect 扫描仪列入配套",
+   "status": "tracking",
+   "source_url": "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-accra-airport-concourse-as-passenger-numbers-surge.html",
+   "published_at": "2026-04-27",
+   "details": {
+    "airport": "科托卡国际机场（ACC）",
+    "owner": "Ghana Airports Company Limited（GACL）",
+    "scope": "新连接指廊、安检区扩容、3D CT 与自动回框等",
+    "follow_up_action": "跟踪 GACL 后续采购批次；确认系统集成商、本地代理与运维服务商",
+    "amount_scope": "未披露",
+    "scope_grade": "explicit",
+    "note": "加纳总统 2026 年 4 月为阿克拉机场 T2/T3 间新连接指廊破土，项目含候机区、安检区扩建，并宣布 7 台 3D CT Connect 增强型行李扫描仪与车辆扫描系统。7 月首批 3D 扫描与自动托盘回送已在 T2/T3 投用；后续批次与维保仍值得跟踪。",
+    "evidence_urls": [
+     "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-accra-airport-concourse-as-passenger-numbers-surge.html",
+     "https://www.mot.gov.gh/10/16/1/338/",
+     "https://centreforaviation.com/news/accra-airport-deploys-new-security-screening-equipment-at-t2-and-t3-1365821"
+    ],
+    "publisher": "Graphic Online / Ministry of Transport"
+   },
+   "id": 15,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "tracking",
+   "thumb": "thumbs/cover-af-gh-new-concourse-2026.jpg"
+  },
+  {
+   "kind": "lead_opportunity",
+   "item_key": "af-ke-jkia-cuss-cute-2026",
+   "country": "肯尼亚",
+   "track": "passenger",
+   "subtype": "通用旅客处理 · 自助值机与自助托运",
+   "parts": [
+    "值机托运/自助托运",
+    "控制/集成"
+   ],
+   "title": "KAA 拟以 BOT 在 JKIA 部署 213 个共用工作站与 72 台自助亭（含自助行李托运）",
+   "status": "tracking",
+   "source_url": "https://www.52hrtt.com/mobileview/news/G1770705873415.html",
+   "published_at": "2026-03-16",
+   "details": {
+    "airport": "乔莫·肯雅塔国际机场（NBO）",
+    "owner": "Kenya Airports Authority（KAA）",
+    "scope": "通用旅客处理（CUTE）+ 通用自助服务（CUSS）：213 个工作站、72 台面向公众自助亭，支持自助值机、打印行李牌与登机牌、选座",
+    "follow_up_action": "核实 KAA 采购方式（BOT）与包件划分、是否与 CRBC 设计-建造总包范围重叠；跟踪自助行李托运（self bag drop）是否单列",
+    "amount_scope": "未披露",
+    "scope_grade": "explicit",
+    "note": "来源为中文媒体转述 KAA 计划，KAA 官网原文未取得；数量口径（213 + 72）为单一来源，待官方文件核实。",
+    "evidence_urls": [
+     "https://www.52hrtt.com/mobileview/news/G1770705873415.html"
+    ],
+    "publisher": "华人头条（转述 KAA）"
+   },
+   "id": 16,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "tracking",
+   "thumb": "thumbs/cover-af-ke-jkia-cuss-cute-2026.jpg"
+  },
+  {
+   "kind": "lead_opportunity",
+   "item_key": "af-et-bishoftu-2026",
+   "country": "埃塞俄比亚",
+   "track": "bhs",
+   "subtype": "新机场 · 整包 BHS",
+   "parts": [
+    "值机托运/自助托运",
+    "分拣/转运",
+    "安检/HBS/EDS",
+    "BRS/追踪"
+   ],
+   "title": "埃塞俄比亚比绍夫图新机场：BHS 规划明确，顾问与业主团队已就位",
+   "status": "tracking",
+   "source_url": "https://www.afdb.org/sites/default/files/final_esia_for_bia.pdf",
+   "published_at": "2026-01-17",
+   "details": {
+    "airport": "比绍夫图国际机场（Bishoftu）",
+    "owner": "Ethiopian Airlines Group（EAG）",
+    "supplier": "BNP Associates（BHS 顾问）；Sidara 协调设计；BHS 承包商未定",
+    "scope": "首期约 6,000 万人次、远期 1.1 亿+；BHS 含早到存储、分拣、make-up、到港提取与安检",
+    "amount_scope": "项目总投资约 100–125 亿美元（媒体口径）；BHS 预算未披露",
+    "follow_up_action": "持续跟踪 EAG 采购与招聘、主承包商授标；在设计阶段进入 BHS 技术规格与合格供应商名单",
+    "scope_grade": "explicit",
+    "note": "新机场定位非洲最大航空枢纽之一，首期目标 6,000 万人次、远期 1.1 亿+。ESIA 列明早到行李存储、分拣、make-up 与安检；Sidara 协调、BNP Associates 负责 BHS 顾问，EAG 2026 年招聘 BHS Expert。主承包招标与 BHS 包件仍在推进。",
+    "evidence_urls": [
+     "https://www.afdb.org/sites/default/files/final_esia_for_bia.pdf",
+     "https://addisfortune.news/ethiopian-airlines-to-pick-lead-contractor-for-bishoftu-project-in-june",
+     "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/fact-sheet-bishoftu-international-airport-english-version-i.pdf"
+    ],
+    "publisher": "African Development Bank / Addis Fortune"
+   },
+   "id": 17,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "tracking",
+   "thumb": "thumbs/cover-af-et-bishoftu-2026.jpg"
+  },
+  {
+   "kind": "lead_opportunity",
+   "item_key": "af-ug-entebbe-phase2-2025",
+   "country": "乌干达",
+   "track": "bhs",
+   "subtype": "航站楼扩建",
+   "parts": [
+    "值机托运/自助托运",
+    "行李输送",
+    "分拣/转运",
+    "到达提取"
+   ],
+   "title": "恩德培机场二期扩建推进：1.25 亿美元投向新航站楼与行李系统",
+   "status": "tracking",
+   "source_url": "https://caa.go.ug/ugandas-entebbe-airport-achieves-record-passenger-cargo-growth/",
+   "published_at": "2025-10-27",
+   "details": {
+    "airport": "恩德培国际机场（EBB）",
+    "owner": "Uganda Civil Aviation Authority（UCAA）",
+    "scope": "第二客运航站楼及既有航站楼/行李系统升级",
+    "follow_up_action": "向 UCAA 核实二期在建 BHS 供应商及剩余设备标；关注 2026–27 年安装节点",
+    "amount_scope": "1.25 亿美元（二期）",
+    "scope_grade": "monitor",
+    "note": "乌干达民航局确认恩德培二期扩建投资 1.25 亿美元，建设第二个客运航站楼并升级既有设施，容量将由 200 万提升至 350 万（2029 年目标 500 万）。行业媒体列明二期涵盖行李处理系统改善；UCAA 稿未单列 BHS 具体包件。",
+    "evidence_urls": [
+     "https://caa.go.ug/ugandas-entebbe-airport-achieves-record-passenger-cargo-growth/",
+     "https://indiaoutbound.info/aviation/uganda-launches-phase-ii-of-entebbe-expansion-to-boost-connectivity/"
+    ],
+    "publisher": "Uganda Civil Aviation Authority"
+   },
+   "id": 18,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "tracking",
+   "thumb": "thumbs/cover-af-ug-entebbe-phase2-2025.jpg"
   },
   {
    "kind": "lead_opportunity",
@@ -2590,7 +2738,7 @@
     ],
     "publisher": "Mota-Engil"
    },
-   "id": 15,
+   "id": 19,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2626,7 +2774,7 @@
     ],
     "publisher": "SRK Systems"
    },
-   "id": 16,
+   "id": 20,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2636,78 +2784,40 @@
   },
   {
    "kind": "lead_opportunity",
-   "item_key": "af-ug-entebbe-phase2-2025",
-   "country": "乌干达",
-   "track": "bhs",
-   "subtype": "航站楼扩建",
-   "parts": [
-    "值机托运/自助托运",
-    "行李输送",
-    "分拣/转运",
-    "到达提取"
-   ],
-   "title": "恩德培机场二期扩建推进：1.25 亿美元投向新航站楼与行李系统",
-   "status": "tracking",
-   "source_url": "https://caa.go.ug/ugandas-entebbe-airport-achieves-record-passenger-cargo-growth/",
-   "published_at": "2025-10-27",
-   "details": {
-    "airport": "恩德培国际机场（EBB）",
-    "owner": "Uganda Civil Aviation Authority（UCAA）",
-    "scope": "第二客运航站楼及既有航站楼/行李系统升级",
-    "follow_up_action": "向 UCAA 核实二期在建 BHS 供应商及剩余设备标；关注 2026–27 年安装节点",
-    "amount_scope": "1.25 亿美元（二期）",
-    "scope_grade": "monitor",
-    "note": "乌干达民航局确认恩德培二期扩建投资 1.25 亿美元，建设第二个客运航站楼并升级既有设施，容量将由 200 万提升至 350 万（2029 年目标 500 万）。行业媒体列明二期涵盖行李处理系统改善；UCAA 稿未单列 BHS 具体包件。",
-    "evidence_urls": [
-     "https://caa.go.ug/ugandas-entebbe-airport-achieves-record-passenger-cargo-growth/",
-     "https://indiaoutbound.info/aviation/uganda-launches-phase-ii-of-entebbe-expansion-to-boost-connectivity/"
-    ],
-    "publisher": "Uganda Civil Aviation Authority"
-   },
-   "id": 17,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "tracking",
-   "thumb": "thumbs/cover-af-ug-entebbe-phase2-2025.jpg"
-  },
-  {
-   "kind": "lead_opportunity",
-   "item_key": "af-tz-msalato-2026",
+   "item_key": "af-tz-scanners-2025",
    "country": "坦桑尼亚",
-   "track": "bhs",
-   "subtype": "新机场 · 行李安检",
+   "track": "passenger",
+   "subtype": "安检机采购",
    "parts": [
-    "安检/HBS/EDS",
-    "行李输送",
-    "值机托运/自助托运"
+    "安检机采购",
+    "安检门 / 人身检查",
+    "随身行李 CT"
    ],
-   "title": "多多马 Msalato 新机场进度 89%，航站楼行李安检设备进入安装",
-   "status": "tracking",
-   "source_url": "https://bongofive.com/en/msalato-international-airport-construction-reaches-8902-completion-muib8weh",
-   "published_at": "2026-09-26",
+   "title": "坦桑尼亚 2025/26 财年拟采购 17 台行李扫描仪、5 台人体扫描仪",
+   "status": "planning",
+   "source_url": "https://tfadatabase.org/en/members/tanzania/technical-assistance-projects/article-7-4",
+   "published_at": "2025-03-28",
    "details": {
-    "airport": "Msalato 国际机场（多多马）",
-    "owner": "坦桑尼亚政府 / TANROADS",
-    "scope": "新机场航站楼及地面设备安装、联调",
-    "follow_up_action": "核实行李安检系统/BHS 供应商与未完成设备标；跟踪竣工联调与运维采购",
-    "amount_scope": "项目分期投资，BHS/安检合同额未披露",
+    "airport": "全国机场（JNIA、乞力马扎罗等，具体分配待核）",
+    "owner": "坦桑尼亚政府（采购主体待核）",
+    "scope": "5 台货运扫描仪、17 台行李扫描仪、5 台人体扫描仪",
+    "follow_up_action": "在 NeST 与 PPRA 门户按 Scanner/Baggage 关键词核查具体标段；核实采购主体",
+    "amount_scope": "未披露；通知称受预算限制",
     "scope_grade": "explicit",
-    "note": "TANROADS 2026-09-24 通报 Msalato 国际机场总体进度 89.02%，航站楼 81%，建筑包件 78.37%。现场正进行机电、IT 通信、行李安检设备、登机桥与气象设备安装；建筑包件目标 2026-12-30 完成，后续系统联调与试运行决定投运时间。",
+    "note": "坦桑尼亚在 WTO《贸易便利化协定》第 7.4 条实施通知中列明：2025/26 财年正推进采购 5 台货运扫描仪、17 台行李扫描仪和 5 台人体扫描仪，并称受预算限制。未公开具体招标编号、机场分配和中标结果。",
     "evidence_urls": [
-     "https://bongofive.com/en/msalato-international-airport-construction-reaches-8902-completion-muib8weh",
-     "https://dailynews.co.tz/msalato-airport-project-takes-shape-runway-hits-84pc/"
+     "https://tfadatabase.org/en/members/tanzania/technical-assistance-projects/article-7-4",
+     "https://nest.go.tz/"
     ],
-    "publisher": "BongoFive"
+    "publisher": "WTO TFA Database"
    },
-   "id": 18,
+   "id": 21,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
    "first_seen": "2026-12-25",
-   "effective_status": "tracking",
-   "thumb": "thumbs/cover-af-tz-msalato-2026.jpg"
+   "effective_status": "planning",
+   "thumb": "thumbs/cover-af-tz-scanners-2025.jpg"
   },
   {
    "kind": "tender_notice",
@@ -2744,7 +2854,7 @@
      "http://m.toutiao.com/group/7721567025843257883/"
     ]
    },
-   "id": 19,
+   "id": 22,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2787,7 +2897,7 @@
      "https://bj.bidcenter.com.cn/zhaobiao/zbkeyw-31660-0-1-30.html"
     ]
    },
-   "id": 20,
+   "id": 23,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2829,7 +2939,7 @@
      "https://constructionreviewonline.com/jkia-new-terminal-us1-19bn-project-advances-in-nairobi/"
     ]
    },
-   "id": 21,
+   "id": 24,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2868,7 +2978,7 @@
     ],
     "publisher": "eTenders South Africa"
    },
-   "id": 22,
+   "id": 25,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2913,7 +3023,7 @@
     ],
     "publisher": "eTenders South Africa"
    },
-   "id": 23,
+   "id": 26,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2953,7 +3063,7 @@
     ],
     "publisher": "Kenya Airports Authority"
    },
-   "id": 24,
+   "id": 27,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -2999,7 +3109,7 @@
     ],
     "publisher": "Ministry of Roads and Transport"
    },
-   "id": 25,
+   "id": 28,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3045,7 +3155,7 @@
     ],
     "publisher": "ONDA"
    },
-   "id": 26,
+   "id": 29,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3085,7 +3195,7 @@
     ],
     "publisher": "eTenders South Africa"
    },
-   "id": 27,
+   "id": 30,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3124,7 +3234,7 @@
     ],
     "publisher": "eTenders South Africa"
    },
-   "id": 28,
+   "id": 31,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3163,7 +3273,7 @@
     ],
     "publisher": "BidsStack / eTenders South Africa"
    },
-   "id": 29,
+   "id": 32,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3201,7 +3311,7 @@
      "https://alstefgroup.com/project/king-shaka-international-airport-durban-south-africa/"
     ]
    },
-   "id": 30,
+   "id": 33,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3238,7 +3348,7 @@
      "https://warehousetotaal.nl/en/news/Vanderlande-at-Johannesburg-Airport/68882/"
     ]
    },
-   "id": 31,
+   "id": 34,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3276,7 +3386,7 @@
      "https://www.airport-technology.com/contractors/baggage/alstef/pressreleases/press9-9/"
     ]
    },
-   "id": 32,
+   "id": 35,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3313,7 +3423,7 @@
      "https://www.mapexpress.ma/wp-content/uploads/2019/01/Communiqu%C3%A9-de-Presse-Terminal-1.pdf"
     ]
    },
-   "id": 33,
+   "id": 36,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3350,7 +3460,7 @@
      "https://www.kaa.go.ke/"
     ]
    },
-   "id": 34,
+   "id": 37,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3390,7 +3500,7 @@
      "http://zgcbb.cnepaper.com/zgcbb/h5/html5/2024-09/20/content_136192_17826839.htm"
     ]
    },
-   "id": 35,
+   "id": 38,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3430,7 +3540,7 @@
      "http://zgcbb.cnepaper.com/zgcbb/h5/html5/2024-09/20/content_136192_17826839.htm"
     ]
    },
-   "id": 36,
+   "id": 39,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3470,7 +3580,7 @@
      "https://fmino.gov.ng/the-federal-government-has-earmarked-over-n46-billion-for-the-reconstruction-of-aviation-facilities-at-mallam-aminu-kano-international-airport-makia-kano-to-meet-global-standard/"
     ]
    },
-   "id": 37,
+   "id": 40,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3508,7 +3618,7 @@
      "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-accra-airport-concourse-as-passenger-numbers-surge.html"
     ]
    },
-   "id": 38,
+   "id": 41,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3546,7 +3656,7 @@
      "https://www.investgo.cn/article/gb/slzn/201908/459020.html"
     ]
    },
-   "id": 39,
+   "id": 42,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3583,7 +3693,7 @@
      "https://newsaero.info/en/article/aeroports/senegal-allocates-354-million-for-blaise-diagne-intl-airport-expansion"
     ]
    },
-   "id": 40,
+   "id": 43,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3618,7 +3728,7 @@
      "https://egyptian-gazette.com/skyward/cairo-airport-honours-20-employees-for-baggage-screening-system-upgrade/"
     ]
    },
-   "id": 41,
+   "id": 44,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3657,7 +3767,7 @@
      "https://newsaero.info/fr/recherche?q=S%C3%BBret%C3%A9%20a%C3%A9roportuaire"
     ]
    },
-   "id": 42,
+   "id": 45,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3695,7 +3805,7 @@
      "https://www.traveldailynews.com/aviation/jkia-airport-technology-biometric-gates/"
     ]
    },
-   "id": 43,
+   "id": 46,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3731,7 +3841,7 @@
      "https://fosterfreeman.com/fosterfreeman-technology-supports-uk-ethiopia-aviation-security-partnership/"
     ]
    },
-   "id": 44,
+   "id": 47,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3766,7 +3876,7 @@
      "https://anacim.sn/spip.php?article2058"
     ]
    },
-   "id": 45,
+   "id": 48,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3803,7 +3913,7 @@
      "https://newtelegraphng.com/faan-targets-seamless-travel-at-mmia-with-biometric-gates-digital-upgrades/"
     ]
    },
-   "id": 46,
+   "id": 49,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3837,7 +3947,7 @@
      "https://www.aip.ci/cote-divoire-aip-laeroport-de-man-equipe-dun-scanner-de-derniere-generation-pour-renforcer-la-surete/"
     ]
    },
-   "id": 47,
+   "id": 50,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3846,80 +3956,36 @@
   },
   {
    "kind": "country_news",
-   "item_key": "news-za-acsa-queues",
-   "country": "南非",
-   "track": "general",
-   "subtype": "国别要闻",
-   "title": "ACSA targets five-minute security queues",
-   "status": "published",
-   "source_url": "https://travelnews.co.za/article/acsa-targets-five-minute-security-queues/print",
-   "published_at": "2026-12-09",
+   "item_key": "news-rw-aiib-transport-2026",
+   "country": "卢旺达",
+   "track": "bhs",
+   "subtype": "融资 · 机场安防数字化",
+   "parts": [
+    "安检/HBS/EDS",
+    "控制/集成"
+   ],
+   "title": "亚投行拟向卢旺达交通项目投 2 亿美元，明确含机场安防系统数字化升级",
+   "status": "monitor",
+   "source_url": "https://www.aiib.org/en/projects/details/2026/proposed/rwanda-integrated-sustainable-transport-program.html",
+   "published_at": "2026-12-24",
    "details": {
-    "note": "EOI 于 12 月 7 日截止，ACSA 计划发布正式 RFP，拟用 3D CT 和自动安检通道替换全国九机场的旧 X 光设备；正式招标尚无时间表。",
-    "publisher": "Travel News",
-    "cross_border": false,
+    "airport": "卢旺达全国机场与飞行区（含新布格塞拉机场）",
+    "owner": "卢旺达政府（基础设施部）／AIIB",
+    "scope": "结果区 2 明确支持航空子行业：机场与飞行区安全改善、安防系统数字化升级、地面支持设备脱碳、航空人才发展",
+    "amount_scope": "拟贷 2 亿美元（主权贷款）",
+    "scope_grade": "explicit",
+    "note": "AIIB 项目页 2026-12-24 状态为 Proposed（项目号 001064，概念评审 2026-04-22）。属框架性交通项目，具体机场设备采购包件尚未公布；安防数字化方向与旅检系统直接相关。",
+    "publisher": "Asian Infrastructure Investment Bank（AIIB）",
     "evidence_urls": [
-     "https://travelnews.co.za/article/acsa-targets-five-minute-security-queues/print"
+     "https://www.aiib.org/en/projects/details/2026/proposed/rwanda-integrated-sustainable-transport-program.html"
     ]
    },
-   "id": 48,
+   "id": 51,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
    "first_seen": "2026-12-25",
-   "effective_status": "published",
-   "thumb": "thumbs/cover-af-za-acsa-screening-2026.jpg"
-  },
-  {
-   "kind": "country_news",
-   "item_key": "news-za-ortia-programme",
-   "country": "南非",
-   "track": "general",
-   "subtype": "国别要闻",
-   "title": "Cargo and fuel projects feature strongly in R20bn ORTIA investment plan",
-   "status": "published",
-   "source_url": "https://engineeringnews.co.za/article/cargo-and-fuel-projects-feature-strongly-in-r20bn-ortia-investment-plan-2026-07-17",
-   "published_at": "2026-07-17",
-   "details": {
-    "note": "ACSA 为 O.R. Tambo 国际机场规划约 R200 亿项目管线至 2031 年，涵盖货运、燃料、公用设施与系统集成，整体计划延续到 2032 年。",
-    "publisher": "Engineering News",
-    "cross_border": false,
-    "evidence_urls": [
-     "https://engineeringnews.co.za/article/cargo-and-fuel-projects-feature-strongly-in-r20bn-ortia-investment-plan-2026-07-17"
-    ]
-   },
-   "id": 49,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "published"
-  },
-  {
-   "kind": "country_news",
-   "item_key": "news-ke-jkia-crbc",
-   "country": "肯尼亚",
-   "track": "general",
-   "subtype": "国别要闻",
-   "title": "Kenya signs $1.2 billion deal with Chinese firm to expand Nairobi airport",
-   "status": "published",
-   "source_url": "https://www.cnbcafrica.com/2026/kenya-signs-1-2-billion-deal-with-chinese-firm-to-expand-nairobi-airport",
-   "published_at": "2026-06-24",
-   "details": {
-    "note": "肯尼亚政府与 CRBC 签署 KSh1542 亿（约 12 亿美元）JKIA 扩建协议；新航站楼将使机场年容量由 750 万提升到 2200 万人次。",
-    "publisher": "CNBC Africa / Reuters",
-    "cross_border": false,
-    "evidence_urls": [
-     "https://www.cnbcafrica.com/2026/kenya-signs-1-2-billion-deal-with-chinese-firm-to-expand-nairobi-airport"
-    ]
-   },
-   "id": 50,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "published",
-   "thumb": "thumbs/cover-af-ke-jkia-terminal-2026.jpg"
+   "effective_status": "monitor"
   },
   {
    "kind": "country_news",
@@ -3939,7 +4005,7 @@
      "https://www.kaa.go.ke/new-e-gates-and-3d-security-screening-open-at-jkia-terminal-1a/"
     ]
    },
-   "id": 51,
+   "id": 52,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -3948,46 +4014,29 @@
   },
   {
    "kind": "country_news",
-   "item_key": "news-et-bishoftu-contractor",
-   "country": "埃塞俄比亚",
-   "track": "general",
-   "subtype": "国别要闻",
-   "title": "Ethiopian Airlines to Pick Lead Contractor for Bishoftu Project in June",
-   "status": "published",
-   "source_url": "https://addisfortune.news/ethiopian-airlines-to-pick-lead-contractor-for-bishoftu-project-in-june",
-   "published_at": "2026-01-17",
+   "item_key": "news-ug-entebbe-terminal-2027",
+   "country": "乌干达",
+   "track": "bhs",
+   "subtype": "新航站楼 · 值机托运",
+   "parts": [
+    "值机托运/自助托运",
+    "行李输送",
+    "分拣/转运"
+   ],
+   "title": "恩德培 2 万㎡ 新航站楼 2027 年一季度投用：5 座廊桥、24 个值机柜台",
+   "status": "tracking",
+   "source_url": "https://techtrends.ug/2026/12/10/uganda-entebbe-terminal-kabalega-airport-afcon-2027/",
+   "published_at": "2026-12-10",
    "details": {
-    "note": "EAG 计划 2026 年 6–7 月确定 Bishoftu 新机场主承包商，项目分 4–5 个合同包；Sidara 协调设计，BNP Associates 负责 BHS 顾问。",
-    "publisher": "Addis Fortune",
-    "cross_border": false,
+    "airport": "恩德培国际机场（EBB）",
+    "owner": "Uganda Civil Aviation Authority（UCAA）",
+    "scope": "新航站楼 2 万㎡、5 座登机廊桥、24 个值机柜台，容量由 200 万提升至 350 万人次；同期升级雷达系统",
+    "amount_scope": "未披露（本期）",
+    "scope_grade": "explicit",
+    "note": "UCAA 在 2026 年利益相关方早餐会通报，目标在 2027-06 AFCON 前启用。24 个值机柜台与 5 廊桥意味着托运行李线与分拣能力同步扩容，但报道未点名 BHS 供应商。同篇披露 2026 年 1–10 月国际离港旅客同比降 22.3%。",
+    "publisher": "TechTrends Uganda",
     "evidence_urls": [
-     "https://addisfortune.news/ethiopian-airlines-to-pick-lead-contractor-for-bishoftu-project-in-june"
-    ]
-   },
-   "id": 52,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "published",
-   "thumb": "thumbs/cover-af-et-bishoftu-2026.jpg"
-  },
-  {
-   "kind": "country_news",
-   "item_key": "news-et-bole-screening",
-   "country": "埃塞俄比亚",
-   "track": "general",
-   "subtype": "国别要闻",
-   "title": "foster+freeman Technology Supports UK-Ethiopia Aviation Security Partnership",
-   "status": "published",
-   "source_url": "https://fosterfreeman.com/fosterfreeman-technology-supports-uk-ethiopia-aviation-security-partnership/",
-   "published_at": "2026-08-06",
-   "details": {
-    "note": "英国政府出资 2,500 万埃塞俄比亚比尔，在博莱机场部署 Foster+Freeman 安检技术并开展能力建设，支持航空安全现代化及 COP32 等安保准备。",
-    "publisher": "foster+freeman",
-    "cross_border": true,
-    "evidence_urls": [
-     "https://fosterfreeman.com/fosterfreeman-technology-supports-uk-ethiopia-aviation-security-partnership/"
+     "https://techtrends.ug/2026/12/10/uganda-entebbe-terminal-kabalega-airport-afcon-2027/"
     ]
    },
    "id": 53,
@@ -3995,24 +4044,24 @@
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
    "first_seen": "2026-12-25",
-   "effective_status": "published"
+   "effective_status": "tracking"
   },
   {
    "kind": "country_news",
-   "item_key": "news-ng-airport-upgrades",
-   "country": "尼日利亚",
+   "item_key": "news-za-acsa-queues",
+   "country": "南非",
    "track": "general",
    "subtype": "国别要闻",
-   "title": "FG earmarked N1.9tn for airport upgrades in two years – Report",
+   "title": "ACSA targets five-minute security queues",
    "status": "published",
-   "source_url": "https://punchng.com/fg-earmarked-n1-9tn-for-airport-upgrades-in-two-years-report/",
-   "published_at": "2025-12-14",
+   "source_url": "https://travelnews.co.za/article/acsa-targets-five-minute-security-queues/print",
+   "published_at": "2026-12-09",
    "details": {
-    "note": "Punch 引报告称联邦政府两年内为机场升级编列 N1.9tn；此前 2023-11 FEC 批准 N3.23bn 为阿布贾、拉各斯、卡诺、哈科特港和埃努古提供定制爆炸物与毒品检测系统。",
-    "publisher": "Punch",
+    "note": "EOI 于 12 月 7 日截止，ACSA 计划发布正式 RFP，拟用 3D CT 和自动安检通道替换全国九机场的旧 X 光设备；正式招标尚无时间表。",
+    "publisher": "Travel News",
     "cross_border": false,
     "evidence_urls": [
-     "https://punchng.com/fg-earmarked-n1-9tn-for-airport-upgrades-in-two-years-report/"
+     "https://travelnews.co.za/article/acsa-targets-five-minute-security-queues/print"
     ]
    },
    "id": 54,
@@ -4020,181 +4069,28 @@
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
    "first_seen": "2026-12-25",
-   "effective_status": "published"
-  },
-  {
-   "kind": "country_news",
-   "item_key": "news-ng-rfid",
-   "country": "尼日利亚",
-   "track": "general",
-   "subtype": "国别要闻",
-   "title": "NCAA to introduce RFID baggage tracking technology in Nigerian airports",
-   "status": "published",
-   "source_url": "https://punchng.com/ncaa-to-introduce-rfid-baggage-tracking-technology-in-nigerian-airports/",
-   "published_at": "2026-08-11",
-   "details": {
-    "note": "NCAA 与 FAAN、航司及地服开会，计划在全国机场推行 RFID 托运行李追踪；合同预计即将签署，目标年底前上线。",
-    "publisher": "Punch",
-    "cross_border": false,
-    "evidence_urls": [
-     "https://punchng.com/ncaa-to-introduce-rfid-baggage-tracking-technology-in-nigerian-airports/"
-    ]
-   },
-   "id": 55,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
    "effective_status": "published",
-   "thumb": "thumbs/cover-af-ng-rfid-2026.jpg"
+   "thumb": "thumbs/cover-af-za-acsa-screening-2026.jpg"
   },
   {
    "kind": "country_news",
-   "item_key": "news-gh-accra-concourse",
-   "country": "加纳",
-   "track": "general",
-   "subtype": "国别要闻",
-   "title": "President Mahama cuts sod for new Accra Airport concourse as passenger numbers surge",
-   "status": "published",
-   "source_url": "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-accra-airport-concourse-as-passenger-numbers-surge.html",
-   "published_at": "2026-04-27",
-   "details": {
-    "note": "阿克拉机场 T2–T3 新连接指廊破土；总统宣布在 T2/T3 安装先进 3D 扫描仪，后续配套还包括 7 台 3D CT Connect 扫描仪和车辆扫描系统。",
-    "publisher": "Graphic Online",
-    "cross_border": false,
-    "evidence_urls": [
-     "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-accra-airport-concourse-as-passenger-numbers-surge.html"
-    ]
-   },
-   "id": 56,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "published",
-   "thumb": "thumbs/cover-af-gh-new-concourse-2026.jpg"
-  },
-  {
-   "kind": "country_news",
-   "item_key": "news-gh-accra-screening",
-   "country": "加纳",
-   "track": "general",
-   "subtype": "国别要闻",
-   "title": "Accra Airport deploys new security screening equipment at T2 and T3",
-   "status": "published",
-   "source_url": "https://centreforaviation.com/news/accra-airport-deploys-new-security-screening-equipment-at-t2-and-t3-1365821",
-   "published_at": "2026-07-13",
-   "details": {
-    "note": "GACL 分阶段在阿克拉机场 T2/T3 投用新安检设备，旅客无需取出大型电子设备和液体；GACL 还计划部署 7 台行李扫描仪和车辆扫描系统。",
-    "publisher": "CAPA",
-    "cross_border": false,
-    "evidence_urls": [
-     "https://centreforaviation.com/news/accra-airport-deploys-new-security-screening-equipment-at-t2-and-t3-1365821"
-    ]
-   },
-   "id": 57,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "published"
-  },
-  {
-   "kind": "country_news",
-   "item_key": "news-rw-bugesera-aviation",
-   "country": "卢旺达",
-   "track": "general",
-   "subtype": "国别要闻",
-   "title": "Rwanda’s US$2bn aviation bet",
-   "status": "published",
-   "source_url": "https://tourismupdate.com/article/rwandas-us2bn-aviation-bet/print",
-   "published_at": "2026-02-10",
-   "details": {
-    "note": "布格塞拉新机场投资约 20 亿美元，首期航站楼约 13 万㎡、目标年吞吐 800 万人次；截至 2025 年中工程进度约 25–30%，工期存在调整。",
-    "publisher": "Tourism Update",
-    "cross_border": false,
-    "evidence_urls": [
-     "https://tourismupdate.com/article/rwandas-us2bn-aviation-bet/print"
-    ]
-   },
-   "id": 58,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "published",
-   "thumb": "thumbs/cover-af-rw-bugesera-2026.jpg"
-  },
-  {
-   "kind": "country_news",
-   "item_key": "news-rw-mota-engil-2025",
-   "country": "卢旺达",
-   "track": "general",
-   "subtype": "国别要闻",
-   "title": "Mota-Engil informs on the signing of contracts in Portugal, Mexico and Rwanda in a total amount of €560 million",
-   "status": "published",
-   "source_url": "https://www.mota-engil.com/app/uploads/2025/08/document-19.pdf",
-   "published_at": "2025-08-26",
-   "details": {
-    "note": "Mota-Engil Africa 在卢旺达获 Bugesera 国际机场 Work Stream II 追加合同 1.62 亿欧元，是同一总包商的延续合同，说明新机场建设进入后续阶段。",
-    "publisher": "Mota-Engil",
-    "cross_border": false,
-    "evidence_urls": [
-     "https://www.mota-engil.com/app/uploads/2025/08/document-19.pdf"
-    ]
-   },
-   "id": 59,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "published"
-  },
-  {
-   "kind": "country_news",
-   "item_key": "news-tz-msalato-progress",
+   "item_key": "news-tz-msalato-ipr-2026",
    "country": "坦桑尼亚",
    "track": "general",
    "subtype": "国别要闻",
-   "title": "Msalato International Airport Construction Reaches 89.02% Completion",
+   "title": "AfDB 现场督导报告：Msalato 机场土建包 2026-09-30 进度 89%（计划 93%）、建筑包 79%，2027 年中可完工",
    "status": "published",
-   "source_url": "https://bongofive.com/en/msalato-international-airport-construction-reaches-8902-completion-muib8weh",
-   "published_at": "2026-09-26",
+   "source_url": "https://www.afdb.org/en/documents/tanzania-msalato-international-airport-99219",
+   "published_at": "2026-12-08",
    "details": {
-    "note": "多多马 Msalato 新机场总体进度 89.02%，航站楼 81%，建筑包件 78.37%；行李安检设备、登机桥、IT 通信等安装中，目标 2026 年底完成建筑包件。",
-    "publisher": "BongoFive",
+    "note": "AfDB 2026-11-27 报告（第八次现场任务 2026-10-18/23）：Package 1 永久工程 89% vs 计划 93%，时间进度 95%；Package 2 建筑 79% vs 计划 92.6%；总融资 1.967 亿 UA，已支付 53.03%；执行机构 TANROADS；评级由「潜在问题」转为「非潜在问题」，称 2027 年中完工可行。",
+    "publisher": "African Development Bank（AfDB）",
     "cross_border": false,
     "evidence_urls": [
-     "https://bongofive.com/en/msalato-international-airport-construction-reaches-8902-completion-muib8weh"
+     "https://www.afdb.org/en/documents/tanzania-msalato-international-airport-99219"
     ]
    },
-   "id": 60,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "published",
-   "thumb": "thumbs/cover-af-tz-msalato-2026.jpg"
-  },
-  {
-   "kind": "country_news",
-   "item_key": "news-ug-entebbe-record",
-   "country": "乌干达",
-   "track": "general",
-   "subtype": "国别要闻",
-   "title": "Uganda’s Entebbe Airport Achieves Record Passenger, Cargo Growth",
-   "status": "published",
-   "source_url": "https://caa.go.ug/ugandas-entebbe-airport-achieves-record-passenger-cargo-growth/",
-   "published_at": "2025-10-27",
-   "details": {
-    "note": "恩德培 2024 年国际客流 224.3 万，2025 年 8 月单月 24.3 万创纪录；二期 1.25 亿美元扩建在建，目标容量 350 万、2029 年达 500 万。",
-    "publisher": "Uganda Civil Aviation Authority",
-    "cross_border": false,
-    "evidence_urls": [
-     "https://caa.go.ug/ugandas-entebbe-airport-achieves-record-passenger-cargo-growth/"
-    ]
-   },
-   "id": 61,
+   "id": 55,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4219,7 +4115,7 @@
      "https://allafrica.com/stories/202611110730.html"
     ]
    },
-   "id": 62,
+   "id": 56,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4229,157 +4125,28 @@
   },
   {
    "kind": "country_news",
-   "item_key": "news-sn-aibd-extension",
-   "country": "塞内加尔",
+   "item_key": "news-tz-jnia-presidential-2026",
+   "country": "坦桑尼亚",
    "track": "general",
    "subtype": "国别要闻",
-   "title": "AÉROPORT INTERNATIONAL BLAISE DIAGNE : UN PROTOCOLE SIGNÉ POUR PRÉPARER L’EXTENSION DES AÉROGARES",
+   "title": "JNIA 一号航站楼总统贵宾楼 2026-01-16 启用；塞伦盖蒂国际机场与卡盖拉 Kyabajwa 机场启动前期",
    "status": "published",
-   "source_url": "https://www.rts.sn/actualite/detail/economie/aeroport-international-blaise-diagne-un-protocole-signe-pour-preparer-lextension-des-aerogares",
-   "published_at": "2026-10-01",
+   "source_url": "https://dailynews.co.tz/strategic-transport-investments-propel-tz-towards-1trillion-economy/",
+   "published_at": "2026-11-04",
    "details": {
-    "note": "2026-09-30 AIBD SA、DIA 与阿联酋 ADS 签约，为客运和货运航站楼扩建编制技术建议与融资计划；AIBD 2025 年 293.9 万旅客，已达 300 万设计容量 98%。",
-    "publisher": "RTS1 Sénégal",
-    "cross_border": true,
+    "note": "交通部长 Makame Mbarawa 向政府首百日提交的报告披露：达累斯萨拉姆 JNIA T1 总统贵宾楼已于 2026-01-16 投用，可同时接待 5 位国家元首，称东非首例；塞伦盖蒂国际机场与卡盖拉 Kyabajwa 区域机场进入前期；乞力马扎罗 KIA 跑道修复与 VIP 航站楼准备中。同篇称多多马 Msalato 机场 2026-09 进度 89%。",
+    "publisher": "Daily News（坦桑尼亚官方报）",
+    "cross_border": false,
     "evidence_urls": [
-     "https://www.rts.sn/actualite/detail/economie/aeroport-international-blaise-diagne-un-protocole-signe-pour-preparer-lextension-des-aerogares"
+     "https://dailynews.co.tz/strategic-transport-investments-propel-tz-towards-1trillion-economy/"
     ]
    },
-   "id": 63,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "published",
-   "thumb": "thumbs/cover-af-sn-aibd-expansion-2026.jpg"
-  },
-  {
-   "kind": "country_news",
-   "item_key": "news-sn-aibd-xray",
-   "country": "塞内加尔",
-   "track": "general",
-   "subtype": "国别要闻",
-   "title": "Nouveaux équipements de sûreté à l’AIBD : « La performance dépend de la compétence, de la vigilance et du professionnalisme des agents »",
-   "status": "published",
-   "source_url": "https://anacim.sn/spip.php?article2058",
-   "published_at": "2026-10-16",
-   "details": {
-    "note": "AIBD 于 2026-10-15 接收新的双视角 X 光安检设备；资金来自机场自有资金及美国合作支持，同时强化人员能力建设。",
-    "publisher": "ANACIM",
-    "cross_border": true,
-    "evidence_urls": [
-     "https://anacim.sn/spip.php?article2058"
-    ]
-   },
-   "id": 64,
+   "id": 57,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
    "first_seen": "2026-12-25",
    "effective_status": "published"
-  },
-  {
-   "kind": "country_news",
-   "item_key": "news-ci-dubai-hub",
-   "country": "科特迪瓦",
-   "track": "general",
-   "subtype": "国别要闻",
-   "title": "Côte d’Ivoire Studies Dubai Aviation Practices for Abidjan Hub Strategy",
-   "status": "published",
-   "source_url": "https://africanpilot.africa/cote-divoire-studies-dubai-aviation-practices-for-abidjan-hub-strategy/",
-   "published_at": "2026-09-09",
-   "details": {
-    "note": "科特迪瓦航空代表团考察迪拜机场自动化 T3 与 12 机库维修中心，为阿比让打造西非航空枢纽提供规划参考；尚无具体采购合同。",
-    "publisher": "African Pilot",
-    "cross_border": false,
-    "evidence_urls": [
-     "https://africanpilot.africa/cote-divoire-studies-dubai-aviation-practices-for-abidjan-hub-strategy/"
-    ]
-   },
-   "id": 65,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "published"
-  },
-  {
-   "kind": "country_news",
-   "item_key": "news-ci-baggage-reform",
-   "country": "科特迪瓦",
-   "track": "general",
-   "subtype": "国别要闻",
-   "title": "Aéroport d’Abidjan : Le Ministère des Transports tape du poing sur la table pour la gestion des bagages",
-   "status": "published",
-   "source_url": "http://www.ivoirematin.com/fr/news/8/aeroport-dabidjan-le-ministere-des-transports-tape-du-poing-sur-la-table-pour-la-gestion-des-bagages_n_116501.html",
-   "published_at": "2025-12-31",
-   "details": {
-    "note": "交通部召集机场与航空公司整治行李延误；到达区两条大容量长转盘已投入运营，并计划在扩建后的新航站楼再增加四条转盘。",
-    "publisher": "Ivoire Matin",
-    "cross_border": false,
-    "evidence_urls": [
-     "http://www.ivoirematin.com/fr/news/8/aeroport-dabidjan-le-ministere-des-transports-tape-du-poing-sur-la-table-pour-la-gestion-des-bagages_n_116501.html"
-    ]
-   },
-   "id": 66,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "published",
-   "thumb": "thumbs/cover-af-ci-abidjan-expansion-2026.jpg"
-  },
-  {
-   "kind": "country_news",
-   "item_key": "news-ma-cmn-design",
-   "country": "摩洛哥",
-   "track": "general",
-   "subtype": "国别要闻",
-   "title": "RSHP and ALA Concept to design new terminal at Mohammed V Airport in Casablanca",
-   "status": "published",
-   "source_url": "https://rshp.com/news/design-for-new-terminal-at-mohammed-v-airport-in-casablanca-revealed/",
-   "published_at": "2026-03-18",
-   "details": {
-    "note": "RSHP 与 ALA 公布卡萨布兰卡新航站楼设计，SGTM–TGCC 联合体 2026 年 1 月获主施工合同，首期目标 2029 年交付；设计重点含行李处理效率与客流。",
-    "publisher": "RSHP",
-    "cross_border": false,
-    "evidence_urls": [
-     "https://rshp.com/news/design-for-new-terminal-at-mohammed-v-airport-in-casablanca-revealed/"
-    ]
-   },
-   "id": 67,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "published",
-   "thumb": "thumbs/cover-af-ma-casablanca-terminal-2026.jpg"
-  },
-  {
-   "kind": "country_news",
-   "item_key": "news-ma-afdb-pemia",
-   "country": "摩洛哥",
-   "track": "general",
-   "subtype": "国别要闻",
-   "title": "African Development Bank President Secures €270 Million Financing Agreement to Expand Morocco’s Airport Infrastructure",
-   "status": "published",
-   "source_url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-president-secures-eu270-million-financing-agreement-expand-moroccos-airport-infrastructure-97171",
-   "published_at": "2026-09-30",
-   "details": {
-    "note": "AfDB 与摩洛哥签署 2.70 亿欧元 PEMIA 融资协议，用于马拉喀什、阿加迪尔、非斯、丹吉尔机场扩建和现代化，包含自动化行李处理与新一代安检设备。",
-    "publisher": "African Development Bank",
-    "cross_border": true,
-    "evidence_urls": [
-     "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-president-secures-eu270-million-financing-agreement-expand-moroccos-airport-infrastructure-97171"
-    ]
-   },
-   "id": 68,
-   "linked_resource_id": null,
-   "observed_at": "2026-12-25",
-   "updated_at": "2026-12-25T10:30:00+08:00",
-   "first_seen": "2026-12-25",
-   "effective_status": "published",
-   "thumb": "thumbs/cover-af-ma-pemia-2026.jpg"
   },
   {
    "kind": "country_news",
@@ -4399,7 +4166,7 @@
      "https://english.ahram.org.eg/NewsContent/1/1235/581470/Egypt/Urban--Transport/-Cairo-airport-completes-CT-baggagescreening-upgra.aspx"
     ]
    },
-   "id": 69,
+   "id": 58,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4425,12 +4192,772 @@
      "https://egyptian-gazette.com/skyward/cairo-airport-honours-20-employees-for-baggage-screening-system-upgrade/"
     ]
    },
+   "id": 59,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-sn-aibd-xray",
+   "country": "塞内加尔",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "Nouveaux équipements de sûreté à l’AIBD : « La performance dépend de la compétence, de la vigilance et du professionnalisme des agents »",
+   "status": "published",
+   "source_url": "https://anacim.sn/spip.php?article2058",
+   "published_at": "2026-10-16",
+   "details": {
+    "note": "AIBD 于 2026-10-15 接收新的双视角 X 光安检设备；资金来自机场自有资金及美国合作支持，同时强化人员能力建设。",
+    "publisher": "ANACIM",
+    "cross_border": true,
+    "evidence_urls": [
+     "https://anacim.sn/spip.php?article2058"
+    ]
+   },
+   "id": 60,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-sn-aibd-extension",
+   "country": "塞内加尔",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "AÉROPORT INTERNATIONAL BLAISE DIAGNE : UN PROTOCOLE SIGNÉ POUR PRÉPARER L’EXTENSION DES AÉROGARES",
+   "status": "published",
+   "source_url": "https://www.rts.sn/actualite/detail/economie/aeroport-international-blaise-diagne-un-protocole-signe-pour-preparer-lextension-des-aerogares",
+   "published_at": "2026-10-01",
+   "details": {
+    "note": "2026-09-30 AIBD SA、DIA 与阿联酋 ADS 签约，为客运和货运航站楼扩建编制技术建议与融资计划；AIBD 2025 年 293.9 万旅客，已达 300 万设计容量 98%。",
+    "publisher": "RTS1 Sénégal",
+    "cross_border": true,
+    "evidence_urls": [
+     "https://www.rts.sn/actualite/detail/economie/aeroport-international-blaise-diagne-un-protocole-signe-pour-preparer-lextension-des-aerogares"
+    ]
+   },
+   "id": 61,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published",
+   "thumb": "thumbs/cover-af-sn-aibd-expansion-2026.jpg"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-ma-afdb-pemia",
+   "country": "摩洛哥",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "African Development Bank President Secures €270 Million Financing Agreement to Expand Morocco’s Airport Infrastructure",
+   "status": "published",
+   "source_url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-president-secures-eu270-million-financing-agreement-expand-moroccos-airport-infrastructure-97171",
+   "published_at": "2026-09-30",
+   "details": {
+    "note": "AfDB 与摩洛哥签署 2.70 亿欧元 PEMIA 融资协议，用于马拉喀什、阿加迪尔、非斯、丹吉尔机场扩建和现代化，包含自动化行李处理与新一代安检设备。",
+    "publisher": "African Development Bank",
+    "cross_border": true,
+    "evidence_urls": [
+     "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-president-secures-eu270-million-financing-agreement-expand-moroccos-airport-infrastructure-97171"
+    ]
+   },
+   "id": 62,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published",
+   "thumb": "thumbs/cover-af-ma-pemia-2026.jpg"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-tz-msalato-progress",
+   "country": "坦桑尼亚",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "Msalato International Airport Construction Reaches 89.02% Completion",
+   "status": "published",
+   "source_url": "https://bongofive.com/en/msalato-international-airport-construction-reaches-8902-completion-muib8weh",
+   "published_at": "2026-09-26",
+   "details": {
+    "note": "多多马 Msalato 新机场总体进度 89.02%，航站楼 81%，建筑包件 78.37%；行李安检设备、登机桥、IT 通信等安装中，目标 2026 年底完成建筑包件。",
+    "publisher": "BongoFive",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://bongofive.com/en/msalato-international-airport-construction-reaches-8902-completion-muib8weh"
+    ]
+   },
+   "id": 63,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published",
+   "thumb": "thumbs/cover-af-tz-msalato-2026.jpg"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-ci-dubai-hub",
+   "country": "科特迪瓦",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "Côte d’Ivoire Studies Dubai Aviation Practices for Abidjan Hub Strategy",
+   "status": "published",
+   "source_url": "https://africanpilot.africa/cote-divoire-studies-dubai-aviation-practices-for-abidjan-hub-strategy/",
+   "published_at": "2026-09-09",
+   "details": {
+    "note": "科特迪瓦航空代表团考察迪拜机场自动化 T3 与 12 机库维修中心，为阿比让打造西非航空枢纽提供规划参考；尚无具体采购合同。",
+    "publisher": "African Pilot",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://africanpilot.africa/cote-divoire-studies-dubai-aviation-practices-for-abidjan-hub-strategy/"
+    ]
+   },
+   "id": 64,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-ug-ucaa-pac-2026",
+   "country": "乌干达",
+   "track": "bhs",
+   "subtype": "监管 · 机场设施核查",
+   "parts": [
+    "安检/HBS/EDS"
+   ],
+   "title": "乌干达议会核查恩德培：2025 年国际客流 248 万，安检审计得分 81.6%",
+   "status": "monitor",
+   "source_url": "https://www.bigtalkafrica.com/en/sections/national/story/ucaa-unveils-entebbe-airports-transformation-as-mps-scrutinise-aviation-sector-progress/",
+   "published_at": "2026-08-21",
+   "details": {
+    "airport": "恩德培国际机场（EBB）",
+    "owner": "Uganda Civil Aviation Authority（UCAA）",
+    "scope": "议会公共账目委员会现场核查主航站楼到发区、新航站楼扩建、货运中心、消防站与贵宾室",
+    "amount_scope": "未披露",
+    "scope_grade": "explicit",
+    "note": "2026-08-20 议会 PAC-COSASE 现场核查。UCAA 称 2025 年国际客流 248 万人次（2024 年 224 万，+11%）；2024 年 ICAO 安保审计得分 81.6%（区域与全球均值为 55% 与 69.4%）；新购 3 辆消防车维持 CAT 9。安检审计与客流数据可用于核定后续设备采购强度。",
+    "publisher": "The Big Talk Africa",
+    "evidence_urls": [
+     "https://www.bigtalkafrica.com/en/sections/national/story/ucaa-unveils-entebbe-airports-transformation-as-mps-scrutinise-aviation-sector-progress/"
+    ]
+   },
+   "id": 65,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "monitor"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-za-jnb-terminal-upgrade-2026",
+   "country": "南非",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "O.R. Tambo 三年旅客体验升级：A 航站楼新增夹层 2028-12 完工、6 座远机位登机口 2027-06 开工",
+   "status": "published",
+   "source_url": "https://www.travelnews.co.za/article/pax-experience-upgrades-planned-for-jnb",
+   "published_at": "2026-08-16",
+   "details": {
+    "note": "ACSA 计划三年内改造 JNB：卫生间翻新一期 98% 完成、二期已获资本开支批准并于 8 月 14 日进入市场；A 航站楼新增夹层（增候机座位与商业）2028 年 12 月完工；6 座 busing gates 设计三阶段 2026-10 完成、2027-06 开工、2029-08 完工。",
+    "publisher": "Travel News（南非）",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.travelnews.co.za/article/pax-experience-upgrades-planned-for-jnb"
+    ]
+   },
+   "id": 66,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-ng-rfid",
+   "country": "尼日利亚",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "NCAA to introduce RFID baggage tracking technology in Nigerian airports",
+   "status": "published",
+   "source_url": "https://punchng.com/ncaa-to-introduce-rfid-baggage-tracking-technology-in-nigerian-airports/",
+   "published_at": "2026-08-11",
+   "details": {
+    "note": "NCAA 与 FAAN、航司及地服开会，计划在全国机场推行 RFID 托运行李追踪；合同预计即将签署，目标年底前上线。",
+    "publisher": "Punch",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://punchng.com/ncaa-to-introduce-rfid-baggage-tracking-technology-in-nigerian-airports/"
+    ]
+   },
+   "id": 67,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published",
+   "thumb": "thumbs/cover-af-ng-rfid-2026.jpg"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-et-bole-screening",
+   "country": "埃塞俄比亚",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "foster+freeman Technology Supports UK-Ethiopia Aviation Security Partnership",
+   "status": "published",
+   "source_url": "https://fosterfreeman.com/fosterfreeman-technology-supports-uk-ethiopia-aviation-security-partnership/",
+   "published_at": "2026-08-06",
+   "details": {
+    "note": "英国政府出资 2,500 万埃塞俄比亚比尔，在博莱机场部署 Foster+Freeman 安检技术并开展能力建设，支持航空安全现代化及 COP32 等安保准备。",
+    "publisher": "foster+freeman",
+    "cross_border": true,
+    "evidence_urls": [
+     "https://fosterfreeman.com/fosterfreeman-technology-supports-uk-ethiopia-aviation-security-partnership/"
+    ]
+   },
+   "id": 68,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-et-bishoftu-cnn-2026",
+   "country": "埃塞俄比亚",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "Bishoftu 新机场投资超 120 亿美元、设计 1.1 亿人次；埃塞航空称 Bole 2,500 万人次容量一两年内触顶",
+   "status": "published",
+   "source_url": "https://allafrica.com/stories/202608050077.html",
+   "published_at": "2026-08-05",
+   "details": {
+    "note": "埃塞通讯社转述 CNN 报道：Bishoftu 新机场（距亚的斯约 40 公里）投资逾 120 亿美元、年旅客 1.1 亿人次、货运约 400 万吨，目标 2030 年建成；埃塞航空 CEO Mesfin Tasew 称 Bole 经济容量 2,500 万人次，一两年内触顶，本财年已运 2,070 万人次、含他航约 2,200 万人次。",
+    "publisher": "Ethiopian News Agency / allAfrica",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://allafrica.com/stories/202608050077.html"
+    ]
+   },
+   "id": 69,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-za-ortia-programme",
+   "country": "南非",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "Cargo and fuel projects feature strongly in R20bn ORTIA investment plan",
+   "status": "published",
+   "source_url": "https://engineeringnews.co.za/article/cargo-and-fuel-projects-feature-strongly-in-r20bn-ortia-investment-plan-2026-07-17",
+   "published_at": "2026-07-17",
+   "details": {
+    "note": "ACSA 为 O.R. Tambo 国际机场规划约 R200 亿项目管线至 2031 年，涵盖货运、燃料、公用设施与系统集成，整体计划延续到 2032 年。",
+    "publisher": "Engineering News",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://engineeringnews.co.za/article/cargo-and-fuel-projects-feature-strongly-in-r20bn-ortia-investment-plan-2026-07-17"
+    ]
+   },
    "id": 70,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
    "first_seen": "2026-12-25",
    "effective_status": "published"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-gh-accra-screening",
+   "country": "加纳",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "Accra Airport deploys new security screening equipment at T2 and T3",
+   "status": "published",
+   "source_url": "https://centreforaviation.com/news/accra-airport-deploys-new-security-screening-equipment-at-t2-and-t3-1365821",
+   "published_at": "2026-07-13",
+   "details": {
+    "note": "GACL 分阶段在阿克拉机场 T2/T3 投用新安检设备，旅客无需取出大型电子设备和液体；GACL 还计划部署 7 台行李扫描仪和车辆扫描系统。",
+    "publisher": "CAPA",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://centreforaviation.com/news/accra-airport-deploys-new-security-screening-equipment-at-t2-and-t3-1365821"
+    ]
+   },
+   "id": 71,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-za-sita-baggage-2026",
+   "country": "南非",
+   "track": "bhs",
+   "subtype": "行业基准 · 行李追踪技术",
+   "parts": [
+    "行李输送",
+    "控制/集成"
+   ],
+   "title": "SITA 2026 行李报告：非洲每千旅客 12.1 件差错居全球首位，ACSA 指端到端 RFID 追踪为最关键缺口",
+   "status": "published",
+   "source_url": "https://www.travelnews.co.za/article/acsa-flags-baggage-weak-links",
+   "published_at": "2026-07-06",
+   "details": {
+    "airport": "南非九大机场（含 O.R. Tambo、开普敦、德班）",
+    "owner": "Airports Company South Africa（ACSA）",
+    "scope": "SITA 2026 行李 IT 洞察：非洲 2025 年每千旅客 12.1 件行李差错，为全球最高；ACSA 2024 年处理 1,570 万件、差错 36,979 件，2025 年 1,840 万件、差错 42,996 件，差错率由 0.00236 微降至 0.00234",
+    "amount_scope": "全球行李中断年成本约 63 亿美元，单件差错成本升至 260 美元（原 150 美元）",
+    "scope_grade": "explicit",
+    "note": "ACSA 集团发言人 Ofentse Dijoe 表示最关键的单一措施是全链路数字行李追踪（RFID + 实时数据共享），并称已上线实时行李追踪；压力点集中在行李移交地面代理之后的环节，ACSA 称需追加监控技术与运营监督投资。",
+    "publisher": "Travel News（南非）",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.travelnews.co.za/article/acsa-flags-baggage-weak-links"
+    ]
+   },
+   "id": 72,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-ke-jkia-crbc",
+   "country": "肯尼亚",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "Kenya signs $1.2 billion deal with Chinese firm to expand Nairobi airport",
+   "status": "published",
+   "source_url": "https://www.cnbcafrica.com/2026/kenya-signs-1-2-billion-deal-with-chinese-firm-to-expand-nairobi-airport",
+   "published_at": "2026-06-24",
+   "details": {
+    "note": "肯尼亚政府与 CRBC 签署 KSh1542 亿（约 12 亿美元）JKIA 扩建协议；新航站楼将使机场年容量由 750 万提升到 2200 万人次。",
+    "publisher": "CNBC Africa / Reuters",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.cnbcafrica.com/2026/kenya-signs-1-2-billion-deal-with-chinese-firm-to-expand-nairobi-airport"
+    ]
+   },
+   "id": 73,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published",
+   "thumb": "thumbs/cover-af-ke-jkia-terminal-2026.jpg"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-ke-jkia-contract-signed",
+   "country": "肯尼亚",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "肯尼亚交通部与 CRBC 正式签署 JKIA 设计-建造合同：KES 1,542 亿（约 12 亿美元）",
+   "status": "published",
+   "source_url": "https://transport.go.ke/government-signs-contract-jkia-modernization",
+   "published_at": "2026-06-23",
+   "details": {
+    "note": "2026-06-23 由航空与航天发展常秘 Teresia Mbaika 代表政府、CRBC 总经理 Yu Xiaodong 代表承包方签署；范围含新航站楼及配套、既有设施现代化、陆侧空侧运行提效。2026-02 完成 JKIA 总体规划、4 月逾 40 家企业参加标前会，原 Adani 方案取消后改设计-建造模式。JKIA 2025 年客流约 900 万人次，超原设计 750 万；2045 年预计超 2,200 万。",
+    "publisher": "肯尼亚公路与交通部",
+    "cross_border": true,
+    "evidence_urls": [
+     "https://transport.go.ke/government-signs-contract-jkia-modernization",
+     "https://aviationweek.com/air-transport/airports-networks/kenya-awards-12b-jkia-overhaul-contract-chinas-crbc"
+    ]
+   },
+   "id": 74,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-gh-accra-concourse",
+   "country": "加纳",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "President Mahama cuts sod for new Accra Airport concourse as passenger numbers surge",
+   "status": "published",
+   "source_url": "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-accra-airport-concourse-as-passenger-numbers-surge.html",
+   "published_at": "2026-04-27",
+   "details": {
+    "note": "阿克拉机场 T2–T3 新连接指廊破土；总统宣布在 T2/T3 安装先进 3D 扫描仪，后续配套还包括 7 台 3D CT Connect 扫描仪和车辆扫描系统。",
+    "publisher": "Graphic Online",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-accra-airport-concourse-as-passenger-numbers-surge.html"
+    ]
+   },
+   "id": 75,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published",
+   "thumb": "thumbs/cover-af-gh-new-concourse-2026.jpg"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-gh-t2-petition-2026",
+   "country": "加纳",
+   "track": "bhs",
+   "subtype": "航站楼工程 · 争议澄清",
+   "parts": [
+    "行李输送"
+   ],
+   "title": "加纳机场公司澄清「叫停 T2 工程」请愿不实，阿克拉 T2 改造继续推进",
+   "status": "tracking",
+   "source_url": "https://www.gacl.com.gh/",
+   "published_at": "2026-04-10",
+   "details": {
+    "airport": "阿克拉国际机场（原科托卡国际机场，ACC）",
+    "owner": "Ghana Airports Company Limited（GACL）",
+    "scope": "T2 航站楼改造工程继续；GACL 公开否认存在要求停工的请愿",
+    "amount_scope": "未披露",
+    "scope_grade": "inferred",
+    "note": "GACL 官网新闻栏 2026-04-10 条目「GACL Corrects False information about petition to halt Terminal 2 works」。结合 2026-02 政府将 KIA 更名为阿克拉国际机场、2026-04 总统为新连接指廊破土，判为工程继续推进。行李系统是否纳入 T2 改造范围未披露。",
+    "publisher": "Ghana Airports Company Limited（GACL）",
+    "evidence_urls": [
+     "https://www.gacl.com.gh/"
+    ]
+   },
+   "id": 76,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "tracking"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-et-domestic-terminal-2026",
+   "country": "埃塞俄比亚",
+   "track": "bhs",
+   "subtype": "新航站楼 · 自动行李系统",
+   "parts": [
+    "值机托运/自助托运",
+    "行李输送"
+   ],
+   "title": "埃塞航空启用亚的斯国内航站楼扩建：运力翻倍，明确含自动行李系统与新登机口",
+   "status": "monitor",
+   "source_url": "https://traveltrade.today/tourism-news/south-africa-tourism/british-airways-et-launches-domestic-terminal-expansion/",
+   "published_at": "2026-03-24",
+   "details": {
+    "airport": "亚的斯亚贝巴博莱国际机场（ADD）国内航站楼",
+    "owner": "Ethiopian Airlines",
+    "scope": "国内航站楼扩建后运力翻倍以上，新增登机口、值机柜台与自动化行李系统；国内航线已连通 20 多个目的地、日航班逾 200 班",
+    "amount_scope": "未披露",
+    "scope_grade": "explicit",
+    "note": "该来源站对脚本直连返回 403，正文无法复现；埃塞航空官方新闻稿亦未取得。「国内航站楼扩建投用、运力增一倍、含自动行李系统」为多家二手转述口径，自动行李系统供应商与合同额均未知，待官方确认后再升级为 published。",
+    "publisher": "TravelTradeToday",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://traveltrade.today/tourism-news/south-africa-tourism/british-airways-et-launches-domestic-terminal-expansion/"
+    ]
+   },
+   "id": 77,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "monitor"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-ma-cmn-design",
+   "country": "摩洛哥",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "RSHP and ALA Concept to design new terminal at Mohammed V Airport in Casablanca",
+   "status": "published",
+   "source_url": "https://rshp.com/news/design-for-new-terminal-at-mohammed-v-airport-in-casablanca-revealed/",
+   "published_at": "2026-03-18",
+   "details": {
+    "note": "RSHP 与 ALA 公布卡萨布兰卡新航站楼设计，SGTM–TGCC 联合体 2026 年 1 月获主施工合同，首期目标 2029 年交付；设计重点含行李处理效率与客流。",
+    "publisher": "RSHP",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://rshp.com/news/design-for-new-terminal-at-mohammed-v-airport-in-casablanca-revealed/"
+    ]
+   },
+   "id": 78,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published",
+   "thumb": "thumbs/cover-af-ma-casablanca-terminal-2026.jpg"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-ke-jkia-cuss-cute-2026",
+   "country": "肯尼亚",
+   "track": "bhs",
+   "subtype": "值机托运 · 自助服务基础设施",
+   "parts": [
+    "值机托运/自助托运",
+    "控制/集成"
+   ],
+   "title": "KAA 拟在 JKIA 以 BOT 模式引入通用旅客处理与自助服务：213 个工作站、72 台自助亭含自助行李托运",
+   "status": "published",
+   "source_url": "https://www.52hrtt.com/mobileview/news/G1770705873415.html",
+   "published_at": "2026-03-16",
+   "details": {
+    "airport": "乔莫·肯雅塔国际机场（JKIA/NBO）",
+    "owner": "Kenya Airports Authority（KAA）",
+    "scope": "采购通用旅客处理系统（CUTE）与通用自助服务基础设施（CUSS）：部署 213 个工作站供航司与机场共用柜台/行李托运点/登机口，另设 72 台面向公众的自助服务亭，可自助值机、打印行李牌与登机牌、选座",
+    "amount_scope": "未披露",
+    "scope_grade": "explicit",
+    "note": "来源为中文媒体转述 KAA 计划，KAA 官网原文与采购包件、时间表均未取得，具体招标方式（BOT）与金额待核实；与 JKIA 2026-06 与 CRBC 签署的设计-建造总包是否冲突待核实。",
+    "publisher": "华人头条（转述 KAA）",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.52hrtt.com/mobileview/news/G1770705873415.html"
+    ]
+   },
+   "id": 79,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-rw-bugesera-aviation",
+   "country": "卢旺达",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "Rwanda’s US$2bn aviation bet",
+   "status": "published",
+   "source_url": "https://tourismupdate.com/article/rwandas-us2bn-aviation-bet/print",
+   "published_at": "2026-02-10",
+   "details": {
+    "note": "布格塞拉新机场投资约 20 亿美元，首期航站楼约 13 万㎡、目标年吞吐 800 万人次；截至 2025 年中工程进度约 25–30%，工期存在调整。",
+    "publisher": "Tourism Update",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://tourismupdate.com/article/rwandas-us2bn-aviation-bet/print"
+    ]
+   },
+   "id": 80,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published",
+   "thumb": "thumbs/cover-af-rw-bugesera-2026.jpg"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-et-bishoftu-contractor",
+   "country": "埃塞俄比亚",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "Ethiopian Airlines to Pick Lead Contractor for Bishoftu Project in June",
+   "status": "published",
+   "source_url": "https://addisfortune.news/ethiopian-airlines-to-pick-lead-contractor-for-bishoftu-project-in-june",
+   "published_at": "2026-01-17",
+   "details": {
+    "note": "EAG 计划 2026 年 6–7 月确定 Bishoftu 新机场主承包商，项目分 4–5 个合同包；Sidara 协调设计，BNP Associates 负责 BHS 顾问。",
+    "publisher": "Addis Fortune",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://addisfortune.news/ethiopian-airlines-to-pick-lead-contractor-for-bishoftu-project-in-june"
+    ]
+   },
+   "id": 81,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published",
+   "thumb": "thumbs/cover-af-et-bishoftu-2026.jpg"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-ci-baggage-reform",
+   "country": "科特迪瓦",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "Aéroport d’Abidjan : Le Ministère des Transports tape du poing sur la table pour la gestion des bagages",
+   "status": "published",
+   "source_url": "http://www.ivoirematin.com/fr/news/8/aeroport-dabidjan-le-ministere-des-transports-tape-du-poing-sur-la-table-pour-la-gestion-des-bagages_n_116501.html",
+   "published_at": "2025-12-31",
+   "details": {
+    "note": "交通部召集机场与航空公司整治行李延误；到达区两条大容量长转盘已投入运营，并计划在扩建后的新航站楼再增加四条转盘。",
+    "publisher": "Ivoire Matin",
+    "cross_border": false,
+    "evidence_urls": [
+     "http://www.ivoirematin.com/fr/news/8/aeroport-dabidjan-le-ministere-des-transports-tape-du-poing-sur-la-table-pour-la-gestion-des-bagages_n_116501.html"
+    ]
+   },
+   "id": 82,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published",
+   "thumb": "thumbs/cover-af-ci-abidjan-expansion-2026.jpg"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-ng-airport-upgrades",
+   "country": "尼日利亚",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "FG earmarked N1.9tn for airport upgrades in two years – Report",
+   "status": "published",
+   "source_url": "https://punchng.com/fg-earmarked-n1-9tn-for-airport-upgrades-in-two-years-report/",
+   "published_at": "2025-12-14",
+   "details": {
+    "note": "Punch 引报告称联邦政府两年内为机场升级编列 N1.9tn；此前 2023-11 FEC 批准 N3.23bn 为阿布贾、拉各斯、卡诺、哈科特港和埃努古提供定制爆炸物与毒品检测系统。",
+    "publisher": "Punch",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://punchng.com/fg-earmarked-n1-9tn-for-airport-upgrades-in-two-years-report/"
+    ]
+   },
+   "id": 83,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-ug-entebbe-record",
+   "country": "乌干达",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "Uganda’s Entebbe Airport Achieves Record Passenger, Cargo Growth",
+   "status": "published",
+   "source_url": "https://caa.go.ug/ugandas-entebbe-airport-achieves-record-passenger-cargo-growth/",
+   "published_at": "2025-10-27",
+   "details": {
+    "note": "恩德培 2024 年国际客流 224.3 万，2025 年 8 月单月 24.3 万创纪录；二期 1.25 亿美元扩建在建，目标容量 350 万、2029 年达 500 万。",
+    "publisher": "Uganda Civil Aviation Authority",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://caa.go.ug/ugandas-entebbe-airport-achieves-record-passenger-cargo-growth/"
+    ]
+   },
+   "id": 84,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-ng-mmia-t1-faq",
+   "country": "尼日利亚",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "FAAN 公布 MMIA T1 改造与 T2 扩建要点：T1 剥离至混凝土结构重建、T2 指廊与机坪扩约 1.5 万㎡",
+   "status": "published",
+   "source_url": "https://faan.gov.ng/news/faqs-on-the-mmia-rehabilitation-and-expansion-project/",
+   "published_at": "2025-09-09",
+   "details": {
+    "note": "FAAN 官方 FAQ：拉各斯 MMIA T1（近 50 年）将剥离至结构层加固重建，全面更换暖通、给排水、电气、机械与旅客系统；出发到达分流；T2 指廊与机坪扩约 1.5 万㎡ 以接宽体机；设中转区、8,000㎡ 临时出发厅（峰值 1,500 人、3 个登机口）、连接 T1-T2 的连廊与通往停车楼的空中步道。行李系统改造在「安防与旅客系统」范围内但未列具体包件。",
+    "publisher": "Federal Airports Authority of Nigeria（FAAN）",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://faan.gov.ng/news/faqs-on-the-mmia-rehabilitation-and-expansion-project/"
+    ]
+   },
+   "id": 85,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-rw-mota-engil-2025",
+   "country": "卢旺达",
+   "track": "general",
+   "subtype": "国别要闻",
+   "title": "Mota-Engil informs on the signing of contracts in Portugal, Mexico and Rwanda in a total amount of €560 million",
+   "status": "published",
+   "source_url": "https://www.mota-engil.com/app/uploads/2025/08/document-19.pdf",
+   "published_at": "2025-08-26",
+   "details": {
+    "note": "Mota-Engil Africa 在卢旺达获 Bugesera 国际机场 Work Stream II 追加合同 1.62 亿欧元，是同一总包商的延续合同，说明新机场建设进入后续阶段。",
+    "publisher": "Mota-Engil",
+    "cross_border": false,
+    "evidence_urls": [
+     "https://www.mota-engil.com/app/uploads/2025/08/document-19.pdf"
+    ]
+   },
+   "id": 86,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "published"
+  },
+  {
+   "kind": "country_news",
+   "item_key": "news-rw-budget-newairport-2025",
+   "country": "卢旺达",
+   "track": "bhs",
+   "subtype": "预算 · 新机场建设",
+   "parts": [
+    "行李输送",
+    "分拣/转运"
+   ],
+   "title": "卢旺达 2025/26 预算拨 8,500 亿卢郎（约 6 亿美元）加快布格塞拉新机场建设",
+   "status": "planning",
+   "source_url": "https://rw.mofcom.gov.cn/jmxw/art/2025/art_590467c84d0a49a78b0b1753eecf8eb8.html",
+   "published_at": "2025-06-14",
+   "details": {
+    "airport": "布格塞拉国际机场（新基加利国际机场）",
+    "owner": "卢旺达政府／Bugesera Airport Company",
+    "scope": "预算增量的约 70% 投向新机场建设，另含卢旺达航空机队扩建",
+    "amount_scope": "新机场 8,500 亿卢郎（约 6 亿美元）；财年总预算 70,325 亿卢郎",
+    "scope_grade": "explicit",
+    "note": "中国驻卢旺达使馆经商处编译卢旺达《新时代报》2025-06-13 报道。资金到位是航站楼与行李系统包件释放的前置条件。",
+    "publisher": "驻卢旺达使馆经济商务处（编译）",
+    "evidence_urls": [
+     "https://rw.mofcom.gov.cn/jmxw/art/2025/art_590467c84d0a49a78b0b1753eecf8eb8.html"
+    ]
+   },
+   "id": 87,
+   "linked_resource_id": null,
+   "observed_at": "2026-12-25",
+   "updated_at": "2026-12-25T10:30:00+08:00",
+   "first_seen": "2026-12-25",
+   "effective_status": "planning"
   },
   {
    "kind": "video",
@@ -4457,7 +4984,7 @@
     "video_url": "https://www.youtube.com/watch?v=vl0Nk2OtigQ",
     "scope_grade": "explicit"
    },
-   "id": 71,
+   "id": 88,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4488,7 +5015,7 @@
     "video_url": "https://www.youtube.com/watch?v=7GV3pIil1o4",
     "weak_signal": false
    },
-   "id": 72,
+   "id": 89,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4519,7 +5046,7 @@
     "video_url": "https://www.youtube.com/watch?v=l1m1OGtKesA",
     "weak_signal": false
    },
-   "id": 73,
+   "id": 90,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4550,7 +5077,7 @@
     "video_url": "https://www.youtube.com/watch?v=qhbCinuG--k",
     "weak_signal": false
    },
-   "id": 74,
+   "id": 91,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4581,7 +5108,7 @@
     "video_url": "https://www.youtube.com/watch?v=EXBOVk9-U8E",
     "weak_signal": false
    },
-   "id": 75,
+   "id": 92,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4612,7 +5139,7 @@
     "video_url": "https://www.youtube.com/watch?v=_Hbwx8lxxWA",
     "weak_signal": false
    },
-   "id": 76,
+   "id": 93,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -4758,7 +5285,18 @@
     "growth": 0.9,
     "pop": 64747319,
     "risk": "mid",
-    "year": 2025
+    "year": 2025,
+    "airports": 4,
+    "evidence": 13,
+    "leads": 2,
+    "tenders": 5,
+    "open": 1,
+    "tracking": 0,
+    "area": 1221037,
+    "density": 53.0,
+    "bhs_leads": 1,
+    "gdp_rank": 1,
+    "pc_rank": 1
    },
    "region": "africa",
    "airports_updated_at": "2026-12-25"
@@ -4900,7 +5438,18 @@
     "growth": 4.6,
     "pop": 57532493,
     "risk": "mid",
-    "year": 2025
+    "year": 2025,
+    "airports": 4,
+    "evidence": 10,
+    "leads": 2,
+    "tenders": 3,
+    "open": 0,
+    "tracking": 1,
+    "area": 580367,
+    "density": 99.1,
+    "bhs_leads": 1,
+    "gdp_rank": 5,
+    "pc_rank": 6
    },
    "region": "africa",
    "airports_updated_at": "2026-12-25"
@@ -5027,7 +5576,18 @@
     "growth": 9.8,
     "pop": 135472051,
     "risk": "high",
-    "year": 2025
+    "year": 2025,
+    "airports": 3,
+    "evidence": 7,
+    "leads": 1,
+    "tenders": 0,
+    "open": 0,
+    "tracking": 0,
+    "area": 1104300,
+    "density": 122.7,
+    "bhs_leads": 1,
+    "gdp_rank": 6,
+    "pc_rank": 12
    },
    "region": "africa",
    "airports_updated_at": "2026-12-25"
@@ -5168,7 +5728,18 @@
     "growth": 4.0,
     "pop": 237527782,
     "risk": "high",
-    "year": 2025
+    "year": 2025,
+    "airports": 4,
+    "evidence": 12,
+    "leads": 4,
+    "tenders": 1,
+    "open": 0,
+    "tracking": 0,
+    "area": 923768,
+    "density": 257.1,
+    "bhs_leads": 4,
+    "gdp_rank": 3,
+    "pc_rank": 9
    },
    "region": "africa",
    "airports_updated_at": "2026-12-25"
@@ -5290,7 +5861,18 @@
     "growth": 6.0,
     "pop": 35064272,
     "risk": "low",
-    "year": 2025
+    "year": 2025,
+    "airports": 3,
+    "evidence": 6,
+    "leads": 1,
+    "tenders": 0,
+    "open": 0,
+    "tracking": 0,
+    "area": 238533,
+    "density": 147.0,
+    "bhs_leads": 0,
+    "gdp_rank": 7,
+    "pc_rank": 3
    },
    "region": "africa",
    "airports_updated_at": "2026-12-25"
@@ -5393,7 +5975,18 @@
     "growth": 9.4,
     "pop": 14569341,
     "risk": "mid",
-    "year": 2025
+    "year": 2025,
+    "airports": 2,
+    "evidence": 5,
+    "leads": 1,
+    "tenders": 0,
+    "open": 0,
+    "tracking": 0,
+    "area": 26338,
+    "density": 553.2,
+    "bhs_leads": 1,
+    "gdp_rank": 12,
+    "pc_rank": 11
    },
    "region": "africa",
    "airports_updated_at": "2026-12-25"
@@ -5529,7 +6122,18 @@
     "growth": 5.9,
     "pop": 70545865,
     "risk": "low",
-    "year": 2025
+    "year": 2025,
+    "airports": 4,
+    "evidence": 6,
+    "leads": 2,
+    "tenders": 0,
+    "open": 0,
+    "tracking": 0,
+    "area": 947303,
+    "density": 74.5,
+    "bhs_leads": 1,
+    "gdp_rank": 9,
+    "pc_rank": 8
    },
    "region": "africa",
    "airports_updated_at": "2026-12-25"
@@ -5642,7 +6246,18 @@
     "growth": 6.3,
     "pop": 51384894,
     "risk": "mid",
-    "year": 2025
+    "year": 2025,
+    "airports": 2,
+    "evidence": 6,
+    "leads": 2,
+    "tenders": 0,
+    "open": 0,
+    "tracking": 0,
+    "area": 241038,
+    "density": 213.2,
+    "bhs_leads": 1,
+    "gdp_rank": 10,
+    "pc_rank": 10
    },
    "region": "africa",
    "airports_updated_at": "2026-12-25"
@@ -5750,7 +6365,18 @@
     "growth": 6.5,
     "pop": 18931966,
     "risk": "low",
-    "year": 2025
+    "year": 2025,
+    "airports": 2,
+    "evidence": 5,
+    "leads": 1,
+    "tenders": 0,
+    "open": 0,
+    "tracking": 0,
+    "area": 196722,
+    "density": 96.2,
+    "bhs_leads": 1,
+    "gdp_rank": 11,
+    "pc_rank": 7
    },
    "region": "africa",
    "airports_updated_at": "2026-12-25"
@@ -5872,7 +6498,18 @@
     "growth": 6.5,
     "pop": 32711547,
     "risk": "mid",
-    "year": 2025
+    "year": 2025,
+    "airports": 3,
+    "evidence": 4,
+    "leads": 1,
+    "tenders": 0,
+    "open": 0,
+    "tracking": 0,
+    "area": 322463,
+    "density": 101.4,
+    "bhs_leads": 1,
+    "gdp_rank": 8,
+    "pc_rank": 5
    },
    "region": "africa",
    "airports_updated_at": "2026-12-25"
@@ -6027,7 +6664,18 @@
     "growth": 4.9,
     "pop": 38430770,
     "risk": "low",
-    "year": 2025
+    "year": 2025,
+    "airports": 5,
+    "evidence": 8,
+    "leads": 2,
+    "tenders": 2,
+    "open": 0,
+    "tracking": 1,
+    "area": 446550,
+    "density": 86.1,
+    "bhs_leads": 2,
+    "gdp_rank": 4,
+    "pc_rank": 2
    },
    "region": "africa",
    "airports_updated_at": "2026-12-25"
@@ -6164,7 +6812,18 @@
     "growth": 4.4,
     "pop": 118365995,
     "risk": "mid",
-    "year": 2025
+    "year": 2025,
+    "airports": 4,
+    "evidence": 5,
+    "leads": 2,
+    "tenders": 0,
+    "open": 0,
+    "tracking": 0,
+    "area": 1001450,
+    "density": 118.2,
+    "bhs_leads": 2,
+    "gdp_rank": 2,
+    "pc_rank": 4
    },
    "region": "africa",
    "airports_updated_at": "2026-12-25"
@@ -6537,7 +7196,7 @@
     "accent": "lead",
     "country": "坦桑尼亚",
     "title": "多多马 Msalato 新机场进度 89%，航站楼行李安检设备进入安装",
-    "note": "TANROADS 2026-09-24 通报 Msalato 国际机场总体进度 89.02%，航站楼 81%，建筑包件 78.37%。现场正进行机电、IT 通信、行李安检设备、登机桥与气象设备安装；建筑包件目标 2026-12-30 完成，后续系统联调与试运行决定投运时间。",
+    "note": "TANROADS 2026-09-24 通报 Msalato 国际机场总体进度 89.02%，航站楼 81%，建筑包件 78.37%。现场正进行机电、IT 通信、行李安检设备、登机桥与气象设备安装；建筑包件目标 2026-12-30 完成，后续系统联调与试运行决定投运时间。 AfDB 2026-11-27 督导报告：土建包 2026-09-30 永久工程 8",
     "url": "https://bongofive.com/en/msalato-international-airport-construction-reaches-8902-completion-muib8weh",
     "image_source": "https://bongofive.com/en/msalato-international-airport-construction-reaches-8902-completion-muib8weh",
     "cta": "查看项目与证据",
@@ -7058,7 +7717,7 @@
    "accent": "lead",
    "country": "坦桑尼亚",
    "title": "多多马 Msalato 新机场进度 89%，航站楼行李安检设备进入安装",
-   "note": "TANROADS 2026-09-24 通报 Msalato 国际机场总体进度 89.02%，航站楼 81%，建筑包件 78.37%。现场正进行机电、IT 通信、行李安检设备、登机桥与气象设备安装；建筑包件目标 2026-12-30 完成，后续系统联调与试运行决定投运时间。",
+   "note": "TANROADS 2026-09-24 通报 Msalato 国际机场总体进度 89.02%，航站楼 81%，建筑包件 78.37%。现场正进行机电、IT 通信、行李安检设备、登机桥与气象设备安装；建筑包件目标 2026-12-30 完成，后续系统联调与试运行决定投运时间。 AfDB 2026-11-27 督导报告：土建包 2026-09-30 永久工程 8",
    "url": "https://bongofive.com/en/msalato-international-airport-construction-reaches-8902-completion-muib8weh",
    "image_source": "https://bongofive.com/en/msalato-international-airport-construction-reaches-8902-completion-muib8weh",
    "cta": "查看项目与证据",
@@ -7126,7 +7785,7 @@
     ],
     "publisher": "eTenders South Africa"
    },
-   "id": 22,
+   "id": 25,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -7169,7 +7828,7 @@
      "http://m.toutiao.com/group/7721567025843257883/"
     ]
    },
-   "id": 19,
+   "id": 22,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
@@ -7211,7 +7870,7 @@
      "https://constructionreviewonline.com/jkia-new-terminal-us1-19bn-project-advances-in-nairobi/"
     ]
    },
-   "id": 21,
+   "id": 24,
    "linked_resource_id": null,
    "observed_at": "2026-12-25",
    "updated_at": "2026-12-25T10:30:00+08:00",
