@@ -1,3 +1,11 @@
+## 2026-12-27 · 业主页重构：口径改判 + 联系方式落到 contact 页
+
+- **口径**：民航局不再计为业主。拆出「主管局直营」4 家（也门/叙利亚/黎巴嫩/科威特，无独立机场公司）、「军方」1 家（沙特 KMC）、「控股/监管」4 家（Matarat、沙特 GACA、阿联酋 GCAA、伊拉克 ICAA）。业主 27 家 113 座 + 直营 17 座 + 军方 1 座 = **131 座**，与机场库校验一致。
+- **归属改判**：伊拉克 9 座从 ICAA 拆到 GCAAN 5 座（巴格达/巴士拉/摩苏尔/纳西里耶/卡尔巴拉）、库区 2 座（EBL/ISU）、纳杰夫省 1 座、基尔库克省投资委员会 1 座；沙特 NUM 从 GACA 改判 NEOM，KMC 改判军方。
+- **联系方式**：逐站进入官网 contact 页取 mailto/tel/传真/地址，含 Cloudflare 邮箱解码；36 个实体 28 家拿到公开邮箱或电话。新增 IGA `ist@igairport.aero`、ISG KEP 邮箱 `isg@hs01.kep.tr`、DACO `info@dammamairports.sa`、JEDCO `customer.care@jeddahairports.sa`、富查伊拉 `emh@fia.ae`、Fraport TAV `cip@antalya-airport.aero` 等。
+- **采购直达页**：16 家定位到可投标的具体页（DAEP vendor-portal、Matarat Vendors、AD Airports procurement、AIG tenders、OAMC ePortal、GACA-SY tenders、DGCA-KW Tenders、NEOM suppliers、DHMI İhale 等），不再只给官网首页。
+- 页面加角色徽章与筛选，表格列改为「联系与采购通道」，Excel 增列：角色、联系页、采购直达、传真、地址（19 列）。
+
 ## 2026-12-27 · 中东站新增「业主」页
 
 - 新建 `airport_radar/owners.html`：30 个业主实体、131 座机场一一绑定，含 logo、官网、采购入口、公开邮箱与电话。

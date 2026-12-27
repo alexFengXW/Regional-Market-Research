@@ -161,6 +161,14 @@ dialog#archive-dialog .archive-list{max-height:calc(92vh - 175px)}
 .ow-name b{display:block;font-size:13.6px;color:var(--ink);line-height:1.35}
 .ow-name small{max-height:32px;overflow:hidden}
 .ow-name small{display:block;color:#7b8f8b;font-size:11.5px;line-height:1.4;margin-top:2px}
+.ow-role{display:inline-block;font-size:10.5px;font-weight:800;border-radius:4px;padding:1px 6px;margin-top:3px;letter-spacing:.02em}
+.ow-role.owner{background:#e3f1ea;color:#1c6b52}
+.ow-role.group{background:#efe8f6;color:#5b3f86}
+.ow-role.direct{background:#fdf0db;color:#8a5a12}
+.ow-role.mil{background:#e8eaee;color:#4a5560}
+.ow-role.reg{background:#e6edf6;color:#2b5488}
+.ow-cty{font-size:12.4px;font-weight:700;color:#14333e}
+.ow-addr{color:#6b7f7c;font-size:11.4px;line-height:1.4}
 .ow-type{display:inline-block;font-size:11px;background:#eaf3f2;color:#1f6b74;border-radius:99px;padding:2px 8px;font-weight:750;white-space:nowrap}
 .ow-type.group{background:#f2ecdc;color:#8a6a2f}
 .ow-type.reg{background:#eef0f4;color:#516374}
@@ -209,10 +217,10 @@ dialog#archive-dialog .archive-list{max-height:calc(92vh - 175px)}
 <select id="ow-sort" aria-label="排序"><option value="apts">旗下机场数</option><option value="name">业主名称</option><option value="country">国家</option></select>
 <a class="ow-dl" href="assets/中东12国机场业主.xlsx" download>导出 Excel <span>XLSX</span></a>
 </div>
-<div class="ow-meta"><span id="ow-count"></span><span>数据 2026-12-27 核实 · 未公开的邮箱/电话留空，不填推测值</span></div>
+<div class="ow-meta"><span id="ow-count"></span><span>数据 2026-12-27 核实 · 逐站进入官网 contact 页取邮箱/电话/传真/地址；未公开者留空，不填推测值</span></div>
 <div class="ow-wrap"><table class="ow-table"><thead><tr>
-<th style="width:22%">业主</th><th style="width:7%">国家</th><th style="width:8%">类型</th>
-<th style="width:26%">旗下机场</th><th style="width:22%">触及方式</th><th style="width:11%">备注</th>
+<th style="width:20%">业主</th><th style="width:8%">国家 / 角色</th><th style="width:8%">类型</th>
+<th style="width:24%">旗下机场</th><th style="width:26%">联系与采购通道</th><th style="width:14%">备注</th>
 </tr></thead><tbody id="ow-body"></tbody></table></div>
 <div id="ow-cards" class="ow-cards"></div>
 <div class="ow-legend">logo 来源：official = 官网取图；favicon = 仅取到站点图标；monogram = 官方站拦截或无可取图，暂用首字母字标。邮箱与电话均为官网公开信息，未披露的留空。</div>

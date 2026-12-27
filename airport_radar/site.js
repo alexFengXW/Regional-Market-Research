@@ -447,6 +447,11 @@ function owTypeCls(t){
   if(t.indexOf('监管')>=0) return 'reg';
   return '';
 }
+function owRoleBadge(r){
+  const M={owner:['业主','owner'],holding:['控股','group'],state_direct:['主管局直营','direct'],military:['军方','mil'],regulator:['监管/平台','reg']};
+  const x=M[r]||[r,'reg'];
+  return `<span class="ow-role ${x[1]}">${x[0]}</span>`;
+}
 function owRow(o){
   const codes = (o.airports||[]);
   const shown = codes.slice(0,14).map(c=>`<span class="ow-code">${esc(c)}</span>`).join('');
@@ -454,13 +459,17 @@ function owRow(o){
   const logo = o.logo? `<img src="${esc(o.logo)}" alt="${esc(o.name_zh)}">` : '<span class="ow-none">无图</span>';
   const mails = (o.emails||[]).map(m=>`<div><span class="lbl">邮箱</span><a class="mail" href="mailto:${esc(m)}">${esc(m)}</a></div>`).join('');
   const phones = (o.phones||[]).map(t=>`<div><span class="lbl">电话</span><a href="tel:${esc(t)}">${esc(t)}</a></div>`).join('');
-  const proc = o.procurement? `<div><span class="lbl">采购</span><a href="${esc(o.procurement)}" target="_blank" rel="noopener">${esc(o.procurement.replace(/^https?:\/\//,'').slice(0,42))}</a></div>`:'';
+  const fax = (o.fax||[]).map(t=>`<div><span class="lbl">传真</span>${esc(t)}</div>`).join('');
+  const home = o.site? `<div><span class="lbl">官网</span><a href="${esc(o.site)}" target="_blank" rel="noopener">${esc(o.site.replace(/^https?:\/\//,'').replace(/\/$/,'').slice(0,40))}</a></div>`:'';
+  const curl = (o.contact_url && o.contact_url!==o.site)? `<div><span class="lbl">联系页</span><a href="${esc(o.contact_url)}" target="_blank" rel="noopener">${esc(o.contact_url.replace(/^https?:\/\//,'').slice(0,40))}</a></div>`:'';
+  const proc = o.procurement? `<div><span class="lbl">采购</span><a class="proc" href="${esc(o.procurement)}" target="_blank" rel="noopener">${esc(o.procurement.replace(/^https?:\/\//,'').slice(0,42))}</a></div>`:'';
+  const addr = o.address? `<div class="ow-addr"><span class="lbl">地址</span>${esc(o.address.slice(0,90))}</div>`:'';
   return `<tr>
 <td><div class="ow-owner"><div class="ow-logo">${logo}</div><div class="ow-name"><b>${esc(o.name_zh)}</b><small>${esc(o.name_en)}</small></div></div></td>
-<td>${owFlag(o.iso)}${esc(o.country)}</td>
+<td>${owFlag(o.iso)}<span class="ow-cty">${esc(o.country)}</span><div>${owRoleBadge(o.role)}</div></td>
 <td><span class="ow-type ${owTypeCls(o.type)}">${esc(o.type)}</span></td>
 <td class="ow-apts"><span class="ow-count">${o.airport_count||0}</span>${o.airport_count?` 座<div class="ow-codes">${shown}${more}</div>`:'<div class="ow-none">不直接持有机场</div>'}</td>
-<td><div class="ow-touch"><div><span class="lbl">官网</span><a href="${esc(o.site)}" target="_blank" rel="noopener">${esc(o.site.replace(/^https?:\/\//,'').replace(/\/$/,'').slice(0,40))}</a></div>${proc}${mails}${phones}${(!mails&&!phones&&!proc)?'<div class="ow-none">无公开邮箱/电话 · 走官网联系表单</div>':''}</div></td>
+<td><div class="ow-touch">${home}${curl}${proc}${mails}${phones}${fax}${addr}${(!mails&&!phones&&!proc)?'<div class="ow-none">无公开邮箱/电话 · 只能走官网联系表单</div>':''}</div></td>
 <td><div class="ow-note" title="${esc(o.note||'')}">${esc(o.note||'')}</div></td></tr>`;
 }
 function owCard(o){
@@ -479,16 +488,18 @@ function owFilter(){
     if(c && o.country!==c) return false;
     if(t && o.type!==t) return false;
     if(!q) return true;
-    const hay=[o.name_zh,o.name_en,o.country,o.type,(o.airports||[]).join(' '),o.airport_list.join(' '),(o.emails||[]).join(' '),o.site].join(' ').toLowerCase();
+    const hay=[o.name_zh,o.name_en,o.country,o.type,o.role,o.address,(o.airports||[]).join(' '),(o.airport_list||[]).join(' '),(o.emails||[]).join(' '),(o.phones||[]).join(' '),o.site,o.procurement].join(' ').toLowerCase();
     return hay.indexOf(q)>=0;
   });
   if(srt==='name') rows.sort((a,b)=>a.name_zh.localeCompare(b.name_zh,'zh'));
   else if(srt==='country') rows.sort((a,b)=>a.country.localeCompare(b.country,'zh')||b.airport_count-a.airport_count);
-  else rows.sort((a,b)=>(b.airport_count-a.airport_count)||a.name_zh.localeCompare(b.name_zh,'zh'));
-  const tb=$('ow-body'); if(tb) tb.innerHTML=rows.map(owRow).join('')||'<tr><td colspan="6" class="ow-none">没有匹配的业主</td></tr>';
+  else { const ORD={owner:0,holding:1,state_direct:2,military:3,regulator:4};
+    rows.sort((a,b)=>((ORD[a.role]??9)-(ORD[b.role]??9))||(b.airport_count-a.airport_count)||a.name_zh.localeCompare(b.name_zh,'zh')); }
+  const tb=$('ow-body'); if(tb) tb.innerHTML=rows.map(owRow).join('')||'<tr><td colspan="6" class="ow-none">没有匹配的实体</td></tr>';
   const cd=$('ow-cards'); if(cd) cd.innerHTML=rows.map(owCard).join('');
   const total=rows.reduce((n,o)=>n+(o.airport_count||0),0);
-  const cnt=$('ow-count'); if(cnt) cnt.textContent=`${rows.length} 个业主 · 覆盖 ${total} 座机场`;
+  const owners=rows.filter(o=>o.role==='owner').length;
+  const cnt=$('ow-count'); if(cnt) cnt.textContent=`${rows.length} 个实体（其中业主 ${owners} 家）· 覆盖 ${total} 座机场`;
 }
 function renderOwners(){
   const box=$('owners-section'); if(!box) return;

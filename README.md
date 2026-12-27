@@ -201,24 +201,36 @@ python -m unittest discover -s . -p 'test_*.py' -v
 仓库公开，不得提交口令或受限资料；公司内网部署需接入企业认证、TLS、权限和备份。
 
 
-## 业主页（2026-12-27 新增）
+## 业主页（2026-12-27 新增，当日重构）
 
-`airport_radar/owners.html` 按业主聚合中东 12 国的机场与触达路径，是招标页之外的第二条线索入口：**国家招标平台常常查不到 BHS 包件，业主门户才是真正的发包方**。
+`airport_radar/owners.html` 按业主聚合中东 12 国的机场与触达路径：**国家招标平台常常查不到 BHS 包件，业主门户才是真正的发包方**。
 
-- 覆盖面：**30 个业主实体 / 131 座机场**，机场与业主按 IATA 代码一一绑定，一座机场只归一个业主。
-- 每个业主一行：中文名 + 英文名 + logo、国别（带旗）、类型（机场公司 / 特许运营商 / 控股集团 / 监管机构）、旗下机场数与 IATA 列表、官网、采购与供应商入口、公开邮箱、公开电话、备注。
-- 联系方式只收官网公开信息，未披露留空并标注「走官网联系表单」，不做推测；logo 标注来源（official / favicon / monogram）。
+- 覆盖：**36 个实体 / 131 座机场**，按 IATA 代码逐座绑定，一座机场只归一个主体，**总数校验 113 + 17 + 1 = 131**。
+- 角色分四层，避免把监管当局当业主：
+  - **业主 27 家 = 113 座**（机场公司、特许运营商、地方当局、项目开发商）
+  - **主管局直营 4 家 = 17 座**（也门 CAMA 9、叙利亚 GACA 5、黎巴嫩 DGCA 2、科威特 DGCA 1——这些国家没有独立机场公司，民航局既是监管者也是实际运营者，故单列且不计入业主数）
+  - **军方 1 家 = 1 座**（沙特 KMC 哈立德国王军事城机场，RSAF 4 Wing）
+  - **控股/监管 4 家 = 0 座**（Matarat 控股、沙特 GACA、阿联酋 GCAA、伊拉克 ICAA——只作招标平台与监管入口）
+- 每个实体一行：logo、国别（带旗）、角色徽章、类型、旗下机场数与 IATA、官网、**联系页**、**采购/投标直达页**、公开邮箱、电话、传真、地址、备注。
+- 联系方式的落点是**官网 contact 页本体**，不是官网首页：抓取时先解析导航找真实 contact 链接，再进入该页取 mailto/tel/传真/地址（含 Cloudflare 混淆邮箱解码、JS 渲染页）。未公开者留空并注明只能走官网表单。
 - 页面右上「导出 Excel」下载 `assets/中东12国机场业主.xlsx`（含「口径」sheet）。
 
 数据与重建：
 
 ```bash
-python airport_radar/build_owners.py        # 抓官网 logo 与公开联系方式 → data/owners.json
+python airport_radar/build_owners.py        # 刷新缺失的 logo 与联系方式 → data/owners.json
 python airport_radar/build_owners_xlsx.py   # 生成 assets/中东12国机场业主.xlsx
 python -c "import sys; sys.path.insert(0,'airport_radar'); import app; app.build_static()"
 ```
 
-沙特的口径要点：**Cluster2（第二机场集群公司）管 22 座中小机场**，是区域与旅游机场的最主要业主；RUH / JED / DMM / MED 各有独立公司（RAC / JEDCO / DACO / Tibah）；Matarat 为控股母公司不直接持机场，单列但不计机场数。
+口径要点：
+
+| 国家 | 谁真的握着机场 |
+|---|---|
+| 沙特 | Cluster2 管 22 座中小/旅游机场；RUH/JED/DMM/MED 各有公司（RAC/JEDCO/DACO/Tibah）；NUM 归 NEOM；KMC 归军方；Matarat 只控股 |
+| 伊拉克 | 2026-06-20 内阁决议撤销交通部机场管理局，机场管理并入 **GCAAN**（原 GCANS 改名）；但 EBL/ISU 属库区自治政府、NJF 属纳杰夫省、KIK 属基尔库克省投资委员会；BGW 已授标 CAAP+Amwaj 做 PPP |
+| 土耳其 | DHMI 51 座；IST→IGA、SAW→ISG（MAHB 控股）、AYT→Fraport TAV、ADB/ESB→TAV |
+| 阿联酋 | 阿布扎比机场 5 座、迪拜机场 2 座、沙迦/哈伊马角/富查伊拉各 1；**DAEP 不持机场但是迪拜工程发包主体** |
 
 ## 相关文档
 
