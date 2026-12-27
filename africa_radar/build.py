@@ -25,12 +25,13 @@ REPO = ROOT.parent
 ME = REPO / "airport_radar"
 OUT = REPO / "africa"
 DATA = ROOT / "data"
+N_CN = len(json.loads((DATA / "countries.json").read_text(encoding="utf-8")))
 
 SNAP_DATE = "2026-12-25"
 SNAP_TIME = "2026-12-25T10:30:00+08:00"
 
 PAGE_SPECS = {
-    "home": ("index.html", "非洲 12 国机场项目雷达", "BHS + PASSENGER SCREENING · AFRICA"),
+    "home": ("index.html", f"非洲 {N_CN} 国机场项目雷达", "BHS + PASSENGER SCREENING · AFRICA"),
     "leads": ("leads.html", "项目线索 / 持续跟踪", "PROJECT WATCH · AFRICA"),
     "tenders": ("tenders.html", "招标 / 采购动态", "PROCUREMENT SIGNALS · AFRICA"),
     "history": ("history.html", "过往项目 / 装机地图", "INSTALLED BASE · AFRICA"),
@@ -150,6 +151,12 @@ AFRICA_OVERRIDES = r"""
 :root{--navy:#0b3b2e;--teal:#0d7b58;--yellow:#eab851;--ink:#15382b;--muted:#60776c;--line:#d9e1d2;--bg:#f0f3ea;--white:#fffdf6;--card:#fffdf7;--card-soft:#edf2e9;--card-line:#dae4d8;--region-base:#0b3b2e;--region-deep:#072a20;--region-mid:#145b44;--region-sand:#d7b572;--region-clay:#c36b3e;--region-olive:#6e8c56}
 body{background:var(--bg);color:var(--ink)}
 .topbar{background:#e9f0e5;border-bottom:2px solid #b9cdbd}
+/* 54-country hero: unlabelled states stay as dots so nothing collides */
+.hero-labels .hl{font-size:10.3px;gap:2px}
+.hero-labels .hl img{width:21px;height:14px;border-radius:2px}
+.hero-labels .hp{position:absolute;left:var(--x);top:var(--y);width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:#f0c869;box-shadow:0 0 0 2px #0b3b2eaa,0 1px 4px #071c1380}
+.hero-labels .hp:hover{background:#fff3d0}
+@media(max-width:900px){.hero-labels .hp{width:7px;height:7px;margin:-3.5px 0 0 -3.5px}}
 .brand{color:#123b2c}
 .topnav a{color:#2d5847}
 .topnav a.current,.topnav a:hover{background:var(--card);box-shadow:inset 0 -3px var(--teal)}
@@ -157,6 +164,7 @@ body{background:var(--bg);color:var(--ink)}
 .hero{background-color:#0a392b;background-image:linear-gradient(96deg,#05251c 3%,#0b4a38d9 58%,#0d5140a6),url("__HERO_DATA__")}
 .hero.leads{background-color:#0a3c2d}.hero.tenders{background-color:#0b4030}.hero.economy{background-color:#0c4535}.hero.history{background-color:#0b4532}
 .countries-subtitle{font-size:12.5px!important;color:#deeee5!important}
+.cp-grid2.single{grid-template-columns:1fr}
 .regionbar{background:#e8f0e4;border-bottom:1px solid #c4d5c6}
 .regionbar .lead{color:#4e6d5d}
 .region-chip{background:#f8fbf3;border-color:#c5d8c8;color:#3c6555}
@@ -188,20 +196,21 @@ def theme_template(doc: str) -> str:
 
 def region_bar_html():
     return (
-        '<a class="region-chip active" href="index.html">非洲 12 国 <b>12</b></a>'
-        '<span class="region-chip">东非 5</span>'
-        '<span class="region-chip">西非 4</span>'
-        '<span class="region-chip">北非 2</span>'
-        '<span class="region-chip">南部非洲 1</span>'
+        f'<a class="region-chip active" href="index.html">非洲 {N_CN} 国 <b>{N_CN}</b></a>'
+        '<span class="region-chip">北非 6</span>'
+        '<span class="region-chip">西非 16</span>'
+        '<span class="region-chip">中非 9</span>'
+        '<span class="region-chip">东非 18</span>'
+        '<span class="region-chip">南部非洲 5</span>'
         '<a class="region-chip region-jump" href="../airport_radar/index.html">中东 12 国 ↗</a>'
         '<a class="region-chip region-jump" href="../sea/index.html">东南亚 11 国 ↗</a>'
-        '<span class="region-note">首版 12 个优先市场 · 雨林绿 / 赤金 · 非全非洲 54 国</span>'
+        f'<span class="region-note">全 {N_CN} 国（UN M49）· 12 国人工复核 · 其余宏观与机场自动核 · 雨林绿 / 赤金</span>'
     )
 
 
 COUNTRIES_LINE = (
-    "<b>首发 12 国</b>南非 · 肯尼亚 · 埃塞俄比亚 · 尼日利亚 · 加纳 · 卢旺达 · "
-    "坦桑尼亚 · 乌干达 · 塞内加尔 · 科特迪瓦 · 摩洛哥 · 埃及"
+    f"<b>全非洲 {N_CN} 国</b>北非 6 · 西非 16 · 中非 9 · 东非 18 · 南部非洲 5"
+    "（UN M49 口径；埃及归非洲）· <i>金色为已逐项复核的 12 国</i>"
 )
 
 
@@ -209,18 +218,60 @@ COUNTRIES_LINE = (
 # from the Middle-East map). Some crowded West/East Africa labels are nudged
 # a little from the geographic centroid so flags and names never overlap.
 HERO_LABELS = [
-    ("sn", "塞内加尔", 8.0, 32.5),
-    ("ma", "摩洛哥", 16.1, 11.8),
-    ("ci", "科特迪瓦", 19.9, 41.5),
-    ("gh", "加纳", 25.7, 41.1),
-    ("ng", "尼日利亚", 38.2, 38.9),
-    ("za", "南非", 60.9, 90.5),
-    ("eg", "埃及", 67.3, 16.3),
-    ("rw", "卢旺达", 67.4, 54.4),
-    ("ug", "乌干达", 70.6, 50.0),
-    ("tz", "坦桑尼亚", 73.9, 60.1),
-    ("ke", "肯尼亚", 77.9, 50.9),
-    ("et", "埃塞俄比亚", 80.3, 40.2),
+    ("dz", "阿尔及利亚", 27.5, 13.5, "A"),
+    ("eg", "埃及", 67.3, 16.3, "A"),
+    ("ly", "利比亚", 50.5, 16.4, "B"),
+    ("ma", "摩洛哥", 16.1, 11.8, "A"),
+    ("sd", "苏丹", 65.5, 30.0, "A"),
+    ("ci", "科特迪瓦", 19.9, 41.5, "B"),
+    ("gh", "加纳", 25.7, 41.1, "B"),
+    ("ml", "马里", 26.4, 28.2, "B"),
+    ("ne", "尼日尔", 40.6, 28.0, "B"),
+    ("ng", "尼日利亚", 38.2, 38.9, "A"),
+    ("sn", "塞内加尔", 8.0, 32.5, "A"),
+    ("ao", "安哥拉", 51.0, 67.5, "A"),
+    ("td", "乍得", 52.1, 31.1, "B"),
+    ("cd", "刚果（金）", 57.4, 57.1, "B"),
+    ("et", "埃塞俄比亚", 80.3, 38.5, "A"),
+    ("ke", "肯尼亚", 78.5, 52.5, "A"),
+    ("mg", "马达加斯加", 84.0, 79.0, "A"),
+    ("mz", "莫桑比克", 73.7, 76.6, "B"),
+    ("rw", "卢旺达", 66.5, 56.5, "B"),
+    ("so", "索马里", 90.0, 44.6, "B"),
+    ("tz", "坦桑尼亚", 74.5, 62.5, "A"),
+    ("ug", "乌干达", 69.5, 49.0, "B"),
+    ("na", "纳米比亚", 50.4, 82.4, "B"),
+    ("za", "南非", 60.9, 90.5, "A"),
+    ("tn", "突尼斯", 39.2, 6.6, "B"),
+    ("bj", "贝宁", 30.4, 39.3, "B"),
+    ("bf", "布基纳法索", 25.8, 35.3, "B"),
+    ("cv", "佛得角", 2.5, 28.9, "B"),
+    ("gm", "冈比亚", 8.2, 33.7, "B"),
+    ("gn", "几内亚", 14.4, 38.4, "B"),
+    ("gw", "几内亚比绍", 7.9, 35.9, "B"),
+    ("lr", "利比里亚", 14.5, 43.1, "B"),
+    ("mr", "毛里塔尼亚", 12.0, 23.6, "B"),
+    ("sl", "塞拉利昂", 11.5, 40.4, "B"),
+    ("tg", "多哥", 28.7, 40.2, "B"),
+    ("cm", "喀麦隆", 45.6, 41.8, "B"),
+    ("cf", "中非共和国", 54.9, 42.9, "B"),
+    ("cg", "刚果（布）", 48.8, 52.6, "B"),
+    ("gq", "赤道几内亚", 41.4, 49.5, "B"),
+    ("ga", "加蓬", 42.9, 52.9, "B"),
+    ("st", "圣多美和普林西比", 36.2, 51.5, "B"),
+    ("bi", "布隆迪", 67.4, 56.2, "B"),
+    ("dj", "吉布提", 84.0, 36.0, "B"),
+    ("er", "厄立特里亚", 78.3, 31.4, "B"),
+    ("km", "科摩罗", 86.7, 68.0, "B"),
+    ("mw", "马拉维", 72.5, 69.5, "B"),
+    ("mu", "毛里求斯", 104.2, 78.7, "B"),
+    ("sc", "塞舌尔", 97.5, 57.9, "B"),
+    ("ss", "南苏丹", 66.3, 41.2, "B"),
+    ("zm", "赞比亚", 61.3, 69.2, "B"),
+    ("zw", "津巴布韦", 66.6, 77.1, "B"),
+    ("bw", "博茨瓦纳", 60.1, 81.6, "B"),
+    ("ls", "莱索托", 65.0, 91.3, "B"),
+    ("sz", "埃斯瓦蒂尼", 69.4, 87.2, "B"),
 ]
 
 
@@ -252,7 +303,7 @@ MATRIX_CSS = """
 .mtable-head h3{font-size:15px;margin:0}
 .mtable-head p{margin:0;font-size:11.5px;color:var(--muted)}
 .mtable-scroll{overflow-x:auto;max-width:100%;border:1px solid var(--line);border-radius:12px;background:var(--card)}
-table.mtable{width:100%;border-collapse:collapse;font-size:11.5px;min-width:0}
+table.mtable{width:100%;border-collapse:collapse;font-size:11.5px;min-width:1040px}
 table.mtable th,table.mtable td{padding:7px 9px;border-bottom:1px solid #e6eee7;text-align:right;white-space:nowrap}
 table.mtable th:first-child,table.mtable td:first-child,
 table.mtable th:nth-child(2),table.mtable td:nth-child(2){text-align:left}
@@ -264,6 +315,7 @@ table.mtable .rk{color:var(--muted);font-size:10px;margin-left:3px}
 table.mtable .risk-high{color:#b4372a;font-weight:800}
 table.mtable .risk-mid{color:#a06a12;font-weight:800}
 table.mtable .risk-low{color:#1c7a4a;font-weight:800}
+table.mtable th:last-child,table.mtable td:last-child{min-width:62px}
 table.mtable tfoot td{background:#f7faf6;font-weight:800;color:#2b4b55;border-top:2px solid #dfe9df}
 @media(max-width:760px){table.mtable{font-size:11px}}
 </style>
@@ -271,7 +323,7 @@ table.mtable tfoot td{background:#f7faf6;font-weight:800;color:#2b4b55;border-to
 
 
 def _country_matrix_html(countries):
-    """12 国口径总表：宏观 + 机场 + 证据，一屏横向对比。"""
+    """全非口径总表：宏观 + 机场 + 证据，一屏横向对比。"""
     def num(v, d=0):
         return "–" if v in (None, "") else f"{v:,.{d}f}"
 
@@ -299,25 +351,34 @@ def _country_matrix_html(countries):
     tot_ev = sum((c["metrics"].get("evidence") or 0) for c in countries)
     return (
         MATRIX_CSS
-        + '<div class="mtable-wrap"><div class="mtable-head"><h3>12 国统计口径总表</h3>'
+        + f'<div class="mtable-wrap"><div class="mtable-head"><h3>{len(countries)} 国统计口径总表</h3>'
         + '<p>宏观为世界银行 2025 现价／人均／实际增速；机场为重点机场清单条数；线索与招标为站内已核条目。未披露以「–」表示，不做估算。</p></div>'
         + '<div class="mtable-scroll"><table class="mtable"><thead><tr>'
         + '<th>国家</th><th>次区域</th><th>GDP（亿美元）</th><th>人均（美元）</th><th>增速</th>'
         + '<th>人口（万）</th><th>面积（km²）</th><th>密度</th><th>重点机场</th><th>线索</th><th>招标（开放）</th><th>风险</th>'
         + '</tr></thead><tbody>' + "".join(rows) + '</tbody>'
-        + f'<tfoot><tr><td>合计 / 平均</td><td>12 国</td><td><b>{tot_gdp:,.0f}</b></td><td>–</td><td>–</td>'
+        + f'<tfoot><tr><td>合计 / 平均</td><td>{len(countries)} 国</td><td><b>{tot_gdp:,.0f}</b></td><td>–</td><td>–</td>'
         + f'<td>{tot_pop:,.0f} 万</td><td>–</td><td>–</td><td>{tot_ap}</td><td>–</td><td>–</td>'
         + f'<td>证据 {tot_ev} 条</td></tr></tfoot></table></div></div>'
     )
 
 
 def hero_map_wrap_html(countries=None):
+    """Flags with names for the 24 countries a reader must find at a glance,
+    bare dots (with the full stat in the tooltip) for the other 30 — 54 labels
+    with text would collide across West Africa and the Great Lakes."""
     idx = {c["iso"]: c for c in (countries or [])}
-    labels = "".join(
-        f'<span class="hl" style="--x:{x}%;--y:{y}%" title="{_hero_stat(idx.get(iso))}">'
-        f'<img src="thumbs/flags/{iso}.png" alt="" loading="lazy"><b>{name}</b></span>'
-        for iso, name, x, y in HERO_LABELS
-    )
+    parts = []
+    for iso, name, x, y, tier in HERO_LABELS:
+        stat = _hero_stat(idx.get(iso))
+        tip = f"{name}｜{stat}" if stat else name
+        if tier == "A":
+            parts.append(
+                f'<span class="hl" style="--x:{x}%;--y:{y}%" title="{tip}">'
+                f'<img src="thumbs/flags/{iso}.png" alt="" loading="lazy"><b>{name}</b></span>')
+        else:
+            parts.append(f'<span class="hp" style="--x:{x}%;--y:{y}%" title="{tip}"></span>')
+    labels = "".join(parts)
     return (
         '<div class="hero-map-wrap only-home" aria-hidden="true">'
         '<img class="hero-map" src="assets/region-map-africa.svg" alt="">'
@@ -348,14 +409,19 @@ def _make_resources(countries, resdata):
         resources.append(row)
         return rid
 
-    # Background: World Bank data for each of the twelve markets.
+    # Background: World Bank data for every country in scope (54 by UN M49).
     for c in countries:
         m = c["macro"]
-        summary = (
-            f"世界银行公开指标（{m['year']}）：GDP {m['gdp_usd']/1e9:,.1f} 亿美元、"
-            f"人均 {m['gdp_pc']:,.1f} 美元、实际增速 {m['growth']:+.1f}%、人口 {m['pop']:,}。"
-            "用于区域规模与增长比较，不构成项目证据。"
-        )
+        bits = [f"GDP {m['gdp_usd']/1e8:,.0f} 亿美元" if m.get("gdp_usd")
+                else "GDP 世行未公布（不以估算填充）"]
+        if m.get("gdp_pc"):
+            bits.append(f"人均 {m['gdp_pc']:,.0f} 美元")
+        if m.get("growth") is not None:
+            bits.append(f"实际增速 {m['growth']:+.1f}%")
+        if m.get("pop"):
+            bits.append(f"人口 {m['pop']:,}")
+        summary = (f"世界银行公开指标（{m['year']}）：" + "、".join(bits)
+                   + "。用于区域规模与增长比较，不构成项目证据。")
         add(country=c["name_zh"], category="经济", title=f"世界银行国别数据｜{c['name_zh']}",
             url=c["macro_source_url"], purpose="宏观对照：GDP、人均、增速、人口",
             source_type="国际机构", summary=summary, access="公开网页", frequency="每年",
@@ -453,7 +519,9 @@ def build_state():
     for c in countries:
         m = c["macro"]
         c["metrics"] = {
-            "gdp_bn": round(m["gdp_usd"] / 1e9, 2), "gdp_pc": m["gdp_pc"],
+            # 厄立特里亚与南苏丹世行不公布现价 GDP，留空而不是填估算
+            "gdp_bn": round(m["gdp_usd"] / 1e9, 2) if m.get("gdp_usd") else None,
+            "gdp_pc": m.get("gdp_pc"),
             "growth": m["growth"], "pop": m["pop"], "risk": c["risk"], "year": m["year"],
         }
         c["region"] = "africa"
@@ -754,6 +822,13 @@ def build_country_pages(state, site_css):
             doc = doc.replace(token, value)
         # province map now replaces the old continent locator, so keep the plain heading
         doc = doc.replace("核查日期 2026-12-11", "首版快照 2026-12-25")
+        # 42 of the 54 countries have no verified political dossier yet — drop the
+        # empty card rather than show five "未披露" rows
+        if not any(p.get(k) for k in ("head_of_state", "head_of_government", "ruling_party",
+                                      "legislature", "next_election")):
+            doc = doc.replace('<div class="cp-sec"><h2>政治与治理</h2><dl class="cp-dl"></dl></div>', "")
+            doc = doc.replace('<div class="cp-grid2">\n<div class="cp-sec"><h2>经济概况</h2>',
+                              '<div class="cp-grid2 single">\n<div class="cp-sec"><h2>经济概况</h2>')
         doc = doc.replace("本页数据来自公开统计与官方发布，标注年份；未能核实的字段写「未披露」，核查日期 2026-12-11，不做推测性填充。",
                           "本页数据来自公开统计、官方发布与公开报道，标注年份；未能核实的字段写「未披露」或「待核实」，首版快照 2026-12-25。")
         # remove any unknown double-underscore token if one was accidentally left from the imported template
@@ -783,8 +858,8 @@ def hero_stats_html(state, total_airports):
     tender = [x for x in state["curated"] if x.get("kind") == "tender_notice"]
     open_n = sum(1 for x in tender if x.get("status") == "open")
     cells = [
-        (len(state["countries"]), "覆盖国家 · 非洲 12 国"),
-        (total_airports, "重点机场 · 12 国清单"),
+        (len(state["countries"]), f"覆盖国家 · 非洲 {N_CN} 国"),
+        (total_airports, f"重点机场 · {N_CN} 国清单"),
         (len(state["curated"]), "证据条目 · 线索/公告/装机/要闻"),
         (len(state["resources"]), "公开来源与观察入口"),
         (len(tender), f"招标公告 · 在售 {open_n} 条"),
@@ -819,14 +894,14 @@ def build_site(state):
             raise SystemExit('ME hero-map wrapper not found — upstream template changed; update build.py hero handling')
         doc = re.sub(r'(<p class="countries-subtitle[^"]*">).*?</p>', lambda m: m.group(1) + COUNTRIES_LINE + "</p>", doc, count=1)
         # Regional copy and the Africa airport workbook.
-        doc = doc.replace("<i>中东 12 国</i>", "<i>非洲 12 国</i>")
+        doc = doc.replace("<i>中东 12 国</i>", f"<i>非洲 {N_CN} 国</i>")
         doc = doc.replace("万亿美元 · 2024 现价", "万亿美元 · 2025 现价")
         if kind == "economy":
             extra = (
                 '<div class="ekpi"><span class="ico">'
                 '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7">'
                 '<path d="M2 16l6-4 4 3 5-6 5 4"/><path d="M13 9h5v5"/></svg></span>'
-                '<small>重点机场</small><b id="k-airports">–</b><i>座 · 12 国清单</i></div>'
+                f'<small>重点机场</small><b id="k-airports">–</b><i>座 · {N_CN} 国清单</i></div>'
                 '<div class="ekpi"><span class="ico">'
                 '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7">'
                 '<path d="M6 3h9l4 4v14H6z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span>'
@@ -845,17 +920,18 @@ def build_site(state):
                                  lambda m: m.group(1) + _matrix, doc, count=1, flags=re.S)
             if _nmat != 1:
                 raise SystemExit("econ-band anchor not found")
-            needle = '<i>非洲 12 国</i></div>'
+            needle = f'<i>非洲 {N_CN} 国</i></div>'
             if needle not in doc:
-                raise SystemExit("econ KPI anchor (非洲 12 国) not found")
+                raise SystemExit("econ KPI anchor not found")
             doc = doc.replace(needle, needle + extra, 1)
         doc = doc.replace("高风险国家", "高风险关注国家")
-        doc = doc.replace("中东 12 国机场与航站楼明细（131 座机场）", f"非洲 12 国重点机场与实证线索（{total_airports} 座机场）")
+        doc = doc.replace("中东 12 国机场与航站楼明细（131 座机场）", f"非洲 {N_CN} 国重点机场与实证线索（{total_airports} 座机场）")
         doc = doc.replace("每座机场一行，含 12 国 131 座机场的 2025 客流、Terminal A–D 航站楼明细、Stand / PBB、CT Count、BPH、BHS 供应商与逐项来源链接。未披露字段留空。",
-                          "每座机场一行，含 12 国重点机场的公开启用年份、业主、BHS/安检要点与来源链接。未披露字段留空，不代表没有系统；本表为首版观察清单，不是全非洲机场统计全量。")
-        doc = doc.replace('href="assets/中东12国机场详情.xlsx"', 'href="assets/非洲12国重点机场.xlsx"')
+                          f"每座机场一行，含 {N_CN} 国重点机场的公开启用年份、业主、BHS/安检要点与来源链接。"
+                          "12 国为人工复核条目（带业主与 BHS 证据），其余按 OurAirports 定期航班机场自动列出；未披露字段留空，不代表没有系统。")
+        doc = doc.replace('href="assets/中东12国机场详情.xlsx"', f'href="assets/非洲{N_CN}国重点机场.xlsx"')
         doc = doc.replace("每国一页：经济、局势、行政区划、执政格局与机场线索", "每国一页：宏观与营商环境、重点机场、BHS / 旅检线索与证据来源")
-        doc = doc.replace("国别专页</h2>", "非洲 12 国 · 国别专页</h2>")
+        doc = doc.replace("国别专页</h2>", f"非洲 {N_CN} 国 · 国别专页</h2>")
         doc = doc.replace("站内记录分清原站日期、观察日期与核查日期。第三方转载、报价和宣传视频不等于官方开放招标或合同金额。",
                           "非洲首版 · 快照 2026-12-25 · 公开来源与证据链。第三方转载、报价和宣传材料不等于官方开放招标或合同金额；未核实项已标注「待核」。")
         # Show all recorded dates in this first-edition archive view (the ME default is 2y).
@@ -950,11 +1026,12 @@ def build_about(state, site_css):
 <div class="regionbar"><div class="shell"><span class="lead">区域</span>{region_bar_html()}</div></div>
 <section class="about-hero"><div class="shell"><div><span class="eyebrow">ABOUT THIS EDITION · AFRICA</span>
 <h1>把沙海的颜色，换成雨林绿与赤金</h1>
-<p>同一个德利 BHS 资源雷达、同一套五页结构与证据链；非洲首版从 12 个优先市场起步，用更鲜明的非洲配色区分区域身份，也为后续逐国扩围保留清晰边界。</p></div>
-<img src="assets/region-africa.svg" alt="非洲 12 国区域标识"></div></section>
+<p>同一个德利 BHS 资源雷达、同一套五页结构与证据链；非洲版按 UN M49 口径覆盖 <b>{N_CN} 个主权国家</b>，用更鲜明的非洲配色区分区域身份。宏观与机场字段已全量铺开，BHS／旅检线索仍只保留能核到来源的条目。</p></div>
+<img src="assets/region-africa.svg" alt="非洲区域示意地图"></div></section>
 <main class="shell about-main">
 <div class="about-stats">
-  <div class="about-stat"><b>12</b><small>首版优先市场（非全非洲 54 国）</small></div>
+  <div class="about-stat"><b>{N_CN}</b><small>全非主权国家（UN M49）</small></div>
+  <div class="about-stat"><b>{sum(len(c["major_airports"]) for c in state["countries"])}</b><small>重点机场清单条数</small></div>
   <div class="about-stat"><b>{len(state["resources"])}</b><small>公开来源与观察入口</small></div>
   <div class="about-stat"><b>{len(state["curated"])}</b><small>线索 / 公告 / 装机 / 要闻 / 视频条目</small></div>
   <div class="about-stat"><b>{open_n}</b><small>截至 2026-12-25 官方仍开放的 BHS/旅检标</small></div>
@@ -971,11 +1048,12 @@ def build_about(state, site_css):
   <div class="about-tags"><span class="about-tag">深绿导航与 Hero</span><span class="about-tag">金色开放标提示</span><span class="about-tag">浅鼠尾草纸面</span><span class="about-tag">CIMC Pteris 标识不变</span></div>
   <p class="about-foot-note">页眉、栏目标题、按钮、标签、图表与地图均沿用同一组颜色。地图轮廓来自 Natural Earth 公有领域 1:50m 数据，仅作市场定位，不构成边界立场。</p>
   </section>
-  <section class="about-card"><h2>首版范围与选择</h2>
-  <p>首版先取 <b>12 个航空市场</b>，覆盖东非 5、西非 4、北非 2、南部非洲 1。它们既有区域枢纽与在建大项目，也有可核查的公开招采信号；埃及按 2026-12-25 的最新口径归入非洲平台，不再重复出现在中东 12 国页面。</p>
+  <section class="about-card"><h2>覆盖范围与数据分层</h2>
+  <p>国家口径为 <b>UN M49 非洲 {N_CN} 国</b>：北非 6、西非 16、中非 9、东非 18、南部非洲 5（埃及归非洲）。西撒哈拉、索马里兰等非联合国会员实体不单列。</p>
+  <p>数据分两层：<b>12 国</b>（南非、肯尼亚、埃塞俄比亚、尼日利亚、加纳、卢旺达、坦桑尼亚、乌干达、塞内加尔、科特迪瓦、摩洛哥、埃及）做过逐项人工复核，机场条目带业主、BHS／旅检证据与来源链接；<b>其余 42 国</b>的宏观指标（GDP、人均、增速、人口、面积）取自世界银行开放数据，机场清单取自 OurAirports 定期航班机场表，风险分档取自世界银行 WGI 政治稳定百分位——这些字段可复现，但没有逐条人工核到项目层面，页面已用「待核实」标明。</p>
   <div class="about-tags">{''.join(f'<span class="about-tag">{_e(c["name_zh"])} <b>{c["subregion"]}</b></span>' for c in state["countries"])}</div>
-  <p>这是“优先市场首版”，不是全非洲 54 国的统计全量。机场清单只列能核到业主、启用年份或项目证据的 40 座重点机场；未收录的国家和机场不视为空白，只是尚未进入首版范围。</p>
-  <div class="about-quote">下一批扩围可继续用同一套资源、线索、公告、历史项目、国家档案字段补齐，不需要另起一套站点。</div>
+  <p>机场清单只列有定期航班的大型／中型机场（12 国为人工筛选的重点机场，其余按 OurAirports 自动筛出），不是全部机场统计。没有收录到的机场不视为空白，只是尚未进入清单。</p>
+  <div class="about-quote">BHS／旅检线索、招标公告、装机与要闻仍只覆盖有实证的少数市场；国家层面的统计全集与项目层面的稀疏证据是两件事，页面把它们分开标注。</div>
   </section>
 
   <section class="about-card wide"><h2>证据口径：哪些数字能直接用于决策</h2>
@@ -995,18 +1073,18 @@ def build_about(state, site_css):
   <h3>线索</h3><p>BHS / 旅检双方向；项目机会、专业厂商、机场动态入口三种视角；可按设备细分、国家、阶段、日期筛选。</p>
   <h3>招标</h3><p>默认看“具体公告”，包含状态、截止日、采购人、原文；切“招标门户”看 20 个官方与第三方入口的可读性。</p>
   <h3>过往项目</h3><p>按 BHS / 旅检拆分，按国家与设备细分筛选；卡片显示供应商、系统、金额与备件，点证据链看全部来源。</p>
-  <h3>经济</h3><p>12 国 GDP 对比 + 国别要闻 + 战略/历史资料 + 12 张国别卡，点进去是完整国别页（经济、政治、安全、机场表、相关线索）。</p>
+  <h3>经济</h3><p>{N_CN} 国 GDP 对比 + {N_CN} 国统计口径总表 + 国别要闻 + 战略/历史资料 + {N_CN} 张国别卡，点进去是完整国别页（经济、政治、安全、机场表、相关线索）。</p>
   </section>
 
   <section class="about-card"><h2>怎么用与本地保存</h2>
-  <p>直接双击本目录的 <b>index.html</b> 即可离线浏览；五个页面和 12 张国别页之间的链接、筛选、搜索与详情弹窗不依赖服务器。外部原文、PDF、招标网站和地图来源需要联网。</p>
+  <p>直接双击本目录的 <b>index.html</b> 即可离线浏览；五个页面和 {N_CN} 张国别页之间的链接、筛选、搜索与详情弹窗不依赖服务器。外部原文、PDF、招标网站和地图来源需要联网。</p>
   <p>在“招标”页 2027-01-15 开放标的卡片上可按「归档到跟踪」，记录保存在当前浏览器的 localStorage；再次打开同一浏览器仍可看到。链接反馈也是本机队列，不会发送到网络。清除浏览器站点数据会清空这两类本机记录。</p>
   <div class="about-quote">这是一份研究快照，不构成投标资格、合同或法律意见。投标前请回到采购人原始公告、招标文件与官方答疑逐项核对。</div>
   </section>
 
   <section class="about-card wide"><h2>维护与复建</h2>
-  <p>所有内容从仓库根目录的 <b>africa_radar/data/</b> 下 7 个 JSON 文件读取：12 国档案、线索、招标公告、历史项目、国别要闻、资源目录与非洲边界数据。修改 JSON 后，在仓库根目录执行：</p>
-  <code class="about-code"><span>python africa_radar/build.py</span>    # 重建 africa/ 五个主页面、12 张国别页与快照
+  <p>所有内容从仓库根目录的 <b>africa_radar/data/</b> 下 7 个 JSON 文件读取：{N_CN} 国档案、线索、招标公告、历史项目、国别要闻、资源目录与非洲边界数据。修改 JSON 后，在仓库根目录执行：</p>
+  <code class="about-code"><span>python africa_radar/build.py</span>    # 重建 africa/ 五个主页面、{N_CN} 张国别页与快照
 <span>python africa_radar/make_assets.py</span>  # 仅在更新地图底图/主题标识时运行
 <span>python africa_radar/make_covers.py</span>  # 仅在更新封面图文字时运行</code>
   <p style="margin-top:9px">源模板与交互脚本分别保存在 <b>africa_radar/site_africa.js</b>、<b>africa_radar/data/</b>；站点本身不需要 Python 运行。中东平台保持原样：<a href="../airport_radar/index.html">中东 12 国平台 →</a> · <a href="../index.html">仓库总览入口 →</a></p>

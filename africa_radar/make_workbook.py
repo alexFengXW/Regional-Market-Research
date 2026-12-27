@@ -10,7 +10,8 @@ from openpyxl.utils import get_column_letter
 
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parent
-OUT = REPO / "africa" / "assets" / "非洲12国重点机场.xlsx"
+OUT_NAME = "非洲54国重点机场.xlsx"  # 54 by UN M49; kept in sync with countries.json
+OUT = REPO / "africa" / "assets" / OUT_NAME
 
 GREEN = "0B3B2E"
 GREEN_MID = "145B44"
@@ -82,8 +83,10 @@ def build_workbook(countries):
     for c in countries:
         m = c["macro"]
         ws2.append([
-            c["name_zh"], c["iso"].upper(), c["subregion"], c["capital"], m["pop"],
-            round(m["gdp_usd"] / 1e8, 1), round(m["gdp_pc"], 1), round(m["growth"], 1),
+            c["name_zh"], c["iso"].upper(), c["subregion"], c["capital"], m.get("pop"),
+            round(m["gdp_usd"] / 1e8, 1) if m.get("gdp_usd") else None,
+            round(m["gdp_pc"], 1) if m.get("gdp_pc") else None,
+            round(m["growth"], 1) if m.get("growth") is not None else None,
             {"high": "高风险关注", "mid": "局部风险", "low": "总体稳定"}.get(c["risk"], c["risk"]),
             c["currency"], c["macro_source_url"],
         ])
@@ -99,11 +102,12 @@ def build_workbook(countries):
     ws3 = wb.create_sheet("说明")
     ws3.sheet_view.showGridLines = False
     notes = [
-        ("非洲 12 国 · 重点机场与实证线索", True),
+        (f"非洲 {len(countries)} 国 · 重点机场与宏观口径", True),
         ("", False),
         ("首版快照：2026-12-25（北京时间）", False),
-        ("范围：南非、肯尼亚、埃塞俄比亚、尼日利亚、加纳、卢旺达、坦桑尼亚、乌干达、塞内加尔、科特迪瓦、摩洛哥、埃及。", False),
-        ("口径：本表是 12 个优先市场的重点机场观察清单（40 座），不是全非洲 54 国的机场统计全量。", False),
+        ("范围：UN M49 非洲 54 国（北非 6、西非 16、中非 9、东非 18、南部非洲 5），西撒哈拉与索马里兰不单列。", False),
+        (f"机场口径：南非、肯尼亚、埃塞俄比亚、尼日利亚、加纳、卢旺达、坦桑尼亚、乌干达、塞内加尔、科特迪瓦、摩洛哥、埃及 12 国为人工筛选的重点机场（带业主、BHS 与来源）；其余 42 国按 OurAirports 定期航班大型/中型机场自动列出，BHS 字段留空。", False),
+        ("覆盖条数：" + str(sum(len(c.get("major_airports") or []) for c in countries)) + " 座机场，不代表全非机场总数。", False),
         ("未披露：表示首版公开检索未找到可靠证据，不代表该机场没有行李系统或安检设备。", False),
         ("BHS / 旅检：按“公开文件明确写明”与“行业媒体/检索摘要”区分；未披露合同和供应商不补造。", False),
         ("宏观：世界银行 2025 年公开指标（GDP 现价美元、GDP 人均、实际增速、人口）；来源链接见“国别宏观”工作表。", False),

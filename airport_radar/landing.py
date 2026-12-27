@@ -56,7 +56,7 @@ def _read_snapshot(slug):
 
 def _region_card(region, stats):
     chips = (
-        f'<span>首发 {stats["countries"]} 国</span>'
+        f'<span>覆盖 {stats["countries"]} 国</span>'
         f'<span>{_num(stats["resources"])} 个来源与入口</span>'
         f'<span>{_num(stats["curated"])} 条证据</span>'
         f'<span>{stats["open"]} 条开放 BHS/旅检标</span>'
@@ -109,13 +109,13 @@ def build(state=None):
              desc='沙特、阿联酋、卡塔尔、科威特、阿曼等 12 个市场的机场台账。'
                   '以项目、业主与总包为主线，逐条线索附官方来源与核实状态；'
                   '含国别页、招标入口目录与装机矩阵。'),
-        dict(cls='af', name='非洲 12 国平台', short='非洲',
+        dict(cls='af', name='非洲 54 国平台', short='非洲',
              href='africa/index.html',
              badge='africa/assets/region-africa.svg',
-             kicker='AFRICA · 12 国',
-             desc='独立的五页结构、12 张国别页与 40 座重点机场。埃塞俄比亚比绍夫图、'
-                  '肯尼亚 JKIA、摩洛哥卡萨布兰卡等 BHS 线索，以及 ACSA 九机场 3D CT 换装、'
-                  '加纳与塞内加尔旅检升级等信号，均按与中东平台相同的证据链整理。'),
+             kicker='AFRICA · 54 国',
+             desc='UN M49 全非 54 国，54 张国别页与 187 座重点机场。宏观与机场字段全量铺开；'
+                  '南非 ACSA 九机场 3D CT 换装、开普敦 BHS 电控维保标、肯尼亚 JKIA、'
+                  '摩洛哥卡萨布兰卡等 BHS 线索按同一证据链整理。'),
         dict(cls='sea', name='东南亚 11 国平台', short='东南亚',
              href='sea/index.html',
              badge='sea/assets/region-sea.svg',
@@ -255,7 +255,7 @@ dialog#doc-dialog::backdrop{background:#0b1f2a66;backdrop-filter:blur(3px)}
 <button class="doc-btn" type="button" onclick="document.getElementById('doc-dialog').showModal()">说明文档</button>
 <h1>德利 BHS 资源雷达</h1>
 </div>
-<p class="lead">同一套证据链，<b>三个区域</b>并行维护：中东 12 国、非洲 12 国、东南亚 11 国。每个区域是独立平台，同样五页结构、同样来源与核实口径，可直接离线打开；选择下方区域进入。</p>
+<p class="lead">同一套证据链，<b>三个区域</b>并行维护：中东 12 国、非洲 54 国、东南亚 11 国。每个区域是独立平台，同样五页结构、同样来源与核实口径，可直接离线打开；选择下方区域进入。</p>
 <div class="totals">
 <div><b>3</b><span>区域独立平台</span></div>
 <div><b>__MARKET_COUNT__</b><span>优先市场</span></div>
@@ -278,7 +278,7 @@ __REGION_CARDS__
 <form method="dialog"><button class="doc-close">关闭</button></form></div>
 <div class="doc-body">
 <h4>这是什么</h4>
-<p>机场行李处理系统（BHS）与旅客安检（旅检）的区域项目智库。仓库并行维护三个独立平台——中东 12 国、非洲 12 国、东南亚 11 国，每个平台都是同样的五页结构（首页、线索、招标、过往项目、经济）加国别页，并把公开来源整理成可回溯的线索、公告、装机证据与要闻。</p>
+<p>机场行李处理系统（BHS）与旅客安检（旅检）的区域项目智库。仓库并行维护三个独立平台——中东 12 国、非洲 54 国、东南亚 11 国，每个平台都是同样的五页结构（首页、线索、招标、过往项目、经济）加国别页，并把公开来源整理成可回溯的线索、公告、装机证据与要闻。</p>
 <h4>怎么打开</h4>
 <ol><li>下载或克隆仓库，解压到本地。</li>
 <li>双击根目录的 <code>index.html</code>，在本页选择区域进入。</li>

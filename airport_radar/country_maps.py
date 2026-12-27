@@ -31,9 +31,17 @@ REGIONS = {
     },
     'africa': {
         'out': ROOT.parent / 'africa' / 'assets' / 'maps',
-        'codes': {'za': 'ZAF', 'ke': 'KEN', 'et': 'ETH', 'ng': 'NGA', 'gh': 'GHA',
-                  'rw': 'RWA', 'tz': 'TZA', 'ug': 'UGA', 'sn': 'SEN', 'ci': 'CIV',
-                  'ma': 'MAR', 'eg': 'EGY'},
+        'codes': {
+                  'dz': 'DZA', 'eg': 'EGY', 'ly': 'LBY', 'ma': 'MAR', 'sd': 'SDN', 'tn': 'TUN',
+                  'bj': 'BEN', 'bf': 'BFA', 'cv': 'CPV', 'ci': 'CIV', 'gm': 'GMB', 'gh': 'GHA',
+                  'gn': 'GIN', 'gw': 'GNB', 'lr': 'LBR', 'ml': 'MLI', 'mr': 'MRT', 'ne': 'NER',
+                  'ng': 'NGA', 'sn': 'SEN', 'sl': 'SLE', 'tg': 'TGO', 'ao': 'AGO', 'cm': 'CMR',
+                  'cf': 'CAF', 'td': 'TCD', 'cg': 'COG', 'cd': 'COD', 'gq': 'GNQ', 'ga': 'GAB',
+                  'st': 'STP', 'bi': 'BDI', 'dj': 'DJI', 'er': 'ERI', 'et': 'ETH', 'ke': 'KEN',
+                  'km': 'COM', 'mg': 'MDG', 'mw': 'MWI', 'mu': 'MUS', 'mz': 'MOZ', 'rw': 'RWA',
+                  'sc': 'SYC', 'so': 'SOM', 'ss': 'SSD', 'tz': 'TZA', 'ug': 'UGA', 'zm': 'ZMB',
+                  'zw': 'ZWE', 'bw': 'BWA', 'ls': 'LSO', 'na': 'NAM', 'sz': 'SWZ', 'za': 'ZAF',
+        },
     },
     'sea': {
         'out': ROOT.parent / 'sea' / 'assets' / 'maps',

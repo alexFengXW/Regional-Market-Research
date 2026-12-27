@@ -25,12 +25,30 @@ class AfricaData(unittest.TestCase):
         self.videos = load("videos.json")
         self.all = self.leads + self.tenders + self.history + self.news + self.videos
 
-    def test_twelve_priority_markets_and_40_airports(self):
-        self.assertEqual(len(self.countries), 12)
-        self.assertEqual(len({c["iso"] for c in self.countries}), 12)
-        self.assertEqual(sum(len(c["major_airports"]) for c in self.countries), 40)
-        self.assertIn("埃及", [c["name_zh"] for c in self.countries])
-        self.assertNotIn("以色列", [c["name_zh"] for c in self.countries])
+    def test_all_54_un_m49_states(self):
+        """Africa edition covers the 54 UN M49 member states, not a shortlist."""
+        self.assertEqual(len(self.countries), 54)
+        self.assertEqual(len({c["iso"] for c in self.countries}), 54)
+        names = [c["name_zh"] for c in self.countries]
+        for must in ("埃及", "南非", "尼日利亚", "阿尔及利亚", "佛得角", "塞舌尔",
+                     "南苏丹", "埃斯瓦蒂尼", "圣多美和普林西比"):
+            self.assertIn(must, names)
+        # UN M49 subregion split: 6 + 16 + 9 + 18 + 5
+        self.assertEqual(Counter(c["subregion"] for c in self.countries),
+                         {"北非": 6, "西非": 16, "中非": 9, "东非": 18, "南部非洲": 5})
+        self.assertNotIn("以色列", names)
+        self.assertNotIn("西撒哈拉", names)
+        # every country has macro + at least one airport, and a risk grade
+        for c in self.countries:
+            self.assertTrue(c["macro"].get("pop"), c["iso"])
+            self.assertTrue(c["area_km2"], c["iso"])
+            self.assertTrue(c["major_airports"], c["iso"])
+            self.assertIn(c["risk"], {"high", "mid", "low"}, c["iso"])
+        # world-bank gaps stay empty instead of being estimated
+        for iso in ("er", "ss"):
+            c = next(x for x in self.countries if x["iso"] == iso)
+            self.assertIsNone(c["macro"]["gdp_usd"], iso)
+        self.assertGreaterEqual(sum(len(c["major_airports"]) for c in self.countries), 150)
 
     def test_unique_curated_keys_and_expected_mix(self):
         keys = [x["item_key"] for x in self.all]

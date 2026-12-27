@@ -73,7 +73,7 @@ function renderSpotlight(){
  const rawFeed=(data.feeds&&data.feeds[page])||data.today_feed||[];
  // 招标页今日区只放在招 / 新开公告；已截止与历史标在下方「具体公告」清单里按状态查看
  const feed=page==='tenders'?rawFeed.filter(x=>x.status!=='closed'):rawFeed;
- const SUB={home:'首版跨线索、招标与国别要闻',leads:'首版项目机会 · BHS 与旅客安检',tenders:'官方公告与采购前信号 · 状态按 2026-12-25 快照',economy:'首版 12 国重点航空、安检与基础设施新闻',history:'近期装机与可核合同动态'};
+ const SUB={home:'首版跨线索、招标与国别要闻',leads:'首版项目机会 · BHS 与旅客安检',tenders:'官方公告与采购前信号 · 状态按 2026-12-25 快照',economy:'54 国宏观 + 重点航空、安检与基础设施新闻',history:'近期装机与可核合同动态'};
  $('spotlight').hidden=false;
  $('spot-subtitle').textContent=feed.length?`${SUB[page]||'今日更新'} · 共 ${feed.length} 条 · 左右滑动查看更多`:'';
  const EMPTY={leads:'今日无新增扩建 / 翻新线索',tenders:'当前没有 BHS / 旅检招标线索',economy:'今日无重要新闻',history:'今日无新装机证据'};
