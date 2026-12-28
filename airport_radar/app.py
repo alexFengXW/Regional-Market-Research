@@ -20,9 +20,9 @@ AFRICA_ROOT=(ROOT.parent/'africa').resolve()
 SEA_ROOT=(ROOT.parent/'sea').resolve()
 TOKEN_FILE=ROOT/'.admin_token'
 STATIC={path:(name,'text/html; charset=utf-8') for path,name in {
-    '/':'index.html','/index.html':'index.html','/leads.html':'leads.html',
-    '/tenders.html':'tenders.html','/economy.html':'economy.html',
-    '/history.html':'history.html','/owners.html':'owners.html',
+    '/':'index.html','/index.html':'index.html',
+    '/economy.html':'economy.html',
+    '/owners.html':'owners.html',
     '/admin.html':'admin.html'}.items()}
 STATIC['/logo.png']=('logo.png','image/png')
 # 国别页与配图在静态托管下直接可访问；本地预览也要能点开，否则经济页点进去是 404
@@ -30,19 +30,12 @@ for _iso in ('sy','lb','eg','iq','jo','kw','sa','bh','qa','ae','om','ye','tr'):
     STATIC[f'/country-{_iso}.html']=(f'country-{_iso}.html','text/html; charset=utf-8')
 _MIME={'.jpg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.json':'application/json'}
 ASSET_DIRS=('thumbs','assets')
+# 2026-12-28 平台逻辑重构：以业主为唯一入口，线索与招标不再单独成页，过往项目页取消。
 PAGES={
-    'home':('index.html','中东 12 国机场项目雷达','BHS + PASSENGER SCREENING',
-            ''),
-    'leads':('leads.html','项目线索 / 持续跟踪','PROJECT WATCH',
-             ''),
-    'tenders':('tenders.html','招标 / 采购动态','PROCUREMENT SIGNALS',
-               ''),
+    'owners':('owners.html','机场业主 / 决策人与项目','AIRPORT OWNERS',
+              '35 个业主与监管实体、130 座机场、64 位具名决策人：旗下机场、官网、采购入口、邮箱与 LinkedIn，在跟踪的线索与招标挂在同一页。'),
     'economy':('economy.html','国别窗口 / 经济与局势','COUNTRY INTELLIGENCE',
                ''),
-    'history':('history.html','过往项目 / 装机地图','INSTALLED BASE',
-               ''),
-    'owners':('owners.html','机场业主 / 触达通道','AIRPORT OWNERS',
-              '30 个业主实体、131 座机场的归属与触达路径：官网、采购入口、公开邮箱与电话。'),
 }
 
 def token():
@@ -129,6 +122,7 @@ def build_static():
             '__OWNERS_JSON__':owners_json,
         }.items(): html=html.replace(token,value)
         (ROOT/filename).write_text(html,encoding='utf-8')
+        if kind=='owners': (ROOT/'index.html').write_text(html,encoding='utf-8')
     try:
         import country_pages
         country_pages.build(state['curated'],state.get('countries') or [])
@@ -315,11 +309,11 @@ def main():
         result=storage.import_tender_access(json.loads(args.json_file.read_text(encoding='utf-8')))
         build_static();print(json.dumps(result,ensure_ascii=False));return
     build_static()
-    if args.command in ('init','rebuild'): print('总览入口、首页、四个子页及数据库已就绪');return
+    if args.command in ('init','rebuild'): print('总览入口、业主总览页（index.html 与 owners.html 同源）及数据库已就绪');return
     admin_token=token()
     port=args.port if args.command=='serve' else 8765
     print(f'前台 http://127.0.0.1:{port}/')
-    print(f'子页 http://127.0.0.1:{port}/leads.html · /tenders.html · /economy.html · /history.html')
+    print(f'子页 http://127.0.0.1:{port}/owners.html · /economy.html')
     print(f'后台 http://127.0.0.1:{port}/admin.html')
     print(f'本机管理口令: {admin_token}')
     print('仅监听本机；内网部署请另配身份验证、TLS及访问控制。',flush=True)

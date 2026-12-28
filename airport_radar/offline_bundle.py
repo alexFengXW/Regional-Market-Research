@@ -28,9 +28,6 @@ DEFAULT_ZIP = REPO / 'dist' / '德利BHS资源雷达-离线版.zip'
 MAIN_PAGES = (
     ('home', 'index.html'),
     ('overview', 'airport_radar/index.html'),
-    ('leads', 'airport_radar/leads.html'),
-    ('tenders', 'airport_radar/tenders.html'),
-    ('history', 'airport_radar/history.html'),
     ('economy', 'airport_radar/economy.html'),
 )
 

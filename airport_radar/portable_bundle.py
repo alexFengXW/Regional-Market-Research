@@ -28,9 +28,6 @@ DEFAULT_ZIP = REPO / 'dist' / f'{NAME}.zip'
 
 PAGES = (
     'index.html',
-    'leads.html',
-    'tenders.html',
-    'history.html',
     'economy.html',
 )
 

@@ -1,1426 +1,2429 @@
 [
-{
-"slug": "dhmi",
-"name_en": "Devlet Hava Meydanları İşletmesi (DHMI)",
-"name_zh": "土耳其国家机场管理局",
-"country": "土耳其",
-"iso": "tr",
-"role": "owner",
-"type": "国有企业",
-"site": "https://www.dhmi.gov.tr/",
-"contact_url": "https://www.dhmi.gov.tr/Sayfalar/Iletisim.aspx",
-"procurement": "https://www.dhmi.gov.tr/Sayfalar/IhaleIlanlari.aspx",
-"airports": [
-"EDO",
-"DLM",
-"GZT",
-"AOE",
-"ASR",
-"KYA",
-"BJV",
-"NAV",
-"COV",
-"ISL",
-"GNY",
-"ADF",
-"MZH",
-"AJI",
-"BZI",
-"BDM",
-"BAL",
-"BGG",
-"YEI",
-"KCO",
-"DIY",
-"EZS",
-"ERC",
-"ERZ",
-"GZP",
-"YKO",
-"HTY",
-"IGD",
-"KCM",
-"KSY",
-"KFS",
-"MLX",
-"MQM",
-"MSR",
-"OGU",
-"RZV",
-"SZF",
-"SXZ",
-"NOP",
-"VAS",
-"ISE",
-"TEQ",
-"TJK",
-"TZX",
-"USQ",
-"VAN",
-"KZR",
-"ONQ",
-"CKZ",
-"DNZ",
-"NKT"
-],
-"airport_count": 51,
-"emails": [
-"iletisimmerkezi@dhmi.gov.tr"
-],
-"phones": [
-"+903122042000",
-"+903122123917"
-],
-"fax": [],
-"address": "",
-"note": "全国 51 座机场的国有运营方；法定招标走 EKAP（政府采购平台），机场包件多数不是 BHS。",
-"logo": "assets/owners/dhmi.svg",
-"logo_source": "official",
-"airport_list": [
-"EDO Edremit",
-"DLM Dalaman",
-"GZT Gaziantep",
-"AOE Eskişehir",
-"ASR Kayseri",
-"KYA Konya",
-"BJV Bodrum",
-"NAV Nevşehir",
-"COV Tarsus",
-"ISL Istanbul(Bakırköy)",
-"GNY Şanlıurfa",
-"ADF Adıyaman",
-"MZH Amasya",
-"AJI Ağrı",
-"BZI Balıkesir",
-"BDM Bandırma",
-"BAL Batman",
-"BGG Bingöl",
-"YEI Yenişehir",
-"KCO Kartepe",
-"DIY Diyarbakır",
-"EZS Elazığ",
-"ERC Erzincan",
-"ERZ Erzurum",
-"GZP Gazipaşa",
-"YKO Hakkari",
-"HTY Antakya",
-"IGD Iğdır",
-"KCM Kahramanmaraş",
-"KSY Kars",
-"KFS Kastamonu",
-"MLX Malatya",
-"MQM Mardin",
-"MSR Muş",
-"OGU Ordu",
-"RZV Rize",
-"SZF Samsun",
-"SXZ Siirt",
-"NOP Sinop",
-"VAS Sivas",
-"ISE Isparta",
-"TEQ Çorlu",
-"TJK Tokat",
-"TZX Trabzon",
-"USQ Uşak",
-"VAN Van",
-"KZR Altıntaş",
-"ONQ Zonguldak",
-"CKZ Çanakkale",
-"DNZ Denizli",
-"NKT Şırnak"
-],
-"airport_pax": 48262788,
-"apcn": []
-},
-{
-"slug": "iga",
-"name_en": "İGA Istanbul Airport (IGA Havalimanı İşletmesi)",
-"name_zh": "伊斯坦布尔机场（IGA）",
-"country": "土耳其",
-"iso": "tr",
-"role": "owner",
-"type": "特许运营商",
-"site": "https://www.igairport.aero/",
-"contact_url": "https://www.igairport.aero/iletisim/",
-"procurement": "",
-"airports": [
-"IST"
-],
-"airport_count": 1,
-"emails": [
-"ist@igairport.aero",
-"csl25.matm@igairport.aero",
-"adv26.tndascm@igairport.aero",
-"mrk25.sltm@igairport.aero"
-],
-"phones": [
-"+904441442"
-],
-"fax": [],
-"address": "Tayakadın Mah. Ulubatlı Hasan Cad. No:255, Arnavutköy / İstanbul",
-"note": "IST 新机场 25 年特许经营（Kalyon/Cengiz/Mapa/Limak 联合体）；扩容包件走 IGA 自建采购。",
-"logo": "assets/owners/_mono_iga.svg",
-"logo_source": "monogram",
-"airport_list": [
-"IST Istanbul"
-],
-"airport_pax": 84513937,
-"apcn": []
-},
-{
-"slug": "tav",
-"name_en": "TAV Airports Holding",
-"name_zh": "TAV 机场控股",
-"country": "土耳其",
-"iso": "tr",
-"role": "owner",
-"type": "特许运营商",
-"site": "https://www.tavairports.com/",
-"contact_url": "https://tavairports.com/about-us/contact",
-"procurement": "",
-"airports": [
-"ADB",
-"ESB"
-],
-"airport_count": 2,
-"emails": [
-"info@tav.aero",
-"bizdev@tav.aero"
-],
-"phones": [
-"+902124633000"
-],
-"fax": [
-"+902124654213"
-],
-"address": "",
-"note": "ADB 与 ESB 的特许经营方；集团层面另有 20 余座机场（格鲁吉亚、马其顿、哈萨克等），本表只计中东 12 国内。",
-"logo": "assets/owners/tav.svg",
-"logo_source": "official",
-"airport_list": [
-"ADB Gaziemir",
-"ESB Ankara"
-],
-"airport_pax": 26592340,
-"apcn": []
-},
-{
-"slug": "fraport_tav",
-"name_en": "Fraport TAV Antalya Terminal Operations",
-"name_zh": "法兰克福-塔夫安塔利亚",
-"country": "土耳其",
-"iso": "tr",
-"role": "owner",
-"type": "特许运营商",
-"site": "https://www.antalya-airport.aero/",
-"contact_url": "https://www.antalya-airport.aero/contact-us",
-"procurement": "",
-"airports": [
-"AYT"
-],
-"airport_count": 1,
-"emails": [
-"cip@antalya-airport.aero"
-],
-"phones": [
-"+904442214"
-],
-"fax": [],
-"address": "",
-"note": "AYT 国际航站楼合资运营（Fraport 51% / TAV 49%）。",
-"logo": "assets/owners/fraport_tav.png",
-"logo_source": "official",
-"airport_list": [
-"AYT Antalya"
-],
-"airport_pax": 39000177,
-"apcn": []
-},
-{
-"slug": "isg",
-"name_en": "Istanbul Sabiha Gökçen Airport (ISG)",
-"name_zh": "伊斯坦布尔萨比哈·格克琴机场",
-"country": "土耳其",
-"iso": "tr",
-"role": "owner",
-"type": "特许运营商",
-"site": "https://www.sabihagokcen.aero/",
-"contact_url": "https://www.sabihagokcen.aero/corporate-info/about-us/contact-us",
-"procurement": "",
-"airports": [
-"SAW"
-],
-"airport_count": 1,
-"emails": [
-"isg@hs01.kep.tr",
-"sgchavalimani@hs01.kep.tr"
-],
-"phones": [
-"+902165888000",
-"+904443729",
-"+905363209590"
-],
-"fax": [
-"+902165888010"
-],
-"address": "Sabiha Gökçen Airport Terminal Building, Pendik 34906 Istanbul",
-"note": "马来西亚机场控股（MAHB）控股运营；ISG 与 SGC 在土耳其 KEP 系统各有一个注册邮箱，可直接投递。",
-"logo": "assets/owners/_mono_isg.svg",
-"logo_source": "monogram",
-"airport_list": [
-"SAW Pendik, Istanbul"
-],
-"airport_pax": 48407318,
-"apcn": []
-},
-{
-"slug": "cluster2",
-"name_en": "Cluster2 Airports Company",
-"name_zh": "第二机场集群公司",
-"country": "沙特阿拉伯",
-"iso": "sa",
-"role": "owner",
-"type": "机场运营集团",
-"site": "https://cluster2airports.sa/",
-"contact_url": "https://cluster2airports.sa/contact",
-"procurement": "",
-"airports": [
-"AHB",
-"EJH",
-"HOF",
-"ABT",
-"AJF",
-"AQI",
-"ULH",
-"RAE",
-"BHH",
-"DWD",
-"HAS",
-"GIZ",
-"EAM",
-"ELQ",
-"RAH",
-"SHW",
-"TUU",
-"TIF",
-"TUI",
-"YNB",
-"URY",
-"WAE"
-],
-"airport_count": 22,
-"emails": [],
-"phones": [],
-"fax": [],
-"address": "",
-"note": "2022 年成立，管 22 座中小与旅游机场；CEO Eng. Ali Masrahi；大马士革机场项目即由该公司发邮件触及。",
-"logo": "assets/owners/cluster2.png",
-"logo_source": "favicon",
-"airport_list": [
-"AHB Abha",
-"EJH Al Wajh",
-"HOF Al-Ahsa",
-"ABT Al-Baha",
-"AJF Al-Jouf",
-"AQI Hafr Al Batin",
-"ULH Al-Ula",
-"RAE Arar",
-"BHH Bisha",
-"DWD Dawadmi",
-"HAS Hail",
-"GIZ Jizan",
-"EAM Najran",
-"ELQ Qassim",
-"RAH Rafha",
-"SHW Sharurah",
-"TUU Tabuk",
-"TIF Taif",
-"TUI Turaif",
-"YNB Yanbu",
-"URY Gurayat",
-"WAE Wadi Al Dawasir"
-],
-"airport_pax": 20203858,
-"apcn": [
-"艾卜哈国际机场",
-"沃季国内机场",
-"阿哈萨国际机场",
-"巴哈国内机场（萨乌德国王）",
-"焦夫国际机场",
-"盖苏迈机场",
-"欧拉国际机场",
-"阿拉尔国内机场",
-"比沙国内机场",
-"达瓦迪米国内机场",
-"哈伊勒国际机场",
-"阿卜杜拉国王国际机场（吉赞）",
-"奈季兰国内机场",
-"纳伊夫亲王国际机场（卡西姆）",
-"拉夫哈国内机场",
-"沙鲁拉国内机场",
-"苏尔坦亲王国际机场（塔布克）",
-"塔伊夫国际机场",
-"图赖夫国内机场",
-"阿卜杜勒穆赫辛亲王国际机场（延布）",
-"古莱亚特国内机场",
-"瓦迪达瓦西尔国内机场"
-]
-},
-{
-"slug": "rac",
-"name_en": "Riyadh Airports Company (RAC)",
-"name_zh": "利雅得机场公司",
-"country": "沙特阿拉伯",
-"iso": "sa",
-"role": "owner",
-"type": "机场公司",
-"site": "https://www.riyadhairports.com/en",
-"contact_url": "https://www.riyadhairports.com/en/contact-us",
-"procurement": "https://www.riyadhairports.com/en/business-and-partnerships",
-"airports": [
-"RUH"
-],
-"airport_count": 1,
-"emails": [
-"info@riyadhairports.com"
-],
-"phones": [
-"+966920020090"
-],
-"fax": [],
-"address": "King Khalid International Airport, Airport Road, Riyadh",
-"note": "RUH 业主；Fraport Saudi Arabia 提供运营服务。",
-"logo": "assets/owners/rac.png",
-"logo_source": "favicon",
-"airport_list": [
-"RUH Riyadh"
-],
-"airport_pax": 40845304,
-"apcn": [
-"哈立德国王国际机场"
-]
-},
-{
-"slug": "jedco",
-"name_en": "Jeddah Airports Company (JEDCO)",
-"name_zh": "吉达机场公司",
-"country": "沙特阿拉伯",
-"iso": "sa",
-"role": "owner",
-"type": "机场公司",
-"site": "https://jed-airport.com/en",
-"contact_url": "https://jed-airport.com/",
-"procurement": "",
-"airports": [
-"JED"
-],
-"airport_count": 1,
-"emails": [
-"customer.care@jeddahairports.sa"
-],
-"phones": [
-"+966920011233"
-],
-"fax": [],
-"address": "King Abdulaziz International Airport, Jeddah 21442",
-"note": "JED 业主；T3A 扩建由 JEDCO 发包。",
-"logo": "assets/owners/_mono_jedco.svg",
-"logo_source": "monogram",
-"airport_list": [
-"JED Jeddah"
-],
-"airport_pax": 53491949,
-"apcn": [
-"阿卜杜勒阿齐兹国王国际机场"
-]
-},
-{
-"slug": "daco",
-"name_en": "Dammam Airports Company (DACO)",
-"name_zh": "达曼机场公司",
-"country": "沙特阿拉伯",
-"iso": "sa",
-"role": "owner",
-"type": "机场公司",
-"site": "https://kfia.sa/",
-"contact_url": "https://kfia.sa/Contact-Us",
-"procurement": "",
-"airports": [
-"DMM"
-],
-"airport_count": 1,
-"emails": [
-"info@dammamairports.sa",
-"commerce.info@dammamairports.sa"
-],
-"phones": [
-"+9668002499999"
-],
-"fax": [],
-"address": "King Fahd International Airport, Main P.O Box 3477, Dammam 31471",
-"note": "DMM 业主；同时受 Matarat 体系管辖。",
-"logo": "assets/owners/_mono_daco.svg",
-"logo_source": "monogram",
-"airport_list": [
-"DMM Dammam"
-],
-"airport_pax": 13657756,
-"apcn": [
-"法赫德国王国际机场"
-]
-},
-{
-"slug": "tibah",
-"name_en": "Tibah Airports Development Company",
-"name_zh": "提巴机场开发公司",
-"country": "沙特阿拉伯",
-"iso": "sa",
-"role": "owner",
-"type": "特许运营商",
-"site": "https://tibahairports.com/en-EN",
-"contact_url": "https://tibahairports.com/en-EN/business",
-"procurement": "https://tibahairports.com/en-EN/business",
-"airports": [
-"MED"
-],
-"airport_count": 1,
-"emails": [
-"medslotteam@tibahairports.com"
-],
-"phones": [
-"+966115108733"
-],
-"fax": [],
-"address": "",
-"note": "MED 业主；T2 BHS（交叉带分拣）由 Leonardo+Mafa+Beltcon 中标，2027 开工。",
-"logo": "assets/owners/tibah.svg",
-"logo_source": "official",
-"airport_list": [
-"MED Medina"
-],
-"airport_pax": 12359227,
-"apcn": [
-"穆罕默德·本·阿卜杜勒阿齐兹亲王国际机场"
-]
-},
-{
-"slug": "rsg",
-"name_en": "Red Sea Global / RSI Airport",
-"name_zh": "红海全球（红海国际机场）",
-"country": "沙特阿拉伯",
-"iso": "sa",
-"role": "owner",
-"type": "项目开发商",
-"site": "https://rsiairport.sa/en/",
-"contact_url": "https://rsiairport.sa/en/contact-us/",
-"procurement": "",
-"airports": [
-"RSI"
-],
-"airport_count": 1,
-"emails": [
-"info@rsiairport.sa"
-],
-"phones": [
-"+966145142355"
-],
-"fax": [],
-"address": "",
-"note": "红海项目开发商；RSI 由 daa International 运营。",
-"logo": "assets/owners/rsg.svg",
-"logo_source": "official",
-"airport_list": [
-"RSI Hanak"
-],
-"airport_pax": 139404,
-"apcn": [
-"红海国际机场"
-]
-},
-{
-"slug": "neom",
-"name_en": "NEOM Company",
-"name_zh": "NEOM 公司",
-"country": "沙特阿拉伯",
-"iso": "sa",
-"role": "owner",
-"type": "项目开发商",
-"site": "https://www.neom.com/en-us",
-"contact_url": "https://www.neom.com/en-us/our-business/suppliers",
-"procurement": "https://www.neom.com/en-us/our-business/suppliers",
-"airports": [
-"NUM"
-],
-"airport_count": 1,
-"emails": [],
-"phones": [],
-"fax": [],
-"address": "",
-"note": "NEOM Bay 机场由 NEOM 自持自营（2019 投运），不归 GACA 或 Cluster2。",
-"logo": "assets/owners/neom.png",
-"logo_source": "official",
-"airport_list": [
-"NUM Sharma"
-],
-"airport_pax": 277808,
-"apcn": [
-"新未来城湾机场"
-]
-},
-{
-"slug": "matarat",
-"name_en": "Matarat Holding Company",
-"name_zh": "马塔拉特控股",
-"country": "沙特阿拉伯",
-"iso": "sa",
-"role": "holding",
-"type": "控股集团",
-"site": "https://matarat.com.sa/",
-"contact_url": "https://matarat.com.sa/en-us/Pages/Vendors.aspx",
-"procurement": "https://matarat.com.sa/en-us/Pages/Vendors.aspx",
-"airports": [],
-"airport_count": 0,
-"emails": [
-"info@matarat.com.sa"
-],
-"phones": [],
-"fax": [],
-"address": "",
-"note": "沙特机场控股母公司，持 RAC/JEDCO/DACO/Tibah/Cluster2 股权，自身不直营机场；集团级采购在此层。",
-"logo": "assets/owners/_mono_matarat.svg",
-"logo_source": "monogram",
-"airport_list": [],
-"airport_pax": 0,
-"apcn": []
-},
-{
-"slug": "adairports",
-"name_en": "Abu Dhabi Airports",
-"name_zh": "阿布扎比机场公司",
-"country": "阿联酋",
-"iso": "ae",
-"role": "owner",
-"type": "机场公司",
-"site": "https://www.adairports.ae/en",
-"contact_url": "https://www.adairports.ae/en/contact-us",
-"procurement": "https://www.adairports.ae/en/partners/procurement",
-"airports": [
-"AUH",
-"AAN",
-"AZI",
-"ZDY",
-"XSB"
-],
-"airport_count": 5,
-"emails": [
-"info@adairports.ae"
-],
-"phones": [
-"+97128055000"
-],
-"fax": [],
-"address": "",
-"note": "5 座机场；采购门户在官网 partners/procurement，需注册供应商。",
-"logo": "assets/owners/adairports.png",
-"logo_source": "favicon",
-"airport_list": [
-"AUH Abu Dhabi",
-"AAN Al Ain",
-"AZI Abu Dhabi",
-"ZDY Delma Island",
-"XSB Sir Bani Yas"
-],
-"airport_pax": 32620000,
-"apcn": [
-"扎耶德国际机场（原阿布扎比国际机场）",
-"艾因国际机场",
-"巴廷行政机场",
-"达尔马机场",
-"锡尔巴尼亚斯岛机场"
-]
-},
-{
-"slug": "dubai_airports",
-"name_en": "Dubai Airports",
-"name_zh": "迪拜机场公司",
-"country": "阿联酋",
-"iso": "ae",
-"role": "owner",
-"type": "机场公司",
-"site": "https://dubaiairports.ae/",
-"contact_url": "https://dubaiairports.ae/contact-information",
-"procurement": "",
-"airports": [
-"DWC",
-"DXB"
-],
-"airport_count": 2,
-"emails": [],
-"phones": [
-"+97142245555"
-],
-"fax": [],
-"address": "",
-"note": "DXB/DWC 运营方；工程发包通常由 DAEP 出面。",
-"logo": "assets/owners/dubai_airports.png",
-"logo_source": "official",
-"airport_list": [
-"DWC Dubai",
-"DXB Dubai"
-],
-"airport_pax": 96200000,
-"apcn": [
-"阿勒马克图姆国际机场（迪拜世界中心）",
-"迪拜国际机场"
-]
-},
-{
-"slug": "daep",
-"name_en": "Dubai Aviation Engineering Projects (DAEP)",
-"name_zh": "迪拜航空工程局",
-"country": "阿联酋",
-"iso": "ae",
-"role": "owner",
-"type": "工程业主",
-"site": "https://www.daep.gov.ae/en",
-"contact_url": "https://www.daep.gov.ae/en/contact-us",
-"procurement": "https://www.daep.gov.ae/en/vendor-portal/",
-"airports": [],
-"airport_count": 0,
-"emails": [],
-"phones": [
-"+97142166000",
-"+97142166222"
-],
-"fax": [],
-"address": "",
-"note": "迪拜机场改扩建的实际发包主体（不持有机场），DXB/DWC 工程标都从这里出。",
-"logo": "assets/owners/daep.png",
-"logo_source": "official",
-"airport_list": [],
-"airport_pax": 0,
-"apcn": []
-},
-{
-"slug": "shj",
-"name_en": "Sharjah Airport Authority",
-"name_zh": "沙迦机场局",
-"country": "阿联酋",
-"iso": "ae",
-"role": "owner",
-"type": "机场管理局",
-"site": "https://www.sharjahairport.ae/en",
-"contact_url": "https://www.sharjahairport.ae/en/business/contact-us/",
-"procurement": "https://www.sharjahairport.ae/en/business/",
-"airports": [
-"SHJ"
-],
-"airport_count": 1,
-"emails": [
-"info@sharjahairport.ae"
-],
-"phones": [
-"+97165581111"
-],
-"fax": [],
-"address": "P.O.Box 8 Sharjah, UAE",
-"note": "沙迦机场运营与发包主体。",
-"logo": "assets/owners/shj.png",
-"logo_source": "favicon",
-"airport_list": [
-"SHJ Sharjah"
-],
-"airport_pax": 19480000,
-"apcn": [
-"沙迦国际机场"
-]
-},
-{
-"slug": "rak",
-"name_en": "Ras Al Khaimah International Airport",
-"name_zh": "哈伊马角国际机场",
-"country": "阿联酋",
-"iso": "ae",
-"role": "owner",
-"type": "机场公司",
-"site": "https://www.rakairport.com/",
-"contact_url": "https://www.rakairport.com/contact",
-"procurement": "",
-"airports": [
-"RKT"
-],
-"airport_count": 1,
-"emails": [
-"info@rakairport.com",
-"feedback@rakairport.com"
-],
-"phones": [
-"+97172075200",
-"+97172075208"
-],
-"fax": [
-"+97172448199"
-],
-"address": "P.O. Box 501, Ras Al Khaimah",
-"note": "哈伊马角机场公司。",
-"logo": "assets/owners/rak.png",
-"logo_source": "official",
-"airport_list": [
-"RKT Ras Khaimah"
-],
-"airport_pax": 1000303,
-"apcn": [
-"哈伊马角国际机场"
-]
-},
-{
-"slug": "fjr",
-"name_en": "Fujairah International Airport",
-"name_zh": "富查伊拉国际机场",
-"country": "阿联酋",
-"iso": "ae",
-"role": "owner",
-"type": "机场公司",
-"site": "https://www.fujairahairport.com/",
-"contact_url": "https://www.fujairahairport.com/",
-"procurement": "",
-"airports": [
-"FJR"
-],
-"airport_count": 1,
-"emails": [
-"emh@fia.ae"
-],
-"phones": [
-"+97192226222"
-],
-"fax": [],
-"address": "",
-"note": "富查伊拉机场。",
-"logo": "assets/owners/_mono_fjr.svg",
-"logo_source": "monogram",
-"airport_list": [
-"FJR Fujairah"
-],
-"airport_pax": 164600,
-"apcn": [
-"富查伊拉国际机场"
-]
-},
-{
-"slug": "matar",
-"name_en": "MATAR – Qatar Company for Airports Operation and Management",
-"name_zh": "马塔尔机场运营管理公司",
-"country": "卡塔尔",
-"iso": "qa",
-"role": "owner",
-"type": "机场公司",
-"site": "https://www.dohahamadairport.com/",
-"contact_url": "https://www.dohahamadairport.com/contact_list",
-"procurement": "",
-"airports": [
-"DOH"
-],
-"airport_count": 1,
-"emails": [
-"contact-us@hamadairport.com.qa",
-"hiamedia@hamadairport.com.qa",
-"matarairlinedev@hamadairport.com.qa"
-],
-"phones": [
-"+97440106666"
-],
-"fax": [
-"+97444457015"
-],
-"address": "P.O Box 24659, Doha, Qatar",
-"note": "DOH 运营与采购主体；HIA 扩容 BHS 由其发包。",
-"logo": "assets/owners/matar.svg",
-"logo_source": "official",
-"airport_list": [
-"DOH Doha"
-],
-"airport_pax": 54300000,
-"apcn": [
-"哈马德国际机场"
-]
-},
-{
-"slug": "bac",
-"name_en": "Bahrain Airport Company (BAC)",
-"name_zh": "巴林机场公司",
-"country": "巴林",
-"iso": "bh",
-"role": "owner",
-"type": "机场公司",
-"site": "https://www.bahrainairport.bh/",
-"contact_url": "https://www.bahrainairport.bh/contact-us",
-"procurement": "https://www.tenderboard.gov.bh/",
-"airports": [
-"BAH"
-],
-"airport_count": 1,
-"emails": [
-"feedback@bac.bh"
-],
-"phones": [
-"+97317138489",
-"+97380007777"
-],
-"fax": [],
-"address": "",
-"note": "BAH 运营与发包主体；招标在巴林 Tender Board 与自有门户并行。",
-"logo": "assets/owners/bac.svg",
-"logo_source": "official",
-"airport_list": [
-"BAH Manama"
-],
-"airport_pax": 9740000,
-"apcn": [
-"巴林国际机场"
-]
-},
-{
-"slug": "oamc",
-"name_en": "Oman Airports Management Company (OAMC)",
-"name_zh": "阿曼机场管理公司",
-"country": "阿曼",
-"iso": "om",
-"role": "owner",
-"type": "机场公司",
-"site": "https://www.omanairports.co.om/en",
-"contact_url": "https://www.omanairports.co.om/en/contact",
-"procurement": "https://www.omanairports.co.om/en/content/tenders",
-"airports": [
-"DQM",
-"KHS",
-"MCT",
-"SLL",
-"OHS"
-],
-"airport_count": 5,
-"emails": [
-"oamctenders@omanairports.com"
-],
-"phones": [
-"+96824402244",
-"+96824351234"
-],
-"fax": [],
-"address": "Head office — Muscat International Airport, Sultanate of Oman",
-"note": "5 座机场；供应商门户 apps.omanairports.com/ePortal，投标邮箱 oamctenders@omanairports.com。",
-"logo": "assets/owners/oamc.png",
-"logo_source": "official",
-"airport_list": [
-"DQM Duqm",
-"KHS Khasab",
-"MCT Muscat",
-"SLL Salalah",
-"OHS Suhar"
-],
-"airport_pax": 14939209,
-"apcn": [
-"杜库姆国际机场",
-"海塞卜机场",
-"马斯喀特国际机场",
-"塞拉莱国际机场",
-"苏哈尔国际机场"
-]
-},
-{
-"slug": "aig",
-"name_en": "Airport International Group (AIG)",
-"name_zh": "机场国际集团",
-"country": "约旦",
-"iso": "jo",
-"role": "owner",
-"type": "特许运营商",
-"site": "https://www.aig.aero/en",
-"contact_url": "https://www.aig.aero/en/contact-us",
-"procurement": "https://www.aig.aero/en/tenders/",
-"airports": [
-"ADJ",
-"AMM"
-],
-"airport_count": 2,
-"emails": [
-"contactus@aig.aero",
-"comment@aig.aero"
-],
-"phones": [
-"+96264453000",
-"+96265002777"
-],
-"fax": [
-"+96264453444"
-],
-"address": "P.O. Box 39052 Amman 11104 Jordan. Address Alpha Building, 2nd Floor",
-"note": "AMM 25 年特许经营（AIG 为业主侧）；ADJ 由 AIG 体系管理。",
-"logo": "assets/owners/aig.svg",
-"logo_source": "official",
-"airport_list": [
-"ADJ Amman",
-"AMM Amman"
-],
-"airport_pax": 9789851,
-"apcn": [
-"安曼民用机场（马尔卡）",
-"阿莉娅王后国际机场"
-]
-},
-{
-"slug": "aac",
-"name_en": "Aqaba Airports Company (AAC)",
-"name_zh": "亚喀巴机场公司",
-"country": "约旦",
-"iso": "jo",
-"role": "owner",
-"type": "机场公司",
-"site": "",
-"contact_url": "https://www.aac.jo/ (home)",
-"procurement": "",
-"airports": [
-"AQJ"
-],
-"airport_count": 1,
-"emails": [],
-"phones": [
-"+96232012111"
-],
-"fax": [],
-"address": "",
-"note": "亚喀巴侯赛因国王国际机场业主。",
-"logo": "assets/owners/_mono_aac.svg",
-"logo_source": "monogram",
-"airport_list": [
-"AQJ Aqaba"
-],
-"airport_pax": 213000,
-"apcn": [
-"侯赛因国王国际机场（亚喀巴）"
-]
-},
-{
-"slug": "gcaan",
-"name_en": "General Company for Airport Management and Air Navigation (GCAAN)",
-"name_zh": "伊拉克机场管理与航空导航总公司",
-"country": "伊拉克",
-"iso": "iq",
-"role": "owner",
-"type": "国有企业",
-"site": "https://gcaan.gov.iq/",
-"contact_url": "https://gcaan.gov.iq/",
-"procurement": "https://itp.iq/",
-"airports": [
-"BGW",
-"BSR",
-"OSM",
-"XNH",
-"KIB"
-],
-"airport_count": 5,
-"emails": [],
-"phones": [],
-"fax": [],
-"address": "",
-"note": "2026-06-20 内阁决议撤销交通部机场管理局，机场管理并入原 GCANS 并改名 GCAAN，直管巴格达、巴士拉、摩苏尔、纳西里耶、卡尔巴拉；BGW 已授标 CAAP+Amwaj 做 PPP 特许。",
-"logo": "assets/owners/_mono_gcaan.svg",
-"logo_source": "monogram",
-"airport_list": [
-"BGW Baghdad",
-"BSR Basra",
-"OSM Mosul",
-"XNH Nasiriyah",
-"KIB Kerbala"
-],
-"airport_pax": 3600000,
-"apcn": [
-"巴格达国际机场",
-"巴士拉国际机场",
-"摩苏尔国际机场",
-"纳西里耶国际机场",
-"卡尔巴拉国际机场"
-]
-},
-{
-"slug": "krg",
-"name_en": "Kurdistan Regional Government – Airports",
-"name_zh": "库尔德自治区机场",
-"country": "伊拉克",
-"iso": "iq",
-"role": "owner",
-"type": "地方政府",
-"site": "https://www.sulairport.krd/",
-"contact_url": "https://www.sulairport.krd/",
-"procurement": "",
-"airports": [
-"EBL",
-"ISU"
-],
-"airport_count": 2,
-"emails": [],
-"phones": [],
-"fax": [],
-"address": "",
-"note": "埃尔比勒与苏莱曼尼亚由库区自治政府自管自营，联邦 GCAAN 不介入；EBL 另有 Erbil Airport 独立招商。",
-"logo": "assets/owners/_mono_krg.svg",
-"logo_source": "monogram",
-"airport_list": [
-"EBL Erbil",
-"ISU Sulaymaniyah"
-],
-"airport_pax": 2400000,
-"apcn": [
-"埃尔比勒国际机场",
-"苏莱曼尼亚国际机场（贾拉勒·塔拉巴尼国际机场）"
-]
-},
-{
-"slug": "najaf",
-"name_en": "Najaf Airport Authority",
-"name_zh": "纳杰夫机场管理局",
-"country": "伊拉克",
-"iso": "iq",
-"role": "owner",
-"type": "地方政府",
-"site": "",
-"contact_url": "",
-"procurement": "",
-"airports": [
-"NJF"
-],
-"airport_count": 1,
-"emails": [],
-"phones": [
-"+96433334935"
-],
-"fax": [],
-"address": "",
-"note": "纳杰夫机场由省政府运营，不属于联邦交通部系统。",
-"logo": "assets/owners/_mono_najaf.svg",
-"logo_source": "monogram",
-"airport_list": [
-"NJF Najaf"
-],
-"airport_pax": 2800000,
-"apcn": [
-"纳杰夫国际机场"
-]
-},
-{
-"slug": "kirkuk",
-"name_en": "Kirkuk Provincial Investment Commission",
-"name_zh": "基尔库克省投资委员会",
-"country": "伊拉克",
-"iso": "iq",
-"role": "owner",
-"type": "地方政府",
-"site": "",
-"contact_url": "",
-"procurement": "",
-"airports": [
-"KIK"
-],
-"airport_count": 1,
-"emails": [],
-"phones": [],
-"fax": [],
-"address": "",
-"note": "基尔库克机场由省投资委员会运营（2026-09 报道），联邦与省方权责仍在博弈。",
-"logo": "assets/owners/_mono_kirkuk.svg",
-"logo_source": "monogram",
-"airport_list": [
-"KIK Kirkuk"
-],
-"airport_pax": 0,
-"apcn": [
-"基尔库克国际机场"
-]
-},
-{
-"slug": "cama",
-"name_en": "Civil Aviation and Meteorology Authority (CAMA)",
-"name_zh": "也门民航与气象局",
-"country": "也门",
-"iso": "ye",
-"role": "state_direct",
-"type": "主管局直营",
-"site": "https://cama.gov.ye/",
-"contact_url": "http://cama.gov.ye/",
-"procurement": "",
-"airports": [
-"ADE",
-"AAY",
-"RIY",
-"SAH",
-"SCT",
-"AXK",
-"BHN",
-"HOD",
-"GXF"
-],
-"airport_count": 9,
-"emails": [
-"camair@cama.gov.ye"
-],
-"phones": [
-"+967777474240"
-],
-"fax": [
-"274718272645"
-],
-"address": "",
-"note": "也门无独立机场公司，民航局既是监管也是运营方；亚丁等南部机场实际由南方过渡委员会控制，萨那在胡塞手中。",
-"logo": "assets/owners/cama.png",
-"logo_source": "official",
-"airport_list": [
-"ADE Aden",
-"AAY Al Ghaydah",
-"RIY Mukalla(Riyan)",
-"SAH Sana'a",
-"SCT Hadibu",
-"AXK Ataq",
-"BHN Beihan",
-"HOD Hodeidah",
-"GXF Seiyun"
-],
-"airport_pax": 2070370,
-"apcn": [
-"亚丁国际机场",
-"盖达国际机场",
-"利扬国际机场（穆卡拉）",
-"萨那国际机场",
-"索科特拉机场（哈迪布）",
-"阿塔克机场（沙布瓦）",
-"贝汉机场",
-"荷台达国际机场",
-"赛文国际机场（哈德拉毛）"
-]
-},
-{
-"slug": "gaca_sy",
-"name_en": "General Authority of Civil Aviation and Air Transport (Syria)",
-"name_zh": "叙利亚民航与航空运输总局",
-"country": "叙利亚",
-"iso": "sy",
-"role": "state_direct",
-"type": "主管局直营",
-"site": "https://gaca.gov.sy/en",
-"contact_url": "https://gaca.gov.sy/en/contact-us",
-"procurement": "https://gaca.gov.sy/en/tenders",
-"airports": [
-"ALP",
-"DAM",
-"DEZ",
-"PMS",
-"KAC"
-],
-"airport_count": 5,
-"emails": [
-"info@gaca.gov.sy"
-],
-"phones": [
-"+963115400700",
-"+963115400981"
-],
-"fax": [],
-"address": "",
-"note": "叙利亚无独立机场公司，DAM/ALP 由总局自持自营；2026 年阿勒颇机场扩建中，公开招标页在 gaca.gov.sy/en/tenders。",
-"logo": "assets/owners/gaca_sy.png",
-"logo_source": "favicon",
-"airport_list": [
-"ALP Aleppo",
-"DAM Damascus",
-"DEZ Deir ez-Zor",
-"PMS Tadmur",
-"KAC Qamishli"
-],
-"airport_pax": 1630896,
-"apcn": [
-"阿勒颇国际机场",
-"大马士革国际机场",
-"代尔祖尔国际机场",
-"巴尔米拉机场（泰德穆尔）",
-"卡米什利国际机场"
-]
-},
-{
-"slug": "dgca_kw",
-"name_en": "Directorate General of Civil Aviation (Kuwait)",
-"name_zh": "科威特民航总局",
-"country": "科威特",
-"iso": "kw",
-"role": "state_direct",
-"type": "主管局直营",
-"site": "https://www.dgca.gov.kw/",
-"contact_url": "https://www.dgca.gov.kw/ContactUs",
-"procurement": "https://www.dgca.gov.kw/Tenders?menuid=11",
-"airports": [
-"KWI"
-],
-"airport_count": 1,
-"emails": [],
-"phones": [],
-"fax": [
-"24744396"
-],
-"address": "P.O.Box 17 Safat - Postal Code 13001 State of Kuwait",
-"note": "KWI 由总局直接管理与运营（另设 T2 由工程承包发包）；招标公告在官网 Tenders 栏。",
-"logo": "assets/owners/dgca_kw.png",
-"logo_source": "official",
-"airport_list": [
-"KWI Kuwait City"
-],
-"airport_pax": 14930000,
-"apcn": [
-"科威特国际机场"
-]
-},
-{
-"slug": "dgca_lb",
-"name_en": "Directorate General of Civil Aviation (Lebanon)",
-"name_zh": "黎巴嫩民航总局",
-"country": "黎巴嫩",
-"iso": "lb",
-"role": "state_direct",
-"type": "主管局直营",
-"site": "https://www.beirutairport.gov.lb/",
-"contact_url": "https://www.beirutairport.gov.lb/_contact_us.php",
-"procurement": "",
-"airports": [
-"BEY",
-"KYE"
-],
-"airport_count": 2,
-"emails": [],
-"phones": [],
-"fax": [],
-"address": "",
-"note": "贝鲁特机场由总局直管；招标走公共采购局与部委公告。",
-"logo": "assets/owners/dgca_lb.png",
-"logo_source": "official",
-"airport_list": [
-"BEY Beirut",
-"KYE Tripoli"
-],
-"airport_pax": 7011129,
-"apcn": [
-"贝鲁特-拉菲克·哈里里国际机场",
-"勒内·穆阿瓦德机场（格拉亚特，的黎波里以北）"
-]
-},
-{
-"slug": "rsaf",
-"name_en": "Royal Saudi Air Force – King Saud Air Base (KMC)",
-"name_zh": "沙特皇家空军（哈立德国王军事城机场）",
-"country": "沙特阿拉伯",
-"iso": "sa",
-"role": "military",
-"type": "军方",
-"site": "",
-"contact_url": "",
-"procurement": "",
-"airports": [
-"KMC"
-],
-"airport_count": 1,
-"emails": [],
-"phones": [],
-"fax": [],
-"address": "",
-"note": "KMC 为军民合用军用机场（RSAF 4 Wing 驻地），民航部分不构成 BHS 商业机会。",
-"logo": "assets/owners/_mono_rsaf.svg",
-"logo_source": "monogram",
-"airport_list": [
-"KMC King Khaled Military City"
-],
-"airport_pax": 0,
-"apcn": [
-"哈立德国王军事城机场"
-]
-},
-{
-"slug": "gaca_sa",
-"name_en": "General Authority of Civil Aviation (GACA, Saudi Arabia)",
-"name_zh": "沙特民航总局",
-"country": "沙特阿拉伯",
-"iso": "sa",
-"role": "regulator",
-"type": "监管/招标平台",
-"site": "https://gaca.gov.sa/web/en-gb",
-"contact_url": "https://gaca.gov.sa/helping-and-support",
-"procurement": "https://etimad.sa/",
-"airports": [],
-"airport_count": 0,
-"emails": [
-"1929@gaca.gov.sa",
-"achq@gaca.gov.sa"
-],
-"phones": [
-"00966115253333"
-],
-"fax": [],
-"address": "",
-"note": "机场已全部移交各机场公司，GACA 只保留监管与系统级采购；国家级招标在 Etimad 平台。",
-"logo": "assets/owners/gaca_sa.png",
-"logo_source": "official",
-"airport_list": [],
-"airport_pax": 0,
-"apcn": []
-},
-{
-"slug": "gcaa",
-"name_en": "General Civil Aviation Authority (UAE)",
-"name_zh": "阿联酋民航总局",
-"country": "阿联酋",
-"iso": "ae",
-"role": "regulator",
-"type": "监管/招标平台",
-"site": "https://www.gcaa.gov.ae/en",
-"contact_url": "https://www.gcaa.gov.ae/en/contact-us",
-"procurement": "",
-"airports": [],
-"airport_count": 0,
-"emails": [
-"customercare@gcaa.gov.ae"
-],
-"phones": [
-"+9718004466"
-],
-"fax": [],
-"address": "Abu Dhabi, United Arab Emirates",
-"note": "联邦监管机构，不运营机场；各机场由阿布扎比、迪拜、沙迦等公司运营。",
-"logo": "assets/owners/_mono_gcaa.svg",
-"logo_source": "monogram",
-"airport_list": [],
-"airport_pax": 0,
-"apcn": []
-},
-{
-"slug": "icaa_iq",
-"name_en": "Iraqi Civil Aviation Authority (ICAA)",
-"name_zh": "伊拉克民航局",
-"country": "伊拉克",
-"iso": "iq",
-"role": "regulator",
-"type": "监管/招标平台",
-"site": "http://icaa.gov.iq/",
-"contact_url": "http://icaa.gov.iq/",
-"procurement": "https://itp.iq/",
-"airports": [],
-"airport_count": 0,
-"emails": [
-"dg@icaa.gov.iq",
-"aerodromes.manager@icaa.gov.iq"
-],
-"phones": [],
-"fax": [],
-"address": "",
-"note": "监管与机场发照机关，2026-06 后机场运营移交 GCAAN；招标仍挂交通部/ITP 统一窗口。",
-"logo": "assets/owners/icaa_iq.png",
-"logo_source": "official",
-"airport_list": [],
-"airport_pax": 0,
-"apcn": []
-}
+ {
+  "slug": "dhmi",
+  "name_en": "Devlet Hava Meydanları İşletmesi (DHMI)",
+  "name_zh": "土耳其国家机场管理局",
+  "country": "土耳其",
+  "iso": "tr",
+  "role": "owner",
+  "type": "国有企业",
+  "site": "https://www.dhmi.gov.tr/",
+  "contact_url": "https://www.dhmi.gov.tr/Sayfalar/Iletisim.aspx",
+  "procurement": "https://www.dhmi.gov.tr/Sayfalar/IhaleIlanlari.aspx",
+  "airports": [
+   "EDO",
+   "DLM",
+   "GZT",
+   "AOE",
+   "ASR",
+   "KYA",
+   "BJV",
+   "NAV",
+   "COV",
+   "ISL",
+   "GNY",
+   "ADF",
+   "MZH",
+   "AJI",
+   "BZI",
+   "BDM",
+   "BAL",
+   "BGG",
+   "YEI",
+   "KCO",
+   "DIY",
+   "EZS",
+   "ERC",
+   "ERZ",
+   "GZP",
+   "YKO",
+   "HTY",
+   "IGD",
+   "KCM",
+   "KSY",
+   "KFS",
+   "MLX",
+   "MQM",
+   "MSR",
+   "OGU",
+   "RZV",
+   "SZF",
+   "SXZ",
+   "NOP",
+   "VAS",
+   "ISE",
+   "TEQ",
+   "TJK",
+   "TZX",
+   "USQ",
+   "VAN",
+   "KZR",
+   "ONQ",
+   "CKZ",
+   "DNZ",
+   "NKT"
+  ],
+  "airport_count": 51,
+  "emails": [
+   "iletisimmerkezi@dhmi.gov.tr"
+  ],
+  "phones": [
+   "+903122042000",
+   "+903122123917"
+  ],
+  "fax": [],
+  "address": "",
+  "note": "全国 51 座机场的国有运营方；法定招标走 EKAP（政府采购平台），机场包件多数不是 BHS。",
+  "logo": "assets/owners/dhmi.svg",
+  "logo_source": "official",
+  "airport_list": [
+   "EDO Edremit",
+   "DLM Dalaman",
+   "GZT Gaziantep",
+   "AOE Eskişehir",
+   "ASR Kayseri",
+   "KYA Konya",
+   "BJV Bodrum",
+   "NAV Nevşehir",
+   "COV Tarsus",
+   "ISL Istanbul(Bakırköy)",
+   "GNY Şanlıurfa",
+   "ADF Adıyaman",
+   "MZH Amasya",
+   "AJI Ağrı",
+   "BZI Balıkesir",
+   "BDM Bandırma",
+   "BAL Batman",
+   "BGG Bingöl",
+   "YEI Yenişehir",
+   "KCO Kartepe",
+   "DIY Diyarbakır",
+   "EZS Elazığ",
+   "ERC Erzincan",
+   "ERZ Erzurum",
+   "GZP Gazipaşa",
+   "YKO Hakkari",
+   "HTY Antakya",
+   "IGD Iğdır",
+   "KCM Kahramanmaraş",
+   "KSY Kars",
+   "KFS Kastamonu",
+   "MLX Malatya",
+   "MQM Mardin",
+   "MSR Muş",
+   "OGU Ordu",
+   "RZV Rize",
+   "SZF Samsun",
+   "SXZ Siirt",
+   "NOP Sinop",
+   "VAS Sivas",
+   "ISE Isparta",
+   "TEQ Çorlu",
+   "TJK Tokat",
+   "TZX Trabzon",
+   "USQ Uşak",
+   "VAN Van",
+   "KZR Altıntaş",
+   "ONQ Zonguldak",
+   "CKZ Çanakkale",
+   "DNZ Denizli",
+   "NKT Şırnak"
+  ],
+  "airport_pax": 48262788,
+  "apcn": [],
+  "people": [
+   {
+    "person": "Dr. Fatih Çakmak",
+    "title": "Chairman of the Board & Director General",
+    "title_zh": "董事长兼总经理",
+    "tier": "最高决策",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://dhmi.gov.tr/Sayfalar/EN/DefaultEN.aspx",
+    "date": "2026-08-31",
+    "note": "2026-08-31 由副总经理升任；前任 Enes Çakmak 转任 BTK 委员",
+    "kind": "decision"
+   }
+  ],
+  "stance": "这个是中央机构，不涉及具体业务，需要针对具体机场跟进",
+  "stance_tag": "中央机构"
+ },
+ {
+  "slug": "iga",
+  "name_en": "İGA Istanbul Airport (IGA Havalimanı İşletmesi)",
+  "name_zh": "伊斯坦布尔机场（IGA）",
+  "country": "土耳其",
+  "iso": "tr",
+  "role": "owner",
+  "type": "特许运营商",
+  "site": "https://www.igairport.aero/",
+  "contact_url": "https://www.igairport.aero/iletisim/",
+  "procurement": "",
+  "airports": [
+   "IST"
+  ],
+  "airport_count": 1,
+  "emails": [
+   "ist@igairport.aero",
+   "csl25.matm@igairport.aero",
+   "adv26.tndascm@igairport.aero",
+   "mrk25.sltm@igairport.aero"
+  ],
+  "phones": [
+   "+904441442"
+  ],
+  "fax": [],
+  "address": "Tayakadın Mah. Ulubatlı Hasan Cad. No:255, Arnavutköy / İstanbul",
+  "note": "IST 新机场 25 年特许经营（Kalyon/Cengiz/Mapa/Limak 联合体）；扩容包件走 IGA 自建采购。",
+  "logo": "assets/owners/_mono_iga.svg",
+  "logo_source": "monogram",
+  "airport_list": [
+   "IST Istanbul"
+  ],
+  "airport_pax": 84513937,
+  "apcn": [],
+  "people": [
+   {
+    "person": "Selahattin Bilgen",
+    "title": "Chief Executive Officer",
+    "title_zh": "首席执行官",
+    "tier": "最高决策",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.istairport.com/en/announcements/number-of-scheduled-airlines-hosted-by-iga-istanbul-airport-reaches-120",
+    "date": "2026-12-01",
+    "note": "股权：Kalyon 55% / Cengiz 45%",
+    "kind": "decision"
+   }
+  ],
+  "stance": "VI ICS，VI 铁盘",
+  "stance_tag": "锁定"
+ },
+ {
+  "slug": "tav",
+  "name_en": "TAV Airports Holding",
+  "name_zh": "TAV 机场控股",
+  "country": "土耳其",
+  "iso": "tr",
+  "role": "owner",
+  "type": "特许运营商",
+  "site": "https://www.tavairports.com/",
+  "contact_url": "https://tavairports.com/about-us/contact",
+  "procurement": "",
+  "airports": [
+   "ADB",
+   "ESB"
+  ],
+  "airport_count": 2,
+  "emails": [
+   "info@tav.aero",
+   "bizdev@tav.aero"
+  ],
+  "phones": [
+   "+902124633000"
+  ],
+  "fax": [
+   "+902124654213"
+  ],
+  "address": "",
+  "note": "ADB 与 ESB 的特许经营方；集团层面另有 20 余座机场（格鲁吉亚、马其顿、哈萨克等），本表只计中东 12 国内。",
+  "logo": "assets/owners/tav.svg",
+  "logo_source": "official",
+  "airport_list": [
+   "ADB Gaziemir",
+   "ESB Ankara"
+  ],
+  "airport_pax": 26592340,
+  "apcn": [],
+  "people": [
+   {
+    "person": "Serkan Kaptan",
+    "title": "Chief Executive Officer",
+    "title_zh": "首席执行官",
+    "tier": "最高决策",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://tavairports.com/serkan-kaptan",
+    "date": "2026-12-03",
+    "note": "2022-05 起任；兼 ADP 执行委员会成员（中亚/中东/非洲/东欧/CIS）",
+    "kind": "decision"
+   },
+   {
+    "person": "Justine Coutard",
+    "title": "Board Chair",
+    "title_zh": "董事会主席",
+    "tier": "治理",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://ir.tav.aero/en-EN/",
+    "date": "2026-10-13",
+    "note": "ADP 系董事",
+    "kind": "decision"
+   },
+   {
+    "person": "Burcu Geriş",
+    "title": "Deputy CEO & CFO",
+    "title_zh": "副总裁兼首席财务官",
+    "tier": "财务/投资",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.ifc.org/en/pressroom/2025/ifc-supports-antalya-airport-expansion-to-strengthen-turkiye-s-tourism-sector",
+    "date": "2025-04-30",
+    "note": "投资与融资审批口；与官网 IR 页列的 Karim Ben Salem（CFO）并存，需辨现任分工",
+    "kind": "decision"
+   }
+  ],
+  "stance": "需要另行安排沟通",
+  "stance_tag": "推进"
+ },
+ {
+  "slug": "fraport_tav",
+  "name_en": "Fraport TAV Antalya Terminal Operations",
+  "name_zh": "法兰克福-塔夫安塔利亚",
+  "country": "土耳其",
+  "iso": "tr",
+  "role": "owner",
+  "type": "特许运营商",
+  "site": "https://www.antalya-airport.aero/",
+  "contact_url": "https://www.antalya-airport.aero/contact-us",
+  "procurement": "",
+  "airports": [
+   "AYT"
+  ],
+  "airport_count": 1,
+  "emails": [
+   "cip@antalya-airport.aero"
+  ],
+  "phones": [
+   "+904442214"
+  ],
+  "fax": [],
+  "address": "",
+  "note": "AYT 国际航站楼合资运营（Fraport 51% / TAV 49%）。",
+  "logo": "assets/owners/fraport_tav.png",
+  "logo_source": "official",
+  "airport_list": [
+   "AYT Antalya"
+  ],
+  "airport_pax": 39000177,
+  "apcn": [],
+  "people": [
+   {
+    "person": "Frank Quante",
+    "title": "General Manager (Genel Müdür)",
+    "title_zh": "总经理",
+    "tier": "最高决策",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.aa.com.tr/tr/isdunyasi/ulastirma/antalya-havalimanina-10-odul-birden/703402",
+    "date": "2026-07-11",
+    "note": "另有 Fraport AG 提名董事 Michael Reusch",
+    "kind": "decision"
+   }
+  ],
+  "stance": "运营单位，一般不涉及建设决策；有联系渠道，但 ICS 系统，VI 铁盘",
+  "stance_tag": "锁定"
+ },
+ {
+  "slug": "isg",
+  "name_en": "Istanbul Sabiha Gökçen Airport (ISG)",
+  "name_zh": "伊斯坦布尔萨比哈·格克琴机场",
+  "country": "土耳其",
+  "iso": "tr",
+  "role": "owner",
+  "type": "特许运营商",
+  "site": "https://www.sabihagokcen.aero/",
+  "contact_url": "https://www.sabihagokcen.aero/corporate-info/about-us/contact-us",
+  "procurement": "",
+  "airports": [
+   "SAW"
+  ],
+  "airport_count": 1,
+  "emails": [
+   "isg@hs01.kep.tr",
+   "sgchavalimani@hs01.kep.tr"
+  ],
+  "phones": [
+   "+902165888000",
+   "+904443729",
+   "+905363209590"
+  ],
+  "fax": [
+   "+902165888010"
+  ],
+  "address": "Sabiha Gökçen Airport Terminal Building, Pendik 34906 Istanbul",
+  "note": "马来西亚机场控股（MAHB）控股运营；ISG 与 SGC 在土耳其 KEP 系统各有一个注册邮箱，可直接投递。",
+  "logo": "assets/owners/_mono_isg.svg",
+  "logo_source": "monogram",
+  "airport_list": [
+   "SAW Pendik, Istanbul"
+  ],
+  "airport_pax": 48407318,
+  "apcn": [],
+  "people": [
+   {
+    "person": "Hanita Ahmad",
+    "title": "Managing Director (Yönetici Direktör)",
+    "title_zh": "董事总经理",
+    "tier": "最高决策",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.aa.com.tr/tr/isdunyasi/ulastirma/isg-misafir-deneyimi-odakli-egitim-programi-baslatti/704115",
+    "date": "2026-08-27",
+    "note": "MAHB 系；官方联系 isg@hs01.kep.tr",
+    "kind": "decision"
+   }
+  ],
+  "stance": "同 13 的情况，扩建需 ICS，VI 铁盘",
+  "stance_tag": "锁定"
+ },
+ {
+  "slug": "cluster2",
+  "name_en": "Cluster2 Airports Company",
+  "name_zh": "第二机场集群公司",
+  "country": "沙特阿拉伯",
+  "iso": "sa",
+  "role": "owner",
+  "type": "机场运营集团",
+  "site": "https://cluster2airports.sa/",
+  "contact_url": "https://cluster2airports.sa/contact",
+  "procurement": "",
+  "airports": [
+   "AHB",
+   "EJH",
+   "HOF",
+   "ABT",
+   "AJF",
+   "AQI",
+   "ULH",
+   "RAE",
+   "BHH",
+   "DWD",
+   "HAS",
+   "GIZ",
+   "EAM",
+   "ELQ",
+   "RAH",
+   "SHW",
+   "TUU",
+   "TIF",
+   "TUI",
+   "YNB",
+   "URY",
+   "WAE"
+  ],
+  "airport_count": 22,
+  "emails": [],
+  "phones": [],
+  "fax": [],
+  "address": "",
+  "note": "2022 年成立，管 22 座中小与旅游机场；CEO Eng. Ali Masrahi；大马士革机场项目即由该公司发邮件触及。",
+  "logo": "assets/owners/cluster2.png",
+  "logo_source": "favicon",
+  "airport_list": [
+   "AHB Abha",
+   "EJH Al Wajh",
+   "HOF Al-Ahsa",
+   "ABT Al-Baha",
+   "AJF Al-Jouf",
+   "AQI Hafr Al Batin",
+   "ULH Al-Ula",
+   "RAE Arar",
+   "BHH Bisha",
+   "DWD Dawadmi",
+   "HAS Hail",
+   "GIZ Jizan",
+   "EAM Najran",
+   "ELQ Qassim",
+   "RAH Rafha",
+   "SHW Sharurah",
+   "TUU Tabuk",
+   "TIF Taif",
+   "TUI Turaif",
+   "YNB Yanbu",
+   "URY Gurayat",
+   "WAE Wadi Al Dawasir"
+  ],
+  "airport_pax": 20203858,
+  "apcn": [
+   "艾卜哈国际机场",
+   "沃季国内机场",
+   "阿哈萨国际机场",
+   "巴哈国内机场（萨乌德国王）",
+   "焦夫国际机场",
+   "盖苏迈机场",
+   "欧拉国际机场",
+   "阿拉尔国内机场",
+   "比沙国内机场",
+   "达瓦迪米国内机场",
+   "哈伊勒国际机场",
+   "阿卜杜拉国王国际机场（吉赞）",
+   "奈季兰国内机场",
+   "纳伊夫亲王国际机场（卡西姆）",
+   "拉夫哈国内机场",
+   "沙鲁拉国内机场",
+   "苏尔坦亲王国际机场（塔布克）",
+   "塔伊夫国际机场",
+   "图赖夫国内机场",
+   "阿卜杜勒穆赫辛亲王国际机场（延布）",
+   "古莱亚特国内机场",
+   "瓦迪达瓦西尔国内机场"
+  ],
+  "people": [
+   {
+    "person": "Eng. Ali Masrahi",
+    "title": "Chief Executive Officer",
+    "title_zh": "首席执行官",
+    "tier": "最高决策",
+    "conf": "C",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "商业库 / 二手引用（官网领导页未打开）",
+    "date": "",
+    "note": "姓名待官网或官方公告确认",
+    "kind": "decision"
+   },
+   {
+    "person": "Abdulrahman Alhamdi",
+    "title": "Procurement & Contracts Director",
+    "title_zh": "采购与合同总监",
+    "tier": "采购",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "岗位公开 JD：https://saudi.tanqeeb.com/jobs-in-saudi/all/jobs/021446976.html + 渠道确认",
+    "date": "2026-12-27",
+    "note": "经渠道确认；该岗位同时对外招聘（2026-11 JD，tanqeeb），属常设编制；管辖 22 座区域机场的采购与合同。联系方式未在公开材料披露，故不登记",
+    "kind": "procurement"
+   }
+  ],
+  "stance": "已跟进中，后续保持会议及见面",
+  "stance_tag": "推进"
+ },
+ {
+  "slug": "rac",
+  "name_en": "Riyadh Airports Company (RAC)",
+  "name_zh": "利雅得机场公司",
+  "country": "沙特阿拉伯",
+  "iso": "sa",
+  "role": "owner",
+  "type": "机场公司",
+  "site": "https://www.riyadhairports.com/en",
+  "contact_url": "https://www.riyadhairports.com/en/contact-us",
+  "procurement": "https://www.riyadhairports.com/en/business-and-partnerships",
+  "airports": [
+   "RUH"
+  ],
+  "airport_count": 1,
+  "emails": [
+   "info@riyadhairports.com"
+  ],
+  "phones": [
+   "+966920020090"
+  ],
+  "fax": [],
+  "address": "King Khalid International Airport, Airport Road, Riyadh",
+  "note": "RUH 业主；Fraport Saudi Arabia 提供运营服务。",
+  "logo": "assets/owners/rac.png",
+  "logo_source": "favicon",
+  "airport_list": [
+   "RUH Riyadh"
+  ],
+  "airport_pax": 40845304,
+  "apcn": [
+   "哈立德国王国际机场"
+  ],
+  "people": [
+   {
+    "person": "Ayman bin Abdulaziz Abu Abah",
+    "title": "Chief Executive Officer",
+    "title_zh": "首席执行官",
+    "tier": "最高决策",
+    "conf": "C",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "商业库 / 二手引用（官网领导页未打开）",
+    "date": "",
+    "note": "待官网确认；RUH 业主为 RAC，Fraport Saudi 仅为运营商",
+    "kind": "decision"
+   }
+  ],
+  "stance": "VI 铁盘，未来用 ICS",
+  "stance_tag": "锁定"
+ },
+ {
+  "slug": "jedco",
+  "name_en": "Jeddah Airports Company (JEDCO)",
+  "name_zh": "吉达机场公司",
+  "country": "沙特阿拉伯",
+  "iso": "sa",
+  "role": "owner",
+  "type": "机场公司",
+  "site": "https://jed-airport.com/en",
+  "contact_url": "https://jed-airport.com/",
+  "procurement": "",
+  "airports": [
+   "JED"
+  ],
+  "airport_count": 1,
+  "emails": [
+   "customer.care@jeddahairports.sa"
+  ],
+  "phones": [
+   "+966920011233"
+  ],
+  "fax": [],
+  "address": "King Abdulaziz International Airport, Jeddah 21442",
+  "note": "JED 业主；T3A 扩建由 JEDCO 发包。",
+  "logo": "assets/owners/_mono_jedco.svg",
+  "logo_source": "monogram",
+  "airport_list": [
+   "JED Jeddah"
+  ],
+  "airport_pax": 53491949,
+  "apcn": [
+   "阿卜杜勒阿齐兹国王国际机场"
+  ],
+  "people": [
+   {
+    "person": "Eng. Mazen Johar",
+    "title": "Chief Executive Officer",
+    "title_zh": "首席执行官",
+    "tier": "最高决策",
+    "conf": "B",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://prospeo.io/p/mazen-johar-email-and-phone",
+    "date": "2026-02-01",
+    "note": "商业库同时显示 2024 年起任 JEDCO CEO；域名 jeddahairports.sa / jed-airport.com",
+    "kind": "decision"
+   }
+  ],
+  "stance": "单独安排，ICS 系统，VI 铁盘",
+  "stance_tag": "锁定"
+ },
+ {
+  "slug": "daco",
+  "name_en": "Dammam Airports Company (DACO)",
+  "name_zh": "达曼机场公司",
+  "country": "沙特阿拉伯",
+  "iso": "sa",
+  "role": "owner",
+  "type": "机场公司",
+  "site": "https://kfia.sa/",
+  "contact_url": "https://kfia.sa/Contact-Us",
+  "procurement": "",
+  "airports": [
+   "DMM"
+  ],
+  "airport_count": 1,
+  "emails": [
+   "info@dammamairports.sa",
+   "commerce.info@dammamairports.sa"
+  ],
+  "phones": [
+   "+9668002499999"
+  ],
+  "fax": [],
+  "address": "King Fahd International Airport, Main P.O Box 3477, Dammam 31471",
+  "note": "DMM 业主；同时受 Matarat 体系管辖。",
+  "logo": "assets/owners/_mono_daco.svg",
+  "logo_source": "monogram",
+  "airport_list": [
+   "DMM Dammam"
+  ],
+  "airport_pax": 13657756,
+  "apcn": [
+   "法赫德国王国际机场"
+  ],
+  "people": [
+   {
+    "person": "Eng. Mohammed Al-Hassany",
+    "title": "Chief Executive Officer",
+    "title_zh": "首席执行官",
+    "tier": "最高决策",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://daco.sa/about/",
+    "date": "2026-09-13",
+    "note": "2026-09-13 与 WSP 签 KFIA 总规设计合同（范围含 BHS）",
+    "kind": "decision"
+   },
+   {
+    "person": "Sufyan Zamil Al-Zamil",
+    "title": "Chairman of the Board",
+    "title_zh": "董事长",
+    "tier": "治理",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://daco.sa/about/",
+    "date": "2026-10",
+    "note": "官网 Our People 页",
+    "kind": "decision"
+   }
+  ],
+  "stance": "需要另行安排沟通",
+  "stance_tag": "推进"
+ },
+ {
+  "slug": "tibah",
+  "name_en": "Tibah Airports Development Company",
+  "name_zh": "提巴机场开发公司",
+  "country": "沙特阿拉伯",
+  "iso": "sa",
+  "role": "owner",
+  "type": "特许运营商",
+  "site": "https://tibahairports.com/en-EN",
+  "contact_url": "https://tibahairports.com/en-EN/business",
+  "procurement": "https://tibahairports.com/en-EN/business",
+  "airports": [
+   "MED"
+  ],
+  "airport_count": 1,
+  "emails": [
+   "medslotteam@tibahairports.com"
+  ],
+  "phones": [
+   "+966115108733"
+  ],
+  "fax": [],
+  "address": "",
+  "note": "MED 业主；T2 BHS（交叉带分拣）由 Leonardo+Mafa+Beltcon 中标，2027 开工。",
+  "logo": "assets/owners/tibah.svg",
+  "logo_source": "official",
+  "airport_list": [
+   "MED Medina"
+  ],
+  "airport_pax": 12359227,
+  "apcn": [
+   "穆罕默德·本·阿卜杜勒阿齐兹亲王国际机场"
+  ],
+  "people": [
+   {
+    "person": "Mamdouh Tarabishi",
+    "title": "Chief Executive Officer",
+    "title_zh": "首席执行官",
+    "tier": "最高决策",
+    "conf": "C",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://rocketreach.co/tibah-airports-tyb-llmtrt-management_b5ed2843f42e7e30",
+    "date": "2026-12-25",
+    "note": "商业库，需交叉核实",
+    "kind": "decision"
+   },
+   {
+    "person": "Sofiene Abdessalem",
+    "title": "Managing Director",
+    "title_zh": "董事总经理",
+    "tier": "运营",
+    "conf": "C",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://prospectoo.com/company/TibahAirports--2830737/",
+    "date": "2026-08-20",
+    "note": "商业库；待核实",
+    "kind": "decision"
+   },
+   {
+    "person": "Abdulhafiz Khalmurad",
+    "title": "Technical Director",
+    "title_zh": "技术总监",
+    "tier": "工程",
+    "conf": "C",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://rocketreach.co/tibah-airports-tyb-llmtrt-management_b5ed2843f42e7e30",
+    "date": "2026-12-25",
+    "note": "商业库；技术评标候补联系人",
+    "kind": "decision"
+   },
+   {
+    "person": "Hasan Alhamoomi",
+    "title": "Procurement Lead",
+    "title_zh": "采购主管",
+    "tier": "采购",
+    "conf": "I",
+    "email": "hasan.alhamoomi@tibahairports.com",
+    "phone": "",
+    "linkedin": "https://www.linkedin.com/in/hasan-alhamoomi-1796492a/",
+    "src": "内部名单核对 2026-12-28",
+    "date": "2026-12-28",
+    "note": "",
+    "kind": "decision"
+   },
+   {
+    "person": "Ahmad Hassoubah",
+    "title": "Procurement Specialist",
+    "title_zh": "采购专员",
+    "tier": "采购",
+    "conf": "I",
+    "email": "ahmad.hassoubah@tibahairports.com",
+    "phone": "",
+    "linkedin": "https://www.linkedin.com/in/ahmadhassoubah/",
+    "src": "内部名单核对 2026-12-28",
+    "date": "2026-12-28",
+    "note": "",
+    "kind": "decision"
+   }
+  ],
+  "stance": "重点机会：Beltcon 与 Leonardo 联合击败 VI，拿下该机场扩建",
+  "stance_tag": "机会"
+ },
+ {
+  "slug": "rsg",
+  "name_en": "Red Sea Global / RSI Airport",
+  "name_zh": "红海全球（红海国际机场）",
+  "country": "沙特阿拉伯",
+  "iso": "sa",
+  "role": "owner",
+  "type": "项目开发商",
+  "site": "https://rsiairport.sa/en/",
+  "contact_url": "https://rsiairport.sa/en/contact-us/",
+  "procurement": "",
+  "airports": [
+   "RSI"
+  ],
+  "airport_count": 1,
+  "emails": [
+   "info@rsiairport.sa"
+  ],
+  "phones": [
+   "+966145142355"
+  ],
+  "fax": [],
+  "address": "",
+  "note": "红海项目开发商；RSI 由 daa International 运营。",
+  "logo": "assets/owners/rsg.svg",
+  "logo_source": "official",
+  "airport_list": [
+   "RSI Hanak"
+  ],
+  "airport_pax": 139404,
+  "apcn": [
+   "红海国际机场"
+  ],
+  "people": [
+   {
+    "person": "John Pagano",
+    "title": "Group Chief Executive Officer",
+    "title_zh": "集团首席执行官",
+    "tier": "最高决策",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.arabnews.com/node/2646414/saudi-arabia",
+    "date": "2026-06-08",
+    "note": "董事会主席为 HRH Prince Mohammed bin Salman",
+    "kind": "decision"
+   },
+   {
+    "person": "Abdulaziz Al-Abdan",
+    "title": "Executive Director, Aviation & Airport Operations",
+    "title_zh": "航空与机场运营执行总监",
+    "tier": "运营/工程",
+    "conf": "B",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.arabnews.com/node/2646414/saudi-arabia",
+    "date": "2026-06-08",
+    "note": "RSI/EJH 机场运营与设备直接对口",
+    "kind": "decision"
+   }
+  ],
+  "stance": "可关注沟通",
+  "stance_tag": "观察"
+ },
+ {
+  "slug": "neom",
+  "name_en": "NEOM Company",
+  "name_zh": "NEOM 公司",
+  "country": "沙特阿拉伯",
+  "iso": "sa",
+  "role": "owner",
+  "type": "项目开发商",
+  "site": "https://www.neom.com/en-us",
+  "contact_url": "https://www.neom.com/en-us/our-business/suppliers",
+  "procurement": "https://www.neom.com/en-us/our-business/suppliers",
+  "airports": [
+   "NUM"
+  ],
+  "airport_count": 1,
+  "emails": [],
+  "phones": [],
+  "fax": [],
+  "address": "",
+  "note": "NEOM Bay 机场由 NEOM 自持自营（2019 投运），不归 GACA 或 Cluster2。",
+  "logo": "assets/owners/neom.png",
+  "logo_source": "official",
+  "airport_list": [
+   "NUM Sharma"
+  ],
+  "airport_pax": 277808,
+  "apcn": [
+   "新未来城湾机场"
+  ],
+  "people": [
+   {
+    "person": "Ali Alturaiki",
+    "title": "Senior Procurement Lead",
+    "title_zh": "高级采购主管",
+    "tier": "采购",
+    "conf": "I",
+    "email": "ali.alturaiki@neom.com",
+    "phone": "",
+    "linkedin": "https://www.linkedin.com/in/ali417/",
+    "src": "内部名单核对 2026-12-28",
+    "date": "2026-12-28",
+    "note": "",
+    "kind": "decision"
+   },
+   {
+    "person": "Osama Aldebasi",
+    "title": "Procurement Lead",
+    "title_zh": "采购主管",
+    "tier": "采购",
+    "conf": "I",
+    "email": "osama.aldebasi@neom.com",
+    "phone": "",
+    "linkedin": "https://www.linkedin.com/in/osama-aldebasi-2597a01a0/",
+    "src": "内部名单核对 2026-12-28",
+    "date": "2026-12-28",
+    "note": "",
+    "kind": "decision"
+   }
+  ],
+  "stance": "可关注沟通",
+  "stance_tag": "观察"
+ },
+ {
+  "slug": "matarat",
+  "name_en": "Matarat Holding Company",
+  "name_zh": "马塔拉特控股",
+  "country": "沙特阿拉伯",
+  "iso": "sa",
+  "role": "holding",
+  "type": "控股集团",
+  "site": "https://matarat.com.sa/",
+  "contact_url": "https://matarat.com.sa/en-us/Pages/Vendors.aspx",
+  "procurement": "https://matarat.com.sa/en-us/Pages/Vendors.aspx",
+  "airports": [],
+  "airport_count": 0,
+  "emails": [
+   "info@matarat.com.sa"
+  ],
+  "phones": [],
+  "fax": [],
+  "address": "",
+  "note": "沙特机场控股母公司，持 RAC/JEDCO/DACO/Tibah/Cluster2 股权，自身不直营机场；集团级采购在此层。",
+  "logo": "assets/owners/_mono_matarat.svg",
+  "logo_source": "monogram",
+  "airport_list": [],
+  "airport_pax": 0,
+  "apcn": [],
+  "people": [
+   {
+    "person": "Raed bin Hassan Alidrissi",
+    "title": "Chief Executive Officer",
+    "title_zh": "首席执行官",
+    "tier": "最高决策",
+    "conf": "B",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.forbesmiddleeast.com/lists/top-100-travel-and-tourism-leaders-2025/raed-bin-hassan-alidrissi/",
+    "date": "2025-08-20",
+    "note": "2024 年起任",
+    "kind": "decision"
+   },
+   {
+    "person": "Abdulaziz Al-Duailej",
+    "title": "President of GACA & Chairman of Matarat Holding",
+    "title_zh": "民航局局长兼 Matarat 董事长",
+    "tier": "治理/监管",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.argaam.com/en/article/articledetail/id/1963564",
+    "date": "2026-12-24",
+    "note": "2026-12-24 签 Abha 机场私有化协议",
+    "kind": "decision"
+   }
+  ],
+  "stance": "同 1（中央控股机构，需落到具体机场）",
+  "stance_tag": "中央机构"
+ },
+ {
+  "slug": "adairports",
+  "name_en": "Abu Dhabi Airports",
+  "name_zh": "阿布扎比机场公司",
+  "country": "阿联酋",
+  "iso": "ae",
+  "role": "owner",
+  "type": "机场公司",
+  "site": "https://www.adairports.ae/en",
+  "contact_url": "https://www.adairports.ae/en/contact-us",
+  "procurement": "https://www.adairports.ae/en/partners/procurement",
+  "airports": [
+   "AUH",
+   "AAN",
+   "AZI",
+   "ZDY",
+   "XSB"
+  ],
+  "airport_count": 5,
+  "emails": [
+   "info@adairports.ae"
+  ],
+  "phones": [
+   "+97128055000"
+  ],
+  "fax": [],
+  "address": "",
+  "note": "5 座机场；采购门户在官网 partners/procurement，需注册供应商。",
+  "logo": "assets/owners/adairports.png",
+  "logo_source": "favicon",
+  "airport_list": [
+   "AUH Abu Dhabi",
+   "AAN Al Ain",
+   "AZI Abu Dhabi",
+   "ZDY Delma Island",
+   "XSB Sir Bani Yas"
+  ],
+  "airport_pax": 32620000,
+  "apcn": [
+   "扎耶德国际机场（原阿布扎比国际机场）",
+   "艾因国际机场",
+   "巴廷行政机场",
+   "达尔马机场",
+   "锡尔巴尼亚斯岛机场"
+  ],
+  "people": [
+   {
+    "person": "Ahmed Juma Al Shamisi",
+    "title": "Chief Executive Officer",
+    "title_zh": "首席执行官",
+    "tier": "最高决策",
+    "conf": "B",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://theorg.com/org/abu-dhabi-airports",
+    "date": "2026-07-19",
+    "note": "官方公告亦多次以 CEO 身份出现；董事长为 Sheikh Mohammed bin Hamad bin Tahnoon Al Nahyan",
+    "kind": "decision"
+   },
+   {
+    "person": "Frank McCrorie",
+    "title": "Chief Operations Officer",
+    "title_zh": "首席运营官",
+    "tier": "运营",
+    "conf": "C",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://theorg.com/org/abu-dhabi-airports",
+    "date": "2026-07-19",
+    "note": "商业库；BHS 运行与技改需求归属运营口",
+    "kind": "decision"
+   },
+   {
+    "person": "Erik Meisner",
+    "title": "Chief Programs Officer",
+    "title_zh": "项目群总监",
+    "tier": "工程/项目",
+    "conf": "C",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://theorg.com/org/abu-dhabi-airports",
+    "date": "2026-07-19",
+    "note": "商业库；大型改扩建项目口",
+    "kind": "decision"
+   },
+   {
+    "person": "Masoud Alawadi",
+    "title": "Contracts & Procurement Director – Project & Development",
+    "title_zh": "合同与采购总监（项目与开发）",
+    "tier": "采购",
+    "conf": "C",
+    "email": "（域 @adac.ae）",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://prospeo.io/c/abu-dhabi-airports-revenue",
+    "date": "2026-11-24",
+    "note": "商业库；AUH 大型改扩建采购直接对口，须核实",
+    "kind": "procurement"
+   }
+  ],
+  "stance": "后续专项联系",
+  "stance_tag": "推进"
+ },
+ {
+  "slug": "dubai_airports",
+  "name_en": "Dubai Airports",
+  "name_zh": "迪拜机场公司",
+  "country": "阿联酋",
+  "iso": "ae",
+  "role": "owner",
+  "type": "机场公司",
+  "site": "https://dubaiairports.ae/",
+  "contact_url": "https://dubaiairports.ae/contact-information",
+  "procurement": "",
+  "airports": [
+   "DWC",
+   "DXB"
+  ],
+  "airport_count": 2,
+  "emails": [],
+  "phones": [
+   "+97142245555"
+  ],
+  "fax": [],
+  "address": "",
+  "note": "DXB/DWC 运营方；工程发包通常由 DAEP 出面。",
+  "logo": "assets/owners/dubai_airports.png",
+  "logo_source": "official",
+  "airport_list": [
+   "DWC Dubai",
+   "DXB Dubai"
+  ],
+  "airport_pax": 96200000,
+  "apcn": [
+   "阿勒马克图姆国际机场（迪拜世界中心）",
+   "迪拜国际机场"
+  ],
+  "people": [
+   {
+    "person": "Paul Griffiths",
+    "title": "Chief Executive Officer",
+    "title_zh": "首席执行官",
+    "tier": "最高决策",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://dubaiairports.ae/corporate/our-story/management-team",
+    "date": "2026",
+    "note": "董事长为 HH Sheikh Ahmed bin Saeed Al Maktoum",
+    "kind": "decision"
+   },
+   {
+    "person": "Majed Al Joker",
+    "title": "Chief Operating Officer",
+    "title_zh": "首席运营官",
+    "tier": "运营",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://dubaiairports.ae/corporate/our-story/management-team",
+    "date": "2026",
+    "note": "官网明示其职责含 baggage operations",
+    "kind": "decision"
+   },
+   {
+    "person": "Omar Binadai",
+    "title": "Chief Technology and Infrastructure Officer",
+    "title_zh": "首席技术与基础设施官",
+    "tier": "工程/技术",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://dubaiairports.ae/corporate/our-story/management-team",
+    "date": "2026",
+    "note": "技术方案与关键基础设施维护口，DXB T3 行李系统技改关键人",
+    "kind": "decision"
+   },
+   {
+    "person": "Richard Talian",
+    "title": "Chief Strategy and Development Officer",
+    "title_zh": "首席战略与发展官",
+    "tier": "规划",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://dubaiairports.ae/corporate/our-story/management-team",
+    "date": "2026",
+    "note": "总体规划与扩建（含 DWC 一期）",
+    "kind": "decision"
+   },
+   {
+    "person": "Emmanuel Augustin",
+    "title": "Vice President, Supply Management",
+    "title_zh": "供应管理副总裁",
+    "tier": "采购",
+    "conf": "A",
+    "email": "SupplierSupport@DubaiAirports.ae",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.businesswire.com/news/home/20250908209110/en/Transparency-and-Collaboration-in-Supply-Management-Drives-Value-and-Efficiency-at-Dubai-Airports",
+    "date": "2025-09-08",
+    "note": "官方新闻稿点名其统领供应管理；投标支持邮箱 sourcingsupport@tejari.com",
+    "kind": "procurement"
+   },
+   {
+    "person": "Henry Shepperd",
+    "title": "Senior Manager, Supply Management Systems & Performance",
+    "title_zh": "供应管理系统与绩效高级经理",
+    "tier": "采购",
+    "conf": "B",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "同上（BusinessWire）",
+    "date": "2025-09-08",
+    "note": "采购系统（JAGGAER）与流程负责人",
+    "kind": "procurement"
+   }
+  ],
+  "stance": "已有客户，另行安排",
+  "stance_tag": "客户"
+ },
+ {
+  "slug": "daep",
+  "name_en": "Dubai Aviation Engineering Projects (DAEP)",
+  "name_zh": "迪拜航空工程局",
+  "country": "阿联酋",
+  "iso": "ae",
+  "role": "owner",
+  "type": "工程业主",
+  "site": "https://www.daep.gov.ae/en",
+  "contact_url": "https://www.daep.gov.ae/en/contact-us",
+  "procurement": "https://www.daep.gov.ae/en/vendor-portal/",
+  "airports": [],
+  "airport_count": 0,
+  "emails": [],
+  "phones": [
+   "+97142166000",
+   "+97142166222"
+  ],
+  "fax": [],
+  "address": "",
+  "note": "迪拜机场改扩建的实际发包主体（不持有机场），DXB/DWC 工程标都从这里出。",
+  "logo": "assets/owners/daep.png",
+  "logo_source": "official",
+  "airport_list": [],
+  "airport_pax": 0,
+  "apcn": [],
+  "people": [
+   {
+    "person": "Khalifa S. Al Zaffin",
+    "title": "Executive Chairman",
+    "title_zh": "执行主席",
+    "tier": "最高决策",
+    "conf": "C",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "公开资料（官网未打开）",
+    "date": "",
+    "note": "DAEP 为 DWC 一期建设业主；一期年内发标含 BHS 包件",
+    "kind": "decision"
+   },
+   {
+    "person": "Eng. Suzanne Al Anani",
+    "title": "Chief Executive Officer",
+    "title_zh": "首席执行官",
+    "tier": "最高决策",
+    "conf": "C",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "公开资料",
+    "date": "",
+    "note": "待核实",
+    "kind": "decision"
+   }
+  ],
+  "stance": "已有客户，另行安排",
+  "stance_tag": "客户"
+ },
+ {
+  "slug": "shj",
+  "name_en": "Sharjah Airport Authority",
+  "name_zh": "沙迦机场局",
+  "country": "阿联酋",
+  "iso": "ae",
+  "role": "owner",
+  "type": "机场管理局",
+  "site": "https://www.sharjahairport.ae/en",
+  "contact_url": "https://www.sharjahairport.ae/en/business/contact-us/",
+  "procurement": "https://www.sharjahairport.ae/en/business/",
+  "airports": [
+   "SHJ"
+  ],
+  "airport_count": 1,
+  "emails": [
+   "info@sharjahairport.ae"
+  ],
+  "phones": [
+   "+97165581111"
+  ],
+  "fax": [],
+  "address": "P.O.Box 8 Sharjah, UAE",
+  "note": "沙迦机场运营与发包主体。",
+  "logo": "assets/owners/shj.png",
+  "logo_source": "favicon",
+  "airport_list": [
+   "SHJ Sharjah"
+  ],
+  "airport_pax": 19480000,
+  "apcn": [
+   "沙迦国际机场"
+  ],
+  "people": [
+   {
+    "person": "Ali Salim Al Midfa",
+    "title": "Chairman, Sharjah Airport Authority",
+    "title_zh": "沙迦机场管理局主席",
+    "tier": "治理",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://gulfnews.com/business/aviation/sharjah-airport-targets-25-million-passengers-by-2027-with-dh24-billion-expansion-1.500732799",
+    "date": "2026-11-02",
+    "note": "2026-11 宣布 Dh2.4B 扩建，2027 年容量 2,500 万人次",
+    "kind": "decision"
+   },
+   {
+    "person": "Sheikh Faisal bin Saoud Al Qassimi",
+    "title": "Director, Sharjah Airport Authority",
+    "title_zh": "机场管理局董事",
+    "tier": "执行",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.wam.ae/en/article/bjzgjyc-saa-showcases-its-logistics-services-air-cargo",
+    "date": "2025-06-02",
+    "note": "2026-08 埃米尔令批准新组织架构",
+    "kind": "decision"
+   }
+  ],
+  "stance": "已有客户，另行安排",
+  "stance_tag": "客户"
+ },
+ {
+  "slug": "rak",
+  "name_en": "Ras Al Khaimah International Airport",
+  "name_zh": "哈伊马角国际机场",
+  "country": "阿联酋",
+  "iso": "ae",
+  "role": "owner",
+  "type": "机场公司",
+  "site": "https://www.rakairport.com/",
+  "contact_url": "https://www.rakairport.com/contact",
+  "procurement": "",
+  "airports": [
+   "RKT"
+  ],
+  "airport_count": 1,
+  "emails": [
+   "info@rakairport.com",
+   "feedback@rakairport.com"
+  ],
+  "phones": [
+   "+97172075200",
+   "+97172075208"
+  ],
+  "fax": [
+   "+97172448199"
+  ],
+  "address": "P.O. Box 501, Ras Al Khaimah",
+  "note": "哈伊马角机场公司。",
+  "logo": "assets/owners/rak.png",
+  "logo_source": "official",
+  "airport_list": [
+   "RKT Ras Khaimah"
+  ],
+  "airport_pax": 1000303,
+  "apcn": [
+   "哈伊马角国际机场"
+  ],
+  "people": [
+   {
+    "person": "Manish Seth",
+    "title": "Chief Executive Officer",
+    "title_zh": "首席执行官",
+    "tier": "最高决策",
+    "conf": "C",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://rocketreach.co/ras-al-khaimah-international-airport-profile_b5ca7d5cf42e0bee",
+    "date": "2026-12-16",
+    "note": "与 ICAO 名单中 Dubai Airports 的 Manish Sethi 可能同人，需辨",
+    "kind": "decision"
+   },
+   {
+    "person": "Binu Gopal",
+    "title": "Chief Operating Officer",
+    "title_zh": "首席运营官",
+    "tier": "运营",
+    "conf": "C",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://rocketreach.co/ras-al-khaimah-international-airport-profile_b5ca7d5cf42e0bee",
+    "date": "2026-12-16",
+    "note": "商业库",
+    "kind": "decision"
+   }
+  ],
+  "stance": "已有客户，另行安排",
+  "stance_tag": "客户"
+ },
+ {
+  "slug": "fjr",
+  "name_en": "Fujairah International Airport",
+  "name_zh": "富查伊拉国际机场",
+  "country": "阿联酋",
+  "iso": "ae",
+  "role": "owner",
+  "type": "机场公司",
+  "site": "https://www.fujairahairport.com/",
+  "contact_url": "https://www.fujairahairport.com/",
+  "procurement": "",
+  "airports": [
+   "FJR"
+  ],
+  "airport_count": 1,
+  "emails": [
+   "emh@fia.ae"
+  ],
+  "phones": [
+   "+97192226222"
+  ],
+  "fax": [],
+  "address": "",
+  "note": "富查伊拉机场。",
+  "logo": "assets/owners/_mono_fjr.svg",
+  "logo_source": "monogram",
+  "airport_list": [
+   "FJR Fujairah"
+  ],
+  "airport_pax": 164600,
+  "apcn": [
+   "富查伊拉国际机场"
+  ],
+  "people": [
+   {
+    "person": "Mohammed Abdullah Al Salami",
+    "title": "Chairman, Fujairah CAA; VP UAE GCAA",
+    "title_zh": "富查伊拉民航局主席",
+    "tier": "最高决策",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.wam.ae/pt/article/blr8ibn-fujairah-faz-primeiro-voo-de-carga-por-drone",
+    "date": "2025-09-17",
+    "note": "FJR 无独立机场公司，归民航局直营",
+    "kind": "decision"
+   },
+   {
+    "person": "Karam Jallal Al Baloushi",
+    "title": "CEO, Fujairah Air Navigation Services",
+    "title_zh": "富查伊拉航行服务公司 CEO",
+    "tier": "运营",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.wam.ae/pt/article/blr8ibn-fujairah-faz-primeiro-voo-de-carga-por-drone",
+    "date": "2025-09-17",
+    "note": "ICAO 名单记为 Karam Jalal, COO – Fujairah",
+    "kind": "decision"
+   }
+  ],
+  "stance": "已有客户，另行安排",
+  "stance_tag": "客户"
+ },
+ {
+  "slug": "matar",
+  "name_en": "MATAR – Qatar Company for Airports Operation and Management",
+  "name_zh": "马塔尔机场运营管理公司",
+  "country": "卡塔尔",
+  "iso": "qa",
+  "role": "owner",
+  "type": "机场公司",
+  "site": "https://www.dohahamadairport.com/",
+  "contact_url": "https://www.dohahamadairport.com/contact_list",
+  "procurement": "",
+  "airports": [
+   "DOH"
+  ],
+  "airport_count": 1,
+  "emails": [
+   "contact-us@hamadairport.com.qa",
+   "hiamedia@hamadairport.com.qa",
+   "matarairlinedev@hamadairport.com.qa"
+  ],
+  "phones": [
+   "+97440106666"
+  ],
+  "fax": [
+   "+97444457015"
+  ],
+  "address": "P.O Box 24659, Doha, Qatar",
+  "note": "DOH 运营与采购主体；HIA 扩容 BHS 由其发包。｜CEO 席位空缺未公开，先走首席运营官办公室。",
+  "logo": "assets/owners/matar.svg",
+  "logo_source": "official",
+  "airport_list": [
+   "DOH Doha"
+  ],
+  "airport_pax": 54300000,
+  "apcn": [
+   "哈马德国际机场"
+  ],
+  "stance": "已有客户，另行安排",
+  "stance_tag": "客户",
+  "people": []
+ },
+ {
+  "slug": "bac",
+  "name_en": "Bahrain Airport Company (BAC)",
+  "name_zh": "巴林机场公司",
+  "country": "巴林",
+  "iso": "bh",
+  "role": "owner",
+  "type": "机场公司",
+  "site": "https://www.bahrainairport.bh/",
+  "contact_url": "https://www.bahrainairport.bh/contact-us",
+  "procurement": "https://www.tenderboard.gov.bh/",
+  "airports": [
+   "BAH"
+  ],
+  "airport_count": 1,
+  "emails": [
+   "feedback@bac.bh"
+  ],
+  "phones": [
+   "+97317138489",
+   "+97380007777"
+  ],
+  "fax": [],
+  "address": "",
+  "note": "BAH 运营与发包主体；招标在巴林 Tender Board 与自有门户并行。",
+  "logo": "assets/owners/bac.svg",
+  "logo_source": "official",
+  "airport_list": [
+   "BAH Manama"
+  ],
+  "airport_pax": 9740000,
+  "apcn": [
+   "巴林国际机场"
+  ],
+  "people": [
+   {
+    "person": "Ahmed Mohamed Janahi",
+    "title": "Chief Executive Officer",
+    "title_zh": "首席执行官",
+    "tier": "最高决策",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.bahrainairport.bh/corporate/executive-management",
+    "date": "2026-08-13",
+    "note": "2026-08-02 就任；曾任代理 CEO 与首席机场运营官",
+    "kind": "decision"
+   },
+   {
+    "person": "Lionnel Maugis",
+    "title": "Chief Development and Technical Officer",
+    "title_zh": "开发与技术总监",
+    "tier": "工程/技术",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.bahrainairport.bh/corporate/executive-management",
+    "date": "2026-08-13",
+    "note": "BHS 技术标与改扩建核心",
+    "kind": "decision"
+   },
+   {
+    "person": "Eyad Ismaeel",
+    "title": "Vice President Facility Management",
+    "title_zh": "设施管理副总裁",
+    "tier": "资产运维",
+    "conf": "C",
+    "email": "eyad.ismaeel@bac.bh",
+    "phone": "",
+    "linkedin": "https://www.linkedin.com/in/eyad-ismaeel-iap-cfm-4527b920/",
+    "src": "https://rocketreach.co/eyad-ismaeel-email_755829962",
+    "date": "2026-12-03",
+    "note": "@bac.bh；BHS 运维与备件口，待核实",
+    "kind": "decision"
+   }
+  ],
+  "stance": "负责 VP 可发新年邮件，抄送我方",
+  "stance_tag": "推进"
+ },
+ {
+  "slug": "oamc",
+  "name_en": "Oman Airports Management Company (OAMC)",
+  "name_zh": "阿曼机场管理公司",
+  "country": "阿曼",
+  "iso": "om",
+  "role": "owner",
+  "type": "机场公司",
+  "site": "https://www.omanairports.co.om/en",
+  "contact_url": "https://www.omanairports.co.om/en/contact",
+  "procurement": "https://www.omanairports.co.om/en/content/tenders",
+  "airports": [
+   "DQM",
+   "KHS",
+   "MCT",
+   "SLL",
+   "OHS"
+  ],
+  "airport_count": 5,
+  "emails": [
+   "oamctenders@omanairports.com"
+  ],
+  "phones": [
+   "+96824402244",
+   "+96824351234"
+  ],
+  "fax": [],
+  "address": "Head office — Muscat International Airport, Sultanate of Oman",
+  "note": "5 座机场；供应商门户 apps.omanairports.com/ePortal，投标邮箱 oamctenders@omanairports.com。",
+  "logo": "assets/owners/oamc.png",
+  "logo_source": "official",
+  "airport_list": [
+   "DQM Duqm",
+   "KHS Khasab",
+   "MCT Muscat",
+   "SLL Salalah",
+   "OHS Suhar"
+  ],
+  "airport_pax": 14939209,
+  "apcn": [
+   "杜库姆国际机场",
+   "海塞卜机场",
+   "马斯喀特国际机场",
+   "塞拉莱国际机场",
+   "苏哈尔国际机场"
+  ],
+  "people": [
+   {
+    "person": "Aimen Alhosni",
+    "title": "Chief Executive Officer",
+    "title_zh": "首席执行官",
+    "tier": "最高决策",
+    "conf": "C",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://prospeo.io/c/oman-airports-management-company",
+    "date": "2026-11-09",
+    "note": "商业库记为现任 CEO；2026-08 前 Nasser Al Sharji 为代理 CEO（后赴 Oman Air）",
+    "kind": "decision"
+   },
+   {
+    "person": "Fahad Al Raisi",
+    "title": "Acting Airport Systems Director",
+    "title_zh": "机场系统代理总监",
+    "tier": "工程/系统",
+    "conf": "C",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://prospeo.io/c/oman-airports-management-company",
+    "date": "2026-11-09",
+    "note": "BHS 属机场系统范畴，技术对口首选",
+    "kind": "decision"
+   },
+   {
+    "person": "Ahmed Al Farsi",
+    "title": "Regional Airports Director",
+    "title_zh": "区域机场总监",
+    "tier": "运营",
+    "conf": "C",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://prospeo.io/c/oman-airports-management-company",
+    "date": "2026-11-09",
+    "note": "商业库",
+    "kind": "decision"
+   },
+   {
+    "person": "Yasser Al Mahruqi",
+    "title": "Procurement Manager",
+    "title_zh": "采购经理",
+    "tier": "采购",
+    "conf": "I",
+    "email": "yasser.almahruqi@omanairports.com",
+    "phone": "",
+    "linkedin": "https://www.linkedin.com/in/yasser-al-mahruqi-mba-05380b37/",
+    "src": "内部名单核对 2026-12-28",
+    "date": "2026-12-28",
+    "note": "",
+    "kind": "decision"
+   },
+   {
+    "person": "Tariq Al Zadjali",
+    "title": "Procurement Supervisor",
+    "title_zh": "采购主管",
+    "tier": "采购",
+    "conf": "I",
+    "email": "tariq.rasbi@omanairports.com",
+    "phone": "",
+    "linkedin": "https://www.linkedin.com/in/tariq-al-zadjali-a2840977/",
+    "src": "内部名单核对 2026-12-28",
+    "date": "2026-12-28",
+    "note": "",
+    "kind": "decision"
+   }
+  ],
+  "stance": "",
+  "stance_tag": ""
+ },
+ {
+  "slug": "aig",
+  "name_en": "Airport International Group (AIG)",
+  "name_zh": "机场国际集团",
+  "country": "约旦",
+  "iso": "jo",
+  "role": "owner",
+  "type": "特许运营商",
+  "site": "https://www.aig.aero/en",
+  "contact_url": "https://www.aig.aero/en/contact-us",
+  "procurement": "https://www.aig.aero/en/tenders/",
+  "airports": [
+   "ADJ",
+   "AMM"
+  ],
+  "airport_count": 2,
+  "emails": [
+   "contactus@aig.aero",
+   "comment@aig.aero"
+  ],
+  "phones": [
+   "+96264453000",
+   "+96265002777"
+  ],
+  "fax": [
+   "+96264453444"
+  ],
+  "address": "P.O. Box 39052 Amman 11104 Jordan. Address Alpha Building, 2nd Floor",
+  "note": "AMM 25 年特许经营（AIG 为业主侧）；ADJ 由 AIG 体系管理。",
+  "logo": "assets/owners/aig.svg",
+  "logo_source": "official",
+  "airport_list": [
+   "ADJ Amman",
+   "AMM Amman"
+  ],
+  "airport_pax": 9789851,
+  "apcn": [
+   "安曼民用机场（马尔卡）",
+   "阿莉娅王后国际机场"
+  ],
+  "people": [
+   {
+    "person": "Nicolas Devillier",
+    "title": "Chief Executive Officer",
+    "title_zh": "首席执行官",
+    "tier": "最高决策",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://caa.gov.qa/en/news/qaia-welcomed-around-698000-passengers-november-aig",
+    "date": "2026-12-17",
+    "note": "2026-12 AIG 声明署名；前任 Nicolas Claude",
+    "kind": "decision"
+   }
+  ],
+  "stance": "已有客户，另行安排",
+  "stance_tag": "客户"
+ },
+ {
+  "slug": "aac",
+  "name_en": "Aqaba Airports Company (AAC)",
+  "name_zh": "亚喀巴机场公司",
+  "country": "约旦",
+  "iso": "jo",
+  "role": "owner",
+  "type": "机场公司",
+  "site": "",
+  "contact_url": "https://www.aac.jo/ (home)",
+  "procurement": "",
+  "airports": [
+   "AQJ"
+  ],
+  "airport_count": 1,
+  "emails": [],
+  "phones": [
+   "+96232012111"
+  ],
+  "fax": [],
+  "address": "",
+  "note": "亚喀巴侯赛因国王国际机场业主。",
+  "logo": "assets/owners/_mono_aac.svg",
+  "logo_source": "monogram",
+  "airport_list": [
+   "AQJ Aqaba"
+  ],
+  "airport_pax": 213000,
+  "apcn": [
+   "侯赛因国王国际机场（亚喀巴）"
+  ],
+  "people": [
+   {
+    "person": "Ramzi Arafat",
+    "title": "Chief Executive Officer",
+    "title_zh": "首席执行官",
+    "tier": "最高决策",
+    "conf": "B",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.internationalairportreview.com/article/221532/aqaba-the-jewel-of-the-red-sea-king-hussein-international-airport/",
+    "date": "2024-06-10",
+    "note": "AQJ 2024 Q3 已投用新 BHS；CEO 是否在任待核实",
+    "kind": "decision"
+   }
+  ],
+  "stance": "已有客户，另行安排",
+  "stance_tag": "客户"
+ },
+ {
+  "slug": "gcaan",
+  "name_en": "General Company for Airport Management and Air Navigation (GCAAN)",
+  "name_zh": "伊拉克机场管理与航空导航总公司",
+  "country": "伊拉克",
+  "iso": "iq",
+  "role": "owner",
+  "type": "国有企业",
+  "site": "https://gcaan.gov.iq/",
+  "contact_url": "https://gcaan.gov.iq/",
+  "procurement": "https://itp.iq/",
+  "airports": [
+   "BGW",
+   "BSR",
+   "OSM",
+   "XNH",
+   "KIB"
+  ],
+  "airport_count": 5,
+  "emails": [],
+  "phones": [],
+  "fax": [],
+  "address": "",
+  "note": "2026-06-20 内阁决议撤销交通部机场管理局，机场管理并入原 GCANS 并改名 GCAAN，直管巴格达、巴士拉、摩苏尔、纳西里耶、卡尔巴拉；BGW 已授标 CAAP+Amwaj 做 PPP 特许。",
+  "logo": "assets/owners/_mono_gcaan.svg",
+  "logo_source": "monogram",
+  "airport_list": [
+   "BGW Baghdad",
+   "BSR Basra",
+   "OSM Mosul",
+   "XNH Nasiriyah",
+   "KIB Kerbala"
+  ],
+  "airport_pax": 3600000,
+  "apcn": [
+   "巴格达国际机场",
+   "巴士拉国际机场",
+   "摩苏尔国际机场",
+   "纳西里耶国际机场",
+   "卡尔巴拉国际机场"
+  ],
+  "people": [
+   {
+    "person": "Capt. Ihab Saad Kareem",
+    "title": "DG, State Company for Airports & Air Navigation Management",
+    "title_zh": "机场与空管管理公司总经理",
+    "tier": "最高决策",
+    "conf": "B",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.caa.gov.qa/en/news",
+    "date": "2026-10-12",
+    "note": "QCAA 转伊拉克交通部声明；2026-06-20 内阁决议后机场局并入 GCAAN",
+    "kind": "decision"
+   }
+  ],
+  "stance": "这个是中央机构，不涉及具体业务，需要针对具体机场跟进",
+  "stance_tag": "中央机构"
+ },
+ {
+  "slug": "krg",
+  "name_en": "Kurdistan Regional Government – Airports",
+  "name_zh": "库尔德自治区机场",
+  "country": "伊拉克",
+  "iso": "iq",
+  "role": "owner",
+  "type": "地方政府",
+  "site": "https://www.sulairport.krd/",
+  "contact_url": "https://www.sulairport.krd/",
+  "procurement": "",
+  "airports": [
+   "EBL",
+   "ISU"
+  ],
+  "airport_count": 2,
+  "emails": [],
+  "phones": [],
+  "fax": [],
+  "address": "",
+  "note": "埃尔比勒与苏莱曼尼亚由库区自治政府自管自营，联邦 GCAAN 不介入；EBL 另有 Erbil Airport 独立招商。",
+  "logo": "assets/owners/_mono_krg.svg",
+  "logo_source": "monogram",
+  "airport_list": [
+   "EBL Erbil",
+   "ISU Sulaymaniyah"
+  ],
+  "airport_pax": 2400000,
+  "apcn": [
+   "埃尔比勒国际机场",
+   "苏莱曼尼亚国际机场（贾拉勒·塔拉巴尼国际机场）"
+  ],
+  "people": [
+   {
+    "person": "Ahmed Hoshyar",
+    "title": "Director General, Erbil International Airport",
+    "title_zh": "埃尔比勒国际机场总经理",
+    "tier": "最高决策",
+    "conf": "B",
+    "email": "ahmed.hoshyar@eia.krd",
+    "phone": "",
+    "linkedin": "https://www.linkedin.com/in/ahmed-hoshyar-03627810b/",
+    "src": "https://erbilbusinessnews.com/erbil-international-airport-records-758-flights-after-airspace-reopens/",
+    "date": "2026-05-17",
+    "note": "部分报道拼作 Ahmed Hoshyar",
+    "kind": "decision",
+    "alias": "Ahmed Wushyar"
+   }
+  ],
+  "stance": "可先联系",
+  "stance_tag": "推进"
+ },
+ {
+  "slug": "najaf",
+  "name_en": "Najaf Airport Authority",
+  "name_zh": "纳杰夫机场管理局",
+  "country": "伊拉克",
+  "iso": "iq",
+  "role": "owner",
+  "type": "地方政府",
+  "site": "",
+  "contact_url": "",
+  "procurement": "",
+  "airports": [
+   "NJF"
+  ],
+  "airport_count": 1,
+  "emails": [],
+  "phones": [
+   "+96433334935"
+  ],
+  "fax": [],
+  "address": "",
+  "note": "纳杰夫机场由省政府运营，不属于联邦交通部系统。",
+  "logo": "assets/owners/_mono_najaf.svg",
+  "logo_source": "monogram",
+  "airport_list": [
+   "NJF Najaf"
+  ],
+  "airport_pax": 2800000,
+  "apcn": [
+   "纳杰夫国际机场"
+  ],
+  "people": [
+   {
+    "person": "Walaa Hasan",
+    "title": "Finance Manager",
+    "title_zh": "财务主管",
+    "tier": "决策/运营",
+    "conf": "I",
+    "email": "",
+    "phone": "",
+    "linkedin": "https://www.linkedin.com/in/walaa-hasan-78a7a970/",
+    "src": "内部名单核对 2026-12-28",
+    "date": "2026-12-28",
+    "note": "",
+    "kind": "decision"
+   },
+   {
+    "person": "Devdas Pillai",
+    "title": "Terminal Manager",
+    "title_zh": "航站楼经理",
+    "tier": "决策/运营",
+    "conf": "I",
+    "email": "",
+    "phone": "",
+    "linkedin": "https://www.linkedin.com/in/devdaspillai/",
+    "src": "内部名单核对 2026-12-28",
+    "date": "2026-12-28",
+    "note": "邮件待补充",
+    "kind": "decision"
+   }
+  ],
+  "stance": "可关注沟通",
+  "stance_tag": "观察"
+ },
+ {
+  "slug": "kirkuk",
+  "name_en": "Kirkuk Provincial Investment Commission",
+  "name_zh": "基尔库克省投资委员会",
+  "country": "伊拉克",
+  "iso": "iq",
+  "role": "owner",
+  "type": "地方政府",
+  "site": "",
+  "contact_url": "",
+  "procurement": "",
+  "airports": [
+   "KIK"
+  ],
+  "airport_count": 1,
+  "emails": [],
+  "phones": [],
+  "fax": [],
+  "address": "",
+  "note": "基尔库克机场由省投资委员会运营（2026-09 报道），联邦与省方权责仍在博弈。",
+  "logo": "assets/owners/_mono_kirkuk.svg",
+  "logo_source": "monogram",
+  "airport_list": [
+   "KIK Kirkuk"
+  ],
+  "airport_pax": 0,
+  "apcn": [
+   "基尔库克国际机场"
+  ],
+  "people": [
+   {
+    "person": "Rasim Khaleel",
+    "title": "Branch Manager",
+    "title_zh": "分部经理",
+    "tier": "决策/运营",
+    "conf": "I",
+    "email": "",
+    "phone": "",
+    "linkedin": "https://www.linkedin.com/in/rasim-khaleel-4800ab2b/",
+    "src": "内部名单核对 2026-12-28",
+    "date": "2026-12-28",
+    "note": "",
+    "kind": "decision"
+   },
+   {
+    "person": "Ahmed Jalil Abdulshaheed",
+    "title": "Assistant Operations Manager",
+    "title_zh": "运营经理助理",
+    "tier": "决策/运营",
+    "conf": "I",
+    "email": "",
+    "phone": "",
+    "linkedin": "https://www.linkedin.com/in/ahmed-jalil-abdulshaheed-91ba3b125/",
+    "src": "内部名单核对 2026-12-28",
+    "date": "2026-12-28",
+    "note": "邮件待补充",
+    "kind": "decision"
+   }
+  ],
+  "stance": "可联系",
+  "stance_tag": "推进"
+ },
+ {
+  "slug": "cama",
+  "name_en": "Civil Aviation and Meteorology Authority (CAMA)",
+  "name_zh": "也门民航与气象局",
+  "country": "也门",
+  "iso": "ye",
+  "role": "state_direct",
+  "type": "主管局直营",
+  "site": "https://cama.gov.ye/",
+  "contact_url": "http://cama.gov.ye/",
+  "procurement": "",
+  "airports": [
+   "ADE",
+   "AAY",
+   "RIY",
+   "SAH",
+   "SCT",
+   "AXK",
+   "BHN",
+   "HOD",
+   "GXF"
+  ],
+  "airport_count": 9,
+  "emails": [
+   "camair@cama.gov.ye"
+  ],
+  "phones": [
+   "+967777474240"
+  ],
+  "fax": [
+   "274718272645"
+  ],
+  "address": "",
+  "note": "也门无独立机场公司，民航局既是监管也是运营方；亚丁等南部机场实际由南方过渡委员会控制，萨那在胡塞手中。",
+  "logo": "assets/owners/cama.png",
+  "logo_source": "official",
+  "airport_list": [
+   "ADE Aden",
+   "AAY Al Ghaydah",
+   "RIY Mukalla(Riyan)",
+   "SAH Sana'a",
+   "SCT Hadibu",
+   "AXK Ataq",
+   "BHN Beihan",
+   "HOD Hodeidah",
+   "GXF Seiyun"
+  ],
+  "airport_pax": 2070370,
+  "apcn": [
+   "亚丁国际机场",
+   "盖达国际机场",
+   "利扬国际机场（穆卡拉）",
+   "萨那国际机场",
+   "索科特拉机场（哈迪布）",
+   "阿塔克机场（沙布瓦）",
+   "贝汉机场",
+   "荷台达国际机场",
+   "赛文国际机场（哈德拉毛）"
+  ],
+  "people": [
+   {
+    "person": "Capt. Saleh Saleem Bin Nuhaid",
+    "title": "Director General, CAMA",
+    "title_zh": "民航与气象局局长",
+    "tier": "最高决策",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.icao.int/sites/default/files/MID%20Marketing/MID%20Reports/2026%20Newsletters/ICAO-MID-Report-April-2026.pdf",
+    "date": "2026-04",
+    "note": "交通与航空部长为 Mohsen Haidara Al-Amri",
+    "kind": "decision"
+   }
+  ],
+  "stance": "相关性不大",
+  "stance_tag": "外围"
+ },
+ {
+  "slug": "gaca_sy",
+  "name_en": "General Authority of Civil Aviation and Air Transport (Syria)",
+  "name_zh": "叙利亚民航与航空运输总局",
+  "country": "叙利亚",
+  "iso": "sy",
+  "role": "state_direct",
+  "type": "主管局直营",
+  "site": "https://gaca.gov.sy/en",
+  "contact_url": "https://gaca.gov.sy/en/contact-us",
+  "procurement": "https://gaca.gov.sy/en/tenders",
+  "airports": [
+   "ALP",
+   "DAM",
+   "DEZ",
+   "PMS",
+   "KAC"
+  ],
+  "airport_count": 5,
+  "emails": [
+   "info@gaca.gov.sy"
+  ],
+  "phones": [
+   "+963115400700",
+   "+963115400981"
+  ],
+  "fax": [],
+  "address": "",
+  "note": "叙利亚无独立机场公司，DAM/ALP 由总局自持自营；2026 年阿勒颇机场扩建中，公开招标页在 gaca.gov.sy/en/tenders。",
+  "logo": "assets/owners/gaca_sy.png",
+  "logo_source": "favicon",
+  "airport_list": [
+   "ALP Aleppo",
+   "DAM Damascus",
+   "DEZ Deir ez-Zor",
+   "PMS Tadmur",
+   "KAC Qamishli"
+  ],
+  "airport_pax": 1630896,
+  "apcn": [
+   "阿勒颇国际机场",
+   "大马士革国际机场",
+   "代尔祖尔国际机场",
+   "巴尔米拉机场（泰德穆尔）",
+   "卡米什利国际机场"
+  ],
+  "people": [
+   {
+    "person": "Omar Hosari",
+    "title": "President, General Authority of Civil Aviation and Air Transport",
+    "title_zh": "民航与航空运输总局局长",
+    "tier": "最高决策",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://sana.sy/en/syria/2359017/",
+    "date": "2026-11-15",
+    "note": "SANA 2026-11-15 就阿勒颇机场扩建开工接受采访；同日披露总局与沙特 Elaf 投资基金（BinDawood Holding 牵头）签署实施协议",
+    "kind": "decision"
+   },
+   {
+    "person": "Fadi Mashar",
+    "title": "Follow-up & Supervision Official, Aleppo International Airport",
+    "title_zh": "阿勒颇国际机场跟踪监督官",
+    "tier": "项目对口",
+    "conf": "B",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://sana.sy/en/syria/2359017/",
+    "date": "2026-11-15",
+    "note": "项目执行层对口人；阿勒颇扩建一期（基础设施、航站楼、技术与服务系统）2026-11 开工，BHS 范围未披露",
+    "kind": "decision"
+   },
+   {
+    "person": "Eyad Zakour",
+    "title": "Director of Investment & Business Development",
+    "title_zh": "投资与业务发展总监",
+    "tier": "决策/运营",
+    "conf": "I",
+    "email": "eyad@gaca.gov.sy",
+    "phone": "",
+    "linkedin": "https://www.linkedin.com/in/eyad-zakour-733803113/",
+    "src": "内部名单核对 2026-12-28",
+    "date": "2026-12-28",
+    "note": "",
+    "kind": "decision"
+   }
+  ],
+  "stance": "关注和沟通",
+  "stance_tag": "推进"
+ },
+ {
+  "slug": "dgca_kw",
+  "name_en": "Directorate General of Civil Aviation (Kuwait)",
+  "name_zh": "科威特民航总局",
+  "country": "科威特",
+  "iso": "kw",
+  "role": "state_direct",
+  "type": "主管局直营",
+  "site": "https://www.dgca.gov.kw/",
+  "contact_url": "https://www.dgca.gov.kw/ContactUs",
+  "procurement": "https://www.dgca.gov.kw/Tenders?menuid=11",
+  "airports": [
+   "KWI"
+  ],
+  "airport_count": 1,
+  "emails": [],
+  "phones": [],
+  "fax": [
+   "24744396"
+  ],
+  "address": "P.O.Box 17 Safat - Postal Code 13001 State of Kuwait",
+  "note": "KWI 由总局直接管理与运营（另设 T2 由工程承包发包）；招标公告在官网 Tenders 栏。",
+  "logo": "assets/owners/dgca_kw.png",
+  "logo_source": "official",
+  "airport_list": [
+   "KWI Kuwait City"
+  ],
+  "airport_pax": 14930000,
+  "apcn": [
+   "科威特国际机场"
+  ],
+  "people": [
+   {
+    "person": "Sheikh Humoud Mubarak Al Sabah",
+    "title": "Chairman / President, DGCA Kuwait",
+    "title_zh": "民航总局主席",
+    "tier": "最高决策",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://m.thepeninsulaqatar.com/article/22/05/2026/kuwait-to-gradually-resume-international-flights",
+    "date": "2026-05-22",
+    "note": "KWI T2（Foster 设计）在建；T1 因袭击受损长期关闭",
+    "kind": "decision"
+   }
+  ],
+  "stance": "VI 铁盘，ICS",
+  "stance_tag": "锁定"
+ },
+ {
+  "slug": "dgca_lb",
+  "name_en": "Directorate General of Civil Aviation (Lebanon)",
+  "name_zh": "黎巴嫩民航总局",
+  "country": "黎巴嫩",
+  "iso": "lb",
+  "role": "state_direct",
+  "type": "主管局直营",
+  "site": "https://www.beirutairport.gov.lb/",
+  "contact_url": "https://www.beirutairport.gov.lb/_contact_us.php",
+  "procurement": "",
+  "airports": [
+   "BEY",
+   "KYE"
+  ],
+  "airport_count": 2,
+  "emails": [],
+  "phones": [],
+  "fax": [],
+  "address": "",
+  "note": "贝鲁特机场由总局直管；招标走公共采购局与部委公告。",
+  "logo": "assets/owners/dgca_lb.png",
+  "logo_source": "official",
+  "airport_list": [
+   "BEY Beirut",
+   "KYE Tripoli"
+  ],
+  "airport_pax": 7011129,
+  "apcn": [
+   "贝鲁特-拉菲克·哈里里国际机场",
+   "勒内·穆阿瓦德机场（格拉亚特，的黎波里以北）"
+  ],
+  "people": [],
+  "stance": "",
+  "stance_tag": ""
+ },
+ {
+  "slug": "gaca_sa",
+  "name_en": "General Authority of Civil Aviation (GACA, Saudi Arabia)",
+  "name_zh": "沙特民航总局",
+  "country": "沙特阿拉伯",
+  "iso": "sa",
+  "role": "regulator",
+  "type": "监管/招标平台",
+  "site": "https://gaca.gov.sa/web/en-gb",
+  "contact_url": "https://gaca.gov.sa/helping-and-support",
+  "procurement": "https://etimad.sa/",
+  "airports": [],
+  "airport_count": 0,
+  "emails": [
+   "1929@gaca.gov.sa",
+   "achq@gaca.gov.sa"
+  ],
+  "phones": [
+   "00966115253333"
+  ],
+  "fax": [],
+  "address": "",
+  "note": "机场已全部移交各机场公司，GACA 只保留监管与系统级采购；国家级招标在 Etimad 平台。",
+  "logo": "assets/owners/gaca_sa.png",
+  "logo_source": "official",
+  "airport_list": [],
+  "airport_pax": 0,
+  "apcn": [],
+  "people": [
+   {
+    "person": "Abdulaziz Al-Duailej",
+    "title": "President, GACA",
+    "title_zh": "局长",
+    "tier": "监管",
+    "conf": "A",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "src": "https://www.argaam.com/en/article/articledetail/id/1963564",
+    "date": "2026-12-24",
+    "note": "监管机构，按口径不作业主，仅作招投标平台（Etimad）",
+    "kind": "decision"
+   }
+  ],
+  "stance": "GACA 已改制为 Matarat",
+  "stance_tag": "中央机构"
+ },
+ {
+  "slug": "gcaa",
+  "name_en": "General Civil Aviation Authority (UAE)",
+  "name_zh": "阿联酋民航总局",
+  "country": "阿联酋",
+  "iso": "ae",
+  "role": "regulator",
+  "type": "监管/招标平台",
+  "site": "https://www.gcaa.gov.ae/en",
+  "contact_url": "https://www.gcaa.gov.ae/en/contact-us",
+  "procurement": "",
+  "airports": [],
+  "airport_count": 0,
+  "emails": [
+   "customercare@gcaa.gov.ae"
+  ],
+  "phones": [
+   "+9718004466"
+  ],
+  "fax": [],
+  "address": "Abu Dhabi, United Arab Emirates",
+  "note": "联邦监管机构，不运营机场；各机场由阿布扎比、迪拜、沙迦等公司运营。",
+  "logo": "assets/owners/_mono_gcaa.svg",
+  "logo_source": "monogram",
+  "airport_list": [],
+  "airport_pax": 0,
+  "apcn": [],
+  "stance": "相关性不大",
+  "stance_tag": "外围",
+  "people": []
+ },
+ {
+  "slug": "icaa_iq",
+  "name_en": "Iraqi Civil Aviation Authority (ICAA)",
+  "name_zh": "伊拉克民航局",
+  "country": "伊拉克",
+  "iso": "iq",
+  "role": "regulator",
+  "type": "监管/招标平台",
+  "site": "http://icaa.gov.iq/",
+  "contact_url": "http://icaa.gov.iq/",
+  "procurement": "https://itp.iq/",
+  "airports": [],
+  "airport_count": 0,
+  "emails": [
+   "dg@icaa.gov.iq",
+   "aerodromes.manager@icaa.gov.iq"
+  ],
+  "phones": [],
+  "fax": [],
+  "address": "",
+  "note": "监管与机场发照机关，2026-06 后机场运营移交 GCAAN；招标仍挂交通部/ITP 统一窗口。",
+  "logo": "assets/owners/icaa_iq.png",
+  "logo_source": "official",
+  "airport_list": [],
+  "airport_pax": 0,
+  "apcn": [],
+  "stance": "相关性不大",
+  "stance_tag": "外围",
+  "people": []
+ }
 ]

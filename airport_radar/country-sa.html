@@ -155,6 +155,57 @@ dialog#archive-dialog .archive-list{max-height:calc(92vh - 175px)}
 .ow-table td{padding:12px 11px;font-size:12.6px;border-bottom:1px solid #eceae0;vertical-align:top}
 .ow-table tr:last-child td{border-bottom:0}
 .ow-table tbody tr:hover{background:#f7f5ea}
+.ow-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:10px;margin:4px 0 6px}
+.ow-stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 14px}
+.ow-stat small{display:block;color:var(--muted);font-size:11.5px;line-height:1.3}
+.ow-stat b{display:block;font-size:23px;line-height:1.2;margin-top:3px;font-weight:850;color:var(--ink)}
+.ow-stat i{font-style:normal;font-size:11px;color:#58737a}
+.ow-stat.accent{border-color:#dbe17d;background:#fbfdee}
+.ow-stance{display:inline-block;font-size:11px;font-weight:800;border-radius:99px;padding:2px 9px;white-space:nowrap}
+.st-客户{background:#e6f4ea;color:#1f6b3a}.st-推进{background:#e6f0fb;color:#1b5b96}
+.st-观察{background:#fdf6ec;color:#8a5f16}.st-锁定{background:#f3e8ef;color:#8a2f52}
+.st-机会{background:#fbfde0;color:#6f7a06}.st-中央机构{background:#eef2f4;color:#40565f}
+.st-外围{background:#f2f0ec;color:#7a736a}.st-none{background:#f4f2ea;color:#8d8779}
+.ow-stance-txt{display:block;margin-top:5px;font-size:11.2px;color:#5c7376;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ow-people{font-size:12.2px;line-height:1.6;min-width:150px}
+.ow-pcount{font-weight:850;color:var(--navy);font-size:15px;margin-right:2px}
+.ow-pchip{display:block;font-size:11.6px;color:#3d5a62;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ow-pchip em{font-style:normal;color:#8a9490;font-size:10.8px;margin-left:4px}
+.ow-pbtn{background:none;border:0;color:#067a8d;font-weight:800;font-size:12px;padding:3px 0 0;text-decoration:underline;cursor:pointer}
+.ow-pbtn:hover{color:var(--navy)}
+.ow-pp-all{cursor:pointer;border:0;font-family:inherit}
+.ow-pp-all b{font-weight:850;opacity:.85}
+.people-dialog{max-width:1000px}
+.people-dialog h2{margin:0 34px 4px 0}
+.pp-sub{color:var(--muted);font-size:12.5px;margin:0 0 12px}
+.pp-kpis{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 14px}
+.pp-kpi{background:var(--card-soft);border:1px solid var(--card-line);border-radius:10px;padding:7px 12px;font-size:12px;color:#42616a}
+.pp-kpi b{font-size:17px;color:var(--navy);margin-right:4px}
+.pp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(292px,1fr));gap:10px;max-height:62vh;overflow:auto;padding-right:4px}
+.pp-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;position:relative}
+.pp-card.own{border-left:4px solid var(--teal)}
+.pp-name{font-weight:850;font-size:14.5px;line-height:1.35;color:var(--ink)}
+.pp-name span{font-weight:650;font-size:11px;color:#8a9490;margin-left:6px}
+.pp-title{font-size:12.2px;color:#4b6870;margin:3px 0 7px;line-height:1.45}
+.pp-row{display:flex;gap:7px;align-items:center;font-size:12px;line-height:1.7;flex-wrap:wrap}
+.pp-row .lbl{color:#96a29d;font-size:10.5px;font-weight:750;letter-spacing:.03em;min-width:44px}
+.pp-row a{color:#067a8d;text-decoration:none;word-break:break-all}
+.pp-row a:hover{text-decoration:underline}
+.pp-li{display:inline-flex;align-items:center;gap:4px;background:#e8f3f6;border:1px solid #cfe4e8;border-radius:6px;padding:1px 7px;font-size:11px;font-weight:750;color:#0b6c7d;text-decoration:none}
+.pp-li:hover{background:#d9ecf1}
+.pp-tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}
+.pp-tag{font-size:10.5px;border-radius:99px;padding:1px 7px;background:#f1efe4;border:1px solid #e4e0cf;color:#5c6b6f;font-weight:750}
+.pp-tag.conf-A{background:#e6f4ea;border-color:#cfe7d6;color:#1f6b3a}
+.pp-tag.conf-B{background:#eef4f8;border-color:#d8e6ef;color:#28597a}
+.pp-tag.conf-C{background:#fdf6ec;border-color:#f0e0c8;color:#8a5f16}
+.pp-tag.conf-I{background:#f3eef8;border-color:#e3d8ef;color:#5e3f7a}
+.pp-note{font-size:11.2px;color:#6b7f7c;margin-top:7px;line-height:1.5}
+.pp-owner-h{font-size:12px;font-weight:800;color:#3c5a61;margin:16px 0 8px;padding-top:10px;border-top:1px solid #e8e4d4}
+.pp-empty{color:var(--muted);font-size:12.5px;padding:10px 0}
+#flow-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.flow-empty{background:var(--card);border:1px dashed #b4d6d9;border-radius:12px;padding:18px;color:#617a82;font-size:13px}
+@media(max-width:720px){.pp-grid{grid-template-columns:1fr}#flow-cards{grid-template-columns:1fr}.ow-people{display:none}}
+
 .ow-owner{display:flex;gap:11px;align-items:flex-start;min-width:230px}
 .ow-logo{width:46px;height:38px;flex:0 0 46px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #e6e1cf;border-radius:7px;overflow:hidden}
 .ow-logo img{max-width:100%;max-height:100%;object-fit:contain}
@@ -195,6 +246,16 @@ dialog#archive-dialog .archive-list{max-height:calc(92vh - 175px)}
 }
 @media(max-width:640px){.ow-cards{grid-template-columns:1fr}}
 .ow-legend{margin-top:14px;font-size:11.5px;color:#8aa0a5;line-height:1.7}
+
+/* 2026-12-28 业主表改 6 列后的列宽与溢出修正 */
+.ow-table{table-layout:fixed}
+.ow-owner,.ow-apts,.ow-touch,.ow-people{min-width:0}
+.ow-touch>div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ow-touch a{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom}
+.ow-table td{overflow-wrap:anywhere}
+.ow-name{min-width:0}.ow-name b,.ow-name small{display:block;overflow:hidden;text-overflow:ellipsis}
+.ow-name small{white-space:nowrap}
+.ow-pchip{margin-top:2px}
 
 .cp-hero{background:linear-gradient(120deg,#0a2c38,#12525f);color:#fff;padding:30px 0 26px}
 .cp-hero .shell{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}

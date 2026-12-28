@@ -18,7 +18,7 @@
 2. 搜索新增的**BHS 直链**、设备采购公告和可长期检索 BHS 的权威采购入口，同时补充可靠经济、政治、历史资料，与现有 URL 去重。第三方 tender 数据库只有在页面或平台筛选器能明确选到 Middle East 地区或本项目国家时才入库；仅有 BHS 关键词、但无法筛选目标国家的页面不入库。若使用外部扫描器，命中词、文本片段或聚合站标题仅作为候选，须核采购人原公告、国家、设备范围和截止时间；`BHS` 缩写或 `Jetway` 单独出现不足以确认行李系统。新链接须写 `section`、`stage`、`bhs_scope`、`bhs_components`（若只是监测入口或国别资料可空）、`bhs_note`、摘要和证据，并在 `bhs_note` 记录该来源的地域筛选方式；不用跑道、公路及无法筛国家的泛机场建设聚合链接填充数量。
 3. 对核实过的来源更新 2—3 句摘要：项目写采购人、编号、BHS 部件、当前阶段、公告/截止日期和证据；规划写报告年份及实施状态；历史授标明确“已授标/过期”。如当日确实无可确认变化，在摘要里说明本次核查结果；未能访问写 `blocked`，不能断言无更新。
 4. `changed` 只用于本次发现且可由原站证实的实质新事实，须有 `headline`、`summary`、`source_published_at`、`evidence_url`、稳定的 `event_key`。普通重新读取、网站版式改变和历史资料首次入库不是“今日项目进展”；新资源可作为“今日新入库”单独显示。
-5. 生成当日 JSON，必须覆盖本轮开始时全部启用资源；运行 `python app.py import daily-YYYY-MM-DD.json`，合并并保存为当天唯一的 `daily-YYYY-MM-DD.json` 变更记录。核对 `checks` 去重数、各结果数量、SQLite 的 `events`/`runs`、五个页面的资源数量/分类/高亮以及 blocked 时间戳；执行 `python create_seed.py` 同步 `seed.json`，并更新项目 README 的总量、分层数量、开放 BHS / 旅检公告数与当日全量覆盖统计。新发现的具体公告、联系人、过往项目和视频按 `curated-YYYY-MM-DD.json` 的 `items` 结构经 `python app.py curate ...` 导入，须基于当前数据库逐项更新，不能用旧整包覆盖新数据。再重建 `index.html`、`leads.html`、`tenders.html`、`history.html`、`economy.html`。报告变化、新增、可读无变化、blocked 与未尝试数；只有全部启用 ID 均有结果时才可写“全量完成”。
+5. 生成当日 JSON，必须覆盖本轮开始时全部启用资源；运行 `python app.py import daily-YYYY-MM-DD.json`，合并并保存为当天唯一的 `daily-YYYY-MM-DD.json` 变更记录。核对 `checks` 去重数、各结果数量、SQLite 的 `events`/`runs`、五个页面的资源数量/分类/高亮以及 blocked 时间戳；执行 `python create_seed.py` 同步 `seed.json`，并更新项目 README 的总量、分层数量、开放 BHS / 旅检公告数与当日全量覆盖统计。新发现的具体公告、联系人、过往项目和视频按 `curated-YYYY-MM-DD.json` 的 `items` 结构经 `python app.py curate ...` 导入，须基于当前数据库逐项更新，不能用旧整包覆盖新数据。再重建 `index.html`／`owners.html`（同源）与 `economy.html`。报告变化、新增、可读无变化、blocked 与未尝试数；只有全部启用 ID 均有结果时才可写“全量完成”。
 
 示例结构只供填写，不包含真实消息：
 

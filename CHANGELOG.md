@@ -1,3 +1,13 @@
+## 2026-12-28 · 平台逻辑重构：业主为唯一入口，线索招标并入，删军方、补 64 位决策人
+
+- **页面收敛**：导航由「首页 / 线索 / 招标 / 过往项目 / 业主 / 经济」收敛为「业主 · 决策人 · 线索招标」+「国别窗口」+ 后台。`index.html` 与 `owners.html` 输出同一视图（以业主为主线）；删除 `leads.html`、`tenders.html`、`history.html`，原线索与招标以「线索与招标动态」挂在业主页下方，原过往项目页取消。`app.py` 的 `PAGES`/`STATIC`、`offline_bundle.py`、`portable_bundle.py`、两个 README 与日更提示同步更新，旧路径不再生成。
+- **删军方业主**：按 2026-12-28 领导批注移除沙特皇家空军（哈立德国王军事城机场 KMC）。实体 36 → 35，机场 131 → 130（27 家业主 113 座 + 主管局直营 17 座）；角色构成为业主 27、控股 1、直营 4、监管 3，军方一层取消。
+- **决策人入库**：把领导名单（2026-12-28）并入 `data/owners.json` 的 `people` 字段，具名决策人 50 → **64 位**，其中 13 位带 LinkedIn、11 位有可用邮箱。新增 11 人：阿曼 OAMC 采购经理 Yasser Al Mahruqi 与采购主管 Tariq Al Zadjali、基尔库克分部经理 Rasim Khaleel 与运营经理助理 Ahmed Jalil Abdulshaheed、NEOM 高级采购主管 Ali Alturaiki 与采购主管 Osama Aldebasi、纳杰夫财务主管 Walaa Hasan 与航站楼经理 Devdas Pillai、提巴采购主管 Hasan Alhamoomi 与采购专员 Ahmad Hassoubah、叙利亚民航总局投资与业务发展总监 Eyad Zakour；巴林 BAC 设施管理副总裁 Eyad Ismaeel 补入邮箱与 LinkedIn。
+- **人名归一**：库区条目由「Ahmed Wushyar」统一为 **Ahmed Hoshyar**（Wushyar 作括号别名），补 `ahmed.hoshyar@eia.krd` 与该人 LinkedIn；此前判定 Azmar Air 的 COO「Hazhar Hoshyar Ahmed」为另一人，不入库。
+- **跟进判断字段**：领导对 33 家实体的口头判断落成 `stance_tag`（客户 8 / 推进 8 / 观察 3 / 机会 1 / 锁定 6 / 中央机构 4 / 外围 3），业主页可按此筛选，并在表格「跟进判断」列显示原文摘要。
+- **决策人弹窗**：业主页顶部新增 6 张统计卡（实体 35、机场 130、具名 64、LinkedIn 13、邮箱 11、跟进分布）与「决策人总览」按钮，按国家分组列出全部 64 人；每行业主的「查看全部 N 人」打开该实体的决策人卡片，含职称、信度（A 官网 / B 媒体 / C 商业库 / I 内部名单）、邮箱 mailto、LinkedIn 外链、核实日期与备注。
+- **导出与单文件版同步**：`assets/中东12国机场业主.xlsx` 重建为 3 个 sheet（Owners 35×22、决策人 64×13、口径），新增「具名决策人 / 跟进判断 / 跟进说明」三列与决策人 sheet 的邮箱、电话、LinkedIn 超链接；`owners_cards.html` 卡片版改从 `owners.json` 取人，同步删军方、补 LinkedIn，并在卡片决策人区显示邮箱与 LinkedIn，采购窗口保留每家官方采购入口。
+
 ## 2026-12-28 · 日更：243 源全量覆盖，正文 0 变化，开放标仍为 0
 
 - **覆盖**：243 个启用来源全量扫完，可读 165、受限 78，正文变化 0 条。距上次入库（12-18）十天，中东公开层没有新增 BHS／旅检包件。浏览器兜底本轮未生效——Playwright 缺 chromium_headless_shell-1234，78 条受限来源全部按 HTTP 判 blocked，待补装后重跑。

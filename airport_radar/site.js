@@ -279,7 +279,7 @@ function curatedCard(x){
    : flagThumb(x.country);
  return `<article class="card ${isToday(x.published_at)?'updated':''} ${TODAY_KEYS.has(x.item_key)?'today':''}">${thumb}<div class="tag-row">${x.kind==='country_news'
   ? `<span class="tag">${esc(x.country)}</span><span class="tag">国别要闻</span>${d.cross_border?'<span class="tag change">跨国动态</span>':''}`
-  : `<span class="tag">${esc(x.country)}</span><span class="tag">${track==='passenger'?'旅检':'BHS'}</span><span class="tag">${esc(x.subtype)}</span><span class="tag stage ${esc(x.effective_status||x.status)}">${esc(STAGE[x.effective_status||x.status]||x.effective_status||x.status)}</span>`}${isToday(x.published_at)?'<span class="tag change">原站今日发布</span>':''}${x.stale?`<span class="tag warn">证据 ${Math.round((x.evidence_age_days||0)/30)} 个月未更新</span>`:''}</div><h3>${link(x.source_url,x.title)}</h3><p class="summary">${clean(d.note)}</p>${contactLinks?`<div class="contact-line">公开触达：${contactLinks}</div>`:''}<div class="card-foot"><span>原站 ${esc(date(x.published_at))}</span>${x.kind==='tender_notice'?`<span>截止 ${esc(date(d.deadline))}</span>`:`<span>入库观察 ${esc(date(x.observed_at))}</span>`}<button data-detail="c:${esc(x.item_key)}">查看证据</button>${reportBtn('c:'+x.item_key,x.source_url)}</div></article>`;
+  : `<span class="tag">${esc(x.country)}</span><span class="tag">${(x.track||track)==='passenger'?'旅检':'BHS'}</span><span class="tag">${esc(x.subtype)}</span><span class="tag stage ${esc(x.effective_status||x.status)}">${esc(STAGE[x.effective_status||x.status]||x.effective_status||x.status)}</span>`}${isToday(x.published_at)?'<span class="tag change">原站今日发布</span>':''}${x.stale?`<span class="tag warn">证据 ${Math.round((x.evidence_age_days||0)/30)} 个月未更新</span>`:''}</div><h3>${link(x.source_url,x.title)}</h3><p class="summary">${clean(d.note)}</p>${contactLinks?`<div class="contact-line">公开触达：${contactLinks}</div>`:''}<div class="card-foot"><span>原站 ${esc(date(x.published_at))}</span>${x.kind==='tender_notice'?`<span>截止 ${esc(date(d.deadline))}</span>`:`<span>入库观察 ${esc(date(x.observed_at))}</span>`}<button data-detail="c:${esc(x.item_key)}">查看证据</button>${reportBtn('c:'+x.item_key,x.source_url)}</div></article>`;
 }
 function viewMatch(r){
  if(page==='leads')return view==='projects'?r.bhs_scope==='explicit':view==='specialists'?r.bhs_scope==='specialized':r.bhs_scope==='monitor';
@@ -452,10 +452,26 @@ function owRoleBadge(r){
   const x=M[r]||[r,'reg'];
   return `<span class="ow-role ${x[1]}">${x[0]}</span>`;
 }
+const CONF_LABEL={A:'官方页/公告',B:'权威媒体',C:'商业库/二手',I:'内部名单核对'};
+function liBtn(u){return u?`<a class="pp-li" href="${esc(u)}" target="_blank" rel="noopener noreferrer" title="${esc(u)}">LinkedIn ↗</a>`:''}
+function peopleCell(o){
+  const ps=o.people||[];
+  if(!ps.length){
+    const hint=/CEO 席位空缺/.test(o.note||'')?'<div class="ow-none">CEO 席位空缺，走 COO 办公室</div>':'';
+    return `<div class="ow-people"><span class="ow-none">无具名决策人</span>${hint}</div>`;
+  }
+  const chips=ps.slice(0,2).map(q=>`<span class="ow-pchip">${esc(q.person)}<em>${esc(q.title_zh||'')}</em></span>`).join('');
+  return `<div class="ow-people"><span class="ow-pcount">${ps.length}</span>位${ps.length>2?'<span class="ow-none">（含采购）</span>':''}<br>${chips}
+   <button class="ow-pbtn" data-people="${esc(o.slug)}">查看全部 ${ps.length} 人 →</button></div>`;
+}
+function owStanceCell(o){
+  if(!o.stance_tag) return '<span class="ow-none">—</span>';
+  return `<span class="ow-stance st-${esc(o.stance_tag)}">${esc(o.stance_tag)}</span>${o.stance?`<span class="ow-stance-txt">${esc(o.stance)}</span>`:''}`;
+}
 function owRow(o){
   const codes = (o.airports||[]);
-  const shown = codes.slice(0,14).map(c=>`<span class="ow-code">${esc(c)}</span>`).join('');
-  const more = codes.length>14?`<span class="ow-code more">+${codes.length-14}</span>`:'';
+  const shown = codes.slice(0,12).map(c=>`<span class="ow-code">${esc(c)}</span>`).join('');
+  const more = codes.length>12?`<span class="ow-code more">+${codes.length-12}</span>`:'';
   const logo = o.logo? `<img src="${esc(o.logo)}" alt="${esc(o.name_zh)}">` : '<span class="ow-none">无图</span>';
   const mails = (o.emails||[]).map(m=>`<div><span class="lbl">邮箱</span><a class="mail" href="mailto:${esc(m)}">${esc(m)}</a></div>`).join('');
   const phones = (o.phones||[]).map(t=>`<div><span class="lbl">电话</span><a href="tel:${esc(t)}">${esc(t)}</a></div>`).join('');
@@ -463,14 +479,14 @@ function owRow(o){
   const home = o.site? `<div><span class="lbl">官网</span><a href="${esc(o.site)}" target="_blank" rel="noopener">${esc(o.site.replace(/^https?:\/\//,'').replace(/\/$/,'').slice(0,40))}</a></div>`:'';
   const curl = (o.contact_url && o.contact_url!==o.site)? `<div><span class="lbl">联系页</span><a href="${esc(o.contact_url)}" target="_blank" rel="noopener">${esc(o.contact_url.replace(/^https?:\/\//,'').slice(0,40))}</a></div>`:'';
   const proc = o.procurement? `<div><span class="lbl">采购</span><a class="proc" href="${esc(o.procurement)}" target="_blank" rel="noopener">${esc(o.procurement.replace(/^https?:\/\//,'').slice(0,42))}</a></div>`:'';
-  const addr = o.address? `<div class="ow-addr"><span class="lbl">地址</span>${esc(o.address.slice(0,90))}</div>`:'';
+  const addr = o.address? `<div class="ow-addr"><span class="lbl">地址</span>${esc(o.address.slice(0,80))}</div>`:'';
   return `<tr>
-<td><div class="ow-owner"><div class="ow-logo">${logo}</div><div class="ow-name"><b>${esc(o.name_zh)}</b><small>${esc(o.name_en)}</small></div></div></td>
-<td>${owFlag(o.iso)}<span class="ow-cty">${esc(o.country)}</span><div>${owRoleBadge(o.role)}</div></td>
-<td><span class="ow-type ${owTypeCls(o.type)}">${esc(o.type)}</span></td>
+<td><div class="ow-owner"><div class="ow-logo">${logo}</div><div class="ow-name"><b>${esc(o.name_zh)}</b><small>${esc(o.name_en)}</small></div></div>${o.note?`<div class="ow-note" title="${esc(o.note)}">${esc(o.note)}</div>`:''}</td>
+<td>${owFlag(o.iso)}<span class="ow-cty">${esc(o.country)}</span><div>${owRoleBadge(o.role)}</div><div><span class="ow-type ${owTypeCls(o.type)}">${esc(o.type)}</span></div></td>
 <td class="ow-apts"><span class="ow-count">${o.airport_count||0}</span>${o.airport_count?` 座<div class="ow-codes">${shown}${more}</div>`:'<div class="ow-none">不直接持有机场</div>'}</td>
+<td>${peopleCell(o)}</td>
 <td><div class="ow-touch">${home}${curl}${proc}${mails}${phones}${fax}${addr}${(!mails&&!phones&&!proc)?'<div class="ow-none">无公开邮箱/电话 · 只能走官网联系表单</div>':''}</div></td>
-<td><div class="ow-note" title="${esc(o.note||'')}">${esc(o.note||'')}</div></td></tr>`;
+<td>${owStanceCell(o)}</td></tr>`;
 }
 function owCard(o){
   const logo=o.logo?`<div class="ow-logo"><img src="${esc(o.logo)}" alt=""></div>`:'';
@@ -483,47 +499,121 @@ function owCard(o){
 }
 function owFilter(){
   const q=($('ow-search').value||'').trim().toLowerCase();
-  const c=$('ow-country').value, t=$('ow-type').value, srt=$('ow-sort').value;
+  const c=$('ow-country')?$('ow-country').value:'', t=$('ow-type')?$('ow-type').value:'';
+  const st=$('ow-stance')?$('ow-stance').value:'', srt=$('ow-sort')?$('ow-sort').value:'apts';
   let rows=OW.filter(o=>{
     if(c && o.country!==c) return false;
     if(t && o.type!==t) return false;
+    if(st && (o.stance_tag||'')!==st) return false;
     if(!q) return true;
-    const hay=[o.name_zh,o.name_en,o.country,o.type,o.role,o.address,(o.airports||[]).join(' '),(o.airport_list||[]).join(' '),(o.emails||[]).join(' '),(o.phones||[]).join(' '),o.site,o.procurement].join(' ').toLowerCase();
+    const hay=[o.name_zh,o.name_en,o.country,o.type,o.role,o.address,o.stance,o.note,(o.airports||[]).join(' '),(o.airport_list||[]).join(' '),(o.emails||[]).join(' '),(o.phones||[]).join(' '),o.site,o.procurement,(o.people||[]).map(x=>[x.person,x.title_zh,x.title,x.email,x.linkedin].join(' ')).join(' ')].join(' ').toLowerCase();
     return hay.indexOf(q)>=0;
   });
   if(srt==='name') rows.sort((a,b)=>a.name_zh.localeCompare(b.name_zh,'zh'));
   else if(srt==='country') rows.sort((a,b)=>a.country.localeCompare(b.country,'zh')||b.airport_count-a.airport_count);
+  else if(srt==='people') rows.sort((a,b)=>((b.people||[]).length-(a.people||[]).length)||(b.airport_count-a.airport_count));
   else { const ORD={owner:0,holding:1,state_direct:2,military:3,regulator:4};
     rows.sort((a,b)=>((ORD[a.role]??9)-(ORD[b.role]??9))||(b.airport_count-a.airport_count)||a.name_zh.localeCompare(b.name_zh,'zh')); }
   const tb=$('ow-body'); if(tb) tb.innerHTML=rows.map(owRow).join('')||'<tr><td colspan="6" class="ow-none">没有匹配的实体</td></tr>';
+  if(tb) tb.querySelectorAll('[data-people]').forEach(b=>b.onclick=()=>openPeople(b.dataset.people));
   const cd=$('ow-cards'); if(cd) cd.innerHTML=rows.map(owCard).join('');
   const total=rows.reduce((n,o)=>n+(o.airport_count||0),0);
   const owners=rows.filter(o=>o.role==='owner').length;
   const cnt=$('ow-count'); if(cnt) cnt.textContent=`${rows.length} 个实体（其中业主 ${owners} 家）· 覆盖 ${total} 座机场`;
+  renderOwnerStats(rows);
+}
+function renderOwnerStats(rows){
+  const box=$('ow-stats'); if(!box) return;
+  const all=rows.reduce((a,o)=>a.concat((o.people||[]).map(q=>({q,o})),[]),[]);
+  const li=all.filter(x=>x.q.linkedin).length, mail=all.filter(x=>x.q.email).length, ph=all.filter(x=>x.q.phone).length;
+  const apts=rows.reduce((n,o)=>n+(o.airport_count||0),0);
+  const tag=n=>rows.filter(o=>o.stance_tag===n).length;
+  const kpi=(label,val,sub,accent)=>`<div class="ow-stat${accent?' accent':''}"><small>${esc(label)}</small><b>${esc(val)}</b><i>${esc(sub)}</i></div>`;
+  box.innerHTML=[
+    kpi('业主 / 实体',rows.length,`业主 ${rows.filter(o=>o.role==='owner').length} · 控股 1 · 直营 ${rows.filter(o=>o.role==='state_direct').length} · 监管 ${rows.filter(o=>o.role==='regulator').length}`),
+    kpi('覆盖机场',apts,'座'),
+    kpi('具名决策人',all.length,`最高决策 ${all.filter(x=>/最高决策/.test(x.q.tier||'')).length} · 采购 ${all.filter(x=>/采购/.test(x.q.title_zh||'')||x.q.tier==='采购').length}`,true),
+    kpi('LinkedIn',li,`占具名 ${all.length?Math.round(li/all.length*100):0}%`),
+    kpi('可用邮箱',mail,ph?`电话 ${ph}`:'电话未收录'),
+    kpi('跟进分布',`客户 ${tag('客户')}`, `推进 ${tag('推进')} · 观察 ${tag('观察')} · 锁定 ${tag('锁定')} · 机会 ${tag('机会')}`)
+  ].join('');
+  const n=$('ow-pp-all-n'); if(n) n.textContent=all.length;
+}
+function personCard(q,owner,withOwner){
+  const mail=q.email?`<div class="pp-row"><span class="lbl">邮箱</span><a href="mailto:${esc(q.email)}">${esc(q.email)}</a></div>`:'';
+  const tel=q.phone?`<div class="pp-row"><span class="lbl">电话</span><a href="tel:${esc(String(q.phone).replace(/[^+\d]/g,''))}">${esc(q.phone)}</a></div>`:'';
+  return `<article class="pp-card${/最高决策/.test(q.tier||'')?' own':''}">
+   <div class="pp-name">${esc(q.person)}${q.alias?`<span>亦作 ${esc(q.alias)}</span>`:''}</div>
+   <div class="pp-title">${esc(q.title_zh||q.title||'')}${withOwner&&owner?` · ${esc(owner.name_zh)}`:''}</div>
+   ${mail}${tel}
+   <div class="pp-row"><span class="lbl">LinkedIn</span>${q.linkedin?liBtn(q.linkedin):'<span class="ow-none">未收录</span>'}</div>
+   <div class="pp-tags"><span class="pp-tag">${esc(q.tier||'成员')}</span><span class="pp-tag conf-${esc(q.conf||'')}">信度 ${esc(q.conf||'—')} ${esc(CONF_LABEL[q.conf]||'')}</span>${q.date?`<span class="pp-tag">${esc(q.date)}</span>`:''}</div>
+   ${q.note?`<div class="pp-note">${esc(q.note)}</div>`:''}
+  </article>`;
+}
+function openPeople(slug){
+  const o=OW.find(x=>x.slug===slug); if(!o) return;
+  const ps=o.people||[];
+  const dlg=$('people-dialog'), box=$('people-content');
+  const li=ps.filter(q=>q.linkedin).length, mail=ps.filter(q=>q.email).length;
+  box.innerHTML=`<h2>${esc(o.name_zh)} · 决策人</h2>
+   <p class="pp-sub">${esc(o.name_en)} · ${esc(o.country)} · ${esc(o.type)} · ${esc(o.stance_tag||'未标注')}</p>
+   <div class="pp-kpis"><span class="pp-kpi"><b>${ps.length}</b>位具名</span><span class="pp-kpi"><b>${li}</b>条 LinkedIn</span><span class="pp-kpi"><b>${mail}</b>个邮箱</span>${o.stance?`<span class="pp-kpi"><b>判断</b>${esc(o.stance)}</span>`:''}</div>
+   ${ps.length?`<div class="pp-grid">${ps.map(q=>personCard(q,o,false)).join('')}</div>`:'<div class="pp-empty">该实体暂无具名决策人；联系方式见业主行的官网与采购入口。</div>'}
+   ${o.stance?`<div class="pp-note">跟进判断（2026-12-28 领导批注）：${esc(o.stance)}</div>`:''}`;
+  dlg.showModal();
+}
+function openPeopleAll(){
+  const dlg=$('people-dialog'), box=$('people-content');
+  const all=[]; OW.forEach(o=>(o.people||[]).forEach(q=>all.push({q,o})));
+  const li=all.filter(x=>x.q.linkedin).length, mail=all.filter(x=>x.q.email).length;
+  const conf=n=>all.filter(x=>(x.q.conf||'')===n).length;
+  const byCountry={}; all.forEach(x=>{(byCountry[x.o.country]=byCountry[x.o.country]||[]).push(x)});
+  const order=Object.keys(byCountry).sort((a,b)=>COUNTRIES.indexOf(a)-COUNTRIES.indexOf(b));
+  box.innerHTML=`<h2>决策人总览</h2>
+   <p class="pp-sub">覆盖 ${Object.keys(byCountry).length} 国 ${OW.length} 个实体；信度 A=官网/官方公告，B=权威媒体，C=商业库/二手，I=内部名单核对 2026-12-28。未公开的个人手机与私人邮箱不填。</p>
+   <div class="pp-kpis"><span class="pp-kpi"><b>${all.length}</b>位具名</span><span class="pp-kpi"><b>${li}</b>条 LinkedIn</span><span class="pp-kpi"><b>${mail}</b>个邮箱</span><span class="pp-kpi"><b>${conf('A')}</b>信度 A</span><span class="pp-kpi"><b>${conf('I')}</b>内部名单</span></div>
+   ${order.map(c=>`<div class="pp-owner-h">${esc(c)} · ${byCountry[c].length} 位</div><div class="pp-grid">${byCountry[c].map(x=>personCard(x.q,x.o,true)).join('')}</div>`).join('')}`;
+  dlg.showModal();
 }
 function renderOwners(){
   const box=$('owners-section'); if(!box) return;
-  if(page!=='owners'){box.hidden=true;return;}
+  if(page!=='owners'){box.hidden=true;const f=$('owner-flow');if(f)f.hidden=true;return;}
   box.hidden=false;
-  ['spotlight','video-section','archive','home-country-profiles','country-profiles','tracking','econ-band','airport-download'].forEach(id=>{const n=$(id); if(n) n.hidden=true;});
+  ['spotlight','video-section','archive','home-country-profiles','country-profiles','tracking','econ-band'].forEach(id=>{const n=$(id); if(n) n.hidden=true;});
   if(!box.dataset.init){
     const cs=[...new Set(OW.map(o=>o.country))];
     $('ow-country').innerHTML='<option value="">全部国家</option>'+cs.map(c=>`<option>${esc(c)}</option>`).join('');
     const ts=[...new Set(OW.map(o=>o.type))];
     $('ow-type').innerHTML='<option value="">全部类型</option>'+ts.map(t=>`<option>${esc(t)}</option>`).join('');
-    ['ow-search','ow-country','ow-type','ow-sort'].forEach(id=>$(id).addEventListener(id==='ow-search'?'input':'change',owFilter));
+    const ss=['客户','推进','观察','机会','锁定','中央机构','外围'];
+    $('ow-stance').innerHTML='<option value="">全部跟进判断</option>'+ss.map(t=>`<option>${esc(t)}（${OW.filter(o=>o.stance_tag===t).length}）</option>`).join('');
+    ['ow-search','ow-country','ow-type','ow-stance','ow-sort'].forEach(id=>$(id).addEventListener(id==='ow-search'?'input':'change',owFilter));
     box.dataset.init='1';
   }
+  const allBtn=$('ow-pp-all'); if(allBtn) allBtn.onclick=openPeopleAll;
   owFilter();
+  renderOwnerFlow();
 }
-
+function renderOwnerFlow(){
+  const holder=$('owner-flow'); if(!holder) return;
+  holder.hidden=false;
+  const rows=[...items('lead_opportunity'),...items('tender_notice')].filter(passesDateFilter)
+    .sort((a,b)=>String(b.published_at||'').localeCompare(String(a.published_at||'')));
+  const box=$('flow-cards');
+  if(box) box.innerHTML=rows.length?rows.slice(0,48).map(curatedCard).join(''):'<div class="flow-empty">当前来源未采到近两年的 BHS / 旅检项目机会与招标公告；各国招标入口见业主行「联系与采购通道」。</div>';
+  const sum=$('flow-summary');
+  if(sum) sum.innerHTML=`<span class="sum">线索 <b>${items('lead_opportunity').length}</b></span><span class="sum">招标 <b>${items('tender_notice').length}</b></span><span class="sum accent">近两年 <b>${rows.length}</b></span>`;
+}
 function renderBody(){renderTracks();renderTabs();renderSubtypes();renderFilters();renderCountries();renderVideo();renderCards();renderTracking()}
 function setup(){
  document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===page)a.classList.add('current')});
  const asof=$('asof'); if(asof) asof.textContent=`快照 ${date(data.generated_at)} · 北京时间`;
  const ownPage = page==='owners';
  $('workbench').hidden=page==='home'||ownPage;
- if(ownPage){ ['spotlight','video-section','archive','home-country-profiles','country-profiles','tracking','econ-band','airport-download'].forEach(id=>{const n=$(id); if(n) n.hidden=true;}); }
+ if(ownPage){ ['spotlight','video-section','archive','home-country-profiles','country-profiles','tracking','econ-band'].forEach(id=>{const n=$(id); if(n) n.hidden=true;}); }
+ const pd=$('people-close'); if(pd) pd.onclick=()=>$('people-dialog').close();
+ const pdg=$('people-dialog'); if(pdg) pdg.onclick=e=>{if(e.target===pdg)pdg.close()};
  if(page!=='home'&&!ownPage){
   options($('country'),[['','全部国家'],...COUNTRIES.map(c=>[c,c]),['跨区域','跨区域']]);
   ['search','country','stage-filter','source-filter','date-filter','sort'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',()=>{if(id==='country')renderCountries();renderCards()}));

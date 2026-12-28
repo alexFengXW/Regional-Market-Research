@@ -155,6 +155,57 @@ dialog#archive-dialog .archive-list{max-height:calc(92vh - 175px)}
 .ow-table td{padding:12px 11px;font-size:12.6px;border-bottom:1px solid #eceae0;vertical-align:top}
 .ow-table tr:last-child td{border-bottom:0}
 .ow-table tbody tr:hover{background:#f7f5ea}
+.ow-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:10px;margin:4px 0 6px}
+.ow-stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 14px}
+.ow-stat small{display:block;color:var(--muted);font-size:11.5px;line-height:1.3}
+.ow-stat b{display:block;font-size:23px;line-height:1.2;margin-top:3px;font-weight:850;color:var(--ink)}
+.ow-stat i{font-style:normal;font-size:11px;color:#58737a}
+.ow-stat.accent{border-color:#dbe17d;background:#fbfdee}
+.ow-stance{display:inline-block;font-size:11px;font-weight:800;border-radius:99px;padding:2px 9px;white-space:nowrap}
+.st-客户{background:#e6f4ea;color:#1f6b3a}.st-推进{background:#e6f0fb;color:#1b5b96}
+.st-观察{background:#fdf6ec;color:#8a5f16}.st-锁定{background:#f3e8ef;color:#8a2f52}
+.st-机会{background:#fbfde0;color:#6f7a06}.st-中央机构{background:#eef2f4;color:#40565f}
+.st-外围{background:#f2f0ec;color:#7a736a}.st-none{background:#f4f2ea;color:#8d8779}
+.ow-stance-txt{display:block;margin-top:5px;font-size:11.2px;color:#5c7376;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ow-people{font-size:12.2px;line-height:1.6;min-width:150px}
+.ow-pcount{font-weight:850;color:var(--navy);font-size:15px;margin-right:2px}
+.ow-pchip{display:block;font-size:11.6px;color:#3d5a62;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ow-pchip em{font-style:normal;color:#8a9490;font-size:10.8px;margin-left:4px}
+.ow-pbtn{background:none;border:0;color:#067a8d;font-weight:800;font-size:12px;padding:3px 0 0;text-decoration:underline;cursor:pointer}
+.ow-pbtn:hover{color:var(--navy)}
+.ow-pp-all{cursor:pointer;border:0;font-family:inherit}
+.ow-pp-all b{font-weight:850;opacity:.85}
+.people-dialog{max-width:1000px}
+.people-dialog h2{margin:0 34px 4px 0}
+.pp-sub{color:var(--muted);font-size:12.5px;margin:0 0 12px}
+.pp-kpis{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 14px}
+.pp-kpi{background:var(--card-soft);border:1px solid var(--card-line);border-radius:10px;padding:7px 12px;font-size:12px;color:#42616a}
+.pp-kpi b{font-size:17px;color:var(--navy);margin-right:4px}
+.pp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(292px,1fr));gap:10px;max-height:62vh;overflow:auto;padding-right:4px}
+.pp-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;position:relative}
+.pp-card.own{border-left:4px solid var(--teal)}
+.pp-name{font-weight:850;font-size:14.5px;line-height:1.35;color:var(--ink)}
+.pp-name span{font-weight:650;font-size:11px;color:#8a9490;margin-left:6px}
+.pp-title{font-size:12.2px;color:#4b6870;margin:3px 0 7px;line-height:1.45}
+.pp-row{display:flex;gap:7px;align-items:center;font-size:12px;line-height:1.7;flex-wrap:wrap}
+.pp-row .lbl{color:#96a29d;font-size:10.5px;font-weight:750;letter-spacing:.03em;min-width:44px}
+.pp-row a{color:#067a8d;text-decoration:none;word-break:break-all}
+.pp-row a:hover{text-decoration:underline}
+.pp-li{display:inline-flex;align-items:center;gap:4px;background:#e8f3f6;border:1px solid #cfe4e8;border-radius:6px;padding:1px 7px;font-size:11px;font-weight:750;color:#0b6c7d;text-decoration:none}
+.pp-li:hover{background:#d9ecf1}
+.pp-tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}
+.pp-tag{font-size:10.5px;border-radius:99px;padding:1px 7px;background:#f1efe4;border:1px solid #e4e0cf;color:#5c6b6f;font-weight:750}
+.pp-tag.conf-A{background:#e6f4ea;border-color:#cfe7d6;color:#1f6b3a}
+.pp-tag.conf-B{background:#eef4f8;border-color:#d8e6ef;color:#28597a}
+.pp-tag.conf-C{background:#fdf6ec;border-color:#f0e0c8;color:#8a5f16}
+.pp-tag.conf-I{background:#f3eef8;border-color:#e3d8ef;color:#5e3f7a}
+.pp-note{font-size:11.2px;color:#6b7f7c;margin-top:7px;line-height:1.5}
+.pp-owner-h{font-size:12px;font-weight:800;color:#3c5a61;margin:16px 0 8px;padding-top:10px;border-top:1px solid #e8e4d4}
+.pp-empty{color:var(--muted);font-size:12.5px;padding:10px 0}
+#flow-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.flow-empty{background:var(--card);border:1px dashed #b4d6d9;border-radius:12px;padding:18px;color:#617a82;font-size:13px}
+@media(max-width:720px){.pp-grid{grid-template-columns:1fr}#flow-cards{grid-template-columns:1fr}.ow-people{display:none}}
+
 .ow-owner{display:flex;gap:11px;align-items:flex-start;min-width:230px}
 .ow-logo{width:46px;height:38px;flex:0 0 46px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #e6e1cf;border-radius:7px;overflow:hidden}
 .ow-logo img{max-width:100%;max-height:100%;object-fit:contain}
@@ -195,9 +246,19 @@ dialog#archive-dialog .archive-list{max-height:calc(92vh - 175px)}
 }
 @media(max-width:640px){.ow-cards{grid-template-columns:1fr}}
 .ow-legend{margin-top:14px;font-size:11.5px;color:#8aa0a5;line-height:1.7}
+
+/* 2026-12-28 业主表改 6 列后的列宽与溢出修正 */
+.ow-table{table-layout:fixed}
+.ow-owner,.ow-apts,.ow-touch,.ow-people{min-width:0}
+.ow-touch>div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ow-touch a{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom}
+.ow-table td{overflow-wrap:anywhere}
+.ow-name{min-width:0}.ow-name b,.ow-name small{display:block;overflow:hidden;text-overflow:ellipsis}
+.ow-name small{white-space:nowrap}
+.ow-pchip{margin-top:2px}
 </style></head>
 <body data-page="__PAGE_KIND__">
-<header class="topbar"><div class="shell"><a class="brand" href="index.html"><img src="__LOGO_DATA__" alt="CIMC Pteris"><span>德利BHS资源雷达</span></a><nav class="topnav" aria-label="主导航"><a href="index.html" data-nav="home">首页</a><a href="leads.html" data-nav="leads">线索</a><a href="tenders.html" data-nav="tenders">招标</a><a href="history.html" data-nav="history">过往项目</a><a href="owners.html" data-nav="owners">业主</a><a href="economy.html" data-nav="economy">经济</a><a href="admin.html" class="admin-link">维护后台</a></nav></div></header><div class="regionbar"><div class="shell"><span class="lead">区域</span>__REGION_BAR__</div></div>
+<header class="topbar"><div class="shell"><a class="brand" href="index.html"><img src="__LOGO_DATA__" alt="CIMC Pteris"><span>德利BHS资源雷达</span></a><nav class="topnav" aria-label="主导航"><a href="owners.html" data-nav="owners">业主 · 决策人 · 线索招标</a><a href="economy.html" data-nav="economy">国别窗口</a><a href="admin.html" class="admin-link">维护后台</a></nav></div></header><div class="regionbar"><div class="shell"><span class="lead">区域</span>__REGION_BAR__</div></div>
 <section class="hero __PAGE_KIND__"><img class="hero-map-wide" src="assets/region-map-me-wide.svg" alt=""><div class="hero-map-wrap only-home" aria-hidden="true"><img class="hero-map" src="assets/region-map-me.svg" alt=""><div class="hero-labels"><span class="hl" style="--x:31%;--y:12%"><img src="thumbs/flags/tr.png" alt="" loading="lazy"><b>土耳其</b></span><span class="hl" style="--x:36%;--y:23%"><img src="thumbs/flags/sy.png" alt="" loading="lazy"><b>叙利亚</b></span><span class="hl" style="--x:23%;--y:30%"><img src="thumbs/flags/lb.png" alt="" loading="lazy"><b>黎巴嫩</b></span><span class="hl" style="--x:32%;--y:42%"><img src="thumbs/flags/jo.png" alt="" loading="lazy"><b>约旦</b></span><span class="hl" style="--x:56%;--y:30%"><img src="thumbs/flags/iq.png" alt="" loading="lazy"><b>伊拉克</b></span><span class="hl" style="--x:62%;--y:42%"><img src="thumbs/flags/kw.png" alt="" loading="lazy"><b>科威特</b></span><span class="hl" style="--x:79%;--y:44%"><img src="thumbs/flags/bh.png" alt="" loading="lazy"><b>巴林</b></span><span class="hl" style="--x:70%;--y:53%"><img src="thumbs/flags/qa.png" alt="" loading="lazy"><b>卡塔尔</b></span><span class="hl" style="--x:50%;--y:63%"><img src="thumbs/flags/sa.png" alt="" loading="lazy"><b>沙特阿拉伯</b></span><span class="hl" style="--x:86%;--y:56%"><img src="thumbs/flags/ae.png" alt="" loading="lazy"><b>阿联酋</b></span><span class="hl" style="--x:90%;--y:71%"><img src="thumbs/flags/om.png" alt="" loading="lazy"><b>阿曼</b></span><span class="hl" style="--x:61%;--y:86%"><img src="thumbs/flags/ye.png" alt="" loading="lazy"><b>也门</b></span></div></div><div class="shell"><span class="eyebrow">__PAGE_EYEBROW__</span><h1>__PAGE_TITLE__</h1>__PAGE_DESC__<p class="countries-subtitle only-other"><b>覆盖 12 国</b>叙利亚 · 黎巴嫩 · 伊拉克 · 约旦 · 科威特 · 沙特阿拉伯 · 巴林 · 卡塔尔 · 阿联酋 · 阿曼 · 也门 · 土耳其</p><div class="hero-meta only-other" id="asof"></div></div></section>
 <main class="shell">
 
@@ -209,22 +270,30 @@ dialog#archive-dialog .archive-list{max-height:calc(92vh - 175px)}
 <dialog id="archive-dialog" class="dialog archive-dialog"><button class="close" id="archive-close" type="button">关闭</button><h2>往日更新 · 按日归档</h2><p class="video-lead" id="archive-subtitle"></p><div id="archive-list" class="archive-list"></div></dialog>
 <section id="workbench" hidden><div class="page-head"><div><h2 id="work-title"></h2><p id="work-subtitle"></p></div></div><div id="country-grid" class="country-grid" hidden></div><div id="track-tabs" class="track-tabs" hidden></div><div id="view-tabs" class="tabs"></div><div id="components" class="components" hidden></div><div class="filters"><input id="search" type="search" aria-label="关键词" placeholder="关键词、机场、采购人"><select id="country" aria-label="国家"></select><select id="entry-filter" aria-label="入口类型" hidden></select><select id="stage-filter" aria-label="阶段"></select><select id="source-filter" aria-label="来源"></select><select id="date-filter" aria-label="日期范围"><option value="2y">近两年（默认）</option><option value="all">全部日期</option></select><select id="sort" aria-label="排序"><option value="priority">推荐顺序</option><option value="published">原站发布日期</option><option value="checked">最近核查</option></select></div><div class="list-meta"><span id="results"></span><span id="list-hint"></span></div><div id="cards" class="cards"></div><div id="history-cards" class="history-grid" hidden></div></section>
 <section id="archive" hidden><button class="video-open" id="archive-open" type="button"><span class="vo-ico arch-ico" aria-hidden="true">▤</span><span class="vo-label">往日更新 · 按日归档</span><b id="archive-count">0</b><span class="vo-unit">条</span><i class="vo-go">查看 <span aria-hidden="true">→</span></i></button></section><section id="owners-section" hidden>
-<div class="page-head"><div><h2>机场业主与触达通道</h2><p>按业主聚合：旗下机场、官网、采购入口、公开邮箱与电话。每行一个业主，可导出 Excel。</p></div></div>
+<div class="page-head"><div><h2>机场业主与决策人</h2><p>以业主为主线：旗下机场、决策人与采购人、联系方式，以及在跟踪的线索与招标，全部收在这一页。</p></div>
+<button class="ow-dl ow-pp-all" id="ow-pp-all" type="button">决策人总览 <b id="ow-pp-all-n">0</b></button></div>
+<div class="ow-stats" id="ow-stats"></div>
 <div class="ow-toolbar">
-<input id="ow-search" type="search" placeholder="搜索业主、机场代码、城市、邮箱">
+<input id="ow-search" type="search" placeholder="搜索业主、决策人、机场代码、城市、邮箱">
 <select id="ow-country" aria-label="国家"></select>
 <select id="ow-type" aria-label="类型"></select>
-<select id="ow-sort" aria-label="排序"><option value="apts">旗下机场数</option><option value="name">业主名称</option><option value="country">国家</option></select>
+<select id="ow-stance" aria-label="跟进判断"></select>
+<select id="ow-sort" aria-label="排序"><option value="apts">旗下机场数</option><option value="people">决策人数</option><option value="name">业主名称</option><option value="country">国家</option></select>
 <a class="ow-dl" href="assets/中东12国机场业主.xlsx" download>导出 Excel <span>XLSX</span></a>
 </div>
-<div class="ow-meta"><span id="ow-count"></span><span>数据 2026-12-27 核实 · 逐站进入官网 contact 页取邮箱/电话/传真/地址；未公开者留空，不填推测值</span></div>
+<div class="ow-meta"><span id="ow-count"></span><span>联系方式 2026-12-28 核对 · 邮箱与 LinkedIn 来自官网与内部名单，未公开者留空，不填推测值</span></div>
 <div class="ow-wrap"><table class="ow-table"><thead><tr>
-<th style="width:20%">业主</th><th style="width:8%">国家 / 角色</th><th style="width:8%">类型</th>
-<th style="width:24%">旗下机场</th><th style="width:26%">联系与采购通道</th><th style="width:14%">备注</th>
+<th style="width:20%">业主</th><th style="width:10%">国家 / 类型</th><th style="width:16%">旗下机场</th>
+<th class="th-people" style="width:15%">决策人</th><th style="width:23%">联系与采购通道</th><th style="width:16%">跟进判断</th>
 </tr></thead><tbody id="ow-body"></tbody></table></div>
 <div id="ow-cards" class="ow-cards"></div>
-<div class="ow-legend">logo 来源：official = 官网取图；favicon = 仅取到站点图标；monogram = 官方站拦截或无可取图，暂用首字母字标。邮箱与电话均为官网公开信息，未披露的留空。</div>
+<div class="ow-legend">logo 来源：official = 官网取图；favicon = 仅取到站点图标；monogram = 官方站拦截或无可取图，暂用首字母字标。邮箱与电话来自官网公开信息或内部名单核对，未披露的留空。跟进判断来自 2026-12-28 领导批注。</div>
+</section>
+<section id="owner-flow" hidden>
+<div class="section-title"><div><h2>线索与招标动态</h2><p>原「线索」「招标」两页已并入：BHS / 旅检的项目机会、招标公告与采购入口，按业主与国别一并查看。</p></div><div class="today-summary" id="flow-summary"></div></div>
+<div id="flow-cards" class="cards"></div>
 </section>
 <section id="home-country-profiles"><div class="section-title"><div><h2>国别专页</h2><p>每国一页：经济、局势、行政区划、执政格局与机场线索</p></div><a class="link-more" href="economy.html">国别窗口 →</a></div><div id="home-country-cards" class="country-cards"></div></section></main><footer class="foot"><div class="shell">站内记录分清原站日期、观察日期与核查日期。第三方转载、报价和宣传视频不等于官方开放招标或合同金额。</div></footer>
+<dialog id="people-dialog" class="dialog people-dialog"><button class="close" id="people-close" type="button">关闭</button><div id="people-content"></div></dialog>
 <dialog id="detail" class="dialog"><button id="close-detail" class="close" aria-label="关闭">关闭</button><div id="detail-content"></div></dialog>
 <dialog id="report-dialog"><form id="report-form"><h3>报告链接问题</h3><p class="rep-url" id="report-url"></p><label>问题类型<select id="report-reason"><option value="dead">打不开 / 404</option><option value="denied">访问被拒绝 / 403</option><option value="login">需要登录或验证</option><option value="moved">跳到无关页面</option><option value="stale">内容过期 / 与描述不符</option></select></label><label>补充说明（可选）<textarea id="report-note" rows="3" maxlength="500" placeholder="例如：点开后提示 403，或已经变成首页"></textarea></label><div class="rep-actions"><button type="button" id="report-cancel">取消</button><button type="submit" id="report-submit">提交</button></div></form></dialog><div id="toast" role="status" aria-live="polite"></div><script>window.__SNAPSHOT__=__STATE_JSON__;window.__BHS_KEYWORDS__=__KEYWORDS_JSON__;window.__OWNERS__=__OWNERS_JSON__;</script><script>__PAGE_SCRIPT__</script></body></html>
